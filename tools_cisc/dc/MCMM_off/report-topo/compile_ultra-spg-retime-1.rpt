@@ -1,0 +1,532 @@
+Warning: Congestion optimization is enabled as part of the physical guidance flow. (OPT-1445)
+Information: Performing hard Multi-VT optimization. (PWR-850)
+Alib files are up-to-date.
+
+TLU+ File = /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmax.tluplus
+TLU+ File = /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmin.tluplus
+
+--------- Sanity Check on TLUPlus Files -------------
+1. Checking the conducting layer names in ITF and mapping file ... 
+[ Passed! ]
+2. Checking the via layer names in ITF and mapping file ... 
+[ Passed! ]
+3. Checking the consistency of Min Width and Min Spacing between MW-tech and ITF ... 
+[ Passed! ]
+----------------- Check Ends ------------------
+Warning: Total of 1051 technology library cells with the same names are found. Run '-check_only' with 'compile_ultra' to see more details. (OPT-1434)
+Warning: '34' ports are missing location, compile_ultra will automatically assign a location for these ports. For more details run compile_ultra -check_only -spg. (SPG-013)
+Information: Running optimization using a maximum of 16 cores. (OPT-1500)
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | L-2016.03-DWBB_201603.5.1
+                                                               |     *     |
+| Licensed DW Building Blocks        | L-2016.03-DWBB_201603.5.1
+                                                               |     *     |
+============================================================================
+
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+Information: Retiming is enabled. SVF file must be used for formal verification. (OPT-1210)
+
+
+  Simplifying Design 'cisc'
+
+Information: Layer M5 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M6 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M7 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M8 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M9 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer MRDL is ignored for resistance and capacitance computation. (RCEX-019)
+****************************************************************
+Information: TLUPlus based RC computation is enabled. (RCEX-141)
+****************************************************************
+Information: The distance unit in Capacitance and Resistance is 1 micron. (RCEX-007)
+Information: The RC model used is TLU+. (RCEX-015)
+Information: Library Derived Cap for layer M1 : 0.16 0.14 (RCEX-011)
+Information: Library Derived Res for layer M1 : 2e-06 2e-06 (RCEX-011)
+Information: Library Derived Cap for layer M2 : 0.17 0.15 (RCEX-011)
+Information: Library Derived Res for layer M2 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M3 : 0.11 0.096 (RCEX-011)
+Information: Library Derived Res for layer M3 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M4 : 0.11 0.096 (RCEX-011)
+Information: Library Derived Res for layer M4 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M5 : 0.094 0.079 (RCEX-011)
+Information: Library Derived Res for layer M5 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M6 : 0.094 0.079 (RCEX-011)
+Information: Library Derived Res for layer M6 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M7 : 0.092 0.076 (RCEX-011)
+Information: Library Derived Res for layer M7 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M8 : 0.092 0.076 (RCEX-011)
+Information: Library Derived Res for layer M8 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M9 : 0.11 0.088 (RCEX-011)
+Information: Library Derived Res for layer M9 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer MRDL : 0.11 0.11 (RCEX-011)
+Information: Library Derived Res for layer MRDL : 1.8e-07 1.8e-07 (RCEX-011)
+Information: Library Derived Horizontal Cap : 0.13 0.12 (RCEX-011)
+Information: Library Derived Horizontal Res : 1.9e-06 1.9e-06 (RCEX-011)
+Information: Library Derived Vertical Cap : 0.14 0.12 (RCEX-011)
+Information: Library Derived Vertical Res : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Using derived R and C coefficients. (RCEX-008)
+Information: Using region-based R and C coefficients. (RCEX-013)
+Information: Library Derived Via Res : 6.7e-07 6.7e-07 (RCEX-011)
+  Loading target library 'saed32hvt_tt0p85v125c'
+  Loading target library 'saed32hvt_tt1p05v125c'
+  Loading target library 'saed32hvt_ulvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32hvt_ulvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32hvt_ulvl_tt1p05v125c_i0p78v'
+  Loading target library 'saed32hvt_dlvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32hvt_dlvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32hvt_pg_tt0p78v125c'
+  Loading target library 'saed32hvt_pg_tt0p85v125c'
+  Loading target library 'saed32hvt_pg_tt1p05v125c'
+  Loading target library 'saed32rvt_tt0p85v125c'
+  Loading target library 'saed32rvt_tt1p05v125c'
+  Loading target library 'saed32rvt_ulvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32rvt_ulvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32rvt_ulvl_tt1p05v125c_i0p78v'
+  Loading target library 'saed32rvt_dlvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32rvt_dlvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32rvt_pg_tt0p78v125c'
+  Loading target library 'saed32rvt_pg_tt0p85v125c'
+  Loading target library 'saed32rvt_pg_tt1p05v125c'
+  Loading target library 'saed32lvt_tt0p85v125c'
+  Loading target library 'saed32lvt_tt1p05v125c'
+  Loading target library 'saed32lvt_ulvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32lvt_ulvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32lvt_ulvl_tt1p05v125c_i0p78v'
+  Loading target library 'saed32lvt_dlvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32lvt_dlvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32lvt_pg_tt0p78v125c'
+  Loading target library 'saed32lvt_pg_tt0p85v125c'
+  Loading target library 'saed32lvt_pg_tt1p05v125c'
+Loaded alib file '../alib-52/saed32hvt_tt0p78v125c.db.alib'
+Loaded alib file '../alib-52/saed32hvt_tt0p85v125c.db.alib'
+Loaded alib file '../alib-52/saed32hvt_tt1p05v125c.db.alib'
+Loaded alib file '../alib-52/saed32hvt_ulvl_tt0p78v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32hvt_ulvl_tt0p85v125c_i0p85v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32hvt_ulvl_tt1p05v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32hvt_dlvl_tt0p78v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32hvt_dlvl_tt0p85v125c_i0p85v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32hvt_pg_tt0p78v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32hvt_pg_tt0p85v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32hvt_pg_tt1p05v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_tt0p78v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_tt0p85v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_tt1p05v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_ulvl_tt0p78v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_ulvl_tt0p85v125c_i0p85v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_ulvl_tt1p05v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_dlvl_tt0p78v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_dlvl_tt0p85v125c_i0p85v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_pg_tt0p78v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_pg_tt0p85v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32rvt_pg_tt1p05v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_tt0p78v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_tt0p85v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_tt1p05v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_ulvl_tt0p78v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_ulvl_tt0p85v125c_i0p85v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_ulvl_tt1p05v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_dlvl_tt0p78v125c_i0p78v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_dlvl_tt0p85v125c_i0p85v.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_pg_tt0p78v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_pg_tt0p85v125c.db.alib' (placeholder)
+Loaded alib file '../alib-52/saed32lvt_pg_tt1p05v125c.db.alib' (placeholder)
+Warning: Operating condition tt0p78v125c set on design cisc has different process,
+voltage and temperatures parameters than the parameters at which target library 
+saed32hvt_tt0p85v125c is characterized. Delays may be inaccurate as a result. (OPT-998)
+  Building model 'DW01_NAND2'
+Information: Ungrouping hierarchy mem1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy bid1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/acc1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/addr_mux1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/alu1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/bi_buf1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/con_log1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/flag1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/ir1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/mdr1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/pc_logic1 before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy top_mc1/state1 before Pass 1 (OPT-776)
+Information: Ungrouping 13 of 15 hierarchies before Pass 1 (OPT-775)
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'cisc'
+ Implement Synthetic for 'cisc'.
+  Processing 'clk_gen'
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Information: The library cell 'PMT3_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 100.00%, saed32cell_lvt 0.00%, saed32cell_svt 0.00%
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+Information: Added key list 'DesignWare' to design 'cisc'. (DDB-72)
+  Mapping Optimization (Phase 1)
+  Mapping Optimization (Phase 2)
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 96.02%, saed32cell_lvt 3.98%, saed32cell_svt 0.00%
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Mapping 'cisc_DW01_add_1'
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 9.43%, saed32cell_lvt 3.98%, saed32cell_svt 86.58%
+
+  Beginning Delay Optimization
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                               LVTH   
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT           PERCENT 
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:14    1571.1      0.60     128.3      14.6                                3.98
+    0:00:14    1616.4      0.49     113.1      18.2                                3.83
+    0:00:14    1616.4      0.49     113.1      18.2                                3.83
+    0:00:14    1616.4      0.49     113.1      18.2                                3.83
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 13.51%, saed32cell_lvt 3.83%, saed32cell_svt 82.66%
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt1p05v125c.db'
+  Loading design 'cisc'
+Information: The library cell 'PMT3_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: Layer M5 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M6 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M7 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M8 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M9 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer MRDL is ignored for resistance and capacitance computation. (RCEX-019)
+****************************************************************
+Information: TLUPlus based RC computation is enabled. (RCEX-141)
+****************************************************************
+Information: The distance unit in Capacitance and Resistance is 1 micron. (RCEX-007)
+Information: The RC model used is TLU+. (RCEX-015)
+Information: Library Derived Cap for layer M1 : 0.16 0.14 (RCEX-011)
+Information: Library Derived Res for layer M1 : 2e-06 2e-06 (RCEX-011)
+Information: Library Derived Cap for layer M2 : 0.17 0.15 (RCEX-011)
+Information: Library Derived Res for layer M2 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M3 : 0.11 0.096 (RCEX-011)
+Information: Library Derived Res for layer M3 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M4 : 0.11 0.096 (RCEX-011)
+Information: Library Derived Res for layer M4 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M5 : 0.094 0.079 (RCEX-011)
+Information: Library Derived Res for layer M5 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M6 : 0.094 0.079 (RCEX-011)
+Information: Library Derived Res for layer M6 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M7 : 0.092 0.076 (RCEX-011)
+Information: Library Derived Res for layer M7 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M8 : 0.092 0.076 (RCEX-011)
+Information: Library Derived Res for layer M8 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M9 : 0.11 0.088 (RCEX-011)
+Information: Library Derived Res for layer M9 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer MRDL : 0.11 0.11 (RCEX-011)
+Information: Library Derived Res for layer MRDL : 1.8e-07 1.8e-07 (RCEX-011)
+Information: Library Derived Horizontal Cap : 0.13 0.12 (RCEX-011)
+Information: Library Derived Horizontal Res : 1.9e-06 1.9e-06 (RCEX-011)
+Information: Library Derived Vertical Cap : 0.14 0.12 (RCEX-011)
+Information: Library Derived Vertical Res : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Using derived R and C coefficients. (RCEX-008)
+Information: Using region-based R and C coefficients. (RCEX-013)
+Information: Library Derived Via Res : 6.7e-07 6.7e-07 (RCEX-011)
+
+Automatically setting placer_max_cell_density_threshold to 0.50   because design utilization 0.30 is less than the minimum utilization threshold 0.50
+...33%...67%...100% done.
+
+
+ Collecting Buffer Trees ... Found 22
+
+ Processing Buffer Trees ... 
+
+    [3]  10% ...
+    [6]  20% ...
+    [9]  30% ...
+    [12]  40% ...
+    [15]  50% ...
+    [18]  60% ...
+    [21]  70% ...
+    [22] 100% Done ...
+
+
+Information: Automatic high-fanout synthesis deletes 13 cells. (HFS-802)
+Information: Automatic high-fanout synthesis adds 12 new cells. (PSYN-864)
+
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 15.56%, saed32cell_lvt 3.84%, saed32cell_svt 80.61%
+
+
+  Beginning Timing Optimizations
+  ------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                               LVTH   
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT           PERCENT 
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:23    1619.9      0.64     127.1      31.7                                3.84
+
+
+  Beginning Design Rule Fixing  (max_capacitance)
+  ------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                               LVTH   
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT           PERCENT 
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:23    1619.9      0.64     127.1      31.7                                3.84
+...25%...50%...75%...100% done.
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 15.56%, saed32cell_lvt 3.84%, saed32cell_svt 80.61%
+
+
+  Beginning Timing Optimizations
+  ------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                               LVTH   
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT           PERCENT 
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:23    1619.9      0.50     114.9      37.8                                3.84
+
+
+  Beginning Design Rule Fixing  (max_capacitance)
+  ------------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                               LVTH   
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT           PERCENT 
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:23    1619.9      0.50     114.9      37.8                                3.84
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 17.39%, saed32cell_lvt 3.75%, saed32cell_svt 78.85%
+
+  Beginning Delay Optimization HSVT Pass
+  --------------------------------------
+    0:00:26    1656.8      0.50     112.5       0.2                                3.75
+    0:00:27    1656.8      0.50     112.4       0.2                                3.75
+    0:00:27    1656.8      0.50     112.4       0.2                                3.75
+    0:00:27    1682.9      0.48     107.4       0.2                                3.70
+    0:00:28    1682.9      0.48     107.4       0.2                                3.70
+    0:00:28    1669.7      0.39      94.3       0.2                                3.70
+    0:00:28    1669.7      0.39      94.3       0.2                                3.70
+    0:00:28    1680.7      0.37      92.7       0.2                                3.66
+    0:00:30    1680.7      0.37      92.7       0.2                                3.66
+    0:00:31    1667.7      0.37      87.2       0.3                               19.46
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 13.10%, saed32cell_lvt 19.46%, saed32cell_svt 67.44%
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:00:31    1667.7      0.37      87.2       0.3                               19.46
+    0:00:32    1667.4      0.00       0.0       0.9                               51.92
+    0:00:32    1667.4      0.00       0.0       0.9                               51.92
+    0:00:32    1667.4      0.00       0.0       0.9                               51.92
+    0:00:32    1667.4      0.00       0.0       0.9                               51.92
+    0:00:32    1667.4      0.00       0.0       0.9                               51.92
+    0:00:32    1667.4      0.00       0.0       0.9                               51.92
+    0:00:32    1663.1      0.00       0.0       0.9                               48.26
+    0:00:35    1720.8      0.14      26.4       0.6 mem1/mem_data2_reg[4]/D       21.67
+    0:00:37    1720.3      0.14      26.3       0.6                               21.49
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 8.88%, saed32cell_lvt 21.49%, saed32cell_svt 69.63%
+
+
+  Beginning High Effort Optimization Phase
+  ----------------------------------------
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 8.88%, saed32cell_lvt 21.49%, saed32cell_svt 69.63%
+
+
+  Beginning Timing Optimization
+  -----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                               LVTH   
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT           PERCENT 
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:37    1720.3      0.14      26.3       0.6                               21.49
+    0:00:37    1720.3      0.14      26.3       0.6                               21.49
+    0:00:37    1720.3      0.13      26.0       0.6                               21.49
+    0:00:37    1720.3      0.13      26.0       0.6                               21.49
+    0:00:38    1772.9      0.10      23.1       0.6                               22.20
+    0:00:39    1713.4      0.10      17.9       0.5                               20.25
+    0:00:39    1709.9      0.10      18.8       0.5                               20.25
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 23.77%, saed32cell_lvt 20.25%, saed32cell_svt 55.99%
+
+
+  High Effort Optimization Phase Complete
+  ---------------------------------------
+
+Information: Automatic layer optimization disabled because layer resistance variation is not significant enough.  (OPT-1472)
+Information: State dependent leakage is now switched from off to on.
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+    0:00:41    1711.7      0.03       2.2       0.6                               30.63
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 23.59%, saed32cell_lvt 30.63%, saed32cell_svt 45.77%
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                               LVTH   
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT           PERCENT 
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:41    1711.7      0.03       2.2       0.6                               30.63
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 23.59%, saed32cell_lvt 30.63%, saed32cell_svt 45.77%
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt1p05v125c.db'
+  Loading target library 'saed32hvt_tt0p85v125c'
+  Loading target library 'saed32hvt_tt1p05v125c'
+  Loading target library 'saed32hvt_ulvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32hvt_ulvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32hvt_ulvl_tt1p05v125c_i0p78v'
+  Loading target library 'saed32hvt_dlvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32hvt_dlvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32hvt_pg_tt0p78v125c'
+  Loading target library 'saed32hvt_pg_tt0p85v125c'
+  Loading target library 'saed32hvt_pg_tt1p05v125c'
+  Loading target library 'saed32rvt_tt0p85v125c'
+  Loading target library 'saed32rvt_tt1p05v125c'
+  Loading target library 'saed32rvt_ulvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32rvt_ulvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32rvt_ulvl_tt1p05v125c_i0p78v'
+  Loading target library 'saed32rvt_dlvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32rvt_dlvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32rvt_pg_tt0p78v125c'
+  Loading target library 'saed32rvt_pg_tt0p85v125c'
+  Loading target library 'saed32rvt_pg_tt1p05v125c'
+  Loading target library 'saed32lvt_tt0p85v125c'
+  Loading target library 'saed32lvt_tt1p05v125c'
+  Loading target library 'saed32lvt_ulvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32lvt_ulvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32lvt_ulvl_tt1p05v125c_i0p78v'
+  Loading target library 'saed32lvt_dlvl_tt0p78v125c_i0p78v'
+  Loading target library 'saed32lvt_dlvl_tt0p85v125c_i0p85v'
+  Loading target library 'saed32lvt_pg_tt0p78v125c'
+  Loading target library 'saed32lvt_pg_tt0p85v125c'
+  Loading target library 'saed32lvt_pg_tt1p05v125c'
+1

@@ -1,0 +1,30 @@
+****************************************
+Report : clock
+Design : cisc
+Mode   : func
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:12 2026
+****************************************
+
+
+Attributes:
+    p - Propagated clock
+    G - Generated  clock
+    U - Unexpanded generated clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+CLK            1.400000 {0 0.7}                       {clk}
+N_CLK          1.400000 {0.7 1.4}           G         {clk_gen1/n_clk}
+P_CLK          1.400000 {0 0.7}             G         {clk_gen1/p_clk}
+
+
+
+
+Generated     Master          Generated       Master          Waveform
+Clock         Source          Source          Clock           Modification
+--------------------------------------------------------------------------------
+N_CLK         clk             clk_gen1/n_clk  CLK             div(1), combinational, inv
+P_CLK         clk             clk_gen1/p_clk  CLK             div(1), combinational
+
+1

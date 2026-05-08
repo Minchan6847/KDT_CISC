@@ -1,0 +1,19 @@
+# 
+# IC Compiler II write_def
+# Release      : T-2022.03-SP5
+# User Name    : user
+# Date         : Tue Apr 21 13:21:05 2026
+# 
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN cisc ;
+UNITS DISTANCE MICRONS 1000 ;
+DIEAREA ( 0 0 ) ( 0 83600 ) ( 55936 83600 ) ( 55936 41800 ) ( 71896 41800 ) ( 71896 0 ) ;
+NETS 2 ;
+ - VDD
+   + USE POWER ;
+ - VSS
+   + USE GROUND ;
+END NETS
+END DESIGN

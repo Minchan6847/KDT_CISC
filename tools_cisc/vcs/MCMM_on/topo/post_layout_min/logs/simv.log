@@ -1,0 +1,19 @@
+Command: /home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_layout_min/./simv -l logs/simv.log +fsdb+autofly
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2-10_Full64; Runtime version T-2022.06-SP2-10_Full64;  May  1 19:10 2026
+Doing SDF annotation ...... Done
+Post_layout_GLS_MIN
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2-10, Linux x86_64/64bit, 02/29/2024
+(C) 1996 - 2024 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'post_layout_min.fsdb'
+*Verdi* : Begin traversing the scope (cisc_tb), layer (0).
+*Verdi* : End of traversing.
+SDF annotation: /home/user/Desktop/all_lab_student/tools_cisc/pt/MCMM_on/topo/7.PT_ECO/sdf/cisc-min-3.0.sdf (MINIMUM)
+$finish called from file "/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v", line 82.
+$finish at simulation time              1004550
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1004550 ps
+CPU Time:      0.130 seconds;       Data structure size:   0.2Mb
+Fri May  1 19:10:13 2026

@@ -1,0 +1,6 @@
+SIGNOFF_IMAGE: /tools/synopsys/starrc/T-2022.03-SP5-4/bin/StarXtract
+MAPPING_FILE: ../../tech/star_rcxt/saed32nm_tf_itf_tluplus.map
+CORNER_GRD_FILE: ./Tcl/6-c.starrc_corner_grd.txt
+
+
+

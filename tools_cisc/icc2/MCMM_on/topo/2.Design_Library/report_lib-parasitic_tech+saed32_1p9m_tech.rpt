@@ -1,0 +1,32 @@
+****************************************
+Report : library
+Library: saed32_1p9m_tech
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:30 2026
+****************************************
+
+Full name: /home/user/Desktop/all_lab_student/tech/milkyway/saed32_1p9m_tech.ndm:saed32_1p9m_tech
+File name: /home/user/Desktop/all_lab_student/tech/milkyway/saed32_1p9m_tech.ndm
+Design count: 0
+No timing data.
+
+
+Parasitic tech data:
+----------------------------------------
+ Parasitic tech name:            maxTLU
+ Parasitic itf technology name:  saed32nm_1p9m_Cmax
+ Parasitic tech type:            TLUPLUS
+ Parasitic source file name:     ./tluplus/saed32nm_1p9m_Cmax.lv.tluplus
+ Parasitic canonical file name:  /global/gtsna_training/projects/IC_Compiler_II_Implementation/dev_2016.03/lib_prep/tluplus/saed32nm_1p9m_Cmax.lv.tluplus
+
+----------------------------------------
+ Parasitic tech name:            minTLU
+ Parasitic itf technology name:  saed32nm_1p9m_Cmin
+ Parasitic tech type:            TLUPLUS
+ Parasitic source file name:     ./tluplus/saed32nm_1p9m_Cmin.lv.tluplus
+ Parasitic canonical file name:  /global/gtsna_training/projects/IC_Compiler_II_Implementation/dev_2016.03/lib_prep/tluplus/saed32nm_1p9m_Cmin.lv.tluplus
+
+
+
+
+1

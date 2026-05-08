@@ -1,0 +1,32 @@
+****************************************
+ Report : check_design
+ Options: { physical_constraints }
+ Design : cisc
+ Version: T-2022.03-SP5
+ Date   : Fri May  1 19:05:45 2026
+****************************************
+
+Running atomic-check 'physical_constraints'
+****************************************
+Report : check_physical_constraints
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:45 2026
+****************************************
+1
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  DCHK-051     Warn   30         Track '%track' on layer '%layer' does not cross core area.
+  DCHK-104     Info   6          The layer '%layer' does not contain any PG shapes.
+  DCHK-105     Warn   44         The spacing of layer '%layer' is greater than the difference of ...
+  ----------------------------------------------------------------------------------------------------
+  Total 80 EMS messages : 0 errors, 74 warnings, 6 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary *** 
+  ----------------------------------------------------------------------------------------------------
+  Total 0 non-EMS messages : 0 errors, 0 warnings, 0 info.
+  ----------------------------------------------------------------------------------------------------

@@ -1,0 +1,52 @@
+****************************************
+Report : app_option
+           -non_default
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:08:24 2026
+****************************************
+Name                                                            Type       Value            User-value       User-default System-default Scope      Status     Source
+--------------------------------------------------------------- ---------- ---------------- ---------------- ------------ -------------- ---------- ---------- ------------------------------------------------------------------------------------------------
+clock_opt.hold.effort                                           enum       high             high             --           medium         block      deprecated /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5.CTS.tcl:100
+cts.common.max_fanout                                           integer    40               40               --           1000000        block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5.CTS.tcl:72
+cts.compile.enable_global_route                                 bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5.CTS.tcl:121
+cts.compile.enable_local_skew                                   bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5.CTS.tcl:132
+cts.optimize.enable_local_skew                                  bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5.CTS.tcl:132
+extract.enable_coupling_cap                                     bool       true             true             --           false          block      normal     --
+opt.common.enable_rde                                           string     true             true             --           auto           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5.CTS.tcl:181
+opt.dft.optimize_scan_chain                                     bool       false            false            --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5.CTS.tcl:193
+opt.tie_cell.max_fanout                                         integer    8                8                --           999            block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/4.Placement.tcl:113
+place.coarse.channel_detect_mode                                bool       false            false            --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:91
+place.coarse.enhanced_low_power_effort                          enum       medium           medium           --           low            block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/4.Placement.tcl:142
+place.coarse.icg_auto_bound                                     bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:87
+place_opt.flow.do_spg                                           bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/4.Placement.tcl:189
+plan.mtcmos.treat_voltage_area_as_blockage                      bool       false            false            --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:93
+power.default_toggle_rate_reference_clock                       enum       fastest          fastest          --           related        block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:77
+power.enable_activity_persistency                               enum       on               on               --           lazy           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/2.Design_Library.tcl:251
+power.propagation_effort                                        enum       high             high             --           medium         block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/2.Design_Library.tcl:260
+route.common.post_detail_route_redundant_via_insertion          enum       medium           medium           --           off            block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:20
+route.common.threshold_noise_ratio                              float      0.25             0.25             --           0.35           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:102
+route.detail.eco_max_number_of_iterations                       integer    20               20               --           -1             block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing.tcl:217
+route.detail.eco_route_use_soft_spacing_for_timing_optimization bool       false            false            --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing.tcl:235
+route.detail.force_max_number_iterations                        bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing.tcl:217
+route.detail.optimize_wire_via_effort_level                     enum       high             high             --           low            block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:53
+route.detail.timing_driven                                      bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:87
+route.global.timing_driven                                      bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:87
+route.track.crosstalk_driven                                    bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:120
+route.track.timing_driven                                       bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:87
+route_opt.flow.size_only_mode                                   string     equal_or_smaller equal_or_smaller --           --             block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing.tcl:260
+shell.common.enable_line_editing                                bool       false            false            false        true           global     normal     --
+shell.common.report_default_significant_digits                  integer    6                6                6            2              global     normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/.synopsys_icc2.setup:40
+time.clock_gating_propagate_enable                              bool       false            false            --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:61
+time.delay_calc_waveform_analysis_mode                          enum       full_design      full_design      --           disabled       block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:173
+time.edge_specific_source_latency                               bool       false            false            --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:59
+time.enable_ccs_rcv_cap                                         bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:173
+time.enable_non_sequential_checks                               bool       false            false            --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:69
+time.pba_optimization_mode                                      enum       exhaustive       exhaustive       --           none           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing.tcl:235
+time.remove_clock_reconvergence_pessimism                       bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5.CTS.tcl:113
+time.si_enable_analysis                                         bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:102
+time.use_pt_delay                                               bool       true             true             --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/6.Routing-setting.tcl:173
+--------------------------------------------------------------- ---------- ---------------- ---------------- ------------ -------------- ---------- ---------- ------------------------------------------------------------------------------------------------
+
+There are additional internal differences with no available TBC source.
+1

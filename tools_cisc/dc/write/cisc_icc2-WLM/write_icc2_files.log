@@ -1,0 +1,7 @@
+Writing verilog file '/home/user/Desktop/all_lab_student/tools_cisc/dc/write/cisc_icc2-WLM/cisc.v'.
+Warning: Verilog 'assign' or 'tran' statements are written out. (VO-4)
+1
+Error: unknown command 'all_active_scenarios' (CMD-005)
+1
+Error: Current design cisc does not have any CTL model attached. ScanDEF generation cannot proceed.
+0

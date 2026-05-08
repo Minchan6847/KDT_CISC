@@ -1,0 +1,54 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-max_paths 1
+	-sort_by slack
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:09:01 2026
+****************************************
+
+
+  Startpoint: top_mc1/mdr1/mdr_out_reg[0]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: R_3 (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000
+  clock network delay (propagated)                    0.113076   0.113076
+  top_mc1/mdr1/mdr_out_reg[0]/CLK (DFFARX1_RVT)       0.000000   0.113076 r
+  top_mc1/mdr1/mdr_out_reg[0]/Q (DFFARX1_RVT)         0.215378 & 0.328454 r
+  U439/Y (NAND2X0_RVT)                                0.062698 & 0.391151 f
+  U440/Y (INVX0_HVT)                                  0.072710 & 0.463861 r
+  U466/CO (FADDX1_RVT)                                0.108732 & 0.572594 r
+  U452/CO (FADDX1_RVT)                                0.108193 & 0.680787 r
+  U498/CO (FADDX1_RVT)                                0.110720 & 0.791507 r
+  U473/CO (FADDX1_RVT)                                0.115184 & 0.906690 r
+  U459/CO (FADDX1_RVT)                                0.109496 & 1.016187 r
+  U562/S (FADDX1_RVT)                                 0.152613 & 1.168800 f
+  ctmTdsLR_2_2234/Y (NAND2X0_RVT)                     0.058497 & 1.227296 r
+  ctmTdsLR_1_2233/Y (NAND3X0_RVT)                     0.092026 & 1.319323 f
+  U655/Y (NOR4X1_RVT)                                 0.168489 & 1.487811 r
+  R_3/D (DFFARX1_RVT)                                 0.002269 & 1.490080 r
+  data arrival time                                              1.490080
+
+  clock P_CLK (rise edge)                             1.400000   1.400000
+  clock network delay (propagated)                    0.159756   1.559756
+  clock reconvergence pessimism                       0.001906   1.561662
+  clock uncertainty                                   -0.030000  1.531662
+  R_3/CLK (DFFARX1_RVT)                                          1.531662 r
+  library setup time                                  -0.061343  1.470320
+  data required time                                             1.470320
+  ------------------------------------------------------------------------------
+  data required time                                             1.470320
+  data arrival time                                              -1.490080
+  ------------------------------------------------------------------------------
+  slack (VIOLATED)                                               -0.019760
+
+
+1

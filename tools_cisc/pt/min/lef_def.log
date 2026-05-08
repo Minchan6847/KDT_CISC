@@ -1,0 +1,87 @@
+Information: Reading LEF file /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_6.Routing/lef/saed32_tech.lef technology information ...
+Information: Using manufacturing grid 0.001000 microns.
+Information: Reading LEF file /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_6.Routing/lef/stdcell-saed32nm.lef cell information ...
+Information: Parsing UNITS section
+Information: LEF database units for this LEF file set to 1000 at lineNumber 6.
+Information: Completed UNITS section
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 996.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 996.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 1134.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 1134.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 1289.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 1289.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 1478.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 1478.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 1660.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Warning: Identified polygon shaped LEF obstruction on a layer not of TYPE OVERLAP at lineNumber 1660.This obstruction will be ignored. If this LEF obstruction is intended to create notches in the LEF macro, the notches will not be created and a rectilinear shaped macro will be created instead. (LEFR-053)
+Information: Identified auto filler cell DHFILLH2_HVT at lineNumber 33343.
+Information: Identified auto filler cell DHFILLHL2_HVT at lineNumber 33381.
+Information: Identified auto filler cell DHFILLHLHLS11_HVT at lineNumber 33483.
+Information: Identified auto filler cell SHFILL128_HVT at lineNumber 119107.
+Information: Identified auto filler cell SHFILL1_HVT at lineNumber 119141.
+Information: Identified auto filler cell SHFILL2_HVT at lineNumber 119176.
+Information: Identified auto filler cell SHFILL3_HVT at lineNumber 119220.
+Information: Identified auto filler cell SHFILL64_HVT at lineNumber 119447.
+Information: Identified auto filler cell DHFILLH2_LVT at lineNumber 140625.
+Information: Identified auto filler cell DHFILLHL2_LVT at lineNumber 140663.
+Information: Identified auto filler cell DHFILLHLHLS11_LVT at lineNumber 140722.
+Information: Identified auto filler cell DHFILLH2_RVT at lineNumber 202770.
+Information: Identified auto filler cell DHFILLHL2_RVT at lineNumber 202808.
+Information: Identified auto filler cell DHFILLHLHLS11_RVT at lineNumber 202908.
+Information: Identified auto filler cell SHFILL128_RVT at lineNumber 268201.
+Information: Identified auto filler cell SHFILL1_RVT at lineNumber 268235.
+Information: Identified auto filler cell SHFILL2_RVT at lineNumber 268270.
+Information: Identified auto filler cell SHFILL3_RVT at lineNumber 268314.
+Information: Identified auto filler cell SHFILL64_RVT at lineNumber 268541.
+Information: Reading DEF file /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_6.Routing/cisc_fp_dir/floorplan.def.gz...
+Information: Parsing VERSION section
+Information: Completed VERSION section
+Information: Parsing DESIGN section
+Information: top_block is cisc
+Information: Annotating physical info. for design 'cisc'
+Information: Parsing UNITS section
+Information: Completed UNITS section
+Information: Parsing DIEAREA section
+Information: Rectilinear Die Area shape for design cisc
+Information: Completed DIEAREA section
+Information: Parsing ROWS statements
+Information: Parsing VIAS section
+Information: Completed VIAS section
+Information: Parsing COMPONENTS section
+Information: Completed COMPONENTS section
+Information: Parsing PINS section
+Information: Completed PINS section
+Information: Parsing SPECIALNETS section
+Warning: Ignoring net clk as it is (USE : CLOCK) at lineNumber 1890. (DEFR-067)
+Warning: Ignoring net sig_n_clk as it is (USE : CLOCK) at lineNumber 1934. (DEFR-067)
+Warning: Ignoring net ZCTSNET_0 as it is (USE : CLOCK) at lineNumber 2247. (DEFR-067)
+Warning: Ignoring net ZCTSNET_1 as it is (USE : CLOCK) at lineNumber 2420. (DEFR-067)
+Warning: Ignoring net ZCTSNET_2 as it is (USE : CLOCK) at lineNumber 2480. (DEFR-067)
+Information: Completed SPECIALNETS section
+Information: Parsing NETS section
+Warning: Ignoring net ccd_setup_0 as it is (USE : CLOCK) at lineNumber 3305. (DEFR-067)
+Warning: Ignoring net clk as it is (USE : CLOCK) at lineNumber 3428. (DEFR-067)
+Warning: Ignoring net sig_n_clk as it is (USE : CLOCK) at lineNumber 3973. (DEFR-067)
+Warning: Ignoring net ZCTSNET_0 as it is (USE : CLOCK) at lineNumber 7231. (DEFR-067)
+Warning: Ignoring net ZCTSNET_1 as it is (USE : CLOCK) at lineNumber 9764. (DEFR-067)
+Information: Completed NETS section
+Information: Completed DESIGN section
+Physical Information Summary:
+--------------------------------------------------------------------------------
+Annotated cells                     624
+Annotated signal ports               33
+Annotated signal nets               530
+Created net wire geometries        6284
+Created cell rows                    36 (row-height = 1.672u)
+Created placement blockages           0
+Identified standard filler cells      0
+Unit tile width                   0.1520
+--------------------------------------------------------------------------------
+Information: Reading library constraint file ../../icc2/MCMM_on/topo/write_6.Routing/lib_spacing_rules.tcl.enc.gz
+Error: Variable 'SNPS_vth_layer_names' is not an application variable. Using Tcl global variable. (CMD-104)
+Information: Errors occurred at or before line 3 in
+	script '/home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_6.Routing/lib_spacing_rules.tcl.enc.gz'. (CMD-082)
+Error: Variable 'SNPS_use_implant_layer_names' is not an application variable. Using Tcl global variable. (CMD-104)
+Information: Errors occurred at or before line 4 in
+	script '/home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_6.Routing/lib_spacing_rules.tcl.enc.gz'. (CMD-082)
+Information: Library constraints will be applied. Unit tile width in microns set to 0.1520 microns.

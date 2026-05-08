@@ -1,0 +1,167 @@
+Information: Performing hard Multi-VT optimization on scenarios: func_0p78v func_0p85v func_1p05v and low power placement with switching activity from scenarios: func_0p78v func_0p85v func_1p05v. (PWR-850)
+Alib files are up-to-date.
+
+Information: Running optimization using a maximum of 16 cores. (OPT-1500)
+
+
+
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt1p05v125c.db'
+  Loading design 'cisc'
+Information: The library cell 'PMT3_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_HVT' in the library 'saed32hvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_HVT' in the library 'saed32hvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_HVT' in the library 'saed32hvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_HVT' in the library 'saed32hvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_HVT' in the library 'saed32hvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_HVT' in the library 'saed32hvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_HVT' in the library 'saed32hvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_HVT' in the library 'saed32hvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_HVT' in the library 'saed32hvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_HVT' in the library 'saed32hvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_HVT' in the library 'saed32hvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_HVT' in the library 'saed32hvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_HVT' in the library 'saed32hvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_RVT' in the library 'saed32rvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_RVT' in the library 'saed32rvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_RVT' in the library 'saed32rvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_RVT' in the library 'saed32rvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_RVT' in the library 'saed32rvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_RVT' in the library 'saed32rvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_RVT' in the library 'saed32rvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_RVT' in the library 'saed32rvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_RVT' in the library 'saed32rvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_RVT' in the library 'saed32rvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_RVT' in the library 'saed32rvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_RVT' in the library 'saed32rvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_RVT' in the library 'saed32rvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_LVT' in the library 'saed32lvt_tt0p78v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_LVT' in the library 'saed32lvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_LVT' in the library 'saed32lvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_LVT' in the library 'saed32lvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_LVT' in the library 'saed32lvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_LVT' in the library 'saed32lvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_LVT' in the library 'saed32lvt_tt0p85v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT3_LVT' in the library 'saed32lvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT2_LVT' in the library 'saed32lvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'PMT1_LVT' in the library 'saed32lvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT3_LVT' in the library 'saed32lvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT2_LVT' in the library 'saed32lvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The library cell 'NMT1_LVT' in the library 'saed32lvt_tt1p05v125c' is not characterized for internal power. (PWR-536)
+Information: The target library(s) contains cell(s), other than black boxes, that are not characterized for internal power. (PWR-24)
+Information: Layer M5 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M6 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M7 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M8 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer M9 is ignored for resistance and capacitance computation. (RCEX-019)
+Information: Layer MRDL is ignored for resistance and capacitance computation. (RCEX-019)
+****************************************************************
+Information: TLUPlus based RC computation is enabled. (RCEX-141)
+****************************************************************
+Information: The distance unit in Capacitance and Resistance is 1 micron. (RCEX-007)
+Information: The RC model used is TLU+. (RCEX-015)
+Information: Library Derived Cap for layer M1 : 0.16 0.14 (RCEX-011)
+Information: Library Derived Res for layer M1 : 2e-06 2e-06 (RCEX-011)
+Information: Library Derived Cap for layer M2 : 0.17 0.15 (RCEX-011)
+Information: Library Derived Res for layer M2 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M3 : 0.11 0.096 (RCEX-011)
+Information: Library Derived Res for layer M3 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M4 : 0.11 0.096 (RCEX-011)
+Information: Library Derived Res for layer M4 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M5 : 0.094 0.079 (RCEX-011)
+Information: Library Derived Res for layer M5 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M6 : 0.094 0.079 (RCEX-011)
+Information: Library Derived Res for layer M6 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M7 : 0.092 0.076 (RCEX-011)
+Information: Library Derived Res for layer M7 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M8 : 0.092 0.076 (RCEX-011)
+Information: Library Derived Res for layer M8 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer M9 : 0.11 0.088 (RCEX-011)
+Information: Library Derived Res for layer M9 : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Library Derived Cap for layer MRDL : 0.11 0.11 (RCEX-011)
+Information: Library Derived Res for layer MRDL : 1.8e-07 1.8e-07 (RCEX-011)
+Information: Library Derived Horizontal Cap : 0.13 0.12 (RCEX-011)
+Information: Library Derived Horizontal Res : 1.9e-06 1.9e-06 (RCEX-011)
+Information: Library Derived Vertical Cap : 0.14 0.12 (RCEX-011)
+Information: Library Derived Vertical Res : 1.8e-06 1.8e-06 (RCEX-011)
+Information: Using derived R and C coefficients. (RCEX-008)
+Information: Using region-based R and C coefficients. (RCEX-013)
+Information: Library Derived Via Res : 6.7e-07 6.7e-07 (RCEX-011)
+Information: 766 net shapes were created from physical constraints. (DCT-021)
+
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:12    1684.0      0.01       0.4       7.5                          
+
+
+  Beginning Area Optimization
+  -----------------------------
+    0:00:14    1599.6      0.01       0.3       2.0                          
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 21.15%, saed32cell_lvt 23.91%, saed32cell_svt 54.94%
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+
+                                  TOTAL                                      
+   ELAPSED            WORST NEG   SETUP    DESIGN                            
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT         
+  --------- --------- --------- --------- --------- -------------------------
+    0:00:14    1599.6      0.01       0.3       2.0                          
+
+Threshold voltage group cell usage:
+>> saed32cell_hvt 21.15%, saed32cell_lvt 23.91%, saed32cell_svt 54.94%
+1

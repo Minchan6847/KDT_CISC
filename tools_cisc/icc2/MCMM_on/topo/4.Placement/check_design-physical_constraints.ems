@@ -1,0 +1,96 @@
+<Database>
+Name/home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/4.Placement/check_design-physical_constraints.ems
+Creation TimeFri May  1 19:05:45 2026
+Modified TimeFri May  1 19:05:45 2026
+Design Namecisc
+Library Namecisc.nlib
+</Database>
+<RuleCount>
+DCHK-05130
+DCHK-1046
+DCHK-10544
+</RuleCount>
+<UserDefinedRules>
+</UserDefinedRules>
+<Messages>
+DCHK-105layerNWELL10
+DCHK-105layerDNW10
+DCHK-105layerDIFF10
+DCHK-105layerPIMP10
+DCHK-105layerNIMP10
+DCHK-105layerDIFF_1810
+DCHK-105layerPAD10
+DCHK-105layerSBLK10
+DCHK-105layerPO10
+DCHK-105layerVIA110
+DCHK-105layerVIA210
+DCHK-105layerVIA310
+DCHK-105layerVIA410
+DCHK-105layerVIA510
+DCHK-105layerVIA610
+DCHK-105layerVIA710
+DCHK-105layerVIA810
+DCHK-105layerCO10
+DCHK-105layerHVTIMP10
+DCHK-105layerLVTIMP10
+DCHK-105layerM1PIN10
+DCHK-105layerM2PIN10
+DCHK-105layerM3PIN10
+DCHK-105layerM4PIN10
+DCHK-105layerM5PIN10
+DCHK-105layerM6PIN10
+DCHK-105layerM7PIN10
+DCHK-105layerM8PIN10
+DCHK-105layerM9PIN10
+DCHK-105layerVIARDL10
+DCHK-105layerMRDL9PIN10
+DCHK-105layerprBoundary10
+DCHK-105layerLOGO10
+DCHK-105layerIP10
+DCHK-105layerDM1EXCL10
+DCHK-105layerDM2EXCL10
+DCHK-105layerDM3EXCL10
+DCHK-105layerDM4EXCL10
+DCHK-105layerDM5EXCL10
+DCHK-105layerDM6EXCL10
+DCHK-105layerDM7EXCL10
+DCHK-105layerDM8EXCL10
+DCHK-105layerDM9EXCL10
+DCHK-105layerDIFF_2510
+DCHK-051layerM110trackTRACK_2110
+DCHK-051layerM110trackTRACK_110
+DCHK-051layerM110trackTRACK_010
+DCHK-051layerM210trackTRACK_2310
+DCHK-051layerM210trackTRACK_310
+DCHK-051layerM210trackTRACK_210
+DCHK-051layerM310trackTRACK_2510
+DCHK-051layerM310trackTRACK_510
+DCHK-051layerM310trackTRACK_410
+DCHK-051layerM410trackTRACK_2710
+DCHK-051layerM410trackTRACK_710
+DCHK-051layerM410trackTRACK_610
+DCHK-104layerM510
+DCHK-051layerM510trackTRACK_2910
+DCHK-051layerM510trackTRACK_910
+DCHK-051layerM510trackTRACK_810
+DCHK-104layerM610
+DCHK-051layerM610trackTRACK_3110
+DCHK-051layerM610trackTRACK_1110
+DCHK-051layerM610trackTRACK_1010
+DCHK-104layerM710
+DCHK-051layerM710trackTRACK_3310
+DCHK-051layerM710trackTRACK_1310
+DCHK-051layerM710trackTRACK_1210
+DCHK-104layerM810
+DCHK-051layerM810trackTRACK_3510
+DCHK-051layerM810trackTRACK_1510
+DCHK-051layerM810trackTRACK_1410
+DCHK-104layerM910
+DCHK-051layerM910trackTRACK_3710
+DCHK-051layerM910trackTRACK_1710
+DCHK-051layerM910trackTRACK_1610
+DCHK-104layerMRDL10
+DCHK-051layerMRDL10trackTRACK_3910
+DCHK-051layerMRDL10trackTRACK_1910
+DCHK-051layerMRDL10trackTRACK_1810
+</Messages>

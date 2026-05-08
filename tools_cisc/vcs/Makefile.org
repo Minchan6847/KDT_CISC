@@ -1,0 +1,117 @@
+# Makefile for SystemVerilog Testbench
+
+#
+seed=1
+
+#
+DIR=../../rtl/cisc/
+
+RTL=$(DIR)cisc.v
+#Netlist=../dc/MCMM_on/mapped/cisc-topo.v
+#Netlist=../dc/MCMM_off/mapped/cisc-topo.v
+Netlist=../icc2/MCMM_on/topo/write_7.PT_ECO/netlist/cisc.v
+
+#tb_file=$(DIR)cisc_tb.v
+
+#tb_file=$(DIR)cisc_tb_sdf.v
+tb_file=$(DIR)cisc_tb_sdf_MCMM_on_topo_PT_ECO_max.v
+#tb_file=$(DIR)cisc_tb_sdf_MCMM_on_topo_PT_ECO_min.v
+
+#tb_file=$(DIR)cisc_tb_sdf_period=14.v
+#tb_file=$(DIR)cisc_tb_period=2.v
+tb_top=cisc_tb
+
+default: test 
+
+test: compile run
+
+gate_test: gate_compile gate_run
+
+run:
+	./simv -l simv.log +ntb_random_seed=10 $(run_opts) +tb_log_level=1
+
+compile:
+	vcs -l vcs.log -sverilog -kdb -debug_access+all $(RTL) $(tb_file) +vcs+vcdpluson -lca -full64 -top $(tb_top) +define+SIM_EXTVEC
+
+verdi:
+	verdi -dbdir simv_gate.daidir -ssf wave.fsdb -nologo &
+#	verdi -dbdir simv_gate.daidir -ssf wave.fsdb -undockWin -nologo &
+#	verdi -ssf novas.fsdb -undockWin -nologo &
+
+gate_compile:
+	vcs -l vcs_gate.log -sverilog -kdb -debug_access+all -full64 -top $(tb_top) -o simv_gate $(Netlist) $(tb_file) +define+FSDB_ON -timescale=1ns/1ps -v ./src/* -negdelay
+# +neg_tchk
+#	vcs -l vcs_gate.log -sverilog -kdb -debug_access+all -lca -full64 -top $(tb_top) -o simv_gate $(Netlist) $(tb_file) +define+GATE_SIM -timescale=1ns/1ps -v ./src/* +vcs+vcdpluson +neg_tchk
+
+#gate_compile:
+#	vcs -l vcs_gate.log -sverilog -kdb -debug_access+all -lca -full64 -top $(tb_top) -o simv_gate $(Netlist) $(tb_file) +define+GATE_SIM -timescale=1ns/1ps -v ./src/* +vcs+vcdpluson -sdf typ:tb_top.dut:ase.sdf +sdfmax +sdfverbose +sdfnoerror
+
+gate_run:
+	./simv_gate -l simv.log +fsdb+autofly
+#	./simv_gate -l simv.log +fsdb+autofly +fsdbfile+wave.fsdb
+#	./simv_gate -l simv.log +fsdb+autofly +fsdbfile+wave.fsdb +fsdb+dumpvars+0
+#	./simv_gate -l simv.log +ntb_random_seed=$(seed) $(run_opts)
+
+dve:
+	dve -vpd vcdplus.vpd -full64 &
+
+verdi_debug:
+	./simv -l simv.log -gui=verdi +ntb_random_seed=$(seed) $(run_opts) +tb_log_level=1
+#	./simv_gate -l simv.log -gui=verdi +ntb_random_seed=$(seed) $(run_opts) +tb_log_level=1
+
+verdi_debug_gate:
+	./simv_gate -l simv.log -gui=verdi +ntb_random_seed=$(seed) $(run_opts) +tb_log_level=1
+
+debug:
+	./simv -l simv.log -gui=dve +ntb_random_seed=$(seed) $(run_opts)
+
+saif:
+	vcd2saif -i wave.vcd -o activity.saif
+
+original: nuke copy
+
+copy:
+	cp ../../solutions/$(LAB_DIR)/*.sv .
+	cp ../../solutions/$(LAB_DIR)/test.sv.orig test.sv
+
+mycopy:
+	cp ../lab1/*.sv .
+
+solution: nuke
+	cp ../../solutions/$(LAB_DIR)/*.sv .
+
+clean:
+	rm -rf simv* csrc* *.tmp *.vpd *.key *.log *hdrs.h *.fsdb verdiLog novas.* *.dat inter.fsdb*
+
+nuke: clean
+	rm -rf *.v* *.sv include .*.lock .*.old DVE* *.tcl *.h *.rc *.ses *.ses.* *.dat elab*
+
+help:
+	@echo ==========================================================================
+	@echo  " 								       "
+	@echo  " USAGE: make target <seed=xxx>                                         "
+	@echo  " 								       "
+	@echo  " ------------------------- Test TARGETS ------------------------------ "
+	@echo  " test       => Compile TB and DUT files, runs the simulation.          "
+	@echo  " compile    => Compile the TB and DUT. Generates dve and verdi output  "
+	@echo  " bad        => Compile TB and BAD DUT files, Run the simulation.      "
+	@echo  " run        => Run the simulation.                                     "
+	@echo  " dve        => Run dve in post-processing mode.          "
+	@echo  "                                                                       "
+	@echo  " verdi      => Run verdi in post-processing mode.          "
+	@echo  " verdi_gui  => Run simulation interactively with verdi.                "
+	@echo  "               All verdi targets must have Verdi installed.            "
+	@echo  "                                                                       "
+	@echo  " debug      => Runs simulation interactively with dve.                 "
+	@echo  " clean      => Remove all intermediate simv and log files.             "
+	@echo  "                                                                       "
+	@echo  " -------------------- ADMINISTRATIVE TARGETS ------------------------- "
+	@echo  " help       => Displays this message.                                  "
+	@echo  " solution   => Copies all files from solutions directory.              "
+	@echo  " nuke       => Erase all files except Makefile. "
+	@echo  " original   => Erase all files except Makefile. Restore files to original"
+	@echo  " copy       => Copy files before starting this lab first time."
+	@echo  " mycopy     => Copy files from last lab before starting this lab"
+	@echo  "								       "
+	@echo ==========================================================================
+

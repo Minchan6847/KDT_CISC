@@ -1,0 +1,95 @@
+@verdi rc file Version 1.0
+[General]
+saveDB = TRUE
+relativePath = FALSE
+saveSingleView = FALSE
+saveNWaveWinId = 
+VerdiVersion = Verdi_T-2022.06-SP2-10
+[KeyNote]
+Line1 = Automatic Backup 0
+Line2 = Save Open Database Information: Yes
+Line3 = Path Option: Absolute Paths
+Line4 = Windows Option: All Windows
+[OneSearch]
+isExisted = TRUE
+[TestBench]
+ConstrViewShow = 0
+InherViewShow = 0
+FSDBMsgShow = 0
+AnnotationShow = 0
+Console = FALSE
+powerDumped = 0
+[fusa]
+fdb_server = 
+fdb_proj = 
+fdb_campaign = 
+fdb_tool = 
+[hb]
+postSimFile = /home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_layout_min/post_layout_min.fsdb
+syncTime = 4550
+viewport = 152 223 1440 752 0 0 189 1625
+activeNode = "cisc_tb.U0"
+activeScope = "cisc_tb.U0"
+activeFile = "/home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_7.PT_ECO/netlist/cisc.v"
+interactiveMode = False
+viewType = Source
+simulatorMode = False
+sourceBeginLine = 17
+baMode = False
+srcLineNum = True
+AutoWrap = True
+IdentifyFalseLogic = False
+syncSignal = False
+traceMode = Hierarchical
+showTraceInSchema = True
+paMode = False
+funcMode = False
+powerAwareAnnot = True
+safetyAwareAnnot = True
+amsAnnot = True
+DnDtraceCrossHierOnly = True
+leadingZero = False
+signalPane = False
+SourceVerticalScrollLines = 5
+Scope1 = "cisc_tb.U0"
+Scope2 = "cisc_tb"
+rangeSelection = 27 39 1 1 1 1
+sdfCheckUndef = FALSE
+simFlow = FALSE
+[hb.design]
+importCmd = "-dbdir" "simv.daidir" 
+invokeDir = /home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_layout_min
+[hb.sourceTab.1]
+scope = cisc_tb.U0
+File = /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_7.PT_ECO/netlist/cisc.v
+Line = 18
+[nMemoryManager]
+WaveformFile = /home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_layout_min/post_layout_min.fsdb
+UserActionNum = 0
+nMemWindowNum = 0
+[wave.0]
+viewPort = 0 25 1440 622 253 65
+primaryWindow = TRUE
+SessionFile = /home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_layout_min/logs/verdi/novas_autosave.ses.wave.0
+displayGrid = FALSE
+hierarchicalName = FALSE
+snap = TRUE
+displayLeadingZeros = FALSE
+fixDelta = FALSE
+displayCursorMarker = FALSE
+autoUpdate = FALSE
+highlightGlitchs = FALSE
+waveformSyncCursorMarker = FALSE
+waveformSyncHorizontalRange = FALSE
+waveformSyncVerticalscroll = FALSE
+displayErrors = TRUE
+displayMsgSymbols = TRUE
+showMsgDescriptions = TRUE
+autoFit = FALSE
+displayDeltaY = FALSE
+centerCursor = FALSE
+fsaRegMask = TRUE
+fsaCoreMask = TRUE
+fsaSfsmMask = TRUE
+fsaEcrMask = TRUE
+tPropMask = TRUE

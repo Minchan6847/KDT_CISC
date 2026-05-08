@@ -1,0 +1,54 @@
+Name     WidthMltplr SpacingMltplr TaperDist DriverTaperDist TaperOverPinLayers TaperUnderPinLayers DriverTaperOverPinLayers DriverTaperUnderPinLayers ParallelWireLayers
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+cts_w2_s2_vlg
+         1           1             0.400000  0.400000
+
+         --------------------------------------------------------------------------------------
+         Layer     Width     ShieldWth ShieldSpc Snap2Trck RdlTaperDist RdlTaperWidth Mask
+         --------------------------------------------------------------------------------------
+
+         M1        0.100000
+
+         M2        0.110000
+
+                   ---------------------------------------
+                   Index     Spacing   Weight    Threshold
+                   ---------------------------------------
+                   0         0.160000  hard      0.000000
+
+         M3        0.110000
+
+                   ---------------------------------------
+                   Index     Spacing   Weight    Threshold
+                   ---------------------------------------
+                   0         0.450000  hard      0.000000
+
+         M4        0.110000
+
+                   ---------------------------------------
+                   Index     Spacing   Weight    Threshold
+                   ---------------------------------------
+                   0         0.450000  hard      0.000000
+
+         M5        0.056000
+
+         M6        0.056000
+
+         M7        0.056000
+
+         M8        0.056000
+
+         M9        0.160000
+
+         MRDL      2.000000
+
+         ---------------------------------------
+         Via Def   H Sites   V Sites   Rotation
+         ---------------------------------------
+         VIA12LG_C 1         1         both
+         VIA12LG   1         1         both
+         VIA23LG_C 1         1         both
+         VIA23LG   1         1         both
+         VIA34LG_C 1         1         both
+         VIA34LG   1         1         both
+1

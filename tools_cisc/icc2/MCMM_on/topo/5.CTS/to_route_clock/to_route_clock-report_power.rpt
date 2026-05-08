@@ -1,0 +1,290 @@
+****************************************
+Report : power
+        -significant_digits 6
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:24 2026
+****************************************
+Information: Activity propagation will be performed for scenario func_1p05v_bc.
+Information: Activity propagation will be performed for scenario func_0p85v_bc.
+Information: Activity propagation will be performed for scenario func_0p78v_bc.
+Information: Doing activity propagation for mode 'func' and corner '1p05v_bc' with effort level 'high'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_1p05v_bc (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Turn on parallel simulation of generator nets.
+Information: Running switching activity propagation with 16 threads!
+
+ **** Information : No. of simulation cycles = 8 ****
+Note - message 'POW-024' limit (10) exceeded. Remainder will be suppressed.
+Note - message 'POW-052' limit (10) exceeded. Remainder will be suppressed.
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Turn on parallel simulation of generator nets.
+Information: Running switching activity propagation with 16 threads!
+
+ **** Information : No. of simulation cycles = 8 ****
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Turn on parallel simulation of generator nets.
+Information: Running switching activity propagation with 16 threads!
+
+ **** Information : No. of simulation cycles = 8 ****
+Information: Propagated activity on scenario func_1p05v identical to that on func_1p05v_bc (POW-006)
+Note - message 'POW-006' limit (10) exceeded. Remainder will be suppressed.
+Mode: func
+Corner: 0p78v
+Scenario: func_0p78v
+Voltage: 0.780000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+
+  Cell Internal Power    = 3.116160e+08 pW ( 75.0%)
+  Net Switching Power    = 1.037205e+08 pW ( 25.0%)
+Total Dynamic Power      = 4.153365e+08 pW (100.0%)
+
+Cell Leakage Power       = 4.663303e+08 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         2.690428e+08           4.479491e+07           3.350322e+07           3.473409e+08    ( 39.4%)        i
+register             -1.522137e+07           6.129204e+06           1.752927e+08           1.662005e+08    ( 18.9%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         5.779463e+07           5.279636e+07           2.562801e+08           3.668711e+08    ( 41.6%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 3.116160e+08 pW        1.037205e+08 pW        4.663303e+08 pW        8.816668e+08 pW
+Mode: func
+Corner: 0p78v_bc
+Scenario: func_0p78v_bc
+Voltage: 0.780000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+
+  Cell Internal Power    = 3.111826e+08 pW ( 75.9%)
+  Net Switching Power    = 9.880435e+07 pW ( 24.1%)
+Total Dynamic Power      = 4.099870e+08 pW (100.0%)
+
+Cell Leakage Power       = 4.663303e+08 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         2.690377e+08           4.263941e+07           3.350322e+07           3.451803e+08    ( 39.4%)        i
+register             -1.562937e+07           5.836385e+06           1.752927e+08           1.654997e+08    ( 18.9%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         5.777435e+07           5.032855e+07           2.562801e+08           3.643830e+08    ( 41.6%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 3.111826e+08 pW        9.880435e+07 pW        4.663303e+08 pW        8.763172e+08 pW
+Mode: func
+Corner: 0p85v
+Scenario: func_0p85v
+Voltage: 0.850000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+
+  Cell Internal Power    = 3.636585e+08 pW ( 74.7%)
+  Net Switching Power    = 1.233848e+08 pW ( 25.3%)
+Total Dynamic Power      = 4.870433e+08 pW (100.0%)
+
+Cell Leakage Power       = 6.726547e+08 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         3.173874e+08           5.329403e+07           4.983076e+07           4.205122e+08    ( 36.3%)        i
+register             -2.425711e+07           7.312586e+06           2.563581e+08           2.394136e+08    ( 20.6%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         7.052822e+07           6.277814e+07           3.652116e+08           4.985179e+08    ( 43.0%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 3.636585e+08 pW        1.233848e+08 pW        6.726547e+08 pW        1.159698e+09 pW
+Mode: func
+Corner: 0p85v_bc
+Scenario: func_0p85v_bc
+Voltage: 0.850000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+
+  Cell Internal Power    = 3.631012e+08 pW ( 75.5%)
+  Net Switching Power    = 1.175514e+08 pW ( 24.5%)
+Total Dynamic Power      = 4.806526e+08 pW (100.0%)
+
+Cell Leakage Power       = 6.726547e+08 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         3.173882e+08           5.073429e+07           4.983076e+07           4.179532e+08    ( 36.2%)        i
+register             -2.478371e+07           6.964851e+06           2.563581e+08           2.385392e+08    ( 20.7%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         7.049674e+07           5.985230e+07           3.652116e+08           4.955606e+08    ( 43.0%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 3.631012e+08 pW        1.175514e+08 pW        6.726547e+08 pW        1.153307e+09 pW
+Mode: func
+Corner: 1p05v
+Scenario: func_1p05v
+Voltage: 1.050000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+
+  Cell Internal Power    = 5.502130e+08 pW ( 74.5%)
+  Net Switching Power    = 1.886826e+08 pW ( 25.5%)
+Total Dynamic Power      = 7.388956e+08 pW (100.0%)
+
+Cell Leakage Power       = 1.756754e+09 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         5.058076e+08           8.148629e+07           1.398561e+08           7.271500e+08    ( 29.1%)        i
+register             -7.313439e+07           1.121372e+07           7.007767e+08           6.388561e+08    ( 25.6%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         1.175398e+08           9.598261e+07           9.148673e+08           1.128390e+09    ( 45.2%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 5.502130e+08 pW        1.886826e+08 pW        1.756754e+09 pW        2.495650e+09 pW
+Mode: func
+Corner: 1p05v_bc
+Scenario: func_1p05v_bc
+Voltage: 1.050000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+
+  Cell Internal Power    = 5.483672e+08 pW ( 75.3%)
+  Net Switching Power    = 1.797793e+08 pW ( 24.7%)
+Total Dynamic Power      = 7.281465e+08 pW (100.0%)
+
+Cell Leakage Power       = 1.756754e+09 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         5.051349e+08           7.758026e+07           1.398561e+08           7.225712e+08    ( 29.1%)        i
+register             -7.420066e+07           1.068309e+07           7.007767e+08           6.372592e+08    ( 25.6%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         1.174330e+08           9.151593e+07           9.148673e+08           1.123816e+09    ( 45.2%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 5.483672e+08 pW        1.797793e+08 pW        1.756754e+09 pW        2.484901e+09 pW
+1

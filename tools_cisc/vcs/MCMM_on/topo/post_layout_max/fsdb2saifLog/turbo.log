@@ -1,0 +1,4 @@
+Command Line: /tools/synopsys/verdi/T-2022.06-SP2-10/platform/LINUXAMD64/bin/fsdb2saif post_layout_max.fsdb -o activity_from_fsdb-post_layout_max.saif -bt 5600ps -et 662900ps
+uname(Linux localhost.localdomain 4.18.0-553.109.1.el8_10.x86_64 #1 SMP Tue Mar 3 16:05:15 UTC 2026 x86_64)
+ffrLoadSignals time 0.005816 0.007565 0.000000 delta 80572416 80572416 total 389156864 389156864
+au time 0.184082 0.062063 0.011421 delta 236068864 236068864 total 363974656 363974656

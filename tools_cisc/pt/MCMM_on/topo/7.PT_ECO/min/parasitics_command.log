@@ -1,0 +1,154 @@
+Information: Derived library resistance unit is 999.999939 Kohm (Time unit is 1 ns, and Capacitance unit is 0.001000 pF). (DES-028)
+Information: Attempting to read the parasitic file to auto-determine location transformation factors. (PARA-067)
+Information: Merging parallel capacitor on net mem_data_in[3]\ from pin 915 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data_in[2]\ from pin 912 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data1[7]\ from pin 1757 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data1[7]\ from pin 1757 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data1[7]\ from pin 1454 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data1[7]\ from pin 1454 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data2[7]\ from pin 827 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data2[3]\ from pin 177 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data2[3]\ from pin 177 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem_data2[0]\ from pin 787 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZBUF_110_0\ from pin 528 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZBUF_110_0\ from pin 528 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZBUF_110_0\ from pin 277 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZBUF_110_0\ from pin 277 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZBUF_262_0\ from pin 1329 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_0\ from pin 1604 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_0\ from pin 1604 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_0\ from pin 1666 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_0\ from pin 1666 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_1\ from pin 1943 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_2\ from pin 1057 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_2\ from pin 1057 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_2\ from pin 1010 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZCTSNET_2\ from pin 1010 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ZINV_72_0\ from pin 342 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ccd_setup_0\ from pin 1835 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net ccd_setup_0\ from pin 1835 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net gre_INV_149_0\ from pin 268 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net gre_INV_149_0\ from pin 362 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net gre_net_83\ from pin 370 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net gre_net_83\ from pin 370 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net gre_net_84\ from pin 489 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/last_n[1]\ from pin 1908 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/last_n[3]\ from pin 1884 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/n[3]\ from pin 1561 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/n[3]\ from pin 768 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/one[6]\ from pin 736 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/tmp[0]\ from pin 1615 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/tmp[3]\ from pin 1635 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/tmp[3]\ from pin 1635 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/tmp[4]\ from pin 1643 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/xn1[4]\ from pin 672 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/xn1[7]\ from pin 1864 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net mem1/xn[5]\ from pin 1780 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n195\ from pin 1818 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n208\ from pin 2029 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n214\ from pin 1776 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n216\ from pin 1800 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n235\ from pin 1754 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n251\ from pin 879 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n254\ from pin 1163 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n254\ from pin 1163 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n275\ from pin 462 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n286\ from pin 1075 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n288\ from pin 971 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n288\ from pin 971 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n297\ from pin 1197 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n300\ from pin 1553 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n300\ from pin 1553 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n301\ from pin 1774 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n301\ from pin 1813 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n301\ from pin 1813 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n301\ from pin 1813 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n301\ from pin 1799 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n301\ from pin 1799 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n302\ from pin 1773 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n304\ from pin 1445 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n304\ from pin 1450 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n304\ from pin 1450 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n304\ from pin 1455 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n304\ from pin 1455 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n305\ from pin 1458 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n306\ from pin 1137 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n310\ from pin 1704 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n317\ from pin 785 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n317\ from pin 785 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n323\ from pin 586 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n323\ from pin 586 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n323\ from pin 586 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n328\ from pin 1204 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n328\ from pin 1204 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n338\ from pin 1091 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n338\ from pin 1091 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n343\ from pin 757 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n343\ from pin 757 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n343\ from pin 762 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n353\ from pin 747 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n353\ from pin 747 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n364\ from pin 438 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n364\ from pin 438 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n365\ from pin 439 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n365\ from pin 439 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n365\ from pin 439 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n365\ from pin 439 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n378\ from pin 1236 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n385\ from pin 419 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n391\ from pin 1210 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n391\ from pin 1210 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n393\ from pin 1749 with value 0: new total value 0. (PARA-045)
+Information: Merging parallel capacitor on net n396\ from pin 1337 with value 0: new total value 0. (PARA-045)
+Note - message 'PARA-045' default limit (100) exceeded.  Remainder will be suppressed.
+
+****************************************
+Report : read_parasitics /home/user/Desktop/all_lab_student/tools_cisc/starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/7.PT_ECO/spef/cisc.1p05v_bc
+	-keep_capacitive_coupling
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:09:02 2026
+****************************************
+
+        0 error(s)
+        Format is SPEF
+        Annotated nets                   :          536
+        Annotated capacitances           :         5585
+        Annotated resistances            :         5416
+        Annotated coupling capacitances  :          958
+        Annotated PI models              :            0
+        Annotated Elmore delays          :            0
+
+Error: Load pin 'mem_data1[6]' is missing in the RC annotation for net 'mem_data_out[6]'.  Ignoring the incomplete RC annotation. (PARA-006)
+Error: Load pin 'mem_data1[5]' is missing in the RC annotation for net 'mem_data_out[5]'.  Ignoring the incomplete RC annotation. (PARA-006)
+Error: Load pin 'mem_data1[4]' is missing in the RC annotation for net 'mem_data_out[4]'.  Ignoring the incomplete RC annotation. (PARA-006)
+Error: Load pin 'mem_data1[2]' is missing in the RC annotation for net 'mem_data_out[2]'.  Ignoring the incomplete RC annotation. (PARA-006)
+Error: Load pin 'mem_data1[1]' is missing in the RC annotation for net 'mem_data_out[1]'.  Ignoring the incomplete RC annotation. (PARA-006)
+Error: Load pin 'mem_data_out[7]' is missing in the RC annotation for net 'mem_data1[7]'.  Ignoring the incomplete RC annotation. (PARA-006)
+Error: Load pin 'mem_data1[0]' is missing in the RC annotation for net 'mem_data_out[0]'.  Ignoring the incomplete RC annotation. (PARA-006)
+Error: Load pin 'mem_data1[3]' is missing in the RC annotation for net 'mem_data_out[3]'.  Ignoring the incomplete RC annotation. (PARA-006)
+****************************************
+Report : annotated_parasitics
+	-check
+	-internal_nets
+	-boundary_nets
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:09:02 2026
+****************************************
+
+                    |         |         |         |   RC    | Coupled |   Not   |
+Net Type            |  Total  | Lumped  |  RC pi  | network | network |Annotated|
+--------------------+---------+---------+---------+---------+---------+---------+
+Internal nets       |         |         |         |         |         |         |
+  - Pin to pin nets |     510 |       0 |       0 |      34 |     476 |       0 |
+  - Driverless nets |       4 |       0 |       0 |       0 |       0 |       4 |
+  - Loadless nets   |       0 |       0 |       0 |       0 |       0 |       0 |
+--------------------+---------+---------+---------+---------+---------+---------+
+Boundary/port nets  |         |         |         |         |         |         |
+  - Pin to pin nets |      26 |       0 |       0 |       1 |      25 |       0 |
+  - Driverless nets |       0 |       0 |       0 |       0 |       0 |       0 |
+  - Loadless nets   |       0 |       0 |       0 |       0 |       0 |       0 |
+--------------------+---------+---------+---------+---------+---------+---------+
+                    |     540 |       0 |       0 |      35 |     501 |       4 |
+

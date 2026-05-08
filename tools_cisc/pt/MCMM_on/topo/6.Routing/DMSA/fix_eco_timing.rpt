@@ -1,0 +1,56 @@
+Information: Starting physically aware fixing in open_site mode...
+Information: Enabling timing fixing with path-based analysis in the exhaustive mode. (PTECO-021)
+Information: Starting timing fix iteration 1 at [ Fri May  1 19:08:12 2026 ]...
+Information: Analyzing scenarios...
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: 1 violating endpoints located in the max scenario... (PTECO-023)
+Information: 1 violating endpoints located in all scenarios... (PTECO-024)
+
+Violation Totals:
+Scenario                                           Count
+--------------------------------------------------------
+max                                                    1
+min                                                    0
+--------------------------------------------------------
+Total                                                  1
+
+Information: Finalizing ECO change list...
+Information: Updating timing...
+
+ECO Summary:
+--------------------------------------------------------
+Number of size_cell commands                           1
+Total number of commands                               1
+Area increased by cell sizing                       0.00
+Total area increased                                0.00
+
+Information: Starting timing fix iteration 2 at [ Fri May  1 19:08:14 2026 ]...
+Information: Analyzing scenarios...
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: 0 violating endpoints located in all scenarios... (PTECO-024)
+
+Violation Totals:
+Scenario                                           Count
+--------------------------------------------------------
+max                                                    0
+min                                                    0
+--------------------------------------------------------
+Total                                                  0
+
+Information: Finalizing ECO change list...
+Information: No more fixes are available.
+Information: The timing violation fixing process is complete.
+
+Final ECO Summary:
+--------------------------------------------------------
+Number of size_cell commands                           1
+Total number of commands                               1
+Area increased by cell sizing                       0.00
+Total area increased                                0.00
+
+Information: Elapsed time [                3 seconds ]
+Information: Completed at [ Fri May  1 19:08:15 2026 ]
+
+1

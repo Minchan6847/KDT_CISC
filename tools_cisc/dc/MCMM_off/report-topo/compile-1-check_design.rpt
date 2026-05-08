@@ -1,0 +1,27 @@
+ 
+****************************************
+check_design summary:
+Version:     L-2016.03-SP5-8
+Date:        Tue Apr 14 13:02:03 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                     11
+    Unconnected ports (LINT-28)                                     2
+    Feedthrough (LINT-29)                                           1
+    Shorted outputs (LINT-31)                                       8
+--------------------------------------------------------------------------------
+
+Warning: In design 'cisc', port 'VDD' is not connected to any nets. (LINT-28)
+Warning: In design 'cisc', port 'VSS' is not connected to any nets. (LINT-28)
+Warning: In design 'clk_gen', input port 'clk' is connected directly to output port 'p_clk'. (LINT-29)
+Warning: In design 'cisc', output port 'mem_data_out[7]' is connected directly to output port 'mem_data1[7]'. (LINT-31)
+Warning: In design 'cisc', output port 'mem_data_out[6]' is connected directly to output port 'mem_data1[6]'. (LINT-31)
+Warning: In design 'cisc', output port 'mem_data_out[5]' is connected directly to output port 'mem_data1[5]'. (LINT-31)
+Warning: In design 'cisc', output port 'mem_data_out[4]' is connected directly to output port 'mem_data1[4]'. (LINT-31)
+Warning: In design 'cisc', output port 'mem_data_out[3]' is connected directly to output port 'mem_data1[3]'. (LINT-31)
+Warning: In design 'cisc', output port 'mem_data_out[2]' is connected directly to output port 'mem_data1[2]'. (LINT-31)
+Warning: In design 'cisc', output port 'mem_data_out[1]' is connected directly to output port 'mem_data1[1]'. (LINT-31)
+Warning: In design 'cisc', output port 'mem_data_out[0]' is connected directly to output port 'mem_data1[0]'. (LINT-31)
+1

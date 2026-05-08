@@ -1,0 +1,134 @@
+****************************************
+Report : Attribute
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:30 2026
+****************************************
+
+Design          Object          Type        Attribute Name        Value
+--------------------------------------------------------------------------------
+cisc            M2              distance    adjacent_cut_range    -0.0001
+cisc            M2              int         blink                 0
+cisc            M2              float       capacitance_multiplier
+                                                                  1.000000
+cisc            M2              boolean     check_manhattan_spacing
+                                                                  false
+cisc            M2              string      color                 50
+cisc            M2              distance    default_width         0.0560
+cisc            M2              distance    end_of_line1_neighbor_corner_keepout_width
+                                                                  -0.0001
+cisc            M2              distance    end_of_line1_neighbor_min_length
+                                                                  -0.0001
+cisc            M2              distance    end_of_line1_neighbor_min_spacing
+                                                                  -0.0001
+cisc            M2              distance    end_of_line1_neighbor_threshold
+                                                                  -0.0001
+cisc            M2              distance    end_of_line1_neighbor_wire_min_threshold
+                                                                  -0.0001
+cisc            M2              distance    end_of_line_corner_keepout_width
+                                                                  -0.0001
+cisc            M2              distance    end_of_line_side_keepout_length
+                                                                  -0.0001
+cisc            M2              int         fat_table_dimension   5
+cisc            M2              distance_list
+                                            fat_table_parallel_length
+                                                                  0.0000 0.1500 0.3000 1.5000 3.0000
+cisc            M2              distance_list
+                                            fat_table_spacing     0.0560 0.0640 0.1200 0.6000 0.7000 0.0640 0.0640 0.1200 0.6000 0.7000 0.1200 0.1200 0.1200 0.6000 0.7000 0.6000 0.6000 0.6000 0.6000 0.7000 0.7000 0.7000 0.7000 0.7000 0.7000
+cisc            M2              distance_list
+                                            fat_table_threshold   0.0050 0.1550 0.3050 1.5050 3.0050
+cisc            M2              string      fixed_mask            no_mask
+cisc            M2              string      full_name             M2
+cisc            M2              boolean     is_default_layer      true
+cisc            M2              boolean     is_routing_layer      true
+cisc            M2              string      layer_number          13
+cisc            M2              string      layer_source          LAYER_SOURCE_TECH_FILE
+cisc            M2              string      layer_type            interconnect
+cisc            M2              string      linestyle             solid
+cisc            M2              string      mask_name             metal2
+cisc            M2              int         mask_order            5
+cisc            M2              int         mask_order_in_type    2
+cisc            M2              int         max_num_adjacent_cut  0
+cisc            M2              area        min_area              0.01600000
+cisc            M2              distance    min_spacing           0.0560
+cisc            M2              distance    min_width             0.0560
+cisc            M2              string      name                  M2
+cisc            M2              int         number_of_masks       0
+cisc            M2              string      object_class          layer
+cisc            M2              string      pattern               twelldot
+cisc            M2              distance    pitch                 0.1520
+cisc            M2              string      purpose_name          drawing
+cisc            M2              int         purpose_number        0
+cisc            M2              collection  purposes              ...
+cisc            M2              string      routing_direction     vertical (override)
+cisc            M2              distance    same_net_min_spacing  0.0560
+cisc            M2              int         selectable            1
+cisc            M2              distance    special_min_area      -0.0001
+cisc            M2              string      stub_mode             INVALID
+cisc            M2              distance    stub_spacing          -0.0001
+cisc            M2              distance    stub_threshold        -0.0001
+cisc            M2              distance    track_offset          0.0000
+cisc            M2              int         visible               1
+cisc            M4              distance    adjacent_cut_range    -0.0001
+cisc            M4              int         blink                 0
+cisc            M4              float       capacitance_multiplier
+                                                                  1.000000
+cisc            M4              boolean     check_manhattan_spacing
+                                                                  false
+cisc            M4              string      color                 green
+cisc            M4              distance    default_width         0.0560
+cisc            M4              distance    end_of_line1_neighbor_corner_keepout_width
+                                                                  -0.0001
+cisc            M4              distance    end_of_line1_neighbor_min_length
+                                                                  -0.0001
+cisc            M4              distance    end_of_line1_neighbor_min_spacing
+                                                                  -0.0001
+cisc            M4              distance    end_of_line1_neighbor_threshold
+                                                                  -0.0001
+cisc            M4              distance    end_of_line1_neighbor_wire_min_threshold
+                                                                  -0.0001
+cisc            M4              distance    end_of_line_corner_keepout_width
+                                                                  -0.0001
+cisc            M4              distance    end_of_line_side_keepout_length
+                                                                  -0.0001
+cisc            M4              int         fat_table_dimension   5
+cisc            M4              distance_list
+                                            fat_table_parallel_length
+                                                                  0.0050 0.1550 0.3050 1.5050 3.0050
+cisc            M4              distance_list
+                                            fat_table_spacing     0.0560 0.0640 0.1200 0.6000 0.7000 0.0640 0.0640 0.1200 0.6000 0.7000 0.1200 0.1200 0.1200 0.6000 0.7000 0.6000 0.6000 0.6000 0.6000 0.7000 0.7000 0.7000 0.7000 0.7000 0.7000
+cisc            M4              distance_list
+                                            fat_table_threshold   0.0050 0.1550 0.3050 1.5050 3.0050
+cisc            M4              string      fixed_mask            no_mask
+cisc            M4              string      full_name             M4
+cisc            M4              boolean     is_default_layer      true
+cisc            M4              boolean     is_routing_layer      true
+cisc            M4              string      layer_number          17
+cisc            M4              string      layer_source          LAYER_SOURCE_TECH_FILE
+cisc            M4              string      layer_type            interconnect
+cisc            M4              string      linestyle             solid
+cisc            M4              string      mask_name             metal4
+cisc            M4              int         mask_order            9
+cisc            M4              int         mask_order_in_type    4
+cisc            M4              int         max_num_adjacent_cut  0
+cisc            M4              area        min_area              0.01600000
+cisc            M4              distance    min_spacing           0.0560
+cisc            M4              distance    min_width             0.0560
+cisc            M4              string      name                  M4
+cisc            M4              int         number_of_masks       0
+cisc            M4              string      object_class          layer
+cisc            M4              string      pattern               rhidot
+cisc            M4              distance    pitch                 0.3040
+cisc            M4              string      purpose_name          drawing
+cisc            M4              int         purpose_number        0
+cisc            M4              collection  purposes              ...
+cisc            M4              string      routing_direction     vertical (override)
+cisc            M4              distance    same_net_min_spacing  0.0560
+cisc            M4              int         selectable            1
+cisc            M4              distance    special_min_area      -0.0001
+cisc            M4              string      stub_mode             INVALID
+cisc            M4              distance    stub_spacing          -0.0001
+cisc            M4              distance    stub_threshold        -0.0001
+cisc            M4              distance    track_offset          0.0000
+cisc            M4              int         visible               1
+1

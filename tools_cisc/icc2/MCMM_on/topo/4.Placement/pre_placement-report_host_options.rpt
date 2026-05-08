@@ -1,0 +1,17 @@
+****************************************
+Report : host_options
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:45 2026
+****************************************
+
+Max_cores: 16
+
+Global Host Options:
+Attribute          Value
+----------------------------------------
+max_cores          16
+num_processes      1
+submit_command     rsh
+work_dir           ./work_dir
+target             ALL
+1

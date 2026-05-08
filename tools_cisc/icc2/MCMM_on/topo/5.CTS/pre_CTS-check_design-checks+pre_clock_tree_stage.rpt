@@ -1,0 +1,47 @@
+START_CMD: check_design        CPU:     16 s ( 0.00 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:   983 Mb Fri May  1 19:06:13 2026
+****************************************
+ Report : check_design 
+ Options: { pre_clock_tree_stage }
+ Design : cisc
+ Version: T-2022.03-SP5
+ Date   : Fri May  1 19:06:13 2026
+****************************************
+
+Running mega-check 'pre_clock_tree_stage': 
+    Running atomic-check 'design_mismatch'
+    Running atomic-check 'scan_chain'
+    Running atomic-check 'mv_design'
+    Running atomic-check 'legality'
+    Running atomic-check 'timing'
+    Running atomic-check 'clock_trees'
+    Running atomic-check 'hier_pre_clock_tree'
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  CTS-904      Warn   1          Clock reference cell %libcell(cell %cell) have no LEQ cell speci...
+  DFT-011      Info   1          The design has no scan chain defined in the scandef.
+  TCK-001      Warn   2          The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  ----------------------------------------------------------------------------------------------------
+  Total 4 EMS messages : 0 errors, 3 warnings, 1 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  CTS-101      Info   1          %s will work on the following scenarios.
+  CTS-107      Info   1          %s will work on all clocks in active scenarios, including %d mas...
+  CTS-973      Info   1          The value of option cts.compile.enable_cell_relocation has been ...
+  PDC-007      Warn   1          No tracks defined on metal layer %s. Pin access checking disable...
+  ----------------------------------------------------------------------------------------------------
+  Total 4 non-EMS messages : 0 errors, 1 warnings, 3 info.
+  ----------------------------------------------------------------------------------------------------
+
+Warning: EMS database "check_design-pre_clock_tree_stage.ems" already exists, over-writing it. (EMS-040)
+
+Information: EMS database is saved to file 'MCMM_on/topo/5.CTS/check_design-pre_clock_tree_stage.ems'.
+Information: Non-EMS messages are saved into file 'MCMM_on/topo/5.CTS/check_design-pre_clock_tree_stage.log'.
+END_CMD: check_design          CPU:     16 s ( 0.00 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:   983 Mb Fri May  1 19:06:13 2026
+1

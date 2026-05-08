@@ -1,0 +1,32 @@
+****************************************
+Report : analysis_coverage
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:39 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+Scenarios: max, min
+
+Type of Check         Total              Met         Violated         Untested
+--------------------------------------------------------------------------------
+setup                    94        84 ( 89%)         8 (  9%)         2 (  2%)
+hold                     94        88 ( 94%)         4 (  4%)         2 (  2%)
+recovery                 46         0 (  0%)         0 (  0%)        46 (100%)
+removal                  46         0 (  0%)         0 (  0%)        46 (100%)
+min_pulse_width         234       188 ( 80%)         0 (  0%)        46 ( 20%)
+out_setup                64        40 ( 63%)         0 (  0%)        24 ( 38%)
+out_hold                 64        40 ( 63%)         0 (  0%)        24 ( 38%)
+--------------------------------------------------------------------------------
+All Checks              642       440 ( 69%)        12 (  2%)       190 ( 30%)
+
+1

@@ -1,0 +1,59 @@
+START_CMD: report_timing       CPU:    178 s ( 0.05 hr) ELAPSE:     39 s ( 0.01 hr) MEM-PEAK:  2597 Mb Fri May  1 19:06:45 2026
+Warning: Scenario func_0p78v_bc is not configured for setup analysis: skipping. (UIC-058)
+Warning: Scenario func_0p85v_bc is not configured for setup analysis: skipping. (UIC-058)
+Warning: Scenario func_1p05v_bc is not configured for setup analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:45 2026
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: top_mc1/state1/state_out_reg[0] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem1/xn1_reg[3] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 0p78v
+  Scenario: func_0p78v
+  Path Group: N_CLK
+  Path Type: max
+
+  Point                                              Incr          Path  
+  --------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.000000      0.000000
+  clock network delay (propagated)                 0.165666      0.165666
+
+  top_mc1/state1/state_out_reg[0]/CLK (DFFARX1_LVT)
+                                                   0.000000      0.165666 r
+  top_mc1/state1/state_out_reg[0]/Q (DFFARX1_LVT)
+                                                   0.119610      0.285276 r
+  U713/Y (OR2X2_LVT)                               0.058212      0.343488 r
+  U335/Y (MUX21X2_LVT)                             0.068398      0.411886 f
+  U441/Y (AND3X4_LVT)                              0.081348      0.493234 f
+  ctmTdsLR_1_2201/Y (AND3X4_LVT)                   0.085335      0.578569 f
+  U385/Y (NAND2X0_LVT)                             0.042305      0.620874 r
+  U386/Y (AND2X4_RVT)                              0.096321      0.717195 r
+  U419/Y (AO22X1_RVT)                              0.077496      0.794691 r
+  mem1/xn1_reg[3]/D (DFFX1_RVT)                    0.000019      0.794710 r
+  data arrival time                                              0.794710
+
+  clock N_CLK (rise edge)                          0.700000      0.700000
+  clock network delay (propagated)                 0.177720      0.877720
+  clock reconvergence pessimism                    0.002333      0.880053
+  mem1/xn1_reg[3]/CLK (DFFX1_RVT)                  0.000000      0.880053 r
+  clock uncertainty                               -0.030000      0.850053
+  library setup time                              -0.054569      0.795484
+  data required time                                             0.795478
+  --------------------------------------------------------------------------------
+  data required time                                             0.795478
+  data arrival time                                             -0.794710
+  --------------------------------------------------------------------------------
+  slack (MET)                                                    0.000768
+
+
+END_CMD: report_timing         CPU:    178 s ( 0.05 hr) ELAPSE:     39 s ( 0.01 hr) MEM-PEAK:  2597 Mb Fri May  1 19:06:45 2026
+1

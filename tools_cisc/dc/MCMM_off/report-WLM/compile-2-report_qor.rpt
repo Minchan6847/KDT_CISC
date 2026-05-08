@@ -1,0 +1,123 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : qor
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Tue Apr 14 13:29:45 2026
+****************************************
+
+
+  Timing Path Group 'N_CLK'
+  -----------------------------------
+  Levels of Logic:           6.000000
+  Critical Path Length:      0.866808
+  Critical Path Slack:      -0.263367
+  Critical Path Clk Period:  1.400000
+  Total Negative Slack:    -10.313761
+  No. of Violating Paths:   56.000000
+  Worst Hold Violation:      0.000000
+  Total Hold Violation:      0.000000
+  No. of Hold Violations:    0.000000
+  -----------------------------------
+
+  Timing Path Group 'P_CLK'
+  -----------------------------------
+  Levels of Logic:           3.000000
+  Critical Path Length:      1.298115
+  Critical Path Slack:       0.002435
+  Critical Path Clk Period:  1.400000
+  Total Negative Slack:      0.000000
+  No. of Violating Paths:    0.000000
+  Worst Hold Violation:      0.000000
+  Total Hold Violation:      0.000000
+  No. of Hold Violations:    0.000000
+  -----------------------------------
+
+  Timing Path Group 'INPUTS'
+  -----------------------------------
+  Levels of Logic:           6.000000
+  Critical Path Length:      0.536318
+  Critical Path Slack:       0.457993
+  Critical Path Clk Period:  1.400000
+  Total Negative Slack:      0.000000
+  No. of Violating Paths:    0.000000
+  Worst Hold Violation:      0.000000
+  Total Hold Violation:      0.000000
+  No. of Hold Violations:    0.000000
+  -----------------------------------
+
+  Timing Path Group 'OUTPUTS'
+  -----------------------------------
+  Levels of Logic:           7.000000
+  Critical Path Length:      0.663002
+  Critical Path Slack:       0.196998
+  Critical Path Clk Period:  1.400000
+  Total Negative Slack:      0.000000
+  No. of Violating Paths:    0.000000
+  Worst Hold Violation:      0.000000
+  Total Hold Violation:      0.000000
+  No. of Hold Violations:    0.000000
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:          1
+  Hierarchical Port Count:          3
+  Leaf Cell Count:                493
+  Buf/Inv Cell Count:              44
+  Buf Cell Count:                   3
+  Inv Cell Count:                  41
+  CT Buf/Inv Cell Count:            1
+  Combinational Cell Count:       400
+  Sequential Cell Count:           93
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:      892.299594
+  Noncombinational Area:   637.901456
+  Buf/Inv Area:             60.740417
+  Total Buffer Area:         6.099456
+  Total Inverter Area:      54.640960
+  Macro/Black Box Area:      0.000000
+  Net Area:                311.475458
+  -----------------------------------
+  Cell Area:              1530.201050
+  Design Area:            1841.676507
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:           518
+  Nets With Violations:             0
+  Max Trans Violations:             0
+  Max Cap Violations:               0
+  -----------------------------------
+
+
+  Hostname: localhost.localdomain
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                0.398071
+  Logic Optimization:              0.159821
+  Mapping Optimization:            36.130371
+  -----------------------------------------
+  Overall Compile Time:            65.127258
+  Overall Compile Wall Clock Time: 32.687572
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 0.263367  TNS: 10.313761  Number of Violating Paths: 56
+
+
+  Design (Hold)  WNS: 0.000000  TNS: 0.000000  Number of Violating Paths: 0
+
+  --------------------------------------------------------------------
+
+
+1

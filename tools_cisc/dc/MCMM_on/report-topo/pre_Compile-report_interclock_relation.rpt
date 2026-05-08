@@ -1,0 +1,9 @@
+***********************
+Report : Interclock Relation
+  A common period of '-' means a full cycle was not expanded.
+***********************
+From                Period1  Count1    To                   Period2  Count2   Common
+----------------------------------------------------------------------------------
+P_CLK              1.400000      1     N_CLK               1.400000      1  1.400000
+N_CLK              1.400000      1     P_CLK               1.400000      1  1.400000
+1

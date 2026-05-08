@@ -1,0 +1,15 @@
+START_CMD: connect_pg_net      CPU:     18 s ( 0.00 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  1535 Mb Fri May  1 19:08:25 2026
+****************************************
+Report : Power/Ground Connection Summary
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:08:25 2026
+****************************************
+P/G net name                  P/G pin count(previous/current)
+--------------------------------------------------------------------------------
+Power net VDD                 624/624
+Ground net VSS                624/624
+--------------------------------------------------------------------------------
+Information: connections of 0 power/ground pin(s) are created or changed.
+END_CMD: connect_pg_net        CPU:     18 s ( 0.00 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  1535 Mb Fri May  1 19:08:25 2026
+1

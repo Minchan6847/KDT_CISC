@@ -1,0 +1,99 @@
+
+
+*********************************************************************************
+** Stand-alone StarRC Reference Methodology 				       **
+** Gate Level Flow							       **
+** Version: Q-2019.12-SP4 (May 26, 2020)                                       **
+** Copyright (C) 1998-2020 Synopsys, Inc. All rights reserved.		       **
+*********************************************************************************
+*grdgenxo <itf> file  TCAD_GRD_FILE 
+***********	SETUP	  ********** 
+
+* Specify block name for parasitic extraction
+*BLOCK: cisc/route_opt
+
+* Provide the input NDM design database 
+NDM_DATABASE: /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/cisc.nlib
+
+* Specify nxtgrd file which consists of capacitance models
+* TCAD_GRD_FILE: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmax.nxtgrd /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_nominal.nxtgrd /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmin.nxtgrd
+
+* Provide the mapping file in which design layers mapped to process layers 
+MAPPING_FILE: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_tf_itf_tluplus.map
+
+* Reduction setting fro STA Analysis
+REDUCTION: NO_EXTRA_LOOPS 
+
+* To include location information in SPEF
+NETLIST_NODE_SECTION: YES
+
+* Use '*' to extract all signal nets in the design. Otherwise, provide the net names to be extracted separated by a space. Wildcards '?' and '!' are accepted for net names
+NETS: *
+
+* Use 'RC' to perform resistance and capacitance extraction on the nets
+EXTRACTION: RC 
+
+* Provide operating temperature in degree celsius at which extraction is performed
+OPERATING_TEMPERATURE: 125
+
+
+***********     FLOW SELECTION       **********
+
+* Choose maximum of 2 cores for designs less than 100k nets, 4 to 6 cores for designs around 1Million nets and 8 to 16 cores for designs around 10Million nets
+NUM_CORES: 8
+
+* Provide settings to distribute StarRC job on Gridwire or LSF. Use Command Reference manual for reference
+STARRC_DP_STRING: 
+* Simultaneous Multicorner Extraction is supported with Distributed Processing and Rapid3D extractions
+* Temperature sensitivity extraction is now integrated into SMC
+* Define all corners at the project level in the following syntax in corners.smc file:
+*   CORNER_NAME: CWorst_TWC
+*   TCAD_GRD_FILE: CWorst.nxtgrd
+*   OPERATING_TEMPERATURE: TWC
+*   CORNER_NAME: CTypical_TTP
+*   TCAD_GRD_FILE: CTypical.nxtgrd
+*   OPERATING_TEMPERATURE: TTP
+*   CORNER_NAME: CBest_TBC
+*   TCAD_GRD_FILE: CBest.nxtgrd
+*   OPERATING_TEMPERATURE: TBC
+* Provide the defined corners.smc file
+
+CORNERS_FILE: /home/user/Desktop/all_lab_student/tools_cisc/starrc/STARRC-RM_Q-2019.12-SP4/rm_setup/smc_config
+
+* List all corners to be extracted separated by a space
+
+* SELECTED_CORNERS: 0p78v 0p78v_bc 0p85v 0p85v_bc 1p05v 1p05v_bc
+SELECTED_CORNERS: 0p78v 1p05v_bc
+
+* Enable the SMC feature / num of selected corners: up to 2 -> YES or 1 -> NO
+SIMULTANEOUS_MULTI_CORNER: YES
+
+
+***********     SKIPPING ALL CELLS **********
+
+SKIP_CELLS: * 
+
+
+
+
+***********     PARASITIC OUTPUT       **********
+
+COUPLE_TO_GROUND: NO 
+
+COUPLING_ABS_THRESHOLD: 3E-16
+COUPLING_REL_THRESHOLD: 0.10
+REDUCTION_MAX_DELAY_ERROR: 1e-14
+
+
+NETLIST_FORMAT: SPEF 
+
+* Provide the name of a file to which output parasitic netlist is written
+* NETLIST_FILE: /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/netlist/cisc.v
+*NETLIST_FILE: results/spef/cisc
+
+* Provide the name of a summary file to which runtime and memory usage is written
+*SUMMARY_FILE: reports/summary.rpt
+
+* Provide the working directory name to which StarRC internal information is written in binary
+*STAR_DIRECTORY: STAR_cisc
+

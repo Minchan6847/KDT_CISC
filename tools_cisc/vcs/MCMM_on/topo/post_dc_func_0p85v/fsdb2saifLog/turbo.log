@@ -1,0 +1,4 @@
+Command Line: /tools/synopsys/verdi/T-2022.06-SP2-10/platform/LINUXAMD64/bin/fsdb2saif post_dc_func_0p85v.fsdb -o activity_from_fsdb-post_dc_func_0p85v.saif -bt 5600ps -et 662900ps
+uname(Linux localhost.localdomain 4.18.0-553.109.1.el8_10.x86_64 #1 SMP Tue Mar 3 16:05:15 UTC 2026 x86_64)
+ffrLoadSignals time 0.006278 0.009180 0.001032 delta 80289792 80289792 total 388984832 388984832
+au time 0.184648 0.064813 0.010249 delta 235896832 235896832 total 363802624 363802624

@@ -1,0 +1,44 @@
+
+############## ALIASES ######################
+
+alias h {history}
+
+alias un_on {set timing_report_unconstrained_paths true}
+alias un_off {set timing_report_unconstrained_paths false}
+
+unalias q
+alias q {quit}
+
+############ HISTORY #################### 
+history keep 200
+
+############ SUPPRESSED MESSAGES ##################
+
+# suppress many messages about bad library data to be fixed before tapeout
+suppress_message {RC-004 RC-009}
+
+
+############ Additional Setup Files ##############
+
+source ./rm_setup/pt_setup.tcl
+
+############# MY TCL PROCEDURES ################
+
+foreach each_proc [glob -nocomplain ../ref/tcl_procs/*.tcl] {source $each_proc}
+
+############# SETUP VIEW UTILITY ###############
+
+
+
+#==================================================================================#
+# Global Options Setting
+#==================================================================================#
+
+
+set sh_source_emits_line_numbers E
+set sh_continue_on_error true
+
+# Allow source to use search_path
+set sh_source_uses_search_path true 
+
+set report_default_significant_digits 6

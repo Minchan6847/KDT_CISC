@@ -1,0 +1,24 @@
+****************************************
+Report : lib_cell
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:13 2026
+****************************************
+
+       area design_type dont_touch full_name                    is_combinational is_diode_cell is_isolation is_level_shifter is_memory_cell is_sequential is_three_state lib_name        name            pad_cell   pin_count valid_purposes              view_name 
+----------- ----------- ---------- ---------------------------- ---------------- ------------- ------------ ---------------- -------------- ------------- -------------- --------------- --------------- ---------- --------- --------------------------- ----------
+ 6.09945600 lib_cell    false      saed32hvt_v125c/NBUFFX16_HVT true             false         false        false            false          false         false          saed32hvt_v125c NBUFFX16_HVT    false              2 power optimization          timing    
+ 2.03315200 lib_cell    false      saed32hvt_v125c/NBUFFX2_HVT  true             false         false        false            false          false         false          saed32hvt_v125c NBUFFX2_HVT     false              2 power hold optimization     timing    
+10.67404800 lib_cell    false      saed32hvt_v125c/NBUFFX32_HVT true             false         false        false            false          false         false          saed32hvt_v125c NBUFFX32_HVT    false              2 power optimization          timing    
+ 2.54144000 lib_cell    false      saed32hvt_v125c/NBUFFX4_HVT  true             false         false        false            false          false         false          saed32hvt_v125c NBUFFX4_HVT     false              2 power hold optimization     timing    
+ 3.81216000 lib_cell    false      saed32hvt_v125c/NBUFFX8_HVT  true             false         false        false            false          false         false          saed32hvt_v125c NBUFFX8_HVT     false              2 power hold optimization     timing    
+ 6.09945600 lib_cell    false      saed32lvt_c/NBUFFX16_LVT     true             false         false        false            false          false         false          saed32lvt_c     NBUFFX16_LVT    false              2 power cts optimization      timing    
+ 2.03315200 lib_cell    false      saed32lvt_c/NBUFFX2_LVT      true             false         false        false            false          false         false          saed32lvt_c     NBUFFX2_LVT     false              2 power cts optimization      timing    
+10.67404800 lib_cell    false      saed32lvt_c/NBUFFX32_LVT     true             false         false        false            false          false         false          saed32lvt_c     NBUFFX32_LVT    false              2 power cts optimization      timing    
+ 2.54144000 lib_cell    false      saed32lvt_c/NBUFFX4_LVT      true             false         false        false            false          false         false          saed32lvt_c     NBUFFX4_LVT     false              2 power cts optimization      timing    
+ 3.81216000 lib_cell    false      saed32lvt_c/NBUFFX8_LVT      true             false         false        false            false          false         false          saed32lvt_c     NBUFFX8_LVT     false              2 power cts optimization      timing    
+ 6.09945600 lib_cell    false      saed32rvt_c/NBUFFX16_RVT     true             false         false        false            false          false         false          saed32rvt_c     NBUFFX16_RVT    false              2 power cts optimization      timing    
+ 2.03315200 lib_cell    false      saed32rvt_c/NBUFFX2_RVT      true             false         false        false            false          false         false          saed32rvt_c     NBUFFX2_RVT     false              2 power hold cts optimization timing    
+10.67404800 lib_cell    false      saed32rvt_c/NBUFFX32_RVT     true             false         false        false            false          false         false          saed32rvt_c     NBUFFX32_RVT    false              2 power cts optimization      timing    
+ 2.54144000 lib_cell    false      saed32rvt_c/NBUFFX4_RVT      true             false         false        false            false          false         false          saed32rvt_c     NBUFFX4_RVT     false              2 power hold cts optimization timing    
+ 3.81216000 lib_cell    false      saed32rvt_c/NBUFFX8_RVT      true             false         false        false            false          false         false          saed32rvt_c     NBUFFX8_RVT     false              2 power hold cts optimization timing    
+1

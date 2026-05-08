@@ -1,0 +1,30 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+	-pba_mode exhaustive
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:57 2026
+****************************************
+
+Information: Recalculated 24 paths and returned 1 paths for group 'N_CLK'. The maximum number of paths recalculated at an endpoint was 5.
+
+   max_delay/setup ('N_CLK' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   mem1/xn_reg[5]/D                                       -0.002340 (VIOLATED)
+Information: Recalculated 1 paths and returned 0 paths for group 'P_CLK'. The maximum number of paths recalculated at an endpoint was 1.
+
+Information: Recalculated 2 paths and returned 2 paths for group 'P_CLK'. The maximum number of paths recalculated at an endpoint was 1.
+
+   min_delay/hold ('P_CLK' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   top_mc1/mdr1/mdr_out_reg[3]/D                          -1000000000.000000 (VIOLATED)
+   top_mc1/acc1/acc_out_reg[4]/D                          -1000000000.000000 (VIOLATED)
+
+
+1

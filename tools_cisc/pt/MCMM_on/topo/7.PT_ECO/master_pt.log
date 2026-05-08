@@ -1,0 +1,1741 @@
+
+                                 PrimeTime (R)
+
+               Version L-2016.06-SP2 for linux64 - Aug 25, 2016 
+
+                    Copyright (c) 1988 - 2016 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+
+Warning: no aliases matched 'q' (CMD-029)
+#set upf_create_implicit_supply_sets false
+puts "RM-Info: Running script [info script]\n"
+RM-Info: Running script ./rm_setup/common_setup.tcl
+
+##########################################################################################
+# Variables common to all reference methodology scripts
+# Script: common_setup.tcl
+# Version: G-2012.06 (July 2, 2012)
+# Copyright (C) 2007-2012 Synopsys, Inc. All rights reserved.
+##########################################################################################
+set wd [pwd]
+/home/user/Desktop/all_lab_student/tools_cisc/pt
+set DESIGN_NAME "cisc" ;#  The name of the top-level design
+cisc
+# Script to set the DESIGN_REF_DATA_PATH and SPEF_PATH variables
+source -echo -verbose ./rm_setup/design_ref_data_path/design_ref_data_path.tcl
+set DESIGN_REF_DATA_PATH "../icc2/MCMM_on/topo/write_7.PT_ECO"
+../icc2/MCMM_on/topo/write_7.PT_ECO
+set SPEF_PATH "../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/7.PT_ECO/spef"
+../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/7.PT_ECO/spef
+../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/7.PT_ECO/spef
+../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/7.PT_ECO/spef
+#  Absolute path prefix variable for library/design data.
+#  Use this variable to prefix the common absolute path
+#  to the common variables defined below.
+#  Absolute paths are mandatory for hierarchical
+#  reference methodology flow.
+set INPUT_FORMAT ""
+##########################################################################################
+# Hierarchical Flow Design Variables
+##########################################################################################
+set HIERARCHICAL_DESIGNS "" ;# List of hierarchical block design names "DesignA DesignB" ...
+set HIERARCHICAL_CELLS ""
+##########################################################################################
+# Library Setup Variables
+##########################################################################################
+# For the following variables, use a blank space to separate multiple entries.
+# Example: set TARGET_LIBRARY_FILES "lib1.db lib2.db lib3.db"
+set skip_local_link_library true
+true
+set ADDITIONAL_SEARCH_PATH [list   $DESIGN_REF_DATA_PATH/netlist   $DESIGN_REF_DATA_PATH/upf   $DESIGN_REF_DATA_PATH/sdc   $DESIGN_REF_DATA_PATH/cisc_fp_dir   $SPEF_PATH   ../../lib/stdcell_hvt/db_nldm_gm   ../../lib/stdcell_rvt/db_nldm   ../../lib/stdcell_lvt/db_nldm   ../../tech/star_rcxt]
+../icc2/MCMM_on/topo/write_7.PT_ECO/netlist ../icc2/MCMM_on/topo/write_7.PT_ECO/upf ../icc2/MCMM_on/topo/write_7.PT_ECO/sdc ../icc2/MCMM_on/topo/write_7.PT_ECO/cisc_fp_dir ../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/7.PT_ECO/spef ../../lib/stdcell_hvt/db_nldm_gm ../../lib/stdcell_rvt/db_nldm ../../lib/stdcell_lvt/db_nldm ../../tech/star_rcxt
+set hvt_libs "saed32hvt_tt0p78v125c.db saed32hvt_tt0p85v125c.db saed32hvt_tt1p05v125c.db saed32hvt_ulvl_tt0p78v125c_i0p78v.db saed32hvt_ulvl_tt0p85v125c_i0p85v.db saed32hvt_ulvl_tt1p05v125c_i0p78v.db saed32hvt_dlvl_tt0p78v125c_i0p78v.db saed32hvt_dlvl_tt0p85v125c_i0p85v.db saed32hvt_pg_tt0p78v125c.db saed32hvt_pg_tt0p85v125c.db saed32hvt_pg_tt1p05v125c.db"
+saed32hvt_tt0p78v125c.db saed32hvt_tt0p85v125c.db saed32hvt_tt1p05v125c.db saed32hvt_ulvl_tt0p78v125c_i0p78v.db saed32hvt_ulvl_tt0p85v125c_i0p85v.db saed32hvt_ulvl_tt1p05v125c_i0p78v.db saed32hvt_dlvl_tt0p78v125c_i0p78v.db saed32hvt_dlvl_tt0p85v125c_i0p85v.db saed32hvt_pg_tt0p78v125c.db saed32hvt_pg_tt0p85v125c.db saed32hvt_pg_tt1p05v125c.db
+set rvt_libs "saed32rvt_tt0p78v125c.db saed32rvt_tt0p85v125c.db saed32rvt_tt1p05v125c.db saed32rvt_ulvl_tt0p78v125c_i0p78v.db saed32rvt_ulvl_tt0p85v125c_i0p85v.db saed32rvt_ulvl_tt1p05v125c_i0p78v.db saed32rvt_dlvl_tt0p78v125c_i0p78v.db saed32rvt_dlvl_tt0p85v125c_i0p85v.db saed32rvt_pg_tt0p78v125c.db saed32rvt_pg_tt0p85v125c.db saed32rvt_pg_tt1p05v125c.db"
+saed32rvt_tt0p78v125c.db saed32rvt_tt0p85v125c.db saed32rvt_tt1p05v125c.db saed32rvt_ulvl_tt0p78v125c_i0p78v.db saed32rvt_ulvl_tt0p85v125c_i0p85v.db saed32rvt_ulvl_tt1p05v125c_i0p78v.db saed32rvt_dlvl_tt0p78v125c_i0p78v.db saed32rvt_dlvl_tt0p85v125c_i0p85v.db saed32rvt_pg_tt0p78v125c.db saed32rvt_pg_tt0p85v125c.db saed32rvt_pg_tt1p05v125c.db
+set lvt_libs "saed32lvt_tt0p78v125c.db saed32lvt_tt0p85v125c.db saed32lvt_tt1p05v125c.db saed32lvt_ulvl_tt0p78v125c_i0p78v.db saed32lvt_ulvl_tt0p85v125c_i0p85v.db saed32lvt_ulvl_tt1p05v125c_i0p78v.db saed32lvt_dlvl_tt0p78v125c_i0p78v.db saed32lvt_dlvl_tt0p85v125c_i0p85v.db saed32lvt_pg_tt0p78v125c.db saed32lvt_pg_tt0p85v125c.db saed32lvt_pg_tt1p05v125c.db"
+saed32lvt_tt0p78v125c.db saed32lvt_tt0p85v125c.db saed32lvt_tt1p05v125c.db saed32lvt_ulvl_tt0p78v125c_i0p78v.db saed32lvt_ulvl_tt0p85v125c_i0p85v.db saed32lvt_ulvl_tt1p05v125c_i0p78v.db saed32lvt_dlvl_tt0p78v125c_i0p78v.db saed32lvt_dlvl_tt0p85v125c_i0p85v.db saed32lvt_pg_tt0p78v125c.db saed32lvt_pg_tt0p85v125c.db saed32lvt_pg_tt1p05v125c.db
+set LIB_0P78V [list   saed32hvt_tt0p78v125c.db   saed32rvt_tt0p78v125c.db   saed32lvt_tt0p78v125c.db]
+saed32hvt_tt0p78v125c.db saed32rvt_tt0p78v125c.db saed32lvt_tt0p78v125c.db
+set LIB_0P85V [list   saed32hvt_tt0p85v125c.db   saed32rvt_tt0p85v125c.db   saed32lvt_tt0p85v125c.db]
+saed32hvt_tt0p85v125c.db saed32rvt_tt0p85v125c.db saed32lvt_tt0p85v125c.db
+set LIB_1P05V [list   saed32hvt_tt1p05v125c.db   saed32rvt_tt1p05v125c.db   saed32lvt_tt1p05v125c.db]
+saed32hvt_tt1p05v125c.db saed32rvt_tt1p05v125c.db saed32lvt_tt1p05v125c.db
+set TARGET_LIBRARY_FILES "$hvt_libs $rvt_libs $lvt_libs" ;#  Target technology logical libraries
+saed32hvt_tt0p78v125c.db saed32hvt_tt0p85v125c.db saed32hvt_tt1p05v125c.db saed32hvt_ulvl_tt0p78v125c_i0p78v.db saed32hvt_ulvl_tt0p85v125c_i0p85v.db saed32hvt_ulvl_tt1p05v125c_i0p78v.db saed32hvt_dlvl_tt0p78v125c_i0p78v.db saed32hvt_dlvl_tt0p85v125c_i0p85v.db saed32hvt_pg_tt0p78v125c.db saed32hvt_pg_tt0p85v125c.db saed32hvt_pg_tt1p05v125c.db saed32rvt_tt0p78v125c.db saed32rvt_tt0p85v125c.db saed32rvt_tt1p05v125c.db saed32rvt_ulvl_tt0p78v125c_i0p78v.db saed32rvt_ulvl_tt0p85v125c_i0p85v.db saed32rvt_ulvl_tt1p05v125c_i0p78v.db saed32rvt_dlvl_tt0p78v125c_i0p78v.db saed32rvt_dlvl_tt0p85v125c_i0p85v.db saed32rvt_pg_tt0p78v125c.db saed32rvt_pg_tt0p85v125c.db saed32rvt_pg_tt1p05v125c.db saed32lvt_tt0p78v125c.db saed32lvt_tt0p85v125c.db saed32lvt_tt1p05v125c.db saed32lvt_ulvl_tt0p78v125c_i0p78v.db saed32lvt_ulvl_tt0p85v125c_i0p85v.db saed32lvt_ulvl_tt1p05v125c_i0p78v.db saed32lvt_dlvl_tt0p78v125c_i0p78v.db saed32lvt_dlvl_tt0p85v125c_i0p85v.db saed32lvt_pg_tt0p78v125c.db saed32lvt_pg_tt0p85v125c.db saed32lvt_pg_tt1p05v125c.db
+set ADDITIONAL_LINK_LIB_FILES "" ;#  Extra link logical libraries not included in TARGET_LIBRARY_FILES
+set MIN_LIBRARY_FILES "" ;#  List of max min library pairs "max1 min1 max2 min2 max3 min3"...
+set MW_REFERENCE_LIB_DIRS "../../lib/stdcell_hvt/milkyway/saed32nm_hvt_1p9m ../../lib/stdcell_rvt/milkyway/saed32nm_rvt_1p9m ../../lib/stdcell_lvt/milkyway/saed32nm_lvt_1p9m ../../lib/sram/milkyway_gmaben/SRAM32NM" ;#  Milkyway reference libraries (include IC Compiler ILMs here)
+../../lib/stdcell_hvt/milkyway/saed32nm_hvt_1p9m ../../lib/stdcell_rvt/milkyway/saed32nm_rvt_1p9m ../../lib/stdcell_lvt/milkyway/saed32nm_lvt_1p9m ../../lib/sram/milkyway_gmaben/SRAM32NM
+set MW_REFERENCE_CONTROL_FILE "" ;#  Reference Control file to define the Milkyway reference libs
+set TECH_FILE "../../tech/milkyway/saed32nm_1p9m_mw.tf" ;#  Milkyway technology file
+../../tech/milkyway/saed32nm_1p9m_mw.tf
+set MAP_FILE "saed32nm_tf_itf_tluplus.map" ;#  Mapping file for TLUplus
+saed32nm_tf_itf_tluplus.map
+set TLUPLUS_MAX_FILE "saed32nm_1p9m_Cmax.tluplus" ;#  Max TLUplus file
+saed32nm_1p9m_Cmax.tluplus
+set TLUPLUS_MIN_FILE "saed32nm_1p9m_Cmin.tluplus" ;#  Min TLUplus file
+saed32nm_1p9m_Cmin.tluplus
+set MW_POWER_NET "VDD" ;#
+VDD
+set MW_POWER_PORT "VDD" ;#
+VDD
+set MW_GROUND_NET "VSS" ;#
+VSS
+set MW_GROUND_PORT "VSS" ;#
+VSS
+set MIN_ROUTING_LAYER "M1" ;# Min routing layer
+M1
+set MAX_ROUTING_LAYER "M4" ;# Max routing layer
+M4
+set LIBRARY_DONT_USE_FILE "" ;# Tcl file with library modifications for dont_use
+##########################################################################################
+# Multivoltage Common Variables
+#
+# Define the following multivoltage common variables for the reference methodology scripts
+# for multivoltage flows.
+# Use as few or as many of the following definitions as needed by your design.
+##########################################################################################
+set PD1 "" ;# Name of power domain/voltage area  1
+set VA1_COORDINATES {} ;# Coordinates for voltage area 1
+set MW_POWER_NET1 "VDD1" ;# Power net for voltage area 1
+VDD1
+set PD2 "" ;# Name of power domain/voltage area  2
+set VA2_COORDINATES {} ;# Coordinates for voltage area 2
+set MW_POWER_NET2 "VDD2" ;# Power net for voltage area 2
+VDD2
+set PD3 "" ;# Name of power domain/voltage area  3
+set VA3_COORDINATES {} ;# Coordinates for voltage area 3
+set MW_POWER_NET3 "VDD3" ;# Power net for voltage area 3
+VDD3
+set PD4 "" ;# Name of power domain/voltage area  4
+set VA4_COORDINATES {} ;# Coordinates for voltage area 4
+set MW_POWER_NET4 "VDD4" ;# Power net for voltage area 4
+VDD4
+puts "RM-Info: Completed script [info script]\n"
+RM-Info: Completed script ./rm_setup/common_setup.tcl
+
+# pt_shell -multi_scenario -f Tcl/master_pt.tcl | tee -i master_pt.log
+# pt_shell -multi_scenario | tee -i master_pt.log
+#    run PrimeTime in distributed  multi-scenario  analysis  (DMSA) mode
+#    by invoking pt_shell with the -multi_scenario option.
+#==================================================================================#
+# REPORTS_DIR variable: Specify the directory for saving reports
+#==================================================================================#
+# set REPORTS_DIR "MCMM_on/topo/6.Routing/"
+# or
+# set REPORTS_DIR "MCMM_on/topo/7.PT_ECO/"
+source -echo -verbose Tcl/reports_dir_setting/reports_dir_setting.tcl
+set REPORTS_DIR "MCMM_on/topo/7.PT_ECO"
+MCMM_on/topo/7.PT_ECO
+MCMM_on/topo/7.PT_ECO
+MCMM_on/topo/7.PT_ECO
+#==================================================================================#
+# Host/Resource Setting
+#==================================================================================#
+set_host_options -max_cores 8
+Information: The max_cores limit for the local (current) process has been modified by 4 to 8. (CMCR-103)
+1
+set_host_options -name my_opts1 -num_processes 1
+1
+set_host_options -name my_opts2 -num_processes 1
+1
+#set_host_options -name my_opts3 -num_processes 1
+#set_host_options -name my_opts4 -num_processes 1
+#set_host_options -name my_opts5 -num_processes 1
+#set_host_options -name my_opts6 -num_processes 1
+start_hosts
+Launching 2 Distributed Workers
+
+   1] Launched : sh localhost /tools/synopsys/pts/L-2016.06-SP2/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+   2] Launched : sh localhost /tools/synopsys/pts/L-2016.06-SP2/bin/pt_shell \
+                  -slv_type dmsa_slv -max_cores 4
+
+  ---------------------------------------------------------------------------
+  Distributed farm creation timeout : 21600 seconds
+  Waiting for   2 (of   2) distributed hosts (Wed Apr 29 16:14:26 2026)
+  Waiting for   0 (of   2) distributed hosts (Wed Apr 29 16:14:36 2026)
+  ---------------------------------------------------------------------------
+
+1
+report_host_usage -verbose
+****************************************
+Report : host_usage
+	-verbose
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:37 2026
+****************************************
+
+
+ Warning: CMD-029 has occurred in Worker2 
+  Options Name          Host Name    Num Processes           Protocol
+  --------------------------------------------------------------------
+  my_opts1              localhost    1                       auto
+  my_opts2              localhost    1                       auto
+
+  Options Name     #    Host Name    Job ID    Process ID    Status
+  --------------------------------------------------------------------
+  my_opts1         1    localhost    -         1610533       ONLINE
+  my_opts2         2    localhost    -         1610532       ONLINE
+
+  Options Name          Host Name              Action        Command
+  --------------------------------------------------------------------
+  my_opts1              localhost              SUBMIT        sh
+  my_opts2              localhost              SUBMIT        sh
+
+  Usage limits (cores)
+
+  Options Name     #                 User-set  Hardware      Effective
+  --------------------------------------------------------------------
+  (local process)  -                 8         20            8
+  my_opts1         1                 4         20            -
+  my_opts2         2                 4         20            -
+  --------------------------------------------------------------------
+  Total                                                      8
+
+  Memory usage
+
+  Options Name     #                           Memory (MB)
+  --------------------------------------------------------------------
+  (local process)  -                           853.29
+  my_opts1         1                           598.24
+  my_opts2         2                           598.30
+
+  Performance
+
+  Options Name     #    CPU Time (s)           Elapsed Time (s)
+  --------------------------------------------------------------------
+  (local process)  -    0                      12
+  my_opts1         1    0                      10
+  my_opts2         2    0                      10
+
+1
+#==================================================================================#
+# Scenario Setting
+#==================================================================================#
+create_scenario -image $REPORTS_DIR/session/cisc_max_state -name max
+1
+create_scenario -image $REPORTS_DIR/session/cisc_min_state -name min
+1
+current_session -all
+{"max", "min"}
+report_multi_scenario_design -session
+
+
+****************************************
+Report : multi_scenario_design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:37 2026
+****************************************
+
+
+Session details    
+-----------------------------------------------------
+
+Number of scenarios in current session:	2
+
+	Focus		Scenario  (Baseline Image provider)
+
+	Command		max	(<unknown>)
+	Command		min	(<unknown>)
+
+1
+#==================================================================================#
+# Report
+#==================================================================================#
+#pt_shell> printvar *pba*
+#pba_aocvm_only_mode  = "false"
+#pba_derate_list      = ""
+#pba_derate_only_mode = "false"
+#pba_enable_path_based_physical_exclusivity = "false"
+#pba_enable_xtalk_delay_ocv_pessimism_reduction = "false"
+#pba_exhaustive_endpoint_path_limit = "25000"
+#pba_path_mode_enumerate_by_gba_slack = "true"
+#pba_path_mode_sort_by_gba_slack = "false"
+#pba_path_recalculation_limit_compatibility = "true"
+#pba_recalculate_full_path = "false"
+proc report_pre_post_ECO { var } {
+  global REPORTS_DIR
+
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_constraint-all_violators.rpt     {report_constraint -all_violators}
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_constraint-all_violators-pba_mode+exhaustive.rpt     {report_constraint -all_violators -pba_mode exhaustive}
+
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_noise.rpt     {report_noise}
+
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_timing-SI-delay_type+max.rpt     {report_timing -crosstalk_delta -transition_time -delay_type max}
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_timing-SI-delay_type+max-pba_mode+exhaustive.rpt     {report_timing -crosstalk_delta -transition_time -delay_type max -slack_lesser_than 10                    -pba_mode exhaustive}
+
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_timing-SI-delay_type+min.rpt     {report_timing -crosstalk_delta -transition_time -delay_type min}
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_timing-SI-delay_type+min-pba_mode+exhaustive.rpt     {report_timing -crosstalk_delta -transition_time -delay_type min -slack_lesser_than 10                    -pba_mode exhaustive}
+
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_global_timing.rpt     {report_global_timing}
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_global_timing-pba_mode+exhaustive.rpt     {report_global_timing -pba_mode exhaustive}
+
+  redirect -tee -file $REPORTS_DIR/DMSA/$var-report_analysis_coverage.rpt     {report_analysis_coverage}
+
+  #redirect -tee -file $REPORTS_DIR/DMSA/$var-report_power.rpt   {report_power}
+}
+report_pre_post_ECO pre_ECO
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Information: Checked out license 'PrimeTime' (PT-019)
+Restoring  : User image for scenario 'max'
+Restoring  : User image for scenario 'min'
+Information: Checked out license 'PrimeTime-SI' (PT-019)
+Information: Checked out license 'PrimeTime-SI' (PT-019)
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : multi_scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:38 2026
+****************************************
+
+Scenarios: max min 
+
+
+   max_delay/setup ('P_CLK' group)
+
+   Endpoint                 Scenario                                   Slack
+   ---------------------------------------------------------------------------
+   top_mc1/pc_logic1/pc_out_reg[3]/D
+                            max                                     -0.014866 (VIOLATED)
+   R_3/D                    max                                     -0.014566 (VIOLATED)
+
+   max_delay/setup ('N_CLK' group)
+
+   Endpoint                 Scenario                                   Slack
+   ---------------------------------------------------------------------------
+   mem1/mem_data2_reg[5]/D  max                                     -0.007304 (VIOLATED)
+   mem1/mem_data2_reg[2]/D  max                                     -0.005498 (VIOLATED)
+   mem1/mem_data2_reg[3]/D  max                                     -0.002787 (VIOLATED)
+   mem1/mem_data2_reg[4]/D  max                                     -0.000810 (VIOLATED)
+   mem1/xn1_reg[4]/D        max                                     -0.000695 (VIOLATED)
+   mem1/xn_reg[3]/D         max                                     -0.000148 (VIOLATED)
+
+
+   min_delay/hold ('P_CLK' group)
+
+   Endpoint                 Scenario                                   Slack
+   ---------------------------------------------------------------------------
+   top_mc1/acc1/acc_out_reg[4]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[3]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[5]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[6]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+
+
+1
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+	-pba_mode exhaustive
+Design : multi_scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:38 2026
+****************************************
+
+Scenarios: max min 
+
+
+
+   min_delay/hold ('P_CLK' group)
+
+   Endpoint                 Scenario                                   Slack
+   ---------------------------------------------------------------------------
+   top_mc1/acc1/acc_out_reg[4]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[3]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[5]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[6]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+
+
+1
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Report : noise
+	-nworst_pins 1
+	-significant_digits 6
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:38 2026
+****************************************
+
+ slack type: height
+ scenarios: max, min
+
+ noise_region: above_low
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+ U285/A (aps_rename_1_) 0.090608  0.029045  POSITIVE  min
+
+ noise_region: below_high
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+ mem1/temp_reg/RSTB (n573)
+                        0.000000  0.000000
+
+ noise_region: below_low
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+
+ noise_region: above_high
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:38 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: R_0 (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: max
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.166063   0.166063
+  R_0/CLK (DFFARX1_RVT)                0.032018          0.000000   0.166063 r
+  R_0/Q (DFFARX1_RVT)                  0.043804          0.189785 & 0.355849 r
+  U284/A1 (AO22X2_HVT)        0.000000 0.043804 0.000000 0.000012 & 0.355861 r
+  U284/Y (AO22X2_HVT)                  0.153218          0.309500 & 0.665361 r
+  U512/A3 (AND3X1_RVT)        0.020996 0.153218 0.014834 0.014933 & 0.680294 r
+  U512/Y (AND3X1_RVT)                  0.047525          0.093107 & 0.773401 r
+  U514/A1 (NAND4X0_RVT)       0.000000 0.047525 0.000000 0.000014 & 0.773414 r
+  U514/Y (NAND4X0_RVT)                 0.095444          0.064499 & 0.837913 f
+  ctmTdsLR_1_2212/A2 (NAND4X0_RVT)
+                              0.010492 0.095444 0.007266 0.007272 & 0.845185 f
+  ctmTdsLR_1_2212/Y (NAND4X0_RVT)      0.183253          0.154733 & 0.999918 r
+  U521/A1 (NAND2X0_HVT)       0.014156 0.183255 0.009804 0.010121 & 1.010039 r
+  U521/Y (NAND2X0_HVT)                 0.145464          0.166625 & 1.176665 f
+  U522/A2 (NAND2X0_RVT)       0.020809 0.145464 0.014782 0.014784 & 1.191448 f
+  U522/Y (NAND2X0_RVT)                 0.122377          0.136359 & 1.327807 r
+  ctmTdsLR_2_590/A1 (AO222X1_RVT)
+                              0.011688 0.122377 0.008430 0.008447 & 1.336253 r
+  ctmTdsLR_2_590/Y (AO222X1_RVT)       0.072167          0.172157 & 1.508410 r
+  top_mc1/pc_logic1/pc_out_reg[3]/D (DFFARX1_LVT)
+                              0.006534 0.072167 0.004530 0.004570 & 1.512980 r
+  data arrival time                                                 1.512980
+
+  clock P_CLK (rise edge)              0.140000          1.400000   1.400000
+  clock network delay (propagated)                       0.161149   1.561149
+  clock reconvergence pessimism                          0.002383   1.563532
+  clock uncertainty                                      -0.030000  1.533532
+  top_mc1/pc_logic1/pc_out_reg[3]/CLK (DFFARX1_LVT)                 1.533532 r
+  library setup time                                     -0.035418  1.498114
+  data required time                                                1.498114
+  -----------------------------------------------------------------------------
+  data required time                                                1.498114
+  data arrival time                                                 -1.512980
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.014866
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-slack_lesser_than 10.000000
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-pba_mode exhaustive
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:38 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: mem1/mem_data2_reg[1]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[1]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk
+  Path Group: P_CLK
+  Path Type: max  (recalculated)
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock N_CLK (rise edge)              0.140000          0.700000   0.700000
+  clock network delay (propagated)                       0.201535   0.901535
+  mem1/mem_data2_reg[1]/CLK (DFFARX1_RVT)
+                                       0.045890          0.000000   0.901535 r
+  mem1/mem_data2_reg[1]/Q (DFFARX1_RVT)
+                                       0.063917          0.211949 & 1.113484 r
+  ZBUF_61_inst_1964/A (NBUFFX4_HVT)
+                              0.000000 0.063917 0.000000 0.000052 & 1.113537 r
+  ZBUF_61_inst_1964/Y (NBUFFX4_HVT)    0.053210          0.101515 & 1.215052 r
+  U539/A1 (MUX21X1_HVT)       0.000000 0.053210 0.000000 0.000100 & 1.215152 r
+  U539/Y (MUX21X1_HVT)                 0.103253          0.238587 & 1.453739 r
+  top_mc1/ir1/ir_out_reg[1]/D (DFFARX1_RVT)
+                              0.000000 0.103253 0.000000 0.000003 & 1.453742 r
+  data arrival time                                                 1.453742
+
+  clock P_CLK (rise edge)              0.140000          1.400000   1.400000
+  clock network delay (propagated)                       0.160971   1.560971
+  clock reconvergence pessimism                          0.002383   1.563355
+  clock uncertainty                                      -0.030000  1.533355
+  top_mc1/ir1/ir_out_reg[1]/CLK (DFFARX1_RVT)                       1.533355 r
+  library setup time                                     -0.078640  1.454715
+  data required time                                                1.454715
+  -----------------------------------------------------------------------------
+  data required time                                                1.454715
+  data arrival time                                                 -1.453742
+  -----------------------------------------------------------------------------
+  slack (MET)                                                       0.000973
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:38 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[4]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/acc1/acc_out_reg[4]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: min
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.111860   0.111860
+  top_mc1/acc1/acc_out_reg[4]/CLK (DFFARX1_HVT)
+                                       0.032258          0.000000   0.111860 r
+  top_mc1/acc1/acc_out_reg[4]/Q (DFFARX1_HVT)
+                                       0.125620          0.496127 & 0.607987 r
+  U478/A1 (MUX21X1_RVT)       0.000000 0.125620 0.000000 0.000019 & 0.608007 r
+  U478/Y (MUX21X1_RVT)                 0.044025          0.111601 & 0.719607 r
+  top_mc1/acc1/acc_out_reg[4]/D (DFFARX1_HVT)
+                              -0.001551
+                                       0.044025 -0.000231
+                                                         -0.000224 &
+                                                                    0.719383 r
+  data arrival time                                                 0.719383
+
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.114338   0.114338
+  clock reconvergence pessimism                          -0.002383  0.111955
+  clock uncertainty                                      0.020000   0.131955
+  top_mc1/acc1/acc_out_reg[4]/CLK (DFFARX1_HVT)                     0.131955 r
+  library hold time                                      1000000000.000000
+                                                                    1000000000.131955
+  data required time                                                1000000000.131955
+  -----------------------------------------------------------------------------
+  data required time                                                1000000000.131955
+  data arrival time                                                 -0.719383
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -1000000000.000000
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-slack_lesser_than 10.000000
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-pba_mode exhaustive
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:38 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: top_mc1/mdr1/mdr_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/mdr1/mdr_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: min  (recalculated)
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.111871   0.111871
+  top_mc1/mdr1/mdr_out_reg[3]/CLK (DFFARX1_HVT)
+                                       0.032266          0.000000   0.111871 r
+  top_mc1/mdr1/mdr_out_reg[3]/Q (DFFARX1_HVT)
+                                       0.145687          0.514095 & 0.625966 r
+  U504/A2 (MUX21X1_RVT)       -0.005851
+                                       0.145687 -0.000872
+                                                         -0.000808 &
+                                                                    0.625159 r
+  U504/Y (MUX21X1_RVT)                 0.049896          0.107324 & 0.732483 r
+  top_mc1/mdr1/mdr_out_reg[3]/D (DFFARX1_HVT)
+                              0.000000 0.049896 0.000000 0.000002 & 0.732485 r
+  data arrival time                                                 0.732485
+
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.114352   0.114352
+  clock reconvergence pessimism                          -0.002383  0.111968
+  clock uncertainty                                      0.020000   0.131968
+  top_mc1/mdr1/mdr_out_reg[3]/CLK (DFFARX1_HVT)                     0.131968 r
+  library hold time                                      1000000000.000000
+                                                                    1000000000.131968
+  data required time                                                1000000000.131968
+  -----------------------------------------------------------------------------
+  data required time                                                1000000000.131968
+  data arrival time                                                 -0.732485
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -1000000000.000000
+
+
+1
+****************************************
+Report : global_timing
+	-format { narrow }
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:39 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+Setup violations
+---------------------------------------------------------
+         Total  reg->reg   in->reg  reg->out   in->out
+---------------------------------------------------------
+WNS  -0.014866 -0.014866  0.000000  0.000000  0.000000
+TNS  -0.046676 -0.046676  0.000000  0.000000  0.000000
+NUM          8         8         0         0         0
+---------------------------------------------------------
+
+
+Hold violations
+------------------------------------------------------------------------------------------------------
+                  Total           reg->reg            in->reg           reg->out            in->out
+------------------------------------------------------------------------------------------------------
+WNS  -1000000000.000000 -1000000000.000000           0.000000           0.000000           0.000000
+TNS  -4000000000.000000 -4000000000.000000           0.000000           0.000000           0.000000
+NUM                   4                  4                  0                  0                  0
+------------------------------------------------------------------------------------------------------
+
+1
+****************************************
+Report : global_timing
+	-format { narrow }
+	-pba_mode exhaustive
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:39 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+No setup violations found.
+
+Hold violations
+------------------------------------------------------------------------------------------------------
+                  Total           reg->reg            in->reg           reg->out            in->out
+------------------------------------------------------------------------------------------------------
+WNS  -1000000000.000000 -1000000000.000000           0.000000           0.000000           0.000000
+TNS  -4000000000.000000 -4000000000.000000           0.000000           0.000000           0.000000
+NUM                   4                  4                  0                  0                  0
+------------------------------------------------------------------------------------------------------
+
+1
+****************************************
+Report : analysis_coverage
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:39 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+Scenarios: max, min
+
+Type of Check         Total              Met         Violated         Untested
+--------------------------------------------------------------------------------
+setup                    94        84 ( 89%)         8 (  9%)         2 (  2%)
+hold                     94        88 ( 94%)         4 (  4%)         2 (  2%)
+recovery                 46         0 (  0%)         0 (  0%)        46 (100%)
+removal                  46         0 (  0%)         0 (  0%)        46 (100%)
+min_pulse_width         234       188 ( 80%)         0 (  0%)        46 ( 20%)
+out_setup                64        40 ( 63%)         0 (  0%)        24 ( 38%)
+out_hold                 64        40 ( 63%)         0 (  0%)        24 ( 38%)
+--------------------------------------------------------------------------------
+All Checks              642       440 ( 69%)        12 (  2%)       190 ( 30%)
+
+1
+#==================================================================================#
+# Pysically Aware ECO in PT
+#==================================================================================#
+set eco_report_unfixed_reason_max_endpoints 100
+100
+remote_execute {report_eco_options} -verbose
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Command: remote_execute
+          -verbose
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:39 2026
+****************************************
+
+----------------------------------------
+ Verbose output for 'min'
+----------------------------------------
+report_eco_options
+****************************************
+Report : eco_options
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:39 2026
+****************************************
+
+Technology LEF files
+------------------------------
+../../icc2/MCMM_on/topo/write_7.PT_ECO/lef/saed32_tech.lef
+
+
+Cell LEF files
+------------------------------
+../../icc2/MCMM_on/topo/write_7.PT_ECO/lef/stdcell-saed32nm.lef
+
+DEF files                                                            Physical constraint files
+------------------------------                                       --------------------------
+../../icc2/MCMM_on/topo/write_7.PT_ECO/cisc_fp_dir/floorplan.def.gz  
+
+User Filler Cell Names
+------------------------------
+
+Programmable Spare Cell Names
+------------------------------
+
+Log file                                                             Log format
+------------------------------                                       --------------------------
+./lef_def.log                                                        summary
+
+Library constraint files
+------------------------------
+../../icc2/MCMM_on/topo/write_7.PT_ECO/lib_spacing_rules.tcl.enc.gz
+
+ECO margins
+---------------------------------------
+drc_setup_margin             -INFINITY
+drc_hold_margin              -INFINITY
+timing_setup_margin              0.000
+timing_hold_margin               0.000
+power_setup_margin               0.000
+power_hold_margin                0.000
+
+1
+
+----------------------------------------
+ Verbose output for 'max'
+----------------------------------------
+report_eco_options
+****************************************
+Report : eco_options
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:39 2026
+****************************************
+
+Technology LEF files
+------------------------------
+../../icc2/MCMM_on/topo/write_7.PT_ECO/lef/saed32_tech.lef
+
+
+Cell LEF files
+------------------------------
+../../icc2/MCMM_on/topo/write_7.PT_ECO/lef/stdcell-saed32nm.lef
+
+DEF files                                                            Physical constraint files
+------------------------------                                       --------------------------
+../../icc2/MCMM_on/topo/write_7.PT_ECO/cisc_fp_dir/floorplan.def.gz  
+
+User Filler Cell Names
+------------------------------
+
+Programmable Spare Cell Names
+------------------------------
+
+Log file                                                             Log format
+------------------------------                                       --------------------------
+./lef_def.log                                                        summary
+
+Library constraint files
+------------------------------
+../../icc2/MCMM_on/topo/write_7.PT_ECO/lib_spacing_rules.tcl.enc.gz
+
+ECO margins
+---------------------------------------
+drc_setup_margin             -INFINITY
+drc_hold_margin              -INFINITY
+timing_setup_margin              0.000
+timing_hold_margin               0.000
+power_setup_margin               0.000
+power_hold_margin                0.000
+
+1
+
+1
+#---------- NBUFFX*_*VT(buffer), INVX*_*VT(inverter) ----------#
+set ECO_BUF_LIST_HVT [list   NBUFFX2_HVT NBUFFX4_HVT NBUFFX8_HVT NBUFFX16_HVT NBUFFX32_HVT   INVX0_HVT INVX1_HVT INVX2_HVT INVX4_HVT INVX8_HVT INVX16_HVT INVX32_HVT]
+NBUFFX2_HVT NBUFFX4_HVT NBUFFX8_HVT NBUFFX16_HVT NBUFFX32_HVT INVX0_HVT INVX1_HVT INVX2_HVT INVX4_HVT INVX8_HVT INVX16_HVT INVX32_HVT
+set ECO_BUF_LIST_RVT [list   NBUFFX2_RVT NBUFFX4_RVT NBUFFX8_RVT NBUFFX16_RVT NBUFFX32_RVT   INVX0_RVT INVX1_RVT INVX2_RVT INVX4_RVT INVX8_RVT INVX16_RVT INVX32_RVT]
+NBUFFX2_RVT NBUFFX4_RVT NBUFFX8_RVT NBUFFX16_RVT NBUFFX32_RVT INVX0_RVT INVX1_RVT INVX2_RVT INVX4_RVT INVX8_RVT INVX16_RVT INVX32_RVT
+set ECO_BUF_LIST_LVT [list   NBUFFX2_LVT NBUFFX4_LVT NBUFFX8_LVT NBUFFX16_LVT NBUFFX32_LVT   INVX0_LVT INVX1_LVT INVX2_LVT INVX4_LVT INVX8_LVT INVX16_LVT INVX32_LVT]
+NBUFFX2_LVT NBUFFX4_LVT NBUFFX8_LVT NBUFFX16_LVT NBUFFX32_LVT INVX0_LVT INVX1_LVT INVX2_LVT INVX4_LVT INVX8_LVT INVX16_LVT INVX32_LVT
+#---------- IBUFFX*_*VT(inverter) ----------#
+set ECO_IBUFF_LIST_HVT [list   IBUFFX2_HVT IBUFFX4_HVT IBUFFX8_HVT IBUFFX16_HVT IBUFFX32_HVT]
+IBUFFX2_HVT IBUFFX4_HVT IBUFFX8_HVT IBUFFX16_HVT IBUFFX32_HVT
+set ECO_IBUFF_LIST_RVT [list   IBUFFX2_RVT IBUFFX4_RVT IBUFFX8_RVT IBUFFX16_RVT IBUFFX32_RVT]
+IBUFFX2_RVT IBUFFX4_RVT IBUFFX8_RVT IBUFFX16_RVT IBUFFX32_RVT
+set ECO_IBUFF_LIST_LVT [list   IBUFFX2_LVT IBUFFX4_LVT IBUFFX8_LVT IBUFFX16_LVT IBUFFX32_LVT]
+IBUFFX2_LVT IBUFFX4_LVT IBUFFX8_LVT IBUFFX16_LVT IBUFFX32_LVT
+#---------- ECO_BUF_LIST ----------#
+set ECO_BUF_LIST [concat   $ECO_BUF_LIST_HVT   $ECO_BUF_LIST_RVT   $ECO_BUF_LIST_LVT]
+NBUFFX2_HVT NBUFFX4_HVT NBUFFX8_HVT NBUFFX16_HVT NBUFFX32_HVT INVX0_HVT INVX1_HVT INVX2_HVT INVX4_HVT INVX8_HVT INVX16_HVT INVX32_HVT NBUFFX2_RVT NBUFFX4_RVT NBUFFX8_RVT NBUFFX16_RVT NBUFFX32_RVT INVX0_RVT INVX1_RVT INVX2_RVT INVX4_RVT INVX8_RVT INVX16_RVT INVX32_RVT NBUFFX2_LVT NBUFFX4_LVT NBUFFX8_LVT NBUFFX16_LVT NBUFFX32_LVT INVX0_LVT INVX1_LVT INVX2_LVT INVX4_LVT INVX8_LVT INVX16_LVT INVX32_LVT
+#set ECO_BUF_LIST [concat $ECO_BUF_LIST_HVT                          $ECO_BUF_LIST_RVT                          $ECO_BUF_LIST_LVT]                          $ECO_IBUFF_LIST_HVT                          $ECO_IBUFF_LIST_RVT                          $ECO_IBUFF_LIST_LVT]
+redirect -tee -file $REPORTS_DIR/DMSA/fix_eco_drc.rpt   {fix_eco_drc -type max_cap -physical_mode open_site -buffer_list $ECO_BUF_LIST -verbose}
+Information: Starting physically aware fixing in open_site mode...
+Information: Starting DRC fix iteration 1 at [Wed Apr 29 16:14:39 2026]...
+Information: Analyzing scenarios...
+Information: Checked out license 'PrimeTime-ADV' (PT-019)
+Information: Checked out license 'PrimeTime-ADV' (PT-019)
+
+Available buffers:
+Lib_cell               Area
+--------------------------------------------------------
+NBUFFX16_HVT           6.10
+NBUFFX16_LVT           6.10
+NBUFFX16_RVT           6.10
+NBUFFX2_HVT            2.03
+NBUFFX2_LVT            2.03
+NBUFFX2_RVT            2.03
+NBUFFX32_HVT          10.67
+NBUFFX32_LVT          10.67
+NBUFFX32_RVT          10.67
+NBUFFX4_HVT            2.54
+NBUFFX4_LVT            2.54
+NBUFFX4_RVT            2.54
+NBUFFX8_HVT            3.81
+NBUFFX8_LVT            3.81
+NBUFFX8_RVT            3.81
+
+Information: 0 max capacitance violations located in all scenarios... (PTECO-024)
+
+Violation Totals:
+Scenario                                           Count
+--------------------------------------------------------
+max                                                    0
+min                                                    0
+--------------------------------------------------------
+Total                                                  0
+
+Information: No more fixes are available.
+Information: The DRC violation fixing process is complete.
+
+
+Unfixable violations:
+  A - There are available lib cells outside area limit
+  C - The violation is in clock network
+  D - Cell or net is located in high density area
+  E - Physical information is incomplete or unavailable
+  H - Logical and physical hierarchies are inconsistent
+  I - Buffer insertion with given lib cells cannot fix the violation
+  O - No open free site is available
+  P - Driver cell of the violation is a port
+  Q - Driver cell of the violation is a sequential cell
+  S - Cell sizing with alternative lib cells cannot fix the violation
+  T - Timing margin is too tight to fix the violation
+  V - Driver cell of the violation is dont_touched
+
+  Violation                                                     Reasons
+  ---------------------------------------------------------------------
+  None
+
+Remaining Violations:
+Scenario                               Total  Unfixable
+--------------------------------------------------------
+max                                        0          0
+min                                        0          0
+--------------------------------------------------------
+Total                                      0          0
+
+Inserted buffers:
+   Count Lib_cell               Area          Total_area
+--------------------------------------------------------
+         No buffer           
+--------------------------------------------------------
+       0 TOTAL                                      0.00
+
+Final ECO Summary:
+--------------------------------------------------------
+Total number of commands                               0
+Total area increased                                0.00
+
+Information: Elapsed time [                1 seconds ]
+Information: Completed at [ Wed Apr 29 16:14:40 2026 ]
+
+0
+redirect -tee -file $REPORTS_DIR/DMSA/fix_eco_timing.rpt   {fix_eco_timing -type setup -physical_mode open_site -buffer_list $ECO_BUF_LIST -pba_mode exhaustive -verbose}
+Information: Starting physically aware fixing in open_site mode...
+Information: Enabling timing fixing with path-based analysis in the exhaustive mode. (PTECO-021)
+Information: Starting timing fix iteration 1 at [ Wed Apr 29 16:14:40 2026 ]...
+Information: Analyzing scenarios...
+Information: Creating data base for fixing...
+Information: Fixing violations...
+Information: 0 violating endpoints located in all scenarios... (PTECO-024)
+
+Violation Totals:
+Scenario                                           Count
+--------------------------------------------------------
+max                                                    0
+min                                                    0
+--------------------------------------------------------
+Total                                                  0
+
+Information: Finalizing ECO change list...
+Information: No more fixes are available.
+Information: The timing violation fixing process is complete.
+
+Final ECO Summary:
+--------------------------------------------------------
+Total number of commands                               0
+Total area increased                                0.00
+
+Information: Elapsed time [                1 seconds ]
+Information: Completed at [ Wed Apr 29 16:14:41 2026 ]
+
+0
+report_pre_post_ECO post_ECO
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : multi_scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:41 2026
+****************************************
+
+Scenarios: max min 
+
+
+   max_delay/setup ('P_CLK' group)
+
+   Endpoint                 Scenario                                   Slack
+   ---------------------------------------------------------------------------
+   top_mc1/pc_logic1/pc_out_reg[3]/D
+                            max                                     -0.014866 (VIOLATED)
+   R_3/D                    max                                     -0.014566 (VIOLATED)
+
+   max_delay/setup ('N_CLK' group)
+
+   Endpoint                 Scenario                                   Slack
+   ---------------------------------------------------------------------------
+   mem1/mem_data2_reg[5]/D  max                                     -0.007304 (VIOLATED)
+   mem1/mem_data2_reg[2]/D  max                                     -0.005498 (VIOLATED)
+   mem1/mem_data2_reg[3]/D  max                                     -0.002787 (VIOLATED)
+   mem1/mem_data2_reg[4]/D  max                                     -0.000810 (VIOLATED)
+   mem1/xn1_reg[4]/D        max                                     -0.000695 (VIOLATED)
+   mem1/xn_reg[3]/D         max                                     -0.000148 (VIOLATED)
+
+
+   min_delay/hold ('P_CLK' group)
+
+   Endpoint                 Scenario                                   Slack
+   ---------------------------------------------------------------------------
+   top_mc1/acc1/acc_out_reg[4]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[3]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[5]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[6]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+
+
+1
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+	-pba_mode exhaustive
+Design : multi_scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:41 2026
+****************************************
+
+Scenarios: max min 
+
+
+
+   min_delay/hold ('P_CLK' group)
+
+   Endpoint                 Scenario                                   Slack
+   ---------------------------------------------------------------------------
+   top_mc1/acc1/acc_out_reg[4]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[3]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[5]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[6]/D
+                            max                                     -1000000000.000000
+                                                                              (VIOLATED)
+
+
+1
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Report : noise
+	-nworst_pins 1
+	-significant_digits 6
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:41 2026
+****************************************
+
+ slack type: height
+ scenarios: max, min
+
+ noise_region: above_low
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+ U285/A (aps_rename_1_) 0.090608  0.029045  POSITIVE  min
+
+ noise_region: below_high
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+ mem1/temp_reg/RSTB (n573)
+                        0.000000  0.000000
+
+ noise_region: below_low
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+
+ noise_region: above_high
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:41 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: R_0 (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: max
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.166063   0.166063
+  R_0/CLK (DFFARX1_RVT)                0.032018          0.000000   0.166063 r
+  R_0/Q (DFFARX1_RVT)                  0.043804          0.189785 & 0.355849 r
+  U284/A1 (AO22X2_HVT)        0.000000 0.043804 0.000000 0.000012 & 0.355861 r
+  U284/Y (AO22X2_HVT)                  0.153218          0.309500 & 0.665361 r
+  U512/A3 (AND3X1_RVT)        0.020996 0.153218 0.014834 0.014933 & 0.680294 r
+  U512/Y (AND3X1_RVT)                  0.047525          0.093107 & 0.773401 r
+  U514/A1 (NAND4X0_RVT)       0.000000 0.047525 0.000000 0.000014 & 0.773414 r
+  U514/Y (NAND4X0_RVT)                 0.095444          0.064499 & 0.837913 f
+  ctmTdsLR_1_2212/A2 (NAND4X0_RVT)
+                              0.010492 0.095444 0.007266 0.007272 & 0.845185 f
+  ctmTdsLR_1_2212/Y (NAND4X0_RVT)      0.183253          0.154733 & 0.999918 r
+  U521/A1 (NAND2X0_HVT)       0.014156 0.183255 0.009804 0.010121 & 1.010039 r
+  U521/Y (NAND2X0_HVT)                 0.145464          0.166625 & 1.176665 f
+  U522/A2 (NAND2X0_RVT)       0.020809 0.145464 0.014782 0.014784 & 1.191448 f
+  U522/Y (NAND2X0_RVT)                 0.122377          0.136359 & 1.327807 r
+  ctmTdsLR_2_590/A1 (AO222X1_RVT)
+                              0.011688 0.122377 0.008430 0.008447 & 1.336253 r
+  ctmTdsLR_2_590/Y (AO222X1_RVT)       0.072167          0.172157 & 1.508410 r
+  top_mc1/pc_logic1/pc_out_reg[3]/D (DFFARX1_LVT)
+                              0.006534 0.072167 0.004530 0.004570 & 1.512980 r
+  data arrival time                                                 1.512980
+
+  clock P_CLK (rise edge)              0.140000          1.400000   1.400000
+  clock network delay (propagated)                       0.161149   1.561149
+  clock reconvergence pessimism                          0.002383   1.563532
+  clock uncertainty                                      -0.030000  1.533532
+  top_mc1/pc_logic1/pc_out_reg[3]/CLK (DFFARX1_LVT)                 1.533532 r
+  library setup time                                     -0.035418  1.498114
+  data required time                                                1.498114
+  -----------------------------------------------------------------------------
+  data required time                                                1.498114
+  data arrival time                                                 -1.512980
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.014866
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-slack_lesser_than 10.000000
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-pba_mode exhaustive
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:42 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: mem1/mem_data2_reg[1]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[1]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk
+  Path Group: P_CLK
+  Path Type: max  (recalculated)
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock N_CLK (rise edge)              0.140000          0.700000   0.700000
+  clock network delay (propagated)                       0.201535   0.901535
+  mem1/mem_data2_reg[1]/CLK (DFFARX1_RVT)
+                                       0.045890          0.000000   0.901535 r
+  mem1/mem_data2_reg[1]/Q (DFFARX1_RVT)
+                                       0.063917          0.211949 & 1.113484 r
+  ZBUF_61_inst_1964/A (NBUFFX4_HVT)
+                              0.000000 0.063917 0.000000 0.000052 & 1.113537 r
+  ZBUF_61_inst_1964/Y (NBUFFX4_HVT)    0.053210          0.101515 & 1.215052 r
+  U539/A1 (MUX21X1_HVT)       0.000000 0.053210 0.000000 0.000100 & 1.215152 r
+  U539/Y (MUX21X1_HVT)                 0.103253          0.238587 & 1.453739 r
+  top_mc1/ir1/ir_out_reg[1]/D (DFFARX1_RVT)
+                              0.000000 0.103253 0.000000 0.000003 & 1.453742 r
+  data arrival time                                                 1.453742
+
+  clock P_CLK (rise edge)              0.140000          1.400000   1.400000
+  clock network delay (propagated)                       0.160971   1.560971
+  clock reconvergence pessimism                          0.002383   1.563355
+  clock uncertainty                                      -0.030000  1.533355
+  top_mc1/ir1/ir_out_reg[1]/CLK (DFFARX1_RVT)                       1.533355 r
+  library setup time                                     -0.078640  1.454715
+  data required time                                                1.454715
+  -----------------------------------------------------------------------------
+  data required time                                                1.454715
+  data arrival time                                                 -1.453742
+  -----------------------------------------------------------------------------
+  slack (MET)                                                       0.000973
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:42 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[4]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/acc1/acc_out_reg[4]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: min
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.111860   0.111860
+  top_mc1/acc1/acc_out_reg[4]/CLK (DFFARX1_HVT)
+                                       0.032258          0.000000   0.111860 r
+  top_mc1/acc1/acc_out_reg[4]/Q (DFFARX1_HVT)
+                                       0.125620          0.496127 & 0.607987 r
+  U478/A1 (MUX21X1_RVT)       0.000000 0.125620 0.000000 0.000019 & 0.608007 r
+  U478/Y (MUX21X1_RVT)                 0.044025          0.111601 & 0.719607 r
+  top_mc1/acc1/acc_out_reg[4]/D (DFFARX1_HVT)
+                              -0.001551
+                                       0.044025 -0.000231
+                                                         -0.000224 &
+                                                                    0.719383 r
+  data arrival time                                                 0.719383
+
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.114338   0.114338
+  clock reconvergence pessimism                          -0.002383  0.111955
+  clock uncertainty                                      0.020000   0.131955
+  top_mc1/acc1/acc_out_reg[4]/CLK (DFFARX1_HVT)                     0.131955 r
+  library hold time                                      1000000000.000000
+                                                                    1000000000.131955
+  data required time                                                1000000000.131955
+  -----------------------------------------------------------------------------
+  data required time                                                1000000000.131955
+  data arrival time                                                 -0.719383
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -1000000000.000000
+
+
+1
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-slack_lesser_than 10.000000
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-pba_mode exhaustive
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:42 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: top_mc1/mdr1/mdr_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/mdr1/mdr_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: min  (recalculated)
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.111871   0.111871
+  top_mc1/mdr1/mdr_out_reg[3]/CLK (DFFARX1_HVT)
+                                       0.032266          0.000000   0.111871 r
+  top_mc1/mdr1/mdr_out_reg[3]/Q (DFFARX1_HVT)
+                                       0.145687          0.514095 & 0.625966 r
+  U504/A2 (MUX21X1_RVT)       -0.005851
+                                       0.145687 -0.000872
+                                                         -0.000808 &
+                                                                    0.625159 r
+  U504/Y (MUX21X1_RVT)                 0.049896          0.107324 & 0.732483 r
+  top_mc1/mdr1/mdr_out_reg[3]/D (DFFARX1_HVT)
+                              0.000000 0.049896 0.000000 0.000002 & 0.732485 r
+  data arrival time                                                 0.732485
+
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.114352   0.114352
+  clock reconvergence pessimism                          -0.002383  0.111968
+  clock uncertainty                                      0.020000   0.131968
+  top_mc1/mdr1/mdr_out_reg[3]/CLK (DFFARX1_HVT)                     0.131968 r
+  library hold time                                      1000000000.000000
+                                                                    1000000000.131968
+  data required time                                                1000000000.131968
+  -----------------------------------------------------------------------------
+  data required time                                                1000000000.131968
+  data arrival time                                                 -0.732485
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -1000000000.000000
+
+
+1
+****************************************
+Report : global_timing
+	-format { narrow }
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:42 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+Setup violations
+---------------------------------------------------------
+         Total  reg->reg   in->reg  reg->out   in->out
+---------------------------------------------------------
+WNS  -0.014866 -0.014866  0.000000  0.000000  0.000000
+TNS  -0.046676 -0.046676  0.000000  0.000000  0.000000
+NUM          8         8         0         0         0
+---------------------------------------------------------
+
+
+Hold violations
+------------------------------------------------------------------------------------------------------
+                  Total           reg->reg            in->reg           reg->out            in->out
+------------------------------------------------------------------------------------------------------
+WNS  -1000000000.000000 -1000000000.000000           0.000000           0.000000           0.000000
+TNS  -4000000000.000000 -4000000000.000000           0.000000           0.000000           0.000000
+NUM                   4                  4                  0                  0                  0
+------------------------------------------------------------------------------------------------------
+
+1
+****************************************
+Report : global_timing
+	-format { narrow }
+	-pba_mode exhaustive
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:42 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+No setup violations found.
+
+Hold violations
+------------------------------------------------------------------------------------------------------
+                  Total           reg->reg            in->reg           reg->out            in->out
+------------------------------------------------------------------------------------------------------
+WNS  -1000000000.000000 -1000000000.000000           0.000000           0.000000           0.000000
+TNS  -4000000000.000000 -4000000000.000000           0.000000           0.000000           0.000000
+NUM                   4                  4                  0                  0                  0
+------------------------------------------------------------------------------------------------------
+
+1
+****************************************
+Report : analysis_coverage
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:42 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+Scenarios: max, min
+
+Type of Check         Total              Met         Violated         Untested
+--------------------------------------------------------------------------------
+setup                    94        84 ( 89%)         8 (  9%)         2 (  2%)
+hold                     94        88 ( 94%)         4 (  4%)         2 (  2%)
+recovery                 46         0 (  0%)         0 (  0%)        46 (100%)
+removal                  46         0 (  0%)         0 (  0%)        46 (100%)
+min_pulse_width         234       188 ( 80%)         0 (  0%)        46 ( 20%)
+out_setup                64        40 ( 63%)         0 (  0%)        24 ( 38%)
+out_hold                 64        40 ( 63%)         0 (  0%)        24 ( 38%)
+--------------------------------------------------------------------------------
+All Checks              642       440 ( 69%)        12 (  2%)       190 ( 30%)
+
+1
+#==================================================================================#
+# Write changes
+#==================================================================================#
+remote_execute {write_changes -format icctcl  -output pt_eco_for_icc.tcl} -verbose
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Command: remote_execute
+          -verbose
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:43 2026
+****************************************
+
+----------------------------------------
+ Verbose output for 'min'
+----------------------------------------
+write_changes -format icctcl  -output pt_eco_for_icc.tcl
+No changes to write.
+1
+
+----------------------------------------
+ Verbose output for 'max'
+----------------------------------------
+write_changes -format icctcl  -output pt_eco_for_icc.tcl
+No changes to write.
+1
+
+1
+remote_execute {write_changes -format icc2tcl -output pt_eco_for_icc2.tcl} -verbose
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+
+ Warning: NED-058 has occurred in min 
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Command: remote_execute
+          -verbose
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:43 2026
+****************************************
+
+----------------------------------------
+ Verbose output for 'min'
+----------------------------------------
+write_changes -format icc2tcl -output pt_eco_for_icc2.tcl
+Warning: The icc2tcl format will be obsoleted in future release, icctcl can be used in IC Compiler II starting from J-2014.12-SP1-1 release. (NED-058)
+No changes to write.
+1
+
+----------------------------------------
+ Verbose output for 'max'
+----------------------------------------
+write_changes -format icc2tcl -output pt_eco_for_icc2.tcl
+Warning: The icc2tcl format will be obsoleted in future release, icctcl can be used in IC Compiler II starting from J-2014.12-SP1-1 release. (NED-058)
+No changes to write.
+1
+
+1
+#    write_changes: Outputs netlist changes that have been recorded during this session.
+# check identical
+#sh diff -s max/pt_eco_for_icc.tcl min/pt_eco_for_icc.tcl
+#sh diff -s max/pt_eco_for_icc2.tcl min/pt_eco_for_icc2.tcl
+# Initialize a pt_eco_script folder
+sh rm -rf $REPORTS_DIR/pt_eco_script
+# if the two files are identical, copy one of them to the REPORTS_DIR for record
+proc compare_copy { file } {
+  global REPORTS_DIR
+
+  # Check if both files exist
+  if { [file exists max/$file] && [file exists min/$file] } {
+    # Compare the two files using md5sum
+    set var [expr { [lindex [exec md5sum max/$file] 0] == [lindex [exec md5sum min/$file] 0] }]
+
+    if { $var } {
+      echo "The two files are identical."
+
+      sh mkdir -p $REPORTS_DIR/pt_eco_script
+
+      # Copy one of the files to the REPORTS_DIR
+      sh cp max/$file $REPORTS_DIR/pt_eco_script/$file
+
+      echo "Completed copying max/$file to $REPORTS_DIR/pt_eco_script."
+    } else {
+      echo "The two files are different!!!!"
+    }
+
+    return
+  } else {
+    echo "One or both of the files max/$file and min/$file do not exist. Cannot compare and copy."
+    return
+  }
+}
+set file "pt_eco_for_icc.tcl"
+pt_eco_for_icc.tcl
+compare_copy $file
+One or both of the files max/pt_eco_for_icc.tcl and min/pt_eco_for_icc.tcl do not exist. Cannot compare and copy.
+set file "pt_eco_for_icc2.tcl"
+pt_eco_for_icc2.tcl
+compare_copy $file
+One or both of the files max/pt_eco_for_icc2.tcl and min/pt_eco_for_icc2.tcl do not exist. Cannot compare and copy.
+#==================================================================================#
+# Exit
+#==================================================================================#
+exit
+Information: Defining new variable 'ECO_BUF_LIST'. (CMD-041)
+Information: Defining new variable 'ECO_IBUFF_LIST_RVT'. (CMD-041)
+Information: Defining new variable 'REPORTS_DIR'. (CMD-041)
+Information: Defining new variable 'ECO_IBUFF_LIST_HVT'. (CMD-041)
+Information: Defining new variable 'ECO_BUF_LIST_RVT'. (CMD-041)
+Information: Defining new variable 'ECO_IBUFF_LIST_LVT'. (CMD-041)
+Information: Defining new variable 'ECO_BUF_LIST_HVT'. (CMD-041)
+Information: Defining new variable 'file'. (CMD-041)
+Information: Defining new variable 'ECO_BUF_LIST_LVT'. (CMD-041)
+
+Timing updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full, 0 logical)
+Noise updates: 0 (0 implicit, 0 explicit) (0 incremental, 0 full)
+
+Maximum memory usage for distributed processes:
+my_opts1        1   localhost          510.79 MB
+my_opts2        2   localhost          510.79 MB
+CPU time usage for distributed processes:
+my_opts1        1   localhost          2 seconds
+my_opts2        2   localhost          2 seconds
+Elapsed time for distributed processes:
+my_opts1        1   localhost          15 seconds
+my_opts2        2   localhost          15 seconds
+Maximum memory usage for this session: 853.29 MB
+CPU usage for this session: 0 seconds 
+Elapsed time for this session: 18 seconds
+Shutting down all slaves processes ...
+ Shutdown Process 1
+ Shutdown Process 2
+Diagnostics summary: 1 warning, 18 informationals
+
+Thank you for using pt_shell!

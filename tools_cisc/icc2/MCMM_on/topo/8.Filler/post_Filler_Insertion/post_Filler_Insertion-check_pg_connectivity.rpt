@@ -1,0 +1,39 @@
+START_CMD: check_pg_connectivity CPU:     22 s ( 0.01 hr) ELAPSE:      9 s ( 0.00 hr) MEM-PEAK:  2108 Mb Fri May  1 19:10:23 2026
+Checking secondary net through power switch is enabled. 
+Secondary net will be checked together from primary net. They will be treated as the same net
+Primary Net : VDD    Secondary Net:
+Primary Net : VSS    Secondary Net:
+Loading cell instances...
+Number of Standard Cells: 1806
+Number of Macro Cells: 0
+Number of IO Pad Cells: 0
+Number of Blocks: 0
+Loading P/G wires and vias...
+Number of VDD Wires: 38
+Number of VDD Vias: 352
+Number of VDD Terminals: 1
+**************Verify net VDD connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 0
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 1
+  Number of floating hierarchical blocks: 0
+************************************************************
+Loading cell instances...
+Loading P/G wires and vias...
+Number of VSS Wires: 37
+Number of VSS Vias: 339
+Number of VSS Terminals: 1
+**************Verify net VSS connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 0
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 1
+  Number of floating hierarchical blocks: 0
+************************************************************
+Overall runtime: 0 seconds.
+END_CMD: check_pg_connectivity CPU:     22 s ( 0.01 hr) ELAPSE:      9 s ( 0.00 hr) MEM-PEAK:  2108 Mb Fri May  1 19:10:23 2026

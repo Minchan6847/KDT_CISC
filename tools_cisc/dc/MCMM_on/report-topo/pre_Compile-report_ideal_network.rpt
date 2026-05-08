@@ -1,0 +1,15 @@
+ 
+****************************************
+Report : ideal_network
+Design : cisc
+Scenario(s): func_1p05v
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:02:17 2026
+****************************************
+
+Source ports                Latency                     Transition
+and pins              Rise           Fall           Rise          Fall
+                    min   max      min   max      min   max     min   max
+------------------------------------------------------------------------------
+
+1

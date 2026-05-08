@@ -1,0 +1,86 @@
+ 
+****************************************
+Report : scenarios
+Design : cisc
+Scenario(s): func_0p78v func_0p85v func_1p05v
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:02:16 2026
+****************************************
+
+All scenarios (Total=3): func_0p78v func_0p85v func_1p05v
+All Active scenarios (Total=3): func_0p78v func_0p85v func_1p05v
+Current scenario     : func_1p05v
+
+Scenario #0: func_0p78v is active.
+Scenario options: Setup Hold Leakage_power Dynamic_power
+Cts_corner: none
+Has timing derate: No
+
+Library(s) Used:
+ gtech (File: /tools/synopsys/syn/L-2016.03-SP5-8/libraries/syn/gtech.db)
+
+Operating condition(s) Used:
+  Analysis Type    : bc_wc
+  Max Operating Condition: saed32rvt_tt0p78v125c:tt0p78v125c
+  Max Process    : 1.00
+  Max Voltage    : 0.78
+  Max Temperature: 125.00
+  Min Operating Condition: saed32rvt_tt0p78v125c:tt0p78v125c
+  Min Process    : 1.00
+  Min Voltage    : 0.78
+  Min Temperature: 125.00
+
+TLU+ Files Used:
+  Max TLU+ file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmax.tluplus
+  Min TLU+ file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmin.tluplus
+  Tech2ITF mapping file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_tf_itf_tluplus.map
+
+Scenario #1: func_0p85v is active.
+Scenario options: Setup Hold Leakage_power Dynamic_power
+Cts_corner: none
+Has timing derate: No
+
+Library(s) Used:
+ gtech (File: /tools/synopsys/syn/L-2016.03-SP5-8/libraries/syn/gtech.db)
+
+Operating condition(s) Used:
+  Analysis Type    : bc_wc
+  Max Operating Condition: saed32rvt_tt0p85v125c:tt0p85v125c
+  Max Process    : 1.00
+  Max Voltage    : 0.85
+  Max Temperature: 125.00
+  Min Operating Condition: saed32rvt_tt0p85v125c:tt0p85v125c
+  Min Process    : 1.00
+  Min Voltage    : 0.85
+  Min Temperature: 125.00
+
+TLU+ Files Used:
+  Max TLU+ file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmax.tluplus
+  Min TLU+ file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmin.tluplus
+  Tech2ITF mapping file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_tf_itf_tluplus.map
+
+Scenario #2: func_1p05v is active.
+Scenario options: Setup Hold Leakage_power Dynamic_power
+Cts_corner: none
+Has timing derate: No
+
+Library(s) Used:
+ gtech (File: /tools/synopsys/syn/L-2016.03-SP5-8/libraries/syn/gtech.db)
+
+Operating condition(s) Used:
+  Analysis Type    : bc_wc
+  Max Operating Condition: saed32rvt_tt1p05v125c:tt1p05v125c
+  Max Process    : 1.00
+  Max Voltage    : 1.05
+  Max Temperature: 125.00
+  Min Operating Condition: saed32rvt_tt1p05v125c:tt1p05v125c
+  Min Process    : 1.00
+  Min Voltage    : 1.05
+  Min Temperature: 125.00
+
+TLU+ Files Used:
+  Max TLU+ file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmax.tluplus
+  Min TLU+ file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmin.tluplus
+  Tech2ITF mapping file: /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_tf_itf_tluplus.map
+
+1

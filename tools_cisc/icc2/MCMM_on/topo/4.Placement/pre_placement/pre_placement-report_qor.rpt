@@ -1,0 +1,293 @@
+****************************************
+Report : qor
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:44 2026
+****************************************
+
+
+Scenario           'func_0p78v'
+Timing Path Group  'P_CLK'
+----------------------------------------
+Levels of Logic:                     11
+Critical Path Length:          1.328850
+Critical Path Slack:          -0.024277
+Critical Path Clk Period:      1.400000
+Total Negative Slack:         -0.033088
+No. of Violating Paths:               3
+----------------------------------------
+
+Scenario           'func_0p78v'
+Timing Path Group  'N_CLK'
+----------------------------------------
+Levels of Logic:                      7
+Critical Path Length:          0.677128
+Critical Path Slack:          -0.047418
+Critical Path Clk Period:      1.400000
+Total Negative Slack:         -1.137378
+No. of Violating Paths:              44
+----------------------------------------
+
+Scenario           'func_0p78v'
+Timing Path Group  'INPUTS'
+----------------------------------------
+Levels of Logic:                      7
+Critical Path Length:          1.635910
+Critical Path Slack:           0.372402
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_0p78v'
+Timing Path Group  'OUTPUTS'
+----------------------------------------
+Levels of Logic:                      6
+Critical Path Length:          0.602474
+Critical Path Slack:           0.257523
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_0p78v_bc'
+Timing Path Group  'P_CLK'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'func_0p78v_bc'
+Timing Path Group  'N_CLK'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'func_0p78v_bc'
+Timing Path Group  'INPUTS'
+----------------------------------------
+Worst Hold Violation:         -0.169396
+Total Hold Violation:         -3.747241
+No. of Hold Violations:              32
+----------------------------------------
+
+Scenario           'func_0p78v_bc'
+Timing Path Group  'OUTPUTS'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'func_0p85v'
+Timing Path Group  'P_CLK'
+----------------------------------------
+Levels of Logic:                      2
+Critical Path Length:          0.438061
+Critical Path Slack:           0.155237
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_0p85v'
+Timing Path Group  'N_CLK'
+----------------------------------------
+Levels of Logic:                      7
+Critical Path Length:          0.590343
+Critical Path Slack:           0.048059
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_0p85v'
+Timing Path Group  'INPUTS'
+----------------------------------------
+Levels of Logic:                      7
+Critical Path Length:          1.511627
+Critical Path Slack:           0.506790
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_0p85v'
+Timing Path Group  'OUTPUTS'
+----------------------------------------
+Levels of Logic:                      6
+Critical Path Length:          0.490532
+Critical Path Slack:           0.369465
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_0p85v_bc'
+Timing Path Group  'P_CLK'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'func_0p85v_bc'
+Timing Path Group  'N_CLK'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'func_0p85v_bc'
+Timing Path Group  'INPUTS'
+----------------------------------------
+Worst Hold Violation:         -0.132475
+Total Hold Violation:         -3.151634
+No. of Hold Violations:              45
+----------------------------------------
+
+Scenario           'func_0p85v_bc'
+Timing Path Group  'OUTPUTS'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'func_1p05v'
+Timing Path Group  'P_CLK'
+----------------------------------------
+Levels of Logic:                      2
+Critical Path Length:          0.264816
+Critical Path Slack:           0.355509
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_1p05v'
+Timing Path Group  'N_CLK'
+----------------------------------------
+Levels of Logic:                      8
+Critical Path Length:          0.458240
+Critical Path Slack:           0.185993
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_1p05v'
+Timing Path Group  'INPUTS'
+----------------------------------------
+Levels of Logic:                      7
+Critical Path Length:          1.340538
+Critical Path Slack:           0.691458
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_1p05v'
+Timing Path Group  'OUTPUTS'
+----------------------------------------
+Levels of Logic:                      6
+Critical Path Length:          0.347500
+Critical Path Slack:           0.512497
+Critical Path Clk Period:      1.400000
+Total Negative Slack:          0.000000
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func_1p05v_bc'
+Timing Path Group  'P_CLK'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'func_1p05v_bc'
+Timing Path Group  'N_CLK'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+Scenario           'func_1p05v_bc'
+Timing Path Group  'INPUTS'
+----------------------------------------
+Worst Hold Violation:         -0.078535
+Total Hold Violation:         -2.210625
+No. of Hold Violations:              45
+----------------------------------------
+
+Scenario           'func_1p05v_bc'
+Timing Path Group  'OUTPUTS'
+----------------------------------------
+Worst Hold Violation:          0.000000
+Total Hold Violation:          0.000000
+No. of Hold Violations:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:              1
+Hierarchical Port Count:              5
+Leaf Cell Count:                    550
+Buf/Inv Cell Count:                  99
+Buf Cell Count:                      32
+Inv Cell Count:                      67
+CT Buf/Inv Cell Count:                0
+Combinational Cell Count:           456
+   Single-bit Isolation Cell Count:                        0
+   Multi-bit Isolation Cell Count:                         0
+   Isolation Cell Banking Ratio:                           0.00%
+   Single-bit Level Shifter Cell Count:                    0
+   Multi-bit Level Shifter Cell Count:                     0
+   Level Shifter Cell Banking Ratio:                       0.00%
+   Single-bit ELS Cell Count:                              0
+   Multi-bit ELS Cell Count:                               0
+   ELS Cell Banking Ratio:                                 0.00%
+Sequential Cell Count:               94
+   Integrated Clock-Gating Cell Count:                     0
+   Sequential Macro Cell Count:                            0
+   Single-bit Sequential Cell Count:                       94
+   Multi-bit Sequential Cell Count:                        0
+   Sequential Cell Banking Ratio:                          0.00%
+   BitsPerflop:                                            1.00
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:          1054.443456
+Noncombinational Area:       647.050624
+Buf/Inv Area:                173.834496
+Total Buffer Area:            75.226624
+Total Inverter Area:          98.607872
+Macro/Black Box Area:          0.000000
+Net Area:                             0
+Net XLength:                 3558.604500
+Net YLength:                 3554.260500
+----------------------------------------
+Cell Area (netlist):                        1701.494080
+Cell Area (netlist and physical only):      1792.986000
+Net Length:                  7112.865000
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:               541
+Nets with Violations:                 6
+Max Trans Violations:                 1
+Max Cap Violations:                   6
+----------------------------------------
+
+1

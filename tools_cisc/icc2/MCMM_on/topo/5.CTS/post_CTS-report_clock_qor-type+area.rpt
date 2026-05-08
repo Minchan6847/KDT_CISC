@@ -1,0 +1,95 @@
+START_CMD: report_clock_qor    CPU:    177 s ( 0.05 hr) ELAPSE:     39 s ( 0.01 hr) MEM-PEAK:  2597 Mb Fri May  1 19:06:45 2026
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+****************************************
+Report : report clock qor
+        -type area
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:45 2026
+****************************************
+
+
+==========================
+==== Area (per clock) ====
+==========================
+
+Clock                                 Sinks          Clock          Clock          Clock          Clock          Sinks           Sink
+                                 (balanced)     Cell Count        Stdcell       Repeater       Repeater     (physical)        Stdcell          Macro
+                                                (non sink)           Area          Count           Area                          Area           Area
+------------------------------------------------------------------------------------------------------------------------------------------------------
+CLK                                      94              4      17.790080              4      17.790080             94     645.271616       0.000000
+ N_CLK                                   57              2       8.640896              2       8.640896             57     381.216000       0.000000
+ P_CLK                                   37              1       6.099456              1       6.099456             37     264.055616       0.000000
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Total                                    94              4      17.790080              4      17.790080             94     645.271616       0.000000
+
+Type                               Instance           Unit          Total           Cell             Vt             Vt
+                                      Count           Area           Area           Type          Group           Type
+
+
+=================================
+==== Area (per library cell) ====
+=================================
+
+===== Summary =====
+Type                               Instance           Unit          Total           Cell             Vt             Vt
+                                      Count           Area           Area           Type          Group           Type
+------------------------------------------------------------------------------------------------------------------------
+Clock Repeaters                           4              -      17.790080              -              -              -
+Other Network Cells                       0              -       0.000000              -              -              -
+Standard Cell Sinks                      94              -     645.271616              -              -              -
+Macro Cells                               0              -       0.000000              -              -              -
+
+===== Clock Repeaters =====
+Type                               Instance           Unit          Total           Cell             Vt             Vt
+                                      Count           Area           Area           Type          Group           Type
+------------------------------------------------------------------------------------------------------------------------
+INVX8_LVT                                 1       3.049728       3.049728       Inverter saed32cell_lvt         low_vt
+NBUFFX4_LVT                               1       2.541440       2.541440         Buffer saed32cell_lvt         low_vt
+NBUFFX16_LVT                              2       6.099456      12.198912         Buffer saed32cell_lvt         low_vt
+------------------------------------------------------------------------------------------------------------------------
+Total                                     4              -      17.790080              -              -              -
+
+===== Other Network Cells =====
+Type                               Instance           Unit          Total           Cell             Vt             Vt
+                                      Count           Area           Area           Type          Group           Type
+------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------
+Total                                     0              -       0.000000              -              -              -
+
+===== Standard Cell Sinks =====
+Type                               Instance           Unit          Total           Cell             Vt             Vt
+                                      Count           Area           Area           Type          Group           Type
+------------------------------------------------------------------------------------------------------------------------
+DFFARX1_HVT                               6       7.116032      42.696192           Flop saed32cell_hvt              -
+DFFARX1_LVT                               8       7.116032      56.928256           Flop saed32cell_lvt         low_vt
+DFFARX1_RVT                              28       7.116032     199.248896           Flop saed32cell_svt              -
+DFFARX2_HVT                               1       7.878464       7.878464           Flop saed32cell_hvt              -
+DFFASX1_RVT                               3       7.116032      21.348096           Flop saed32cell_svt              -
+DFFX1_RVT                                48       6.607744     317.171712           Flop saed32cell_svt              -
+------------------------------------------------------------------------------------------------------------------------
+Total                                    94              -     645.271616              -              -              -
+
+===== Macro Cells =====
+Type                               Instance           Unit          Total           Cell             Vt             Vt
+                                      Count           Area           Area           Type          Group           Type
+------------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------------
+Total                                     0              -       0.000000              -              -              -
+
+
+
+==============================
+==== Area (per hierarchy) ====
+==============================
+
+Hierarchy                             Sinks          Clock          Clock          Clock          Clock          Sinks           Sink
+                                 (balanced)     Cell Count        Stdcell       Repeater       Repeater     (physical)        Stdcell          Macro
+                                                (non sink)           Area          Count           Area                          Area           Area
+------------------------------------------------------------------------------------------------------------------------------------------------------
+cisc                                     94              4      17.790080              4      17.790080             94     645.271616       0.000000
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Total                                    94              4      17.790080              4      17.790080             94     645.271616       0.000000
+
+END_CMD: report_clock_qor      CPU:    178 s ( 0.05 hr) ELAPSE:     39 s ( 0.01 hr) MEM-PEAK:  2597 Mb Fri May  1 19:06:45 2026
+1

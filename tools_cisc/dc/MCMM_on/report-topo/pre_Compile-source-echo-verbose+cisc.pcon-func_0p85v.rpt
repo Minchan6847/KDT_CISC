@@ -1,0 +1,10 @@
+# The unit of time in this library is 1ns 
+# The unit of capacitance in this library is 1fF
+######### layer
+set_ignored_layers -max_routing_layer M4
+Information: setting M4 as max routing layer.  (PSYN-179)
+1
+set_ignored_layers -min_routing_layer M1
+Information: setting M1 as min routing layer.  (PSYN-179)
+1
+1

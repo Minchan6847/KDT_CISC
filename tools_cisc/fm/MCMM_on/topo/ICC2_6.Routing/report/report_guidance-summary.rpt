@@ -1,0 +1,45 @@
+**************************************************
+Report         : guidance
+                 -summary 
+
+Reference      : r:/WORK/cisc
+Implementation : i:/WORK/cisc
+Version        : T-2022.03-SP5
+Date           : Fri May  1 19:07:24 2026
+**************************************************
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+breakpoint          :          0          0          0          9          9
+change_names        :          2          0          0          0          2
+constant            :          1          0          0          0          1
+environment         :         12          0          0          0         12
+mark                :          4          0          0          0          4
+reg_duplication     :          1          0          0          0          1
+retiming            :          1          0          0          0          1
+retiming_finished   :          1          0          0          0          1
+ungroup             :         13          0          0          0         13
+----------------------------------------------------------------------------
+Total               :         35          0          0          9         44
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+Note: No guide_hier_map commands were found in the SVF. It is
+      important to enable guide_hier_map generation in
+      Design Compiler to avoid SVF rejections that can cause
+      aborted/failing points or long run times during verification.
+      In Design Compiler the recommended methodology uses variable
+      hdlin_enable_hier_map and command set_verification_top.
+
+SVF files read:
+      /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/cisc-topo.svf
+      /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/svf/4.Placement.svf
+      /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/svf/5.CTS.svf
+      /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/svf/6.Routing.svf
+
+SVF files produced:
+  /home/user/Desktop/all_lab_student/tools_cisc/fm/formality3_svf/
+    svf.txt
+1

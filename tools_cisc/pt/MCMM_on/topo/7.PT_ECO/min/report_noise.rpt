@@ -1,0 +1,24 @@
+Information: Starting crosstalk aware static noise analysis. (NOISE-014)
+Information: Activating steady state resistance estimation mode for library saed32hvt_tt1p05v125c. (NOISE-001)
+****************************************
+Report : noise
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:09:03 2026
+****************************************
+
+ analysis mode: report_at_source
+ slack type: height
+
+ noise_region: above_low
+ pin name (net name)       width    height     slack
+ -----------------------------------------------------
+ U287/A (n572)          0.130901  0.013557  POSITIVE
+
+ noise_region: below_high
+ pin name (net name)       width    height     slack
+ -----------------------------------------------------
+ mem1/temp_reg/RSTB (n573)
+                        0.000000  0.000000
+
+1

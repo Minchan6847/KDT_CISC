@@ -1,0 +1,51 @@
+ 
+****************************************
+Report : power
+        -analysis_effort high
+        -verbose
+Design : cisc
+Scenario(s): func_0p78v
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:03:08 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32hvt_tt0p78v125c (File: /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p78v125c.db)
+    saed32rvt_tt0p78v125c (File: /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p78v125c.db)
+    saed32lvt_tt0p78v125c (File: /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p78v125c.db)
+
+
+Global Operating Voltage = 0.78 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+Information: Correlated power is not available. (PWR-761)
+Power Breakdown
+---------------
+
+                             Cell        Driven Net  Tot Dynamic      Cell
+                             Internal    Switching   Power (uW)       Leakage
+Cell                         Power (uW)  Power (uW)  (% Cell/Tot)     Power (pW)
+--------------------------------------------------------------------------------
+Netlist Power                 327.8618     79.2163   4.071e+02 (81%)  5.153e+08
+Estimated Clock Tree Power   N/A         N/A          (N/A)           N/A
+--------------------------------------------------------------------------------
+                 Internal         Switching           Leakage            Total                         Cell
+Power Group      Power            Power               Power              Power   (   %    )  Attrs  Count
+---------------------------------------------------------------------------------------------------------
+io_pad           0.000000          0.000000          0.000000          0.000000  (   0.00%)            0
+memory           0.000000          0.000000          0.000000          0.000000  (   0.00%)            0
+black_box        0.000000          0.000000          0.000000          0.000000  (   0.00%)            0
+clock_network    0.479553         21.409258        2.589807e+04         21.914709 (   2.38%)            1
+register       261.621399          5.457960        1.847011e+08        451.780457 (  48.98%)            94
+sequential       0.000000          0.000000          0.000000          0.000000  (   0.00%)            0
+combinational   65.760826         52.349079        3.305831e+08        448.692993 (  48.64%)            450
+---------------------------------------------------------------------------------------------------------
+Total          327.861786 uW      79.216293 uW     5.153101e+08 pW     922.388184 uW
+1

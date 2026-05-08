@@ -1,0 +1,1059 @@
+
+
+
+                              IC Compiler II (TM)
+
+             Version T-2022.03-SP5 for linux64 - Nov 01, 2022 -SLE
+
+                    Copyright (c) 1988 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+ 
+Loading user preference file /home/user/.synopsys_icc2_gui/preferences.tcl
+Reading settings from .synopsys_icc2.setup
+SCRIPT-Info: Begin: /home/user/Desktop/all_lab_student/tools_cisc/icc2/.synopsys_icc2.setup
+set sh_continue_on_error true
+SYN-INFO: Defining Tcl procedure : "START_TIMER <timer_name> <message>"
+SYN-INFO: Defining Tcl procedure : "STOP_TIMER <timer_name> <message>"
+SCRIPT-Info: End: /home/user/Desktop/all_lab_student/tools_cisc/icc2/.synopsys_icc2.setup
+Warning: Cannot use command line editor for terminal type 'xterm-256color'. (CLE-100)
+#icc2_shell -f Tcl/3.Floorplan.tcl | tee -i MCMM_off/topo/icc2_shell-3.Floorplan.log
+#icc2_shell -f Tcl/3.Floorplan.tcl | tee -i MCMM_on/topo/icc2_shell-3.Floorplan.log
+#icc2_shell -f Tcl/3.Floorplan.tcl | tee -i MCMM_off/WLM/icc2_shell-3.Floorplan.log
+#icc2_shell -f Tcl/3.Floorplan.tcl | tee -i MCMM_on/WLM/icc2_shell-3.Floorplan.log
+#==================================================================================#
+# MCMM: on/off
+# DC mode: topo/WLM
+#==================================================================================#
+source -echo -verbose ../../tcl/mode_setting.tcl
+#==================================================================================#
+# MCMM: on/off
+# DC mode: topo/WLM
+#==================================================================================#
+#source -echo -verbose ../../tcl/MCMM_off+topo.tcl
+source -echo -verbose ../../tcl/MCMM_on+topo.tcl
+#==================================================================================#
+# Enable/Disable MCMM
+#==================================================================================#
+# 1: enable / 0: disable
+set ENABLE_MCMM 1
+1
+#set ENABLE_MCMM 0
+if {$ENABLE_MCMM == 1} {
+  set MCMM_on_off MCMM_on
+} else {
+  set MCMM_on_off MCMM_off
+}
+MCMM_on
+#==================================================================================#
+# Enable/Disable topo or WLM mode
+#==================================================================================#
+# 1: topo mode / 0: WLM mode
+set ENABLE_TOPO 1
+1
+#set ENABLE_TOPO 0
+if {$ENABLE_TOPO == 1} {
+  set TOPO_WLM topo
+} else {
+  set TOPO_WLM WLM
+}
+topo
+return
+#source -echo -verbose ../../tcl/MCMM_off+WLM.tcl
+#source -echo -verbose ../../tcl/MCMM_on+WLM.tcl
+#==================================================================================#
+# Set variables
+#==================================================================================#
+set STAGE "3.Floorplan"
+3.Floorplan
+set PATH_STAGE $MCMM_on_off/$TOPO_WLM/$STAGE
+MCMM_on/topo/3.Floorplan
+#==================================================================================#
+# Open block(Desing Library)
+#==================================================================================#
+open_block $MCMM_on_off/$TOPO_WLM/cisc.nlib:cisc/init_design
+START_CMD: open_block          CPU:      4 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   314 Mb Fri May  1 19:05:37 2026
+Information: Loading library file '/home/user/Desktop/all_lab_student/tech/milkyway/saed32_1p9m_tech.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/ndms/saed32hvt_dlvl_tt0p_v.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/ndms/saed32hvt_pg_tt_v125c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/ndms/saed32hvt_tt_v125c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/ndms/saed32hvt_pg_v125c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/ndms/saed32hvt_dlvl_v.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/ndms/saed32hvt_ulvl_tt_v.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/ndms/saed32hvt_v125c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/ndms/saed32hvt_tt0p_v125c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/ndms/saed32lvt_pg_c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/ndms/saed32lvt_c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/ndms/saed32lvt_dlvl_v.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/ndms/saed32lvt_ulvl_v.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/ndms/saed32rvt_pg_c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/ndms/saed32rvt_c.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/ndms/saed32rvt_dlvl_v.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/ndms/saed32rvt_ulvl_v.ndm' (FILE-007)
+Information: Loading library file '/home/user/Desktop/all_lab_student/lib/sram/ndms/sram2rw16x4_tt1p_v125c.ndm' (FILE-007)
+Information: User units loaded from library 'saed32hvt_dlvl_tt0p_v' (LNK-040)
+Opening block 'cisc.nlib:cisc/init_design.design' in edit mode
+END_CMD: open_block            CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   595 Mb Fri May  1 19:05:37 2026
+{cisc.nlib:cisc/init_design.design}
+#==================================================================================#
+# SVF recording ON
+#==================================================================================#
+source -echo -verbose Tcl/svf_setting.tcl
+set_svf -off
+1
+set_svf $MCMM_on_off/$TOPO_WLM/write/svf/$STAGE.svf
+1
+1
+#==================================================================================#
+# Floorplan
+#==================================================================================#
+#--------- Initial Floorplaning ---------#
+# offset: up to 3~5um
+#initialize_floorplan \
+  -control_type die -shape L -keep_all -side_length {56 42 16 42} -core_offset {5}
+# * 0.85
+initialize_floorplan \
+  -control_type die -shape L -keep_all -side_length {47.6 35.7 13.6 35.7} -core_offset {5}
+Using libraries: cisc.nlib saed32_1p9m_tech saed32hvt_dlvl_tt0p_v saed32hvt_pg_tt_v125c saed32hvt_tt_v125c saed32hvt_pg_v125c saed32hvt_dlvl_v saed32hvt_ulvl_tt_v saed32hvt_v125c saed32hvt_tt0p_v125c saed32lvt_pg_c saed32lvt_c saed32lvt_dlvl_v saed32lvt_ulvl_v saed32rvt_pg_c saed32rvt_c saed32rvt_dlvl_v saed32rvt_ulvl_v sram2rw16x4_tt1p_v125c
+Visiting block cisc.nlib:cisc/init_design.design
+Design 'cisc' was successfully linked.
+START_CMD: initialize_floorplan CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+Removing existing floorplan objects
+Creating core...
+Core utilization ratio = 65.06%
+Unplacing all cells...
+Creating site array...
+Creating routing tracks...
+Initializing floorplan completed.
+END_CMD: initialize_floorplan  CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+# * 0.79
+#initialize_floorplan \
+  -control_type die -shape L -keep_all -side_length {44 33 13 33} -core_offset {5}
+#--------- block shaping ---------#
+# automatically create (shape) voltage areas
+set_shaping_options -guard_band_size 10
+Information: The command 'set_shaping_options' cleared the undo history. (UNDO-016)
+1
+#--------- placement(for Non SPG) ---------#
+# create_placement -floorplan
+#--------- Place the block ports ---------#
+source Tcl/3-a.Port_Placement.tcl
+START_CMD: set_block_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+Information: Block pin constraints allowed_layers are set for top block cisc/init_design. (DPPA-403)
+END_CMD: set_block_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel6
+40.416
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel7
+39.2
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel8
+37.984
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel9
+36.768
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel10
+35.552
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel11
+34.336
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel12
+33.12
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel13
+31.904
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel14
+39.808
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel15
+38.592
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel16
+37.376
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel17
+36.16
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel18
+34.944
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel19
+33.728
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel20
+32.512
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+_sel21
+31.296
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+END_CMD: set_individual_pin_constraints CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+START_CMD: place_pins          CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+Information: Starting 'place_pins' (FLW-8000)
+Information: Time: 2026-05-01 19:05:38 / Session: 0.00 hr / Command: 0.00 hr / Memory: 613 MB (FLW-8100)
+Load DB...
+CPU Time for load db: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+
+Min routing layer: M1
+Max routing layer: M4
+
+Non default block pin constraint setting(s) of top block: cisc
+allowed_layers: M3 M4 
+
+CPU Time for Top Level Pre-Route Processing: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Number of block ports: 34
+Number of block pin locations assigned from router: 0
+CPU Time for Pin Preparation: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Number of PG ports on blocks: 0
+Number of pins created: 34
+CPU Time for Pin Creation: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Total Pin Placement CPU Time: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Information: Ending 'place_pins' (FLW-8001)
+Information: Time: 2026-05-01 19:05:38 / Session: 0.00 hr / Command: 0.00 hr / Memory: 614 MB (FLW-8100)
+END_CMD: place_pins            CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026
+1
+START_CMD: report_pin_placement CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026
+****************************************
+Report : report_pin_placement
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:38 2026
+****************************************
+block cisc pin reset layer M3 side 1 offset 52.728
+block cisc pin clk layer M3 side 1 offset 54.552
+block cisc pin mem_data_in[7] layer M3 side 1 offset 38.136
+block cisc pin mem_data_in[6] layer M3 side 1 offset 37.528
+block cisc pin mem_data_in[5] layer M3 side 1 offset 36.92
+block cisc pin mem_data_in[4] layer M3 side 1 offset 36.312
+block cisc pin mem_data_in[3] layer M3 side 1 offset 35.704
+block cisc pin mem_data_in[2] layer M3 side 1 offset 35.096
+block cisc pin mem_data_in[1] layer M3 side 1 offset 34.488
+block cisc pin mem_data_in[0] layer M3 side 1 offset 33.88
+block cisc pin mem_data_out[7] layer M4 side 6 offset 32.056
+block cisc pin mem_data_out[6] layer M4 side 6 offset 33.272
+block cisc pin mem_data_out[5] layer M4 side 6 offset 34.488
+block cisc pin mem_data_out[4] layer M4 side 6 offset 35.704
+block cisc pin mem_data_out[3] layer M4 side 6 offset 36.92
+block cisc pin mem_data_out[2] layer M4 side 6 offset 38.136
+block cisc pin mem_data_out[1] layer M4 side 6 offset 39.352
+block cisc pin mem_data_out[0] layer M4 side 6 offset 40.568
+block cisc pin mem_data1[7] layer M4 side 6 offset 31.448
+block cisc pin mem_data1[6] layer M4 side 6 offset 32.664
+block cisc pin mem_data1[5] layer M4 side 6 offset 33.88
+block cisc pin mem_data1[4] layer M4 side 6 offset 35.096
+block cisc pin mem_data1[3] layer M4 side 6 offset 36.312
+block cisc pin mem_data1[2] layer M4 side 6 offset 37.528
+block cisc pin mem_data1[1] layer M4 side 6 offset 38.744
+block cisc pin mem_data1[0] layer M4 side 6 offset 39.96
+block cisc pin mem_data2[7] layer M3 side 1 offset 48.168
+block cisc pin mem_data2[6] layer M3 side 1 offset 47.56
+block cisc pin mem_data2[5] layer M3 side 1 offset 46.952
+block cisc pin mem_data2[4] layer M3 side 1 offset 46.344
+block cisc pin mem_data2[3] layer M3 side 1 offset 45.736
+block cisc pin mem_data2[2] layer M3 side 1 offset 45.128
+block cisc pin mem_data2[1] layer M3 side 1 offset 44.52
+block cisc pin mem_data2[0] layer M3 side 1 offset 43.912
+END_CMD: report_pin_placement  CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026
+START_CMD: check_pin_placement CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026
+Warning: Didn't find any enabled planning block for check_pin_placement. (DPPA-268)
+0 total number of pre-routes loaded
+0 total number of vias loaded
+0 total number of edges loaded
+----------------------- Start Of Missing Pin Check ------------------------
+------------------------ End Of Missing Pin Check -------------------------
+
+-------------------- Start Of Technology Spacing Check --------------------
+--------------------- End Of Technology Spacing Check ---------------------
+
+------------------------ Start Of Pin Short Check -------------------------
+------------------------- End Of Pin Short Check --------------------------
+
+No violation has been found
+***Summary***
+---------------------------------------------------------------------------
+Type of Violation        |                                            Count
+-------------------------+-------------------------------------------------
+Missing Pins             |                                               0
+Pin Short                |                                               0
+Technology Spacing       |                                               0
+-------------------------+-------------------------------------------------
+Total Violations         |                                               0
+---------------------------------------------------------------------------
+END_CMD: check_pin_placement   CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026
+#remove_ports -remove_shapes [get_ports *]
+# change_selection [get_ports *clk]
+# gui_zoom -window [gui_get_current_window -view] -selection
+# set_individual_pin_constraints -ports [get_ports *clk] -length 0.1
+# place_pins -self
+#--------- congestion analysis ---------#
+# Examine the congestion map
+# set_ignored_layers -max_routing_layer M5
+# Examine connectivity using Data Flow Flylines
+# set_locked_objects [get_cells -hierarchical -filter "is_hard_macro"]
+#--------- PNS ---------#
+source -echo Tcl/3-b.PNS.tcl
+########################################################################################
+# [PNS Flow]
+# 1. Reset setting and PG routing
+# 2. Create Top Ring(H: M3, V: M4)
+# 3. Create Mesh(H: M3, V: M4), which is connected to Ring(M3, M4)
+# 4. Create STD Cell Rails(H: M1), which are connected to Mesh(V: M4) and Ring(V: M4)
+# 5. Create Mesh(V: M2), which is connected to Rails(H: M1), Mesh(H: M3) and Ring(H: M3)
+# 6. Report some check
+# 7. Reture
+########################################################################################
+#==================================================================================#
+# Reset setting and PG routing
+#==================================================================================#
+remove_pg_strategies -all
+All strategies have been removed.
+remove_pg_patterns -all
+No pattern is found.
+remove_pg_regions -all
+No PG region is found.
+remove_pg_via_master_rules -all
+No via def rule is found.
+remove_pg_strategy_via_rules -all
+All strategy via rules have been removed.
+remove_routes -net_types {power ground} -ring -stripe -macro_pin_connect -lib_cell_pin_connect > /dev/null
+remove_vias [get_vias *]
+#==================================================================================#
+# Top ring
+#==================================================================================#
+set_pg_via_master_rule -contact_code VIA34SQ_C pg_via_VIA34SQ_C
+Information: The command 'set_pg_via_master_rule' cleared the undo history. (UNDO-016)
+Successfully set via def rule pg_via_VIA34SQ_C.
+create_pg_ring_pattern TOP_ring_pattern \
+  -horizontal_layer M3 -vertical_layer M4 \
+  -horizontal_width {1.5} -vertical_width {1.5} -horizontal_spacing {0.6} -vertical_spacing {0.6} \
+  -corner_bridge true \
+  -via_rule {{intersection : adjacent} {via_master : pg_via_VIA34SQ_C}}
+Successfully create PG ring pattern TOP_ring_pattern.
+set_pg_strategy Top_ring_S \
+  -core \
+  -pattern {{name : TOP_ring_pattern}{nets : {VDD VSS}}{offset : {0.7 0.7}}}
+Successfully set PG strategy Top_ring_S.
+compile_pg -strategies {Top_ring_S}
+START_CMD: compile_pg          CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026
+Sanity check for inputs.
+No strategy-level via rule is specified, the default rule will be applied.
+Automatic PG net connection through connect_pg_net is disabled.
+Updating PG strategies.
+Updating strategy Top_ring_S.
+Loading library and design information.
+Number of Standard Cells: 578
+Number of Hard Macros: 0
+Number of Pads: 0
+Creating rings.
+Creating via connection between strategies and existing shapes.
+Via DRC checking runtime 0.00 seconds.
+via connection runtime: 0 seconds.
+Removing dangling/floating wire/vias after DRC check.
+Start iteration 1:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias inside strategy Top_ring_S.
+Checking 12 stacked vias:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Finish removing all dangling or floating wires and vias.
+Commiting wires and vias.
+Committed 12 wires.
+Committing wires takes 0.00 seconds.
+Committed 12 vias.
+Committed 0 wires for via creation.
+Committing vias takes 0.00 seconds.
+Overall PG creation runtime: 0 seconds.
+Successfully compiled PG.
+Overall runtime: 0 seconds.
+END_CMD: compile_pg            CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   638 Mb Fri May  1 19:05:38 2026
+#==================================================================================#
+# Mesh M3_M4
+#==================================================================================#
+#3.344 * 3 = 10.032-hold
+create_pg_mesh_pattern mesh_M3_M4_pattern \
+  -layers {{{horizontal_layer : M3} {width : 1} {spacing : interleaving} {pitch : 10.032} {trim : true} {track_alignment : track}} \
+          {{vertical_layer : M4} {width : 1} {spacing : interleaving} {pitch : 10.032} {trim : true} {track_alignment : track}}} \
+  -via_rule {{intersection : adjacent} {via_master : default}}
+Successfully create mesh pattern mesh_M3_M4_pattern.
+set_pg_strategy pg_mesh_M3_M4_S \
+  -core \
+  -pattern {{name : mesh_M3_M4_pattern}{nets : {VDD VSS}}{offset : {0 0}}} \
+  -extension {{stop : innermost_ring}}
+Successfully set PG strategy pg_mesh_M3_M4_S.
+# mesh(M3, M4) is connected to ring(M3, M4)
+set_pg_strategy_via_rule Top_ring_mesh_via_rule_S \
+  -via_rule \
+  { \
+  { \
+    { {strategies : {pg_mesh_M3_M4_S}} {layers : {M3 M4}} } \
+    { {existing: {ring}} {layers : {M3 M4}} } \
+    {via_master : default} \
+  } \
+  {{intersection : undefined}{via_master : NIL}} \
+}
+Successfully set strategy via rule Top_ring_mesh_via_rule_S.
+compile_pg -strategies {pg_mesh_M3_M4_S} -via_rule {Top_ring_mesh_via_rule_S}
+START_CMD: compile_pg          CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   638 Mb Fri May  1 19:05:38 2026
+Sanity check for inputs.
+Automatic PG net connection through connect_pg_net is disabled.
+Updating PG strategies.
+Updating strategy pg_mesh_M3_M4_S.
+Loading library and design information.
+Number of Standard Cells: 578
+Number of Hard Macros: 0
+Number of Pads: 0
+Creating straps and vias in power plan.
+Creating wire shapes for strategies pg_mesh_M3_M4_S .
+Creating wire shapes runtime: 0 seconds
+Blockage cutting and DRC fixing for wire shapes for strategies pg_mesh_M3_M4_S .
+Check and fix DRC for 21 wires for strategy pg_mesh_M3_M4_S.
+Number of wires: 10
+Checking DRC for 10 wires:0% 10% 20% 30% 40% 50% 60% 80% 100%
+Number of wires: 11
+Checking DRC for 11 wires:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Creating 21 wires after DRC fixing.
+Wire DRC checking runtime 0.00 seconds.
+Creating via shapes for strategies pg_mesh_M3_M4_S .
+Number of threads: 16
+Working on strategy pg_mesh_M3_M4_S.
+Number of detected intersections: 45
+Total runtime of via shapes creation: 0 seconds
+Check and fix DRC for 45 stacked vias for strategy pg_mesh_M3_M4_S.
+Number of vias: 45
+Checking DRC for 45 stacked vias:0% 5% 10% 15% 20% 25% 30% 35% 40% 45% 50% 55% 60% 65% 70% 75% 80% 85% 90% 95% 100%
+Runtime of via DRC checking for strategy pg_mesh_M3_M4_S: 0.00 seconds.
+Creating via connection between strategies and existing shapes.
+Check and fix DRCs for 41 stacked vias.
+Number of threads: 16
+Number of partitions: 2
+Direction of partitions: horizontal
+Number of vias: 41
+Checking DRC for 41 stacked vias:35% 45% 60% 90% 95% 100%
+Via DRC checking runtime 0.00 seconds.
+via connection runtime: 0 seconds.
+Removing dangling/floating wire/vias after DRC check.
+Start iteration 1:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias inside strategy pg_mesh_M3_M4_S.
+Checking 45 stacked vias:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Checking dangling/floating vias between strategies and existing shapes.
+Checking 41 stacked vias:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Finish removing all dangling or floating wires and vias.
+Commiting wires and vias.
+Committed 21 wires.
+Committing wires takes 0.00 seconds.
+Committed 86 vias.
+Committed 0 wires for via creation.
+Committing vias takes 0.00 seconds.
+Overall PG creation runtime: 0 seconds.
+Successfully compiled PG.
+Overall runtime: 0 seconds.
+END_CMD: compile_pg            CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   719 Mb Fri May  1 19:05:38 2026
+#==================================================================================#
+# std cell rail
+#==================================================================================#
+create_pg_std_cell_conn_pattern rail_pattern ;# -layers M1
+Successfully create standard cell rail pattern rail_pattern.
+# or stop : outermost_ring
+set_pg_strategy M1_rails_S -core -pattern {{name: rail_pattern}{nets: VDD VSS}} -extension {{{direction : L R T B}{stop : innermost_ring}}}
+Successfully set PG strategy M1_rails_S.
+#------ version 1 ------#
+set_pg_via_master_rule -contact_code {VIA12BAR_C VIA23BAR_C VIA34BAR_C} -via_array_dimension {11 1} pg_via_stack14_11x1
+Successfully set via def rule pg_via_stack14_11x1.
+set_pg_via_master_rule -contact_code {VIA12SQ_C VIA23SQ_C VIA34SQ_C} -via_array_dimension {8 1} pg_via_stack14_8x1
+Successfully set via def rule pg_via_stack14_8x1.
+# rails(M1) are connected to mesh(M4) and ring(M4)
+set_pg_strategy_via_rule via_rule_S \
+  -via_rule \
+  { \
+  { \
+    { {strategies : {M1_rails_S}} {layers : {M1}} } \
+    { {existing: {strap}} {layers : {M4}} } \
+    {via_master : pg_via_stack14_8x1} \
+  } \
+  { \
+    { {strategies : {M1_rails_S}} {layers : {M1}} } \
+    { {existing: {ring}} {layers : {M4}} } \
+    {via_master : pg_via_stack14_11x1} \
+  } \
+
+  {{intersection : undefined}{via_master : NIL}} \
+}
+Successfully set strategy via rule via_rule_S.
+#set_pg_strategy_via_rule via_rule_S -via_rule { {intersection : all} {via_master : default} }
+#set_pg_strategy_via_rule via_rule_S -via_rule { {intersection : all} {via_master : default} {between_parallel: true} }
+compile_pg -strategies {M1_rails_S} -via_rule {via_rule_S} -show_phantom
+START_CMD: compile_pg          CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   719 Mb Fri May  1 19:05:38 2026
+Sanity check for inputs.
+Automatic PG net connection through connect_pg_net is disabled.
+Updating PG strategies.
+Updating strategy M1_rails_S.
+Loading library and design information.
+Number of Standard Cells: 578
+Number of Hard Macros: 0
+Number of Pads: 0
+Creating standard cell rails.
+Creating standard cell rails for strategy M1_rails_S.
+DRC checking and fixing for standard cell rail strategy M1_rails_S.
+Number of threads: 16
+Number of partitions: 4
+Direction of partitions: horizontal
+Number of wires: 37
+Checking DRC for 37 wires:75% 80% 85% 100%
+Creating 37 wires after DRC fixing.
+Wire DRC checking runtime 0.00 seconds.
+Creating via connection between strategies and existing shapes.
+Check and fix DRCs for 228 stacked vias.
+Number of threads: 16
+Number of partitions: 4
+Direction of partitions: horizontal
+Number of vias: 228
+Checking DRC for 228 stacked vias:10% 15% 20% 25% 30% 35% 40% 50% 55% 60% 65% 70% 75% 80% 85% 90% 95% 100%
+Via DRC checking runtime 0.00 seconds.
+via connection runtime: 0 seconds.
+Removing dangling/floating wire/vias after DRC check.
+Start iteration 1:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias between strategies and existing shapes.
+Checking 228 stacked vias:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Found 69 dangling/floating vias.
+Start iteration 2:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias between strategies and existing shapes.
+Checking 159 stacked vias:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Finish removing all dangling or floating wires and vias.
+Number of phantom wires: 0 
+Number of phantom vias: 69 
+Commiting wires and vias.
+Committed 37 wires.
+Committing wires takes 0.00 seconds.
+Committed 477 vias.
+Committed 0 wires for via creation.
+Committing vias takes 0.00 seconds.
+Overall PG creation runtime: 0 seconds.
+Successfully compiled PG.
+Overall runtime: 0 seconds.
+END_CMD: compile_pg            CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   720 Mb Fri May  1 19:05:38 2026
+#------ version 2 ------#
+#set_pg_strategy_via_rule via_rule_S \
+-via_rule \
+{ \
+  { \
+    {{strategies : {M1_rails_S}}{layers : {M1}}} \
+    {{strategies : {pg_mesh_M3_M4_S Top_ring_S}}{layers : {M4}}} \
+    {via_master : default} \
+  } \
+  {{intersection : undefined}{via_master : NIL}} \
+}
+#compile_pg -strategies {M1_rails_S pg_mesh_M3_M4_S Top_ring_S} -via_rule {via_rule_S} -ignore_via_drc
+#==================================================================================#
+# mesh M2
+#==================================================================================#
+create_pg_mesh_pattern mesh_M2_pattern \
+  -layers {{vertical_layer : M2} {width : 0.44} {spacing : interleaving} {pitch : 20.064} {trim : true} {track_alignment : track}}
+Successfully create mesh pattern mesh_M2_pattern.
+set_pg_strategy pg_mesh_M2_S \
+  -core \
+  -pattern {{name : mesh_M2_pattern}{nets : {VDD VSS}}{offset : {2 0}}} \
+  -extension {{stop : innermost_ring}}
+Successfully set PG strategy pg_mesh_M2_S.
+set_pg_via_master_rule -contact_code {VIA12SQ_C} -via_array_dimension {3 1} pg_via12_3x1
+Successfully set via def rule pg_via12_3x1.
+set_pg_via_master_rule -contact_code {VIA23SQ_C} -via_array_dimension {3 8} pg_via23_SQ_3x8
+Successfully set via def rule pg_via23_SQ_3x8.
+set_pg_via_master_rule -contact_code {VIA23BAR_C} -via_array_dimension {3 8} pg_via23_BAR_3x8
+Successfully set via def rule pg_via23_BAR_3x8.
+# mesh(M2) is connected to rail(M1), mesh(M3), ring(M3)
+set_pg_strategy_via_rule mesh_M2_via_rule_S \
+  -via_rule \
+  { \
+  { \
+    { {strategies : {pg_mesh_M2_S}} {layers : {M2}} } \
+    { {existing: {std_conn}} {layers : {M1}} } \
+    {via_master : pg_via12_3x1} \
+  } \
+  { \
+    { {strategies : {pg_mesh_M2_S}} {layers : {M2}} } \
+    { {existing: {strap}} {layers : {M3}} } \
+    {via_master : pg_via23_SQ_3x8} \
+  } \
+  { \
+    { {strategies : {pg_mesh_M2_S}} {layers : {M2}} } \
+    { {existing: {ring}} {layers : {M3}} } \
+    {via_master : pg_via23_BAR_3x8} \
+  } \
+  {{intersection : undefined}{via_master : NIL}} \
+}
+Successfully set strategy via rule mesh_M2_via_rule_S.
+compile_pg -strategies {pg_mesh_M2_S} -via_rule {mesh_M2_via_rule_S} -show_phantom
+START_CMD: compile_pg          CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   720 Mb Fri May  1 19:05:38 2026
+Sanity check for inputs.
+Automatic PG net connection through connect_pg_net is disabled.
+Updating PG strategies.
+Updating strategy pg_mesh_M2_S.
+Loading library and design information.
+Number of Standard Cells: 578
+Number of Hard Macros: 0
+Number of Pads: 0
+Creating straps and vias in power plan.
+Creating wire shapes for strategies pg_mesh_M2_S .
+Creating wire shapes runtime: 0 seconds
+Blockage cutting and DRC fixing for wire shapes for strategies pg_mesh_M2_S .
+Check and fix DRC for 5 wires for strategy pg_mesh_M2_S.
+Number of wires: 5
+Checking DRC for 5 wires:0% 20% 40% 60% 80% 100%
+Creating 5 wires after DRC fixing.
+Wire DRC checking runtime 0.00 seconds.
+Creating via shapes for strategies pg_mesh_M2_S .
+Number of threads: 16
+Working on strategy pg_mesh_M2_S.
+Number of detected intersections: 0
+Total runtime of via shapes creation: 0 seconds
+Runtime of via DRC checking for strategy pg_mesh_M2_S: 0.00 seconds.
+Creating via connection between strategies and existing shapes.
+Check and fix DRCs for 116 stacked vias.
+Number of vias: 10
+Checking DRC for 10 stacked vias:0% 10% 20% 30% 40% 50% 60% 65% 80% 85% 100%
+Number of threads: 16
+Number of partitions: 4
+Direction of partitions: horizontal
+Number of vias: 106
+Checking DRC for 106 stacked vias:10% 15% 20% 35% 40% 45% 55% 60% 65% 70% 75% 80% 85% 95% 100%
+Via DRC checking runtime 0.00 seconds.
+via connection runtime: 0 seconds.
+Removing dangling/floating wire/vias after DRC check.
+Start iteration 1:
+Checking potential dangling/floating power plan wires.
+Checking dangling/floating vias between strategies and existing shapes.
+Checking 116 stacked vias:0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Finish removing all dangling or floating wires and vias.
+Number of phantom wires: 0 
+Number of phantom vias: 0 
+Commiting wires and vias.
+Committed 5 wires.
+Committing wires takes 0.00 seconds.
+Committed 116 vias.
+Committed 0 wires for via creation.
+Committing vias takes 0.00 seconds.
+Overall PG creation runtime: 0 seconds.
+Successfully compiled PG.
+Overall runtime: 0 seconds.
+END_CMD: compile_pg            CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+#==================================================================================#
+# check
+#==================================================================================#
+redirect -tee -file $PATH_STAGE/b.PNS-check_pg_missing_vias.rpt \
+  {check_pg_missing_vias}
+START_CMD: check_pg_missing_vias CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+Check net VDD vias...
+Number of missing vias: 0
+Checking net VDD vias took 0 seconds.
+Check net VSS vias...
+Number of missing vias: 0
+Checking net VSS vias took 0 seconds.
+Overall runtime: 0 seconds.
+END_CMD: check_pg_missing_vias CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+redirect -tee -file $PATH_STAGE/b.PNS-check_pg_drc-ignore_std_cells.rpt \
+  {check_pg_drc -ignore_std_cells}
+START_CMD: check_pg_drc        CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+Command check_pg_drc started  at Fri May  1 19:05:38 2026
+Command check_pg_drc finished at Fri May  1 19:05:38 2026
+CPU usage for check_pg_drc: 0.05 seconds ( 0.00 hours)
+Elapsed time for check_pg_drc: 0.01 seconds ( 0.00 hours)
+No errors found.
+END_CMD: check_pg_drc          CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+redirect -tee -file $PATH_STAGE/b.PNS-check_pg_connectivity-check_std_cell_pins+none.rpt \
+  {check_pg_connectivity -check_std_cell_pins none}
+START_CMD: check_pg_connectivity CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+Checking secondary net through power switch is enabled. 
+Secondary net will be checked together from primary net. They will be treated as the same net
+Primary Net : VDD    Secondary Net:
+Primary Net : VSS    Secondary Net:
+Loading cell instances...
+Number of Standard Cells: 0
+Number of Macro Cells: 0
+Number of IO Pad Cells: 0
+Number of Blocks: 0
+Loading P/G wires and vias...
+Number of VDD Wires: 38
+Number of VDD Vias: 352
+Number of VDD Terminals: 1
+**************Verify net VDD connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 0
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 1
+  Number of floating hierarchical blocks: 0
+************************************************************
+Loading cell instances...
+Loading P/G wires and vias...
+Number of VSS Wires: 37
+Number of VSS Vias: 339
+Number of VSS Terminals: 1
+**************Verify net VSS connectivity*****************
+  Number of floating wires: 0
+  Number of floating vias: 0
+  Number of floating std cells: 0
+  Number of floating hard macros: 0
+  Number of floating I/O pads: 0
+  Number of floating terminals: 1
+  Number of floating hierarchical blocks: 0
+************************************************************
+Overall runtime: 0 seconds.
+END_CMD: check_pg_connectivity CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+#remove_vias [get_vias -filter "via_def_name == VIA34SQ_C"]
+#==================================================================================#
+# return
+#==================================================================================#
+return
+#==================================================================================#
+# Insert Boundary Cells
+#==================================================================================#
+# 1) Romove previous boundary rules and cells
+remove_boundary_cell_rules
+Information: Boundary cell placement rules are not set. (CHF-021)
+1
+remove_cells [get_cells -filter {physical_status == fixed}]
+START_CMD: remove_cells        CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+END_CMD: remove_cells          CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+72
+# 2) Set a rule
+#set_boundary_cell_rules \
+  -left_boundary_cell saed32nm|saed32hvt_tt_v125c/DCAP_HVT \
+  -right_boundary_cell saed32nm|saed32hvt_tt_v125c/DCAP_HVT
+set_boundary_cell_rules \
+  -left_boundary_cell [get_lib_cells DCAP_HVT] \
+  -right_boundary_cell [get_lib_cells DCAP_HVT]
+Information: The command 'set_boundary_cell_rules' cleared the undo history. (UNDO-016)
+1
+# -prefix DCAP_BND
+# 3) Insert boundary cells around the core area
+compile_advanced_boundary_cells \
+  -target_objects [get_core_area]
+START_CMD: compile_advanced_boundary_cells CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+Using AL to insert boundary cells
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+	place.legalize.num_tracks_for_access_check: 1
+	place.legalize.use_eol_spacing_for_access_check: 0
+	place.legalize.allow_touch_track_for_access_check: 1
+	place.legalize.reduce_conservatism_in_eol_check: 0
+	place.legalize.preroute_shape_merge_distance: 0.0
+	place.legalize.enable_non_preferred_direction_span_check: 0
+
+Warning: No tracks defined on metal layer PO. Pin access checking disabled for this layer. (PDC-007)
+Layer M1: cached 0 shapes out of 37 total shapes.
+Layer M2: cached 5 shapes out of 5 total shapes.
+Cached 349 vias out of 691 total vias.
+	0% complete ...
+	10% complete ...
+	20% complete ...
+	30% complete ...
+	40% complete ...
+	50% complete ...
+	60% complete ...
+	70% complete ...
+	80% complete ...
+	90% complete ...
+	100% complete ...
+	110% complete ...
+	120% complete ...
+	130% complete ...
+	140% complete ...
+	150% complete ...
+	160% complete ...
+	170% complete ...
+Information: Total 36 left cells inserted successfully into cisc/init_design. (CHF-100)
+Information: Total 36 right cells inserted successfully into cisc/init_design. (CHF-100)
+Information: Total 72 boundary cells inserted successfully into cisc/init_design. (CHF-100)
+END_CMD: compile_advanced_boundary_cells CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+1
+# 4) Check
+report_boundary_cell_rules
+Information: The command 'report_boundary_cell_rules' cleared the undo history. (UNDO-016)
+****************************************
+Report : report_boundary_cell_rules
+Design : cisc/init_design
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:38 2026
+****************************************
+Rule Name                                                             Value
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+left boundary cell                                                    {saed32hvt_v125c/DCAP_HVT}
+right boundary cell                                                   {saed32hvt_v125c/DCAP_HVT}
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Information: Total 2 boundary cell rules found in design cisc/init_design. (CHF-022)
+1
+check_advanced_boundary_cells
+****************************************
+Report : check_boundary_cells
+Design : cisc/init_design
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:38 2026
+****************************************
+Collecting design data...
+
+  Continuity report
+  ============================================================
+Information: No continuity violation. (CHF-024)
+  Continuity violations in design cisc/init_design: 0
+
+  Redundant extra boundary cells report
+  ============================================================
+Information: No redundant extra boundary cells violation. (CHF-024)
+  Redundant extra boundary cell in design cisc/init_design: 0
+
+  Corner and boundary cell report
+  ============================================================
+Information: No corner and boundary cell violation. (CHF-024)
+  Corner and boundary cell violations in design cisc/init_design: 0
+
+  Orientation report
+  ============================================================
+Information: No orientation violation. (CHF-024)
+  Orientation violations in design cisc/init_design: 0
+1
+#==================================================================================#
+# Add Spare Cells
+#==================================================================================#
+set_app_options -name place.coarse.enable_spare_cell_placement -value true ;# default: true
+place.coarse.enable_spare_cell_placement true
+#    Enables spare cell placement. When this app option is set to "true",
+#    cells that are unconnected will be distributed evenly over the placeable area.
+#    When set to false, spare cells are still placed, but not spread out evenly.
+#set SPARE_NUM_CELLS [list \
+  INVX1_HVT 10 \
+  INVX2_HVT 8 \
+  INVX4_HVT 4 \
+  NBUFFX2_HVT 10 \
+  NBUFFX4_HVT 8 \
+  NBUFFX8_HVT 4 \
+  NAND2X1_HVT 6 \
+  NOR2X1_HVT 6 \
+  AOI21X1_HVT 4 \
+  OAI21X1_HVT 4 \
+  NAND3X1_HVT 3 \
+  NOR3X1_HVT 3 \
+  MUX21X1_HVT 4 \
+  AND2X1_HVT 2 \
+  OR2X1_HVT 2 \
+  INVX2_RVT 4 \
+  NBUFFX4_RVT 4]
+# half
+set SPARE_NUM_CELLS [list \
+  INVX1_HVT 5 \
+  INVX2_HVT 4 \
+  INVX4_HVT 2 \
+  NBUFFX2_HVT 5 \
+  NBUFFX4_HVT 4 \
+  NBUFFX8_HVT 2 \
+  NAND2X1_HVT 3 \
+  NOR2X1_HVT 3 \
+  AOI21X1_HVT 2 \
+  OAI21X1_HVT 2 \
+  NAND3X1_HVT 2 \
+  NOR3X1_HVT 2 \
+  MUX21X1_HVT 2 \
+  AND2X1_HVT 1 \
+  OR2X1_HVT 1 \
+  INVX2_RVT 2 \
+  NBUFFX4_RVT 2]
+INVX1_HVT 5 INVX2_HVT 4 INVX4_HVT 2 NBUFFX2_HVT 5 NBUFFX4_HVT 4 NBUFFX8_HVT 2 NAND2X1_HVT 3 NOR2X1_HVT 3 AOI21X1_HVT 2 OAI21X1_HVT 2 NAND3X1_HVT 2 NOR3X1_HVT 2 MUX21X1_HVT 2 AND2X1_HVT 1 OR2X1_HVT 1 INVX2_RVT 2 NBUFFX4_RVT 2
+add_spare_cells -cell_name SPARE -num_cells $SPARE_NUM_CELLS
+Information: Starting 'add_spare_cells' (FLW-8000)
+Information: Time: 2026-05-01 19:05:38 / Session: 0.00 hr / Command: 0.00 hr / Memory: 721 MB (FLW-8100)
+The total needed area to add new spare cells is 101.9117.
+****************************************
+Report : ECO add_spare_cells Summary
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:38 2026
+****************************************
+Total 44 spare cells are added.
+
+Library Cell saed32hvt_v125c/INVX1_HVT:
+    Add    5 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/NBUFFX2_HVT:
+    Add    5 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/INVX2_HVT:
+    Add    4 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/NBUFFX4_HVT:
+    Add    4 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/NAND2X1_HVT:
+    Add    3 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/NOR2X1_HVT:
+    Add    3 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/INVX4_HVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/NBUFFX8_HVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/AOI21X1_HVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/OAI21X1_HVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/NAND3X1_HVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/NOR3X1_HVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/MUX21X1_HVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32rvt_c/INVX2_RVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32rvt_c/NBUFFX4_RVT:
+    Add    2 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/AND2X1_HVT:
+    Add    1 cells in the voltage Area DEFAULT_VA
+
+Library Cell saed32hvt_v125c/OR2X1_HVT:
+    Add    1 cells in the voltage Area DEFAULT_VA
+Information: Ending 'add_spare_cells' (FLW-8001)
+Information: Time: 2026-05-01 19:05:38 / Session: 0.00 hr / Command: 0.00 hr / Memory: 721 MB (FLW-8100)
+1
+set_placement_status legalize_only [get_flat_cells -filter is_spare_cell]
+1
+# must explicitly connect P/G pins to supply nets(logical connections, not physical metal routes)
+redirect -tee -file $PATH_STAGE/connect_pg_net.rpt \
+  {connect_pg_net}
+START_CMD: connect_pg_net      CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+****************************************
+Report : Power/Ground Connection Summary
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:38 2026
+****************************************
+P/G net name                  P/G pin count(previous/current)
+--------------------------------------------------------------------------------
+Power net VDD                 506/622
+Ground net VSS                506/622
+--------------------------------------------------------------------------------
+Information: connections of 232 power/ground pin(s) are created or changed.
+END_CMD: connect_pg_net        CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+1
+#==================================================================================#
+# Write & Save
+#==================================================================================#
+# Write out the floorplan for ICC II
+# Capture all floorplan information for later re-use in ICC II
+write_floorplan -force -output $MCMM_on_off/$TOPO_WLM/write_$STAGE/cisc.fp
+Information: The command 'write_floorplan' cleared the undo history. (UNDO-016)
+START_CMD: write_floorplan     CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+Writing floorplan for cisc.design
+END_CMD: write_floorplan       CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+1
+# Write out floorplan information for DC-G
+write_floorplan -force -format icc -output $MCMM_on_off/$TOPO_WLM/write_$STAGE/cisc.fp.dc \
+  -net_types {power ground} -include_physical_status {fixed locked}
+START_CMD: write_floorplan     CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+Writing floorplan for cisc.design
+END_CMD: write_floorplan       CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+1
+#write_floorplan -force -format icc -output $MCMM_on_off/$TOPO_WLM/write/cisc.fp.dc \
+  -net_types {power ground} -include_physical_status {fixed locked} -exclude {pins}
+rename_block -to_block cisc/floorplan
+START_CMD: rename_block        CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+END_CMD: rename_block          CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+{cisc.nlib:cisc/floorplan.design}
+save_block
+START_CMD: save_block          CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+Information: Saving block 'cisc.nlib:cisc/floorplan.design'
+END_CMD: save_block            CPU:      5 s ( 0.00 hr) ELAPSE:      4 s ( 0.00 hr) MEM-PEAK:   721 Mb Fri May  1 19:05:38 2026
+1
+#==================================================================================#
+# SVF recording OFF
+#==================================================================================#
+set_svf -off
+1
+#==================================================================================#
+# Exit
+#==================================================================================#
+#start_gui
+exit
+Maximum memory usage for this session: 721.38 MB
+Maximum memory usage for this session including child processes: 721.38 MB
+CPU usage for this session:      4 seconds (  0.00 hours)
+Elapsed time for this session:      3 seconds (  0.00 hours)
+Thank you for using IC Compiler II.

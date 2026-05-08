@@ -1,0 +1,120 @@
+# pt_shell -multi_scenario -f Tcl/pt.tcl | tee -i pt.log
+#    run PrimeTime in distributed  multi-scenario  analysis  (DMSA) mode
+#    by invoking pt_shell with the -multi_scenario option.
+
+# pt_shell -f Tcl/pt.tcl | tee -i pt.log
+
+
+#==================================================================================#
+# Set Options
+#==================================================================================#
+
+
+set sh_source_emits_line_numbers E
+set sh_continue_on_error true
+
+# Allow source to use search_path
+#set sh_source_uses_search_path true 
+
+set report_default_significant_digits 6
+
+
+#==================================================================================#
+# Set Variables
+#==================================================================================#
+
+
+set SPEF_MAX_FILE cisc.v.0p78v
+set SPEF_MIN_FILE cisc.v.1p05v_bc
+
+set CON_MAX_FILE cisc_func_0p78v.sdc
+set CON_MIN_FILE cisc_func_1p05v_bc.sdc
+
+
+#==================================================================================#
+# Read netlist
+#==================================================================================#
+
+
+read_verilog $NETLIST_FILES
+
+current_design $DESIGN_NAME
+
+link_design -verbose
+
+
+#==================================================================================#
+# Back Annotation
+#==================================================================================#
+
+read_parasitics  $SPEF_MAX_FILE
+
+redirect -tee -file $REPORTS_DIR/report_annotated_parasitics-check.rpt \
+{report_annotated_parasitics -check}
+
+
+# Basic sanity
+check_timing
+report_design
+ 
+
+#==================================================================================#
+# Set Scenario and Constraints
+#==================================================================================#
+
+
+#source -echo -verbose ../icc2/MCMM_on/topo/write/wscript_PT/top_modified.tcl
+
+
+#==================================================================================#
+# Reading Constraints Section
+#==================================================================================#
+if  {[info exists CONSTRAINT_FILES]} {
+        foreach constraint_file $CONSTRAINT_FILES {
+                if {[file extension $constraint_file] eq ".sdc"} {
+                        read_sdc -echo $constraint_file
+                } else {
+                        source -echo $constraint_file
+                }
+        }
+}
+
+
+#==================================================================================#
+# Clock Tree Synthesis Section
+#==================================================================================#
+
+set_propagated_clock [all_clocks] 
+
+
+#==================================================================================#
+# Update_timing and check_timing Section
+#==================================================================================#
+
+update_timing -full
+
+# Ensure design is properly constrained
+check_timing -verbose > $REPORTS_DIR/ct.report
+
+#==================================================================================#
+# Report_timing Section
+#==================================================================================#
+# Report Timing
+report_timing -slack_lesser_than 0.0 -delay min_max -nosplit -input -net > $REPORTS_DIR/rt.report
+report_clock -skew -attribute > $REPORTS_DIR/rc.report 
+report_analysis_coverage > $REPORTS_DIR/rac.report
+
+
+#==================================================================================#
+# Save Session
+#==================================================================================#
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,83 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:08:16 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: top_mc1/mdr1/mdr_out_reg[0]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: R_3 (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: max
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.113079   0.113079
+  top_mc1/mdr1/mdr_out_reg[0]/CLK (DFFARX1_RVT)
+                                       0.033468          0.000000   0.113079 r
+  top_mc1/mdr1/mdr_out_reg[0]/Q (DFFARX1_RVT)
+                                       0.073990          0.215379 & 0.328458 r
+  U439/A2 (NAND2X0_RVT)       0.000000 0.073990 0.000000 0.000022 & 0.328479 r
+  U439/Y (NAND2X0_RVT)                 0.066551          0.062676 & 0.391155 f
+  U440/A (INVX0_HVT)          0.000000 0.066551 0.000000 0.000004 & 0.391159 f
+  U440/Y (INVX0_HVT)                   0.062614          0.072706 & 0.463865 r
+  U466/CI (FADDX1_RVT)        0.000000 0.062614 0.000000 0.000007 & 0.463872 r
+  U466/CO (FADDX1_RVT)                 0.059221          0.108725 & 0.572598 r
+  U452/CI (FADDX1_RVT)        0.003320 0.059221 0.002299 0.002313 & 0.574911 r
+  U452/CO (FADDX1_RVT)                 0.057305          0.105880 & 0.680791 r
+  U498/CI (FADDX1_RVT)        0.000000 0.057305 0.000000 0.000008 & 0.680799 r
+  U498/CO (FADDX1_RVT)                 0.065464          0.110712 & 0.791511 r
+  U473/CI (FADDX1_RVT)        0.005641 0.065464 0.003907 0.003927 & 0.795438 r
+  U473/CO (FADDX1_RVT)                 0.064827          0.111257 & 0.906694 r
+  U459/CI (FADDX1_RVT)        0.000000 0.064827 0.000000 0.000015 & 0.906710 r
+  U459/CO (FADDX1_RVT)                 0.062148          0.109481 & 1.016191 r
+  U562/CI (FADDX1_RVT)        0.003286 0.062148 0.002276 0.002287 & 1.018478 r
+  U562/S (FADDX1_RVT)                  0.047600          0.150326 & 1.168804 f
+  ctmTdsLR_2_2234/A1 (NAND2X0_RVT)
+                              0.004801 0.047600 0.003325 0.003329 & 1.172133 f
+  ctmTdsLR_2_2234/Y (NAND2X0_RVT)      0.084109          0.055168 & 1.227301 r
+  ctmTdsLR_1_2233/A1 (NAND3X0_RVT)
+                              0.007034 0.084109 0.004871 0.004873 & 1.232174 r
+  ctmTdsLR_1_2233/Y (NAND3X0_RVT)      0.112784          0.087153 & 1.319327 f
+  U655/A3 (NOR4X1_RVT)        0.018216 0.112784 0.013058 0.013073 & 1.332400 f
+  U655/Y (NOR4X1_RVT)                  0.040415          0.155415 & 1.487815 r
+  R_3/D (DFFARX1_RVT)         0.003235 0.040415 0.002240 0.002269 & 1.490084 r
+  data arrival time                                                 1.490084
+
+  clock P_CLK (rise edge)              0.140000          1.400000   1.400000
+  clock network delay (propagated)                       0.159760   1.559760
+  clock reconvergence pessimism                          0.001906   1.561666
+  clock uncertainty                                      -0.030000  1.531666
+  R_3/CLK (DFFARX1_RVT)                                             1.531666 r
+  library setup time                                     -0.061343  1.470324
+  data required time                                                1.470324
+  -----------------------------------------------------------------------------
+  data required time                                                1.470324
+  data arrival time                                                 -1.490084
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.019760
+
+
+1

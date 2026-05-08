@@ -1,0 +1,393 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : cisc
+Scenario(s): func_0p78v func_0p85v func_1p05v
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:03:25 2026
+****************************************
+
+ * Some/all delay information is back-annotated.
+Wire Load Model Mode: Inactive.
+
+  Startpoint: mem1/n_reg[0]
+              (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/n_reg[0]
+            (rising edge-triggered flip-flop clocked by N_CLK)
+  Scenario: func_0p78v
+  Path Group: N_CLK
+  Path Type: min
+
+  Point                                    Incr       Path      Voltage
+  ---------------------------------------------------------------------
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  mem1/n_reg[0]/CLK (DFFX1_RVT)        0.000000   0.850000 r    0.78
+  mem1/n_reg[0]/Q (DFFX1_RVT)          0.189975   1.039975 f    0.78
+  U424/Y (AO22X1_LVT)                  0.037754 * 1.077729 f    0.78
+  mem1/n_reg[0]/D (DFFX1_RVT)          0.000001 * 1.077730 f    0.78
+  data arrival time                               1.077730      
+
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  clock uncertainty                    0.020000   0.870000      
+  mem1/n_reg[0]/CLK (DFFX1_RVT)        0.000000   0.870000 r    
+  library hold time                    0.005097   0.875096      
+  data required time                              0.875096      
+  ---------------------------------------------------------------------
+  data required time                              0.875096      
+  data arrival time                               -1.077730     
+  ---------------------------------------------------------------------
+  slack (MET)                                     0.202633      
+
+
+  Startpoint: top_mc1/pc_logic1/pc_out_reg[4]
+              (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[4]
+            (rising edge-triggered flip-flop clocked by P_CLK)
+  Scenario: func_0p78v
+  Path Group: P_CLK
+  Path Type: min
+
+  Point                                                   Incr       Path      Voltage
+  ------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  top_mc1/pc_logic1/pc_out_reg[4]/CLK (DFFARX1_LVT)   0.000000   0.150000 r    0.78
+  top_mc1/pc_logic1/pc_out_reg[4]/Q (DFFARX1_LVT)     0.134662   0.284662 f    0.78
+  U652/Y (AO222X1_RVT)                                0.116097 * 0.400758 f    0.78
+  top_mc1/pc_logic1/pc_out_reg[4]/D (DFFARX1_LVT)     0.000006 * 0.400764 f    0.78
+  data arrival time                                              0.400764      
+
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  clock uncertainty                                   0.020000   0.170000      
+  top_mc1/pc_logic1/pc_out_reg[4]/CLK (DFFARX1_LVT)   0.000000   0.170000 r    
+  library hold time                                   -0.010373  0.159627      
+  data required time                                             0.159627      
+  ------------------------------------------------------------------------------------
+  data required time                                             0.159627      
+  data arrival time                                              -0.400764     
+  ------------------------------------------------------------------------------------
+  slack (MET)                                                    0.241137      
+
+
+  Startpoint: reset (input port clocked by N_CLK)
+  Endpoint: mem1/tmp_reg[1]
+            (rising edge-triggered flip-flop clocked by N_CLK)
+  Scenario: func_0p78v
+  Path Group: INPUTS
+  Path Type: min
+
+  Point                                    Incr       Path      Voltage
+  ---------------------------------------------------------------------
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  input external delay                 0.020000   0.870000 f    
+  reset (in)                           0.000000   0.870000 f    
+  U285/Y (INVX8_HVT)                   0.042277 * 0.912277 r    0.78
+  U511/Y (AND2X1_RVT)                  0.067050 * 0.979327 r    0.78
+  U546/Y (NAND2X0_RVT)                 0.028804 * 1.008130 f    0.78
+  U543/Y (OAI22X2_RVT)                 0.106070 * 1.114200 r    0.78
+  U359/Y (OAI21X2_LVT)                 0.070777 * 1.184977 f    0.78
+  U401/Y (AO22X1_LVT)                  0.035292 * 1.220269 f    0.78
+  mem1/tmp_reg[1]/D (DFFX1_RVT)        0.000000 * 1.220269 f    0.78
+  data arrival time                               1.220269      
+
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  clock uncertainty                    0.020000   0.870000      
+  mem1/tmp_reg[1]/CLK (DFFX1_RVT)      0.000000   0.870000 r    
+  library hold time                    0.005281   0.875281      
+  data required time                              0.875281      
+  ---------------------------------------------------------------------
+  data required time                              0.875281      
+  data arrival time                               -1.220269     
+  ---------------------------------------------------------------------
+  slack (MET)                                     0.344988      
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+              (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2]
+            (output port clocked by P_CLK)
+  Scenario: func_0p78v
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Point                                                   Incr       Path      Voltage
+  ------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)       0.000000   0.150000 r    0.78
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)        0.142753   0.292753 f    0.78
+  U305/Y (NOR2X4_RVT)                                 0.138171 * 0.430925 r    0.78
+  mem_data1[2] (out)                                  0.000695 * 0.431620 r    
+  data arrival time                                              0.431620      
+
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  clock uncertainty                                   0.020000   0.170000      
+  output external delay                               0.020000   0.190000      
+  data required time                                             0.190000      
+  ------------------------------------------------------------------------------------
+  data required time                                             0.190000      
+  data arrival time                                              -0.431620     
+  ------------------------------------------------------------------------------------
+  slack (MET)                                                    0.241620      
+
+
+  Startpoint: mem1/xn1_reg[1]
+              (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/xn1_reg[1]
+            (rising edge-triggered flip-flop clocked by N_CLK)
+  Scenario: func_0p85v
+  Path Group: N_CLK
+  Path Type: min
+
+  Point                                    Incr       Path      Voltage
+  ---------------------------------------------------------------------
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  mem1/xn1_reg[1]/CLK (DFFX1_RVT)      0.000000   0.850000 r    0.85
+  mem1/xn1_reg[1]/Q (DFFX1_RVT)        0.157493   1.007493 f    0.85
+  U404/Y (AO22X1_LVT)                  0.033104 * 1.040597 f    0.85
+  mem1/xn1_reg[1]/D (DFFX1_RVT)        0.000002 * 1.040599 f    0.85
+  data arrival time                               1.040599      
+
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  clock uncertainty                    0.020000   0.870000      
+  mem1/xn1_reg[1]/CLK (DFFX1_RVT)      0.000000   0.870000 r    
+  library hold time                    0.005355   0.875355      
+  data required time                              0.875355      
+  ---------------------------------------------------------------------
+  data required time                              0.875355      
+  data arrival time                               -1.040599     
+  ---------------------------------------------------------------------
+  slack (MET)                                     0.165244      
+
+
+  Startpoint: top_mc1/pc_logic1/pc_out_reg[4]
+              (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[4]
+            (rising edge-triggered flip-flop clocked by P_CLK)
+  Scenario: func_0p85v
+  Path Group: P_CLK
+  Path Type: min
+
+  Point                                                   Incr       Path      Voltage
+  ------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  top_mc1/pc_logic1/pc_out_reg[4]/CLK (DFFARX1_LVT)   0.000000   0.150000 r    0.85
+  top_mc1/pc_logic1/pc_out_reg[4]/Q (DFFARX1_LVT)     0.121342   0.271342 f    0.85
+  U652/Y (AO222X1_RVT)                                0.093702 * 0.365043 f    0.85
+  top_mc1/pc_logic1/pc_out_reg[4]/D (DFFARX1_LVT)     0.000006 * 0.365049 f    0.85
+  data arrival time                                              0.365049      
+
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  clock uncertainty                                   0.020000   0.170000      
+  top_mc1/pc_logic1/pc_out_reg[4]/CLK (DFFARX1_LVT)   0.000000   0.170000 r    
+  library hold time                                   -0.007379  0.162621      
+  data required time                                             0.162621      
+  ------------------------------------------------------------------------------------
+  data required time                                             0.162621      
+  data arrival time                                              -0.365049     
+  ------------------------------------------------------------------------------------
+  slack (MET)                                                    0.202427      
+
+
+  Startpoint: reset (input port clocked by N_CLK)
+  Endpoint: mem1/tmp_reg[1]
+            (rising edge-triggered flip-flop clocked by N_CLK)
+  Scenario: func_0p85v
+  Path Group: INPUTS
+  Path Type: min
+
+  Point                                    Incr       Path      Voltage
+  ---------------------------------------------------------------------
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  input external delay                 0.020000   0.870000 f    
+  reset (in)                           0.000000   0.870000 f    
+  U286/Y (NBUFFX2_HVT)                 0.076548 * 0.946547 f    0.85
+  U543/Y (OAI22X2_RVT)                 0.113536 * 1.060083 r    0.85
+  U359/Y (OAI21X2_LVT)                 0.063358 * 1.123441 f    0.85
+  U401/Y (AO22X1_LVT)                  0.030945 * 1.154385 f    0.85
+  mem1/tmp_reg[1]/D (DFFX1_RVT)        0.000000 * 1.154386 f    0.85
+  data arrival time                               1.154386      
+
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  clock uncertainty                    0.020000   0.870000      
+  mem1/tmp_reg[1]/CLK (DFFX1_RVT)      0.000000   0.870000 r    
+  library hold time                    0.005790   0.875790      
+  data required time                              0.875790      
+  ---------------------------------------------------------------------
+  data required time                              0.875790      
+  data arrival time                               -1.154386     
+  ---------------------------------------------------------------------
+  slack (MET)                                     0.278596      
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+              (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2]
+            (output port clocked by P_CLK)
+  Scenario: func_0p85v
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Point                                                   Incr       Path      Voltage
+  ------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)       0.000000   0.150000 r    0.85
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)        0.119188   0.269188 f    0.85
+  U305/Y (NOR2X4_RVT)                                 0.113324 * 0.382511 r    0.85
+  mem_data1[2] (out)                                  0.000695 * 0.383207 r    
+  data arrival time                                              0.383207      
+
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  clock uncertainty                                   0.020000   0.170000      
+  output external delay                               0.020000   0.190000      
+  data required time                                             0.190000      
+  ------------------------------------------------------------------------------------
+  data required time                                             0.190000      
+  data arrival time                                              -0.383207     
+  ------------------------------------------------------------------------------------
+  slack (MET)                                                    0.193207      
+
+
+  Startpoint: mem1/n_reg[0]
+              (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/n_reg[0]
+            (rising edge-triggered flip-flop clocked by N_CLK)
+  Scenario: func_1p05v
+  Path Group: N_CLK
+  Path Type: min
+
+  Point                                    Incr       Path      Voltage
+  ---------------------------------------------------------------------
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  mem1/n_reg[0]/CLK (DFFX1_RVT)        0.000000   0.850000 r    1.05
+  mem1/n_reg[0]/Q (DFFX1_RVT)          0.109920   0.959919 f    1.05
+  U424/Y (AO22X1_LVT)                  0.024261 * 0.984180 f    1.05
+  mem1/n_reg[0]/D (DFFX1_RVT)          0.000001 * 0.984181 f    1.05
+  data arrival time                               0.984181      
+
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  clock uncertainty                    0.020000   0.870000      
+  mem1/n_reg[0]/CLK (DFFX1_RVT)        0.000000   0.870000 r    
+  library hold time                    0.006708   0.876708      
+  data required time                              0.876708      
+  ---------------------------------------------------------------------
+  data required time                              0.876708      
+  data arrival time                               -0.984181     
+  ---------------------------------------------------------------------
+  slack (MET)                                     0.107473      
+
+
+  Startpoint: top_mc1/ir1/ir_out_reg[4]
+              (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[4]
+            (rising edge-triggered flip-flop clocked by P_CLK)
+  Scenario: func_1p05v
+  Path Group: P_CLK
+  Path Type: min
+
+  Point                                                   Incr       Path      Voltage
+  ------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  top_mc1/ir1/ir_out_reg[4]/CLK (DFFARX1_RVT)         0.000000   0.150000 r    1.05
+  top_mc1/ir1/ir_out_reg[4]/Q (DFFARX1_RVT)           0.117832   0.267832 f    1.05
+  U652/Y (AO222X1_RVT)                                0.035800 * 0.303633 f    1.05
+  top_mc1/pc_logic1/pc_out_reg[4]/D (DFFARX1_LVT)     0.000006 * 0.303638 f    1.05
+  data arrival time                                              0.303638      
+
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  clock uncertainty                                   0.020000   0.170000      
+  top_mc1/pc_logic1/pc_out_reg[4]/CLK (DFFARX1_LVT)   0.000000   0.170000 r    
+  library hold time                                   0.000323   0.170323      
+  data required time                                             0.170323      
+  ------------------------------------------------------------------------------------
+  data required time                                             0.170323      
+  data arrival time                                              -0.303638     
+  ------------------------------------------------------------------------------------
+  slack (MET)                                                    0.133315      
+
+
+  Startpoint: reset (input port clocked by N_CLK)
+  Endpoint: mem1/xn1_reg[3]
+            (rising edge-triggered flip-flop clocked by N_CLK)
+  Scenario: func_1p05v
+  Path Group: INPUTS
+  Path Type: min
+
+  Point                                    Incr       Path      Voltage
+  ---------------------------------------------------------------------
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  input external delay                 0.020000   0.870000 f    
+  reset (in)                           0.000000   0.870000 f    
+  U286/Y (NBUFFX2_HVT)                 0.046564 * 0.916564 f    1.05
+  U287/Y (INVX8_HVT)                   0.037155 * 0.953719 r    1.05
+  U384/Y (AND2X1_RVT)                  0.049476 * 1.003195 r    1.05
+  U419/Y (AO22X1_LVT)                  0.037884 * 1.041079 r    1.05
+  mem1/xn1_reg[3]/D (DFFX1_RVT)        0.000001 * 1.041079 r    1.05
+  data arrival time                               1.041079      
+
+  clock N_CLK (rise edge)              0.700000   0.700000      
+  clock network delay (ideal)          0.150000   0.850000      
+  clock uncertainty                    0.020000   0.870000      
+  mem1/xn1_reg[3]/CLK (DFFX1_RVT)      0.000000   0.870000 r    
+  library hold time                    -0.006288  0.863712      
+  data required time                              0.863712      
+  ---------------------------------------------------------------------
+  data required time                              0.863712      
+  data arrival time                               -1.041079     
+  ---------------------------------------------------------------------
+  slack (MET)                                     0.177368      
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+              (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2]
+            (output port clocked by P_CLK)
+  Scenario: func_1p05v
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Point                                                   Incr       Path      Voltage
+  ------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)       0.000000   0.150000 r    1.05
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)        0.083573   0.233573 f    1.05
+  U305/Y (NOR2X4_RVT)                                 0.076134 * 0.309707 r    1.05
+  mem_data1[2] (out)                                  0.000696 * 0.310403 r    
+  data arrival time                                              0.310403      
+
+  clock P_CLK (rise edge)                             0.000000   0.000000      
+  clock network delay (ideal)                         0.150000   0.150000      
+  clock uncertainty                                   0.020000   0.170000      
+  output external delay                               0.020000   0.190000      
+  data required time                                             0.190000      
+  ------------------------------------------------------------------------------------
+  data required time                                             0.190000      
+  data arrival time                                              -0.310403     
+  ------------------------------------------------------------------------------------
+  slack (MET)                                                    0.120403      
+
+
+1

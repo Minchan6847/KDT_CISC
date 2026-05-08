@@ -1,0 +1,15 @@
+****************************************
+Report : exceptions
+Design : cisc
+Mode   : func
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:12 2026
+****************************************
+
+#  /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, line 119
+set_false_path -from [get_clocks {P_CLK}] -through [get_ports {reset mem_data_in[7] mem_data_in[6] mem_data_in[5] mem_data_in[4] mem_data_in[3] mem_data_in[2] mem_data_in[1] mem_data_in[0] mem_data_out[7] mem_data_out[6] mem_data_out[5] mem_data_out[4] mem_data_out[3] mem_data_out[2] mem_data_out[1] mem_data_out[0] mem_data1[7] mem_data1[6] mem_data1[5] mem_data1[4] mem_data1[3] mem_data1[2] mem_data1[1] mem_data1[0] mem_data2[7] mem_data2[6] mem_data2[5] mem_data2[4] mem_data2[3] mem_data2[2] mem_data2[1] mem_data2[0]}] -to [get_clocks {N_CLK}]
+
+#  /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, line 123
+set_false_path -from [get_clocks {N_CLK}] -through [get_ports {reset mem_data_in[7] mem_data_in[6] mem_data_in[5] mem_data_in[4] mem_data_in[3] mem_data_in[2] mem_data_in[1] mem_data_in[0] mem_data_out[7] mem_data_out[6] mem_data_out[5] mem_data_out[4] mem_data_out[3] mem_data_out[2] mem_data_out[1] mem_data_out[0] mem_data1[7] mem_data1[6] mem_data1[5] mem_data1[4] mem_data1[3] mem_data1[2] mem_data1[1] mem_data1[0] mem_data2[7] mem_data2[6] mem_data2[5] mem_data2[4] mem_data2[3] mem_data2[2] mem_data2[1] mem_data2[0]}] -to [get_clocks {P_CLK}]
+
+1

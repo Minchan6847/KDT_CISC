@@ -1,0 +1,42 @@
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+****************************************
+Report : noise
+	-nworst_pins 1
+	-significant_digits 6
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:08:11 2026
+****************************************
+
+ slack type: height
+ scenarios: max, min
+
+ noise_region: above_low
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+ U287/A (n572)          0.130901  0.013557  POSITIVE  min
+
+ noise_region: below_high
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+ mem1/temp_reg/RSTB (n573)
+                        0.000000  0.000000
+
+ noise_region: below_low
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+
+ noise_region: above_high
+ pin name (net name)       width    height     slack  scenario
+ -------------------------------------------------------------
+
+1

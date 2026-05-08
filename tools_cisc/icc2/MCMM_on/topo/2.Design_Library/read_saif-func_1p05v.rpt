@@ -1,0 +1,11 @@
+Information: Reading file '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_dc_func_1p05v/activity_from_fsdb-post_dc_func_1p05v.saif'. (POW-073)
+
+SAIF                matched        not matched   in saif
+--------------------------------------------------------
+INSTANCE         1 (100.0%)         0 (  0.0%)         1
+PORT             0 (  0.0%)         0 (  0.0%)         0
+NET            561 (100.0%)         0 (  0.0%)       561
+IOPATH           0 (  0.0%)         0 (  0.0%)         0
+LEAKAGE          0 (  0.0%)         0 (  0.0%)         0
+
+1

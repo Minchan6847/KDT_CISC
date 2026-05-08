@@ -1,0 +1,11 @@
+Information: Use of command 'report_auto_ungroup' is not recommended. This command will be obsolete in a future release. (INFO-103)
+ 
+****************************************
+Report : Auto Ungrouping
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:02:17 2026
+****************************************
+
+no auto_ungroup done for this design
+1

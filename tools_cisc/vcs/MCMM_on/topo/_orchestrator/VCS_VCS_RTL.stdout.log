@@ -1,0 +1,129 @@
+rm -rf MCMM_on/topo/rtl
+mkdir -p MCMM_on/topo/rtl/logs
+cd MCMM_on/topo/rtl && \
+pwd && \
+vcs /home/user/Desktop/all_lab_student/rtl/cisc/cisc.v /home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v -top cisc_tb \
+    -o simv \
+    -l logs/vcs_compile.log \
+	+define+CLK_PERIOD=1.4 +define+SIM_DESC=\"RTL_simulation\" +define+FSDB_FILE=\"rtl.fsdb\" +define+DUMP_SAIF \
+	-sverilog -kdb -debug_access+all -full64
+/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl
+/tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: line 425: /bin/echo: Argument list too long
+/tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: line 425: /bin/egrep: Argument list too long
+/tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: line 425: [: =: unary operator expected
+/tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: line 314: /bin/basename: Argument list too long
+/tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: line 314: /usr/bin/sed: Argument list too long
+/tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: line 340: /tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: Argument list too long
+/tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: line 340: /tools/synopsys/vcs/T-2022.06-SP2-10/bin/vcsMsgReport1: Success
+                         Chronologic VCS (TM)
+     Version T-2022.06-SP2-10_Full64 -- Fri May  1 19:02:12 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Warning : License for product VCS-BASE-COMPILE(946) will expire within 3 days, on: 03-may-2026.
+
+If you would like to temporarily disable this message, set 
+ the VCS_LIC_EXPIRE_WARNING environment variable to the number of days
+before expiration that you want this message to start (the minimum is 0).
+Parsing design file '/home/user/Desktop/all_lab_student/rtl/cisc/cisc.v'
+Parsing design file '/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v'
+Top Level Modules:
+       cisc_tb
+TimeScale is 1 ns / 1 ps
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v, 17
+cisc_tb, "cisc U0( .reset (reset),  .clk (clk),  .mem_data_in (mem_data_in),  .mem_data_out (mem_data_out),  .mem_data1 (mem_data1),  .mem_data2 (mem_data2));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+Starting vcs inline pass...
+
+2 modules and 0 UDP read.
+recompiling module cisc
+recompiling module cisc_tb
+Both modules done.
+Warning : License for product VCS-BASE-COMPILE(946) will expire within 3 days, on: 03-may-2026.
+
+If you would like to temporarily disable this message, set 
+ the VCS_LIC_EXPIRE_WARNING environment variable to the number of days
+before expiration that you want this message to start (the minimum is 0).
+make[1]: Entering directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl/csrc'
+make[1]: Leaving directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl/csrc'
+make[1]: Entering directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib -L/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _3942493_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_save_restore_new.o /tools/synopsys/verdi/T-2022.06-SP2-10/share/PLI/VCS/LINUX64/pli.a -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+make[1]: Leaving directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl/csrc'
+CPU time: .204 seconds to compile + .150 seconds to elab + .122 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+cd MCMM_on/topo/rtl && \
+pwd && \
+./simv -l logs/simv.log +ntb_random_seed=10  +tb_log_level=1
+/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2-10_Full64; Runtime version T-2022.06-SP2-10_Full64;  May  1 19:02 2026
+Warning : License for product VCS-BASE-RUNTIME(947) will expire within 3 days, on: 03-may-2026.
+
+If you would like to temporarily disable this message, set 
+ the VCS_LIC_EXPIRE_WARNING environment variable to the number of days
+before expiration that you want this message to start (the minimum is 0).
+RTL_simulation
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2-10, Linux x86_64/64bit, 02/29/2024
+(C) 1996 - 2024 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'rtl.fsdb'
+*Verdi* : Begin traversing the scope (cisc_tb), layer (0).
+*Verdi* : End of traversing.
+No SDF annotation
+$finish called from file "/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v", line 82.
+$finish at simulation time              1004550
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1004550 ps
+CPU Time:      0.120 seconds;       Data structure size:   0.0Mb
+Fri May  1 19:02:13 2026
+cd MCMM_on/topo/rtl && \
+pwd && \
+fsdb2saif rtl.fsdb -o activity_from_fsdb-rtl.saif -bt 5600ps -et 662900ps
+/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl
+logDir = /home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl/fsdb2saifLog
+done
+activity_from_fsdb-rtl.saif is generated successfully.
+
+                                 fsdb2saif (R)
+
+              Version T-2022.06-SP2-10 for linux64 - Feb 29, 2024 
+
+                    Copyright (c) 1999 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Resource file error

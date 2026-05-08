@@ -1,0 +1,16 @@
+
+  Scenario: func_0p78v   WNS: 0.005766  TNS: 0.062217  Number of Violating Paths: 19
+  Scenario: func_0p85v   WNS: 0.000000  TNS: 0.000000  Number of Violating Paths: 0
+  Scenario: func_1p05v   WNS: 0.000000  TNS: 0.000000  Number of Violating Paths: 0
+  Design  WNS: 0.005766  TNS: 0.062217  Number of Violating Paths: 19
+
+  Nets with DRC Violations: 1
+  Total moveable cell area: 1599.6
+  Total fixed cell area: 0.0
+  Total physical cell area: 1599.6
+ Core area: 5.000, 5.000, 56.072, 65.192
+
+
+  No hold constraints
+
+1

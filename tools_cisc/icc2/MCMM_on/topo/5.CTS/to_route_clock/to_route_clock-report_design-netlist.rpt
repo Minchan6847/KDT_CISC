@@ -1,0 +1,219 @@
+****************************************
+Report : design
+        -netlist
+        -nosplit
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:24 2026
+****************************************
+
+--------------------------------------------------------------------------------
+                              NETLIST INFORMATION
+--------------------------------------------------------------------------------
+
+CELL INSTANCE INFORMATION
+-----------------------------------------------------------------------------
+Cell Instance Type          Count % of         Area  % of siteAreaPerSite
+                                  total             total
+-----------------------------------------------------------------------------
+TOTAL LEAF CELLS              644  100  1842.289856   100 unit:7249  
+
+  Standard cells              644  100  1842.289856   100 unit:7249  
+  Filler cells                  0    0     0.000000     0 
+  Diode cells                   0    0     0.000000     0 
+  Hard macro cells              0    0     0.000000     0 
+  Soft macro cells              0    0     0.000000     0 
+    Black box cells             0    0     0.000000     0 
+  Analog block cells            0    0     0.000000     0 
+  Pad cells                     0    0     0.000000     0 
+    Flip-chip pad cells         0    0     0.000000     0 
+  Cover cells                   0    0     0.000000     0 
+  Flip-chip driver cells        0    0     0.000000     0 
+  Corner pad cells              0    0     0.000000     0 
+  Pad spacer cells              0    0     0.000000     0 
+  Others                        0    0     0.000000     0 
+
+Special cells                  17    2    21.602240     1 unit:85  
+  Level shifter                 0    0     0.000000     0 
+  Isolation                     0    0     0.000000     0 
+  Switch                        0    0     0.000000     0 
+  Always on                     0    0     0.000000     0 
+  Retention                     0    0     0.000000     0 
+  Tie off                      17    2    21.602240     1 unit:85  
+
+LVT                           102   15   284.895424    15 unit:1121  
+HVT                             0    0     0.000000     0 
+Normal VT                       0    0     0.000000     0 
+Others                        542   84  1557.394432    84 unit:6128  
+
+Netlist cells                 572   88  1750.798016    95 unit:6889  
+Physical only                  72   11    91.491840     4 unit:360  
+
+Fixed cells                    72   11    91.491840     4 unit:360  
+Moveable cells                572   88  1750.798016    95 unit:6889  
+
+Combinational                 550   85  1193.968512    64 unit:4698  
+Sequential                     94   14   648.321344    35 unit:2551  
+Others                          0    0     0.000000     0 
+
+Buffer                         39    6    99.370304     5 unit:391  
+Inverter                       68   10   101.403456     5 unit:399  
+Buffer/inverter               107   16   200.773760    10 unit:790  
+
+Spare cells                    44    6   101.911744     5 unit:401  
+ICG cells                       0    0     0.000000     0 
+Flip-flop cells                94   14   648.321344    35 unit:2551  
+Latch cells                     0    0     0.000000     0 
+Antenna cells                   0    0     0.000000     0 
+
+Mux logic                      55    8   182.983680     9 unit:720  
+Double height                   0    0     0.000000     0 
+Triple height                   0    0     0.000000     0 
+More than triple height         0    0     0.000000     0 
+
+Logic Hierarchies          1
+
+REFERENCE DESIGN INFORMATION
+----------------------------------------------------------------------------------------------
+Number of reference designs used:94   
+----------------------------------------------------------------------------------------------
+Name           Type          Count     Width    Height        Area   PinDens SiteName siteArea
+----------------------------------------------------------------------------------------------
+DCAP_HVT       lib_cell         72  0.760000  1.672000    1.270720  1.573911 unit            5
+DFFX1_RVT      lib_cell         48  3.952000  1.672000    6.607744  0.908025 unit           26
+AO22X1_RVT     lib_cell         41  1.520000  1.672000    2.541440  2.754344 unit           10
+DFFARX1_RVT    lib_cell         31  4.256000  1.672000    7.116032  0.983694 unit           28
+MUX21X1_HVT    lib_cell         25  1.976000  1.672000    3.303872  1.816051 unit           13
+NAND2X0_RVT    lib_cell         24  0.912000  1.672000    1.524864  3.278981 unit            6
+MUX21X1_RVT    lib_cell         24  1.976000  1.672000    3.303872  1.816051 unit           13
+AND2X1_HVT     lib_cell         20  1.216000  1.672000    2.033152  2.459236 unit            8
+INVX1_RVT      lib_cell         19  0.760000  1.672000    1.270720  3.147822 unit            5
+INVX1_HVT      lib_cell         18  0.760000  1.672000    1.270720  3.147822 unit            5
+TIEL_HVT       lib_cell         16  0.760000  1.672000    1.270720  2.360866 unit            5
+NAND3X0_RVT    lib_cell         15  1.064000  1.672000    1.779008  3.372666 unit            7
+NBUFFX2_HVT    lib_cell         15  1.216000  1.672000    2.033152  1.967389 unit            8
+AND2X1_RVT     lib_cell         14  1.216000  1.672000    2.033152  2.459236 unit            8
+AND2X1_LVT     lib_cell         12  1.216000  1.672000    2.033152  2.459236 unit            8
+NAND2X0_LVT    lib_cell         11  0.912000  1.672000    1.524864  3.278981 unit            6
+AO22X1_LVT     lib_cell         11  1.520000  1.672000    2.541440  2.754344 unit           10
+NBUFFX4_HVT    lib_cell         10  1.520000  1.672000    2.541440  1.573911 unit           10
+NAND4X0_RVT    lib_cell          9  1.216000  1.672000    2.033152  3.442930 unit            8
+OA22X1_LVT     lib_cell          8  1.520000  1.672000    2.541440  2.754344 unit           10
+DFFARX1_LVT    lib_cell          7  4.256000  1.672000    7.116032  0.983694 unit           28
+INVX2_HVT      lib_cell          7  0.912000  1.672000    1.524864  2.623185 unit            6
+AO21X1_RVT     lib_cell          6  1.520000  1.672000    2.541440  2.360866 unit           10
+NOR2X4_RVT     lib_cell          6  1.976000  1.672000    3.303872  1.513376 unit           13
+OR2X2_RVT      lib_cell          6  1.368000  1.672000    2.287296  2.185987 unit            9
+FADDX1_RVT     lib_cell          6  2.888000  1.672000    4.828736  1.449655 unit           19
+INVX2_RVT      lib_cell          6  0.912000  1.672000    1.524864  2.623185 unit            6
+NAND2X0_HVT    lib_cell          6  0.912000  1.672000    1.524864  3.278981 unit            6
+INVX0_RVT      lib_cell          6  0.760000  1.672000    1.270720  3.147822 unit            5
+OR2X1_LVT      lib_cell          6  1.216000  1.672000    2.033152  2.459236 unit            8
+NBUFFX2_RVT    lib_cell          5  1.216000  1.672000    2.033152  1.967389 unit            8
+AND2X2_RVT     lib_cell          5  1.368000  1.672000    2.287296  2.185987 unit            9
+NAND3X1_RVT    lib_cell          5  1.672000  1.672000    2.795584  2.146242 unit           11
+DFFARX2_HVT    lib_cell          5  4.712000  1.672000    7.878464  0.888498 unit           31
+NAND4X0_LVT    lib_cell          5  1.216000  1.672000    2.033152  3.442930 unit            8
+MUX21X2_LVT    lib_cell          5  2.128000  1.672000    3.558016  1.686333 unit           14
+AO21X1_HVT     lib_cell          5  1.520000  1.672000    2.541440  2.360866 unit           10
+OR2X1_RVT      lib_cell          5  1.216000  1.672000    2.033152  2.459236 unit            8
+OR2X1_HVT      lib_cell          4  1.216000  1.672000    2.033152  2.459236 unit            8
+NOR2X1_HVT     lib_cell          4  1.520000  1.672000    2.541440  1.967389 unit           10
+NBUFFX4_RVT    lib_cell          3  1.520000  1.672000    2.541440  1.573911 unit           10
+INVX4_HVT      lib_cell          3  1.216000  1.672000    2.033152  1.967389 unit            8
+OR2X2_LVT      lib_cell          3  1.368000  1.672000    2.287296  2.185987 unit            9
+DFFASX1_RVT    lib_cell          3  4.256000  1.672000    7.116032  0.983694 unit           28
+AND2X4_LVT     lib_cell          3  1.672000  1.672000    2.795584  1.788535 unit           11
+AND2X2_LVT     lib_cell          3  1.368000  1.672000    2.287296  2.185987 unit            9
+NAND3X0_LVT    lib_cell          3  1.064000  1.672000    1.779008  3.372666 unit            7
+NAND2X1_HVT    lib_cell          3  1.520000  1.672000    2.541440  1.967389 unit           10
+OA21X1_RVT     lib_cell          3  1.520000  1.672000    2.541440  2.360866 unit           10
+AND3X1_LVT     lib_cell          3  1.368000  1.672000    2.287296  2.623185 unit            9
+AOI22X1_LVT    lib_cell          2  1.824000  1.672000    3.049728  2.295287 unit           12
+NBUFFX8_HVT    lib_cell          2  2.280000  1.672000    3.812160  1.049274 unit           15
+NBUFFX16_LVT   lib_cell          2  3.648000  1.672000    6.099456  0.655796 unit           24
+OA21X1_HVT     lib_cell          2  1.520000  1.672000    2.541440  2.360866 unit           10
+AOI21X1_HVT    lib_cell          2  1.824000  1.672000    3.049728  1.967389 unit           12
+OAI21X1_HVT    lib_cell          2  1.824000  1.672000    3.049728  1.967389 unit           12
+NOR3X1_HVT     lib_cell          2  1.672000  1.672000    2.795584  2.146242 unit           11
+NAND3X1_LVT    lib_cell          2  1.672000  1.672000    2.795584  2.146242 unit           11
+NAND3X0_HVT    lib_cell          2  1.064000  1.672000    1.779008  3.372666 unit            7
+NAND4X1_LVT    lib_cell          2  1.824000  1.672000    3.049728  2.295287 unit           12
+IBUFFX2_HVT    lib_cell          2  1.520000  1.672000    2.541440  1.573911 unit           10
+NAND3X1_HVT    lib_cell          2  1.672000  1.672000    2.795584  2.146242 unit           11
+INVX4_RVT      lib_cell          2  1.216000  1.672000    2.033152  1.967389 unit            8
+AND3X1_RVT     lib_cell          2  1.368000  1.672000    2.287296  2.623185 unit            9
+AO222X1_RVT    lib_cell          2  1.976000  1.672000    3.303872  2.724076 unit           13
+INVX8_HVT      lib_cell          2  1.824000  1.672000    3.049728  1.311592 unit           12
+NOR4X1_RVT     lib_cell          2  1.824000  1.672000    3.049728  2.295287 unit           12
+NAND3X2_HVT    lib_cell          1  1.824000  1.672000    3.049728  1.967389 unit           12
+INVX8_LVT      lib_cell          1  1.824000  1.672000    3.049728  1.311592 unit           12
+NOR4X1_HVT     lib_cell          1  1.824000  1.672000    3.049728  2.295287 unit           12
+AOI22X1_RVT    lib_cell          1  1.824000  1.672000    3.049728  2.295287 unit           12
+TIEH_RVT       lib_cell          1  0.760000  1.672000    1.270720  2.360866 unit            5
+AND2X2_HVT     lib_cell          1  1.368000  1.672000    2.287296  2.185987 unit            9
+NOR2X0_LVT     lib_cell          1  1.520000  1.672000    2.541440  1.967389 unit           10
+AND3X4_LVT     lib_cell          1  1.824000  1.672000    3.049728  1.967389 unit           12
+OAI22X2_RVT    lib_cell          1  1.976000  1.672000    3.303872  2.118726 unit           13
+XNOR2X1_LVT    lib_cell          1  2.584000  1.672000    4.320448  1.157287 unit           17
+NOR2X0_HVT     lib_cell          1  1.520000  1.672000    2.541440  1.967389 unit           10
+AO21X1_LVT     lib_cell          1  1.520000  1.672000    2.541440  2.360866 unit           10
+XOR2X1_LVT     lib_cell          1  2.584000  1.672000    4.320448  1.157287 unit           17
+AND4X1_LVT     lib_cell          1  1.520000  1.672000    2.541440  2.754344 unit           10
+MUX21X1_LVT    lib_cell          1  1.976000  1.672000    3.303872  1.816051 unit           13
+OA22X1_RVT     lib_cell          1  1.520000  1.672000    2.541440  2.754344 unit           10
+OAI222X1_RVT   lib_cell          1  2.280000  1.672000    3.812160  2.360866 unit           15
+NBUFFX8_LVT    lib_cell          1  2.280000  1.672000    3.812160  1.049274 unit           15
+HADDX1_HVT     lib_cell          1  1.976000  1.672000    3.303872  1.816051 unit           13
+OR3X1_HVT      lib_cell          1  1.368000  1.672000    2.287296  2.623185 unit            9
+NBUFFX2_LVT    lib_cell          1  1.216000  1.672000    2.033152  1.967389 unit            8
+OAI21X2_LVT    lib_cell          1  1.976000  1.672000    3.303872  1.816051 unit           13
+AND3X2_LVT     lib_cell          1  1.520000  1.672000    2.541440  2.360866 unit           10
+INVX0_HVT      lib_cell          1  0.760000  1.672000    1.270720  3.147822 unit            5
+INVX0_LVT      lib_cell          1  0.760000  1.672000    1.270720  3.147822 unit            5
+HADDX1_RVT     lib_cell          1  1.976000  1.672000    3.303872  1.816051 unit           13
+NAND2X1_LVT    lib_cell          1  1.520000  1.672000    2.541440  1.967389 unit           10
+
+NET INFORMATION
+------------------------------------------------------------------
+NetType                 Count FloatingNets         Vias Nets/Cells
+------------------------------------------------------------------
+Total                     558            0         1003   0.866460
+Signal                    551            0            0   0.855590
+Power                       1            0          352   0.001553
+Ground                      1            0          339   0.001553
+Analog Signal               0            0            0   0.000000
+Analog Ground               0            0            0   0.000000
+Analog Power                0            0            0   0.000000
+Clock                       5            0          312   0.007764
+Tie Low                     0            0            0   0.000000
+Tie High                    0            0            0   0.000000
+Others                      0            0            0   0.000000
+
+NET FANOUT AND PIN COUNT INFORMATION
+---------------------------------------------------
+Fanout        Netcount     netPinCount     NetCount
+---------------------------------------------------
+<2                 301     <2                     0
+2                  121     2                    301
+3                   33     3                    121
+4                   26     4                     33
+5                   18     5                     26
+6-10                47     6-10                  60
+11-20                5     11-20                  9
+21-30                4     21-30                  5
+31-50                1     31-50                  1
+51-100               0     51-100                 0
+101-500              0     101-500                0
+501-1000             2     501-1000               2
+>1000                0     >1000                  0
+
+PORT AND PIN INFORMATION
+------------------------------------------------------------------------------
+Type         Total     Input    Output     Inout      3-st     Power    Ground
+------------------------------------------------------------------------------
+Total         3316      2642       674         0         0       644       644
+Macro            0         0         0         0         0         0         0
+Ports           36         4        32         0         0         1         1
+------------------------------------------------------------------------------
+1

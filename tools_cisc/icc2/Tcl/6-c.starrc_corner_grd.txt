@@ -1,0 +1,2 @@
+0p78v /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmax.nxtgrd
+1p05v_bc /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmin.nxtgrd

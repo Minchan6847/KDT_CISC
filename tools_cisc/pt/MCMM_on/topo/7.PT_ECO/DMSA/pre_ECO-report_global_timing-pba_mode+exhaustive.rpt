@@ -1,0 +1,31 @@
+****************************************
+Report : global_timing
+	-format { narrow }
+	-pba_mode exhaustive
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:39 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'min'
+Started    : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+No setup violations found.
+
+Hold violations
+------------------------------------------------------------------------------------------------------
+                  Total           reg->reg            in->reg           reg->out            in->out
+------------------------------------------------------------------------------------------------------
+WNS  -1000000000.000000 -1000000000.000000           0.000000           0.000000           0.000000
+TNS  -4000000000.000000 -4000000000.000000           0.000000           0.000000           0.000000
+NUM                   4                  4                  0                  0                  0
+------------------------------------------------------------------------------------------------------
+
+1

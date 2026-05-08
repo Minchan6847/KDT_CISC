@@ -1,0 +1,36 @@
+START_CMD: report_clock_tree_option CPU:     15 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   983 Mb Fri May  1 19:06:12 2026
+****************************************
+ Report : target skew and latency
+ Design : cisc
+ Date   : Fri May  1 19:06:12 2026
+****************************************
+
+##Target Skew
+
+Clock                        Corner                        Target
+-----------------------------------------------------------------
+No target skew found.
+
+##Target Latency
+
+Clock                        Corner                        Target
+-----------------------------------------------------------------
+No target latency found.
+
+##Max Level Count
+
+Clock                                  Count
+-----------------------------------------------------------------
+No max level constraints found.
+
+##Root NDR Fanout Limit
+
+Clock                                  Fanout limit
+-----------------------------------------------------------------
+No Root NDR fanout limit constraints applied.
+
+##Trunk nets specific drivers
+
+---------------------------------------------------------------------------
+END_CMD: report_clock_tree_option CPU:     15 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   983 Mb Fri May  1 19:06:12 2026
+1

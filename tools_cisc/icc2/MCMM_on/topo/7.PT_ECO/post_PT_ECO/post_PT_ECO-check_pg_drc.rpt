@@ -1,0 +1,7 @@
+START_CMD: check_pg_drc        CPU:     21 s ( 0.01 hr) ELAPSE:      8 s ( 0.00 hr) MEM-PEAK:  2103 Mb Fri May  1 19:08:26 2026
+Command check_pg_drc started  at Fri May  1 19:08:26 2026
+Command check_pg_drc finished at Fri May  1 19:08:26 2026
+CPU usage for check_pg_drc: 3.94 seconds ( 0.00 hours)
+Elapsed time for check_pg_drc: 0.28 seconds ( 0.00 hours)
+No errors found.
+END_CMD: check_pg_drc          CPU:     25 s ( 0.01 hr) ELAPSE:      9 s ( 0.00 hr) MEM-PEAK:  2103 Mb Fri May  1 19:08:26 2026

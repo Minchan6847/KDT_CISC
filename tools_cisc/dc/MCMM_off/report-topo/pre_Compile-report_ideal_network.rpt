@@ -1,0 +1,14 @@
+ 
+****************************************
+Report : ideal_network
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Tue Apr 14 13:01:11 2026
+****************************************
+
+Source ports                Latency                     Transition
+and pins              Rise           Fall           Rise          Fall
+                    min   max      min   max      min   max     min   max
+------------------------------------------------------------------------------
+
+1

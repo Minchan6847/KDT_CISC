@@ -1,0 +1,32 @@
+ 
+****************************************
+Report : area
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:03:08 2026
+****************************************
+
+Library(s) Used:
+
+    saed32hvt_tt1p05v125c (File: /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt1p05v125c.db)
+    saed32rvt_tt1p05v125c (File: /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v125c.db)
+    saed32lvt_tt1p05v125c (File: /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt1p05v125c.db)
+
+Number of ports:                           39
+Number of nets:                           569
+Number of cells:                          548
+Number of combinational cells:            451
+Number of sequential cells:                96
+Number of macros/black boxes:               0
+Number of buf/inv:                        112
+Number of references:                      87
+
+Combinational area:               1034.874383
+Buf/Inv area:                      192.387009
+Noncombinational area:             649.083791
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                  1683.958174
+Total area:                 undefined
+1

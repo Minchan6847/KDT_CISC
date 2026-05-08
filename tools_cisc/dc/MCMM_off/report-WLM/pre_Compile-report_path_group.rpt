@@ -1,0 +1,108 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : path_group
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Tue Apr 14 13:28:34 2026
+****************************************
+
+                        Critical
+Group Name    Weight    Range
+--------------------------------------------------------------------------------
+**default**   1.00      0.00                 
+CLK           5.00      0.14                 
+COMBO         1.00      0.00                 
+INPUTS        1.00      0.00                 
+N_CLK         5.00      0.14                 
+OUTPUTS       1.00      0.00                 
+P_CLK         5.00      0.14                 
+
+Path Group CLK:
+	-to      CLK
+
+Path Group COMBO:
+	-from    { VDD\
+		   VSS\
+		   reset\
+		   clk }\
+	-to      { mem_data_in[7]\
+		   mem_data_in[6]\
+		   mem_data_in[5]\
+		   mem_data_in[4]\
+		   mem_data_in[3]\
+		   mem_data_in[2]\
+		   mem_data_in[1]\
+		   mem_data_in[0]\
+		   mem_data_out[7]\
+		   mem_data_out[6]\
+		   mem_data_out[5]\
+		   mem_data_out[4]\
+		   mem_data_out[3]\
+		   mem_data_out[2]\
+		   mem_data_out[1]\
+		   mem_data_out[0]\
+		   mem_data1[7]\
+		   mem_data1[6]\
+		   mem_data1[5]\
+		   mem_data1[4]\
+		   mem_data1[3]\
+		   mem_data1[2]\
+		   mem_data1[1]\
+		   mem_data1[0]\
+		   mem_data2[7]\
+		   mem_data2[6]\
+		   mem_data2[5]\
+		   mem_data2[4]\
+		   mem_data2[3]\
+		   mem_data2[2]\
+		   mem_data2[1]\
+		   mem_data2[0] }
+
+Path Group INPUTS:
+	-from    { VDD\
+		   VSS\
+		   reset\
+		   clk }
+
+Path Group N_CLK:
+	-to      N_CLK
+
+Path Group OUTPUTS:
+	-to      { mem_data_in[7]\
+		   mem_data_in[6]\
+		   mem_data_in[5]\
+		   mem_data_in[4]\
+		   mem_data_in[3]\
+		   mem_data_in[2]\
+		   mem_data_in[1]\
+		   mem_data_in[0]\
+		   mem_data_out[7]\
+		   mem_data_out[6]\
+		   mem_data_out[5]\
+		   mem_data_out[4]\
+		   mem_data_out[3]\
+		   mem_data_out[2]\
+		   mem_data_out[1]\
+		   mem_data_out[0]\
+		   mem_data1[7]\
+		   mem_data1[6]\
+		   mem_data1[5]\
+		   mem_data1[4]\
+		   mem_data1[3]\
+		   mem_data1[2]\
+		   mem_data1[1]\
+		   mem_data1[0]\
+		   mem_data2[7]\
+		   mem_data2[6]\
+		   mem_data2[5]\
+		   mem_data2[4]\
+		   mem_data2[3]\
+		   mem_data2[2]\
+		   mem_data2[1]\
+		   mem_data2[0] }
+
+Path Group P_CLK:
+	-to      P_CLK
+
+1

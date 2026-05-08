@@ -1,0 +1,66 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-slack_lesser_than 10.000000
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-pba_mode exhaustive
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:08:16 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: top_mc1/mdr1/mdr_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/mdr1/mdr_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: min  (recalculated)
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.111022   0.111022
+  top_mc1/mdr1/mdr_out_reg[3]/CLK (DFFARX1_HVT)
+                                       0.031376          0.000000   0.111022 r
+  top_mc1/mdr1/mdr_out_reg[3]/Q (DFFARX1_HVT)
+                                       0.132405          0.501702 & 0.612724 r
+  U504/A2 (MUX21X1_RVT)       0.000000 0.132405 0.000000 0.000036 & 0.612760 r
+  U504/Y (MUX21X1_RVT)                 0.048270          0.106056 & 0.718816 r
+  top_mc1/mdr1/mdr_out_reg[3]/D (DFFARX1_HVT)
+                              0.000000 0.048270 0.000000 0.000002 & 0.718818 r
+  data arrival time                                                 0.718818
+
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.113015   0.113015
+  clock reconvergence pessimism                          -0.001906  0.111108
+  clock uncertainty                                      0.020000   0.131108
+  top_mc1/mdr1/mdr_out_reg[3]/CLK (DFFARX1_HVT)                     0.131108 r
+  library hold time                                      1000000000.000000
+                                                                    1000000000.131108
+  data required time                                                1000000000.131108
+  -----------------------------------------------------------------------------
+  data required time                                                1000000000.131108
+  data arrival time                                                 -0.718818
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -1000000000.000000
+
+
+1

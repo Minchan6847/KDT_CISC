@@ -1,0 +1,18 @@
+#######################################################################################
+# fsdb.xxxxx.log : log primitive debug message of FSDB Reader
+# This is for R&D to analyze when there are issues happening when FSDB reading
+# The corresponding FSDB file is /home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_layout_min/post_layout_min.fsdb
+#######################################################################################
+[BASIC]Reader version : Chronologic Simulation VCS Release T-2022.06-SP2-10_Full64
+[BASIC]simulator version : Chronologic Simulation VCS Release T-2022.06-SP2-10_Full64
+[BASIC]dumper version : FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2-10, Linux x86_64/64bit, 02/29/2024
+[THREAD]The MTR thread count is 7
+[THREAD]Secondary thread count: 6
+[READSCOPE]ReadScopeTree calling time is 3
+[READSCOPE]ReadScope_PartialLoad calling time is 0
+[READSCOPE]Scope read by partial load count is 0
+[READSCOPE]Scope read count is 6
+[READSCOPE]Decompressed blk is 1
+[FSDBGate Info] start
+[FSDBGate Info] Total fhdb_compute_count = 5289
+[FSDBGate Info] end

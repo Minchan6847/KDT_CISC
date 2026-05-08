@@ -1,0 +1,33 @@
+****************************************
+Report : Power Domain
+Design : cisc
+Corner : 1p05v_bc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:53 2026
+****************************************
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Power Domain            :  DEFAULT_POWER_DOMAIN
+Current Scope           :  / (top scope)
+Elements                :  cisc
+Voltage Area            :  DEFAULT_VA
+Available Supply Nets   :  VDD, VSS
+Available Supply Sets   :
+
+Default Supplies           - Power -     - Ground -
+  Primary               :  VDD [1.050000]
+                                         VSS
+  Isolation             :  --            --
+  Retention             :  --            --
+
+Power Switch            :
+Isolation Strategy      :
+Level Shifter Strategy  :
+Repeater Strategy       :
+Retention Strategy      :
+Always on strategy      :  dual_power
+Disallow Forward Biasing
+                        :  false
+Disallow Reverse Biasing
+                        :  false
+--------------------------------------------------------------------------------------------------
+1

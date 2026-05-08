@@ -1,0 +1,16 @@
+START_CMD: connect_pg_net      CPU:     12 s ( 0.00 hr) ELAPSE:     10 s ( 0.00 hr) MEM-PEAK:   638 Mb Fri May  1 19:05:32 2026
+Walltime in activity-cache global invalidation: 0.000168797s
+****************************************
+Report : Power/Ground Connection Summary
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:32 2026
+****************************************
+P/G net name                  P/G pin count(previous/current)
+--------------------------------------------------------------------------------
+Power net VDD                 0/578
+Ground net VSS                0/578
+--------------------------------------------------------------------------------
+Information: connections of 1156 power/ground pin(s) are created or changed.
+END_CMD: connect_pg_net        CPU:     12 s ( 0.00 hr) ELAPSE:     10 s ( 0.00 hr) MEM-PEAK:   638 Mb Fri May  1 19:05:32 2026
+1

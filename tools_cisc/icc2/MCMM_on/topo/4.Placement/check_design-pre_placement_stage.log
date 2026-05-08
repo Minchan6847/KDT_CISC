@@ -1,0 +1,43 @@
+****************************************
+ Report : check_design
+ Options: { pre_placement_stage }
+ Design : cisc
+ Version: T-2022.03-SP5
+ Date   : Fri May  1 19:05:45 2026
+****************************************
+
+****************************************
+Report : Data Mismatches
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:45 2026
+****************************************
+No mismatches exist on the design.
+1
+START_CMD: check_scan_chain    CPU:     14 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   991 Mb Fri May  1 19:05:45 2026
+END_CMD: check_scan_chain      CPU:     14 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   991 Mb Fri May  1 19:05:45 2026
+START_CMD: check_mv_design     CPU:     14 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   991 Mb Fri May  1 19:05:45 2026
+END_CMD: check_mv_design       CPU:     14 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   991 Mb Fri May  1 19:05:45 2026
+1
+Information: There are no relative placement groups in the design. (NDMUI-173)
+1
+START_CMD: check_hier_design   CPU:     14 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   991 Mb Fri May  1 19:05:45 2026
+END_CMD: check_hier_design     CPU:     14 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   991 Mb Fri May  1 19:05:45 2026
+1
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  DFT-011      Info   1          The design has no scan chain defined in the scandef.
+  ----------------------------------------------------------------------------------------------------
+  Total 1 EMS messages : 0 errors, 0 warnings, 1 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary *** 
+  ----------------------------------------------------------------------------------------------------
+   Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+     NDMUI-173   Info          1 There are no relative placement groups in the design.
+  ----------------------------------------------------------------------------------------------------
+  Total 1 non-EMS messages : 0 errors, 0 warnings, 1 info.
+  ----------------------------------------------------------------------------------------------------

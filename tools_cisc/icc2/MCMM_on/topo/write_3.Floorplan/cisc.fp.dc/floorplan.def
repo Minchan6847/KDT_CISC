@@ -1,0 +1,1175 @@
+# 
+# IC Compiler II write_def
+# Release      : T-2022.03-SP5
+# User Name    : user
+# Date         : Fri May  1 19:05:38 2026
+# 
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN cisc ;
+UNITS DISTANCE MICRONS 1000 ;
+PROPERTYDEFINITIONS
+COMPONENTPIN ACCESS_DIRECTION STRING ;
+END PROPERTYDEFINITIONS
+DIEAREA ( 0 0 ) ( 0 70192 ) ( 47544 70192 ) ( 47544 35080 ) ( 61072 35080 ) ( 61072 0 ) ;
+ROW unit_row_1 unit 5000 5000 FS DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_2 unit 5000 6672 N DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_3 unit 5000 8344 FS DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_4 unit 5000 10016 N DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_5 unit 5000 11688 FS DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_6 unit 5000 13360 N DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_7 unit 5000 15032 FS DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_8 unit 5000 16704 N DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_9 unit 5000 18376 FS DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_10 unit 5000 20048 N DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_11 unit 5000 21720 FS DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_12 unit 5000 23392 N DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_13 unit 5000 25064 FS DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_14 unit 5000 26736 N DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_15 unit 5000 28408 FS DO 336 BY 1 STEP 152 0 ;
+ROW unit_row_16 unit 5000 30080 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_17 unit 5000 31752 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_18 unit 5000 33424 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_19 unit 5000 35096 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_20 unit 5000 36768 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_21 unit 5000 38440 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_22 unit 5000 40112 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_23 unit 5000 41784 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_24 unit 5000 43456 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_25 unit 5000 45128 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_26 unit 5000 46800 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_27 unit 5000 48472 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_28 unit 5000 50144 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_29 unit 5000 51816 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_30 unit 5000 53488 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_31 unit 5000 55160 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_32 unit 5000 56832 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_33 unit 5000 58504 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_34 unit 5000 60176 N DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_35 unit 5000 61848 FS DO 247 BY 1 STEP 152 0 ;
+ROW unit_row_36 unit 5000 63520 N DO 247 BY 1 STEP 152 0 ;
+VIAS 28 ;
+ - VIA12BAR_C_1_11_1
+   + RECT M1 ( -735 -55 ) ( 735 55 )
+   + RECT M2 ( -710 -80 ) ( 710 80 )
+   + RECT VIA1 ( -705 -50 ) ( -655 50 )
+   + RECT VIA1 ( -569 -50 ) ( -519 50 )
+   + RECT VIA1 ( -433 -50 ) ( -383 50 )
+   + RECT VIA1 ( -297 -50 ) ( -247 50 )
+   + RECT VIA1 ( -161 -50 ) ( -111 50 )
+   + RECT VIA1 ( -25 -50 ) ( 25 50 )
+   + RECT VIA1 ( 111 -50 ) ( 161 50 )
+   + RECT VIA1 ( 247 -50 ) ( 297 50 )
+   + RECT VIA1 ( 383 -50 ) ( 433 50 )
+   + RECT VIA1 ( 519 -50 ) ( 569 50 )
+   + RECT VIA1 ( 655 -50 ) ( 705 50 ) ;
+ - VIA23BAR_C_1_11_1
+   + RECT M2 ( -735 -55 ) ( 735 55 )
+   + RECT M3 ( -710 -80 ) ( 710 80 )
+   + RECT VIA2 ( -705 -50 ) ( -655 50 )
+   + RECT VIA2 ( -569 -50 ) ( -519 50 )
+   + RECT VIA2 ( -433 -50 ) ( -383 50 )
+   + RECT VIA2 ( -297 -50 ) ( -247 50 )
+   + RECT VIA2 ( -161 -50 ) ( -111 50 )
+   + RECT VIA2 ( -25 -50 ) ( 25 50 )
+   + RECT VIA2 ( 111 -50 ) ( 161 50 )
+   + RECT VIA2 ( 247 -50 ) ( 297 50 )
+   + RECT VIA2 ( 383 -50 ) ( 433 50 )
+   + RECT VIA2 ( 519 -50 ) ( 569 50 )
+   + RECT VIA2 ( 655 -50 ) ( 705 50 ) ;
+ - VIA23BAR_C_8_3_1
+   + RECT M2 ( -191 -706 ) ( 191 706 )
+   + RECT M3 ( -166 -731 ) ( 166 731 )
+   + RECT VIA2 ( -161 -701 ) ( -111 -601 )
+   + RECT VIA2 ( -25 -701 ) ( 25 -601 )
+   + RECT VIA2 ( 111 -701 ) ( 161 -601 )
+   + RECT VIA2 ( -161 -515 ) ( -111 -415 )
+   + RECT VIA2 ( -25 -515 ) ( 25 -415 )
+   + RECT VIA2 ( 111 -515 ) ( 161 -415 )
+   + RECT VIA2 ( -161 -329 ) ( -111 -229 )
+   + RECT VIA2 ( -25 -329 ) ( 25 -229 )
+   + RECT VIA2 ( 111 -329 ) ( 161 -229 )
+   + RECT VIA2 ( -161 -143 ) ( -111 -43 )
+   + RECT VIA2 ( -25 -143 ) ( 25 -43 )
+   + RECT VIA2 ( 111 -143 ) ( 161 -43 )
+   + RECT VIA2 ( -161 43 ) ( -111 143 )
+   + RECT VIA2 ( -25 43 ) ( 25 143 )
+   + RECT VIA2 ( 111 43 ) ( 161 143 )
+   + RECT VIA2 ( -161 229 ) ( -111 329 )
+   + RECT VIA2 ( -25 229 ) ( 25 329 )
+   + RECT VIA2 ( 111 229 ) ( 161 329 )
+   + RECT VIA2 ( -161 415 ) ( -111 515 )
+   + RECT VIA2 ( -25 415 ) ( 25 515 )
+   + RECT VIA2 ( 111 415 ) ( 161 515 )
+   + RECT VIA2 ( -161 601 ) ( -111 701 )
+   + RECT VIA2 ( -25 601 ) ( 25 701 )
+   + RECT VIA2 ( 111 601 ) ( 161 701 ) ;
+ - VIA34BAR_C_1_11_1
+   + RECT M3 ( -735 -55 ) ( 735 55 )
+   + RECT M4 ( -710 -80 ) ( 710 80 )
+   + RECT VIA3 ( -705 -50 ) ( -655 50 )
+   + RECT VIA3 ( -569 -50 ) ( -519 50 )
+   + RECT VIA3 ( -433 -50 ) ( -383 50 )
+   + RECT VIA3 ( -297 -50 ) ( -247 50 )
+   + RECT VIA3 ( -161 -50 ) ( -111 50 )
+   + RECT VIA3 ( -25 -50 ) ( 25 50 )
+   + RECT VIA3 ( 111 -50 ) ( 161 50 )
+   + RECT VIA3 ( 247 -50 ) ( 297 50 )
+   + RECT VIA3 ( 383 -50 ) ( 433 50 )
+   + RECT VIA3 ( 519 -50 ) ( 569 50 )
+   + RECT VIA3 ( 655 -50 ) ( 705 50 ) ;
+ - VIA34SQ_C_950_110_ALL_8_1
+   + RECT M3 ( -475 -30 ) ( 475 30 )
+   + RECT M4 ( -450 -55 ) ( 450 55 )
+   + RECT VIA3 ( -445 -25 ) ( -395 25 )
+   + RECT VIA3 ( -325 -25 ) ( -275 25 )
+   + RECT VIA3 ( -205 -25 ) ( -155 25 )
+   + RECT VIA3 ( -85 -25 ) ( -35 25 )
+   + RECT VIA3 ( 35 -25 ) ( 85 25 )
+   + RECT VIA3 ( 155 -25 ) ( 205 25 )
+   + RECT VIA3 ( 275 -25 ) ( 325 25 )
+   + RECT VIA3 ( 395 -25 ) ( 445 25 ) ;
+ - VIA12SQ_C_950_110_ALL_8_1
+   + RECT M1 ( -475 -30 ) ( 475 30 )
+   + RECT M2 ( -450 -55 ) ( 450 55 )
+   + RECT VIA1 ( -445 -25 ) ( -395 25 )
+   + RECT VIA1 ( -325 -25 ) ( -275 25 )
+   + RECT VIA1 ( -205 -25 ) ( -155 25 )
+   + RECT VIA1 ( -85 -25 ) ( -35 25 )
+   + RECT VIA1 ( 35 -25 ) ( 85 25 )
+   + RECT VIA1 ( 155 -25 ) ( 205 25 )
+   + RECT VIA1 ( 275 -25 ) ( 325 25 )
+   + RECT VIA1 ( 395 -25 ) ( 445 25 ) ;
+ - VIA23SQ_C_950_110_ALL_8_1
+   + RECT M2 ( -475 -30 ) ( 475 30 )
+   + RECT M3 ( -450 -55 ) ( 450 55 )
+   + RECT VIA2 ( -445 -25 ) ( -395 25 )
+   + RECT VIA2 ( -325 -25 ) ( -275 25 )
+   + RECT VIA2 ( -205 -25 ) ( -155 25 )
+   + RECT VIA2 ( -85 -25 ) ( -35 25 )
+   + RECT VIA2 ( 35 -25 ) ( 85 25 )
+   + RECT VIA2 ( 155 -25 ) ( 205 25 )
+   + RECT VIA2 ( 275 -25 ) ( 325 25 )
+   + RECT VIA2 ( 395 -25 ) ( 445 25 ) ;
+ - VIA12SQ_C_350_110_ALL_3_1
+   + RECT M1 ( -175 -30 ) ( 175 30 )
+   + RECT M2 ( -150 -55 ) ( 150 55 )
+   + RECT VIA1 ( -145 -25 ) ( -95 25 )
+   + RECT VIA1 ( -25 -25 ) ( 25 25 )
+   + RECT VIA1 ( 95 -25 ) ( 145 25 ) ;
+ - VIA23SQ_C_350_950_ALL_3_8
+   + RECT M2 ( -175 -450 ) ( 175 450 )
+   + RECT M3 ( -150 -475 ) ( 150 475 )
+   + RECT VIA2 ( -145 -445 ) ( -95 -395 )
+   + RECT VIA2 ( -25 -445 ) ( 25 -395 )
+   + RECT VIA2 ( 95 -445 ) ( 145 -395 )
+   + RECT VIA2 ( -145 -325 ) ( -95 -275 )
+   + RECT VIA2 ( -25 -325 ) ( 25 -275 )
+   + RECT VIA2 ( 95 -325 ) ( 145 -275 )
+   + RECT VIA2 ( -145 -205 ) ( -95 -155 )
+   + RECT VIA2 ( -25 -205 ) ( 25 -155 )
+   + RECT VIA2 ( 95 -205 ) ( 145 -155 )
+   + RECT VIA2 ( -145 -85 ) ( -95 -35 )
+   + RECT VIA2 ( -25 -85 ) ( 25 -35 )
+   + RECT VIA2 ( 95 -85 ) ( 145 -35 )
+   + RECT VIA2 ( -145 35 ) ( -95 85 )
+   + RECT VIA2 ( -25 35 ) ( 25 85 )
+   + RECT VIA2 ( 95 35 ) ( 145 85 )
+   + RECT VIA2 ( -145 155 ) ( -95 205 )
+   + RECT VIA2 ( -25 155 ) ( 25 205 )
+   + RECT VIA2 ( 95 155 ) ( 145 205 )
+   + RECT VIA2 ( -145 275 ) ( -95 325 )
+   + RECT VIA2 ( -25 275 ) ( 25 325 )
+   + RECT VIA2 ( 95 275 ) ( 145 325 )
+   + RECT VIA2 ( -145 395 ) ( -95 445 )
+   + RECT VIA2 ( -25 395 ) ( 25 445 )
+   + RECT VIA2 ( 95 395 ) ( 145 445 ) ;
+ - VIA34LG_C_904_854_ALL_5_5
+   + RECT M3 ( -452 -427 ) ( 452 427 )
+   + RECT M4 ( -452 -427 ) ( 452 427 )
+   + RECT VIA3 ( -422 -422 ) ( -322 -322 )
+   + RECT VIA3 ( -236 -422 ) ( -136 -322 )
+   + RECT VIA3 ( -50 -422 ) ( 50 -322 )
+   + RECT VIA3 ( 136 -422 ) ( 236 -322 )
+   + RECT VIA3 ( 322 -422 ) ( 422 -322 )
+   + RECT VIA3 ( -422 -236 ) ( -322 -136 )
+   + RECT VIA3 ( -236 -236 ) ( -136 -136 )
+   + RECT VIA3 ( -50 -236 ) ( 50 -136 )
+   + RECT VIA3 ( 136 -236 ) ( 236 -136 )
+   + RECT VIA3 ( 322 -236 ) ( 422 -136 )
+   + RECT VIA3 ( -422 -50 ) ( -322 50 )
+   + RECT VIA3 ( -236 -50 ) ( -136 50 )
+   + RECT VIA3 ( -50 -50 ) ( 50 50 )
+   + RECT VIA3 ( 136 -50 ) ( 236 50 )
+   + RECT VIA3 ( 322 -50 ) ( 422 50 )
+   + RECT VIA3 ( -422 136 ) ( -322 236 )
+   + RECT VIA3 ( -236 136 ) ( -136 236 )
+   + RECT VIA3 ( -50 136 ) ( 50 236 )
+   + RECT VIA3 ( 136 136 ) ( 236 236 )
+   + RECT VIA3 ( 322 136 ) ( 422 236 )
+   + RECT VIA3 ( -422 322 ) ( -322 422 )
+   + RECT VIA3 ( -236 322 ) ( -136 422 )
+   + RECT VIA3 ( -50 322 ) ( 50 422 )
+   + RECT VIA3 ( 136 322 ) ( 236 422 )
+   + RECT VIA3 ( 322 322 ) ( 422 422 ) ;
+ - VIA34LG_C_904_1412_ALL_5_8
+   + RECT M3 ( -452 -706 ) ( 452 706 )
+   + RECT M4 ( -452 -706 ) ( 452 706 )
+   + RECT VIA3 ( -422 -701 ) ( -322 -601 )
+   + RECT VIA3 ( -236 -701 ) ( -136 -601 )
+   + RECT VIA3 ( -50 -701 ) ( 50 -601 )
+   + RECT VIA3 ( 136 -701 ) ( 236 -601 )
+   + RECT VIA3 ( 322 -701 ) ( 422 -601 )
+   + RECT VIA3 ( -422 -515 ) ( -322 -415 )
+   + RECT VIA3 ( -236 -515 ) ( -136 -415 )
+   + RECT VIA3 ( -50 -515 ) ( 50 -415 )
+   + RECT VIA3 ( 136 -515 ) ( 236 -415 )
+   + RECT VIA3 ( 322 -515 ) ( 422 -415 )
+   + RECT VIA3 ( -422 -329 ) ( -322 -229 )
+   + RECT VIA3 ( -236 -329 ) ( -136 -229 )
+   + RECT VIA3 ( -50 -329 ) ( 50 -229 )
+   + RECT VIA3 ( 136 -329 ) ( 236 -229 )
+   + RECT VIA3 ( 322 -329 ) ( 422 -229 )
+   + RECT VIA3 ( -422 -143 ) ( -322 -43 )
+   + RECT VIA3 ( -236 -143 ) ( -136 -43 )
+   + RECT VIA3 ( -50 -143 ) ( 50 -43 )
+   + RECT VIA3 ( 136 -143 ) ( 236 -43 )
+   + RECT VIA3 ( 322 -143 ) ( 422 -43 )
+   + RECT VIA3 ( -422 43 ) ( -322 143 )
+   + RECT VIA3 ( -236 43 ) ( -136 143 )
+   + RECT VIA3 ( -50 43 ) ( 50 143 )
+   + RECT VIA3 ( 136 43 ) ( 236 143 )
+   + RECT VIA3 ( 322 43 ) ( 422 143 )
+   + RECT VIA3 ( -422 229 ) ( -322 329 )
+   + RECT VIA3 ( -236 229 ) ( -136 329 )
+   + RECT VIA3 ( -50 229 ) ( 50 329 )
+   + RECT VIA3 ( 136 229 ) ( 236 329 )
+   + RECT VIA3 ( 322 229 ) ( 422 329 )
+   + RECT VIA3 ( -422 415 ) ( -322 515 )
+   + RECT VIA3 ( -236 415 ) ( -136 515 )
+   + RECT VIA3 ( -50 415 ) ( 50 515 )
+   + RECT VIA3 ( 136 415 ) ( 236 515 )
+   + RECT VIA3 ( 322 415 ) ( 422 515 )
+   + RECT VIA3 ( -422 601 ) ( -322 701 )
+   + RECT VIA3 ( -236 601 ) ( -136 701 )
+   + RECT VIA3 ( -50 601 ) ( 50 701 )
+   + RECT VIA3 ( 136 601 ) ( 236 701 )
+   + RECT VIA3 ( 322 601 ) ( 422 701 ) ;
+ - VIA34LG_C_1462_854_ALL_8_5
+   + RECT M3 ( -731 -427 ) ( 731 427 )
+   + RECT M4 ( -731 -427 ) ( 731 427 )
+   + RECT VIA3 ( -701 -422 ) ( -601 -322 )
+   + RECT VIA3 ( -515 -422 ) ( -415 -322 )
+   + RECT VIA3 ( -329 -422 ) ( -229 -322 )
+   + RECT VIA3 ( -143 -422 ) ( -43 -322 )
+   + RECT VIA3 ( 43 -422 ) ( 143 -322 )
+   + RECT VIA3 ( 229 -422 ) ( 329 -322 )
+   + RECT VIA3 ( 415 -422 ) ( 515 -322 )
+   + RECT VIA3 ( 601 -422 ) ( 701 -322 )
+   + RECT VIA3 ( -701 -236 ) ( -601 -136 )
+   + RECT VIA3 ( -515 -236 ) ( -415 -136 )
+   + RECT VIA3 ( -329 -236 ) ( -229 -136 )
+   + RECT VIA3 ( -143 -236 ) ( -43 -136 )
+   + RECT VIA3 ( 43 -236 ) ( 143 -136 )
+   + RECT VIA3 ( 229 -236 ) ( 329 -136 )
+   + RECT VIA3 ( 415 -236 ) ( 515 -136 )
+   + RECT VIA3 ( 601 -236 ) ( 701 -136 )
+   + RECT VIA3 ( -701 -50 ) ( -601 50 )
+   + RECT VIA3 ( -515 -50 ) ( -415 50 )
+   + RECT VIA3 ( -329 -50 ) ( -229 50 )
+   + RECT VIA3 ( -143 -50 ) ( -43 50 )
+   + RECT VIA3 ( 43 -50 ) ( 143 50 )
+   + RECT VIA3 ( 229 -50 ) ( 329 50 )
+   + RECT VIA3 ( 415 -50 ) ( 515 50 )
+   + RECT VIA3 ( 601 -50 ) ( 701 50 )
+   + RECT VIA3 ( -701 136 ) ( -601 236 )
+   + RECT VIA3 ( -515 136 ) ( -415 236 )
+   + RECT VIA3 ( -329 136 ) ( -229 236 )
+   + RECT VIA3 ( -143 136 ) ( -43 236 )
+   + RECT VIA3 ( 43 136 ) ( 143 236 )
+   + RECT VIA3 ( 229 136 ) ( 329 236 )
+   + RECT VIA3 ( 415 136 ) ( 515 236 )
+   + RECT VIA3 ( 601 136 ) ( 701 236 )
+   + RECT VIA3 ( -701 322 ) ( -601 422 )
+   + RECT VIA3 ( -515 322 ) ( -415 422 )
+   + RECT VIA3 ( -329 322 ) ( -229 422 )
+   + RECT VIA3 ( -143 322 ) ( -43 422 )
+   + RECT VIA3 ( 43 322 ) ( 143 422 )
+   + RECT VIA3 ( 229 322 ) ( 329 422 )
+   + RECT VIA3 ( 415 322 ) ( 515 422 )
+   + RECT VIA3 ( 601 322 ) ( 701 422 ) ;
+ - VIA34SQ_C_1430_1430_ALL_12_12
+   + RECT M3 ( -715 -690 ) ( 715 690 )
+   + RECT M4 ( -690 -715 ) ( 690 715 )
+   + RECT VIA3 ( -685 -685 ) ( -635 -635 )
+   + RECT VIA3 ( -565 -685 ) ( -515 -635 )
+   + RECT VIA3 ( -445 -685 ) ( -395 -635 )
+   + RECT VIA3 ( -325 -685 ) ( -275 -635 )
+   + RECT VIA3 ( -205 -685 ) ( -155 -635 )
+   + RECT VIA3 ( -85 -685 ) ( -35 -635 )
+   + RECT VIA3 ( 35 -685 ) ( 85 -635 )
+   + RECT VIA3 ( 155 -685 ) ( 205 -635 )
+   + RECT VIA3 ( 275 -685 ) ( 325 -635 )
+   + RECT VIA3 ( 395 -685 ) ( 445 -635 )
+   + RECT VIA3 ( 515 -685 ) ( 565 -635 )
+   + RECT VIA3 ( 635 -685 ) ( 685 -635 )
+   + RECT VIA3 ( -685 -565 ) ( -635 -515 )
+   + RECT VIA3 ( -565 -565 ) ( -515 -515 )
+   + RECT VIA3 ( -445 -565 ) ( -395 -515 )
+   + RECT VIA3 ( -325 -565 ) ( -275 -515 )
+   + RECT VIA3 ( -205 -565 ) ( -155 -515 )
+   + RECT VIA3 ( -85 -565 ) ( -35 -515 )
+   + RECT VIA3 ( 35 -565 ) ( 85 -515 )
+   + RECT VIA3 ( 155 -565 ) ( 205 -515 )
+   + RECT VIA3 ( 275 -565 ) ( 325 -515 )
+   + RECT VIA3 ( 395 -565 ) ( 445 -515 )
+   + RECT VIA3 ( 515 -565 ) ( 565 -515 )
+   + RECT VIA3 ( 635 -565 ) ( 685 -515 )
+   + RECT VIA3 ( -685 -445 ) ( -635 -395 )
+   + RECT VIA3 ( -565 -445 ) ( -515 -395 )
+   + RECT VIA3 ( -445 -445 ) ( -395 -395 )
+   + RECT VIA3 ( -325 -445 ) ( -275 -395 )
+   + RECT VIA3 ( -205 -445 ) ( -155 -395 )
+   + RECT VIA3 ( -85 -445 ) ( -35 -395 )
+   + RECT VIA3 ( 35 -445 ) ( 85 -395 )
+   + RECT VIA3 ( 155 -445 ) ( 205 -395 )
+   + RECT VIA3 ( 275 -445 ) ( 325 -395 )
+   + RECT VIA3 ( 395 -445 ) ( 445 -395 )
+   + RECT VIA3 ( 515 -445 ) ( 565 -395 )
+   + RECT VIA3 ( 635 -445 ) ( 685 -395 )
+   + RECT VIA3 ( -685 -325 ) ( -635 -275 )
+   + RECT VIA3 ( -565 -325 ) ( -515 -275 )
+   + RECT VIA3 ( -445 -325 ) ( -395 -275 )
+   + RECT VIA3 ( -325 -325 ) ( -275 -275 )
+   + RECT VIA3 ( -205 -325 ) ( -155 -275 )
+   + RECT VIA3 ( -85 -325 ) ( -35 -275 )
+   + RECT VIA3 ( 35 -325 ) ( 85 -275 )
+   + RECT VIA3 ( 155 -325 ) ( 205 -275 )
+   + RECT VIA3 ( 275 -325 ) ( 325 -275 )
+   + RECT VIA3 ( 395 -325 ) ( 445 -275 )
+   + RECT VIA3 ( 515 -325 ) ( 565 -275 )
+   + RECT VIA3 ( 635 -325 ) ( 685 -275 )
+   + RECT VIA3 ( -685 -205 ) ( -635 -155 )
+   + RECT VIA3 ( -565 -205 ) ( -515 -155 )
+   + RECT VIA3 ( -445 -205 ) ( -395 -155 )
+   + RECT VIA3 ( -325 -205 ) ( -275 -155 )
+   + RECT VIA3 ( -205 -205 ) ( -155 -155 )
+   + RECT VIA3 ( -85 -205 ) ( -35 -155 )
+   + RECT VIA3 ( 35 -205 ) ( 85 -155 )
+   + RECT VIA3 ( 155 -205 ) ( 205 -155 )
+   + RECT VIA3 ( 275 -205 ) ( 325 -155 )
+   + RECT VIA3 ( 395 -205 ) ( 445 -155 )
+   + RECT VIA3 ( 515 -205 ) ( 565 -155 )
+   + RECT VIA3 ( 635 -205 ) ( 685 -155 )
+   + RECT VIA3 ( -685 -85 ) ( -635 -35 )
+   + RECT VIA3 ( -565 -85 ) ( -515 -35 )
+   + RECT VIA3 ( -445 -85 ) ( -395 -35 )
+   + RECT VIA3 ( -325 -85 ) ( -275 -35 )
+   + RECT VIA3 ( -205 -85 ) ( -155 -35 )
+   + RECT VIA3 ( -85 -85 ) ( -35 -35 )
+   + RECT VIA3 ( 35 -85 ) ( 85 -35 )
+   + RECT VIA3 ( 155 -85 ) ( 205 -35 )
+   + RECT VIA3 ( 275 -85 ) ( 325 -35 )
+   + RECT VIA3 ( 395 -85 ) ( 445 -35 )
+   + RECT VIA3 ( 515 -85 ) ( 565 -35 )
+   + RECT VIA3 ( 635 -85 ) ( 685 -35 )
+   + RECT VIA3 ( -685 35 ) ( -635 85 )
+   + RECT VIA3 ( -565 35 ) ( -515 85 )
+   + RECT VIA3 ( -445 35 ) ( -395 85 )
+   + RECT VIA3 ( -325 35 ) ( -275 85 )
+   + RECT VIA3 ( -205 35 ) ( -155 85 )
+   + RECT VIA3 ( -85 35 ) ( -35 85 )
+   + RECT VIA3 ( 35 35 ) ( 85 85 )
+   + RECT VIA3 ( 155 35 ) ( 205 85 )
+   + RECT VIA3 ( 275 35 ) ( 325 85 )
+   + RECT VIA3 ( 395 35 ) ( 445 85 )
+   + RECT VIA3 ( 515 35 ) ( 565 85 )
+   + RECT VIA3 ( 635 35 ) ( 685 85 )
+   + RECT VIA3 ( -685 155 ) ( -635 205 )
+   + RECT VIA3 ( -565 155 ) ( -515 205 )
+   + RECT VIA3 ( -445 155 ) ( -395 205 )
+   + RECT VIA3 ( -325 155 ) ( -275 205 )
+   + RECT VIA3 ( -205 155 ) ( -155 205 )
+   + RECT VIA3 ( -85 155 ) ( -35 205 )
+   + RECT VIA3 ( 35 155 ) ( 85 205 )
+   + RECT VIA3 ( 155 155 ) ( 205 205 )
+   + RECT VIA3 ( 275 155 ) ( 325 205 )
+   + RECT VIA3 ( 395 155 ) ( 445 205 )
+   + RECT VIA3 ( 515 155 ) ( 565 205 )
+   + RECT VIA3 ( 635 155 ) ( 685 205 )
+   + RECT VIA3 ( -685 275 ) ( -635 325 )
+   + RECT VIA3 ( -565 275 ) ( -515 325 )
+   + RECT VIA3 ( -445 275 ) ( -395 325 )
+   + RECT VIA3 ( -325 275 ) ( -275 325 )
+   + RECT VIA3 ( -205 275 ) ( -155 325 )
+   + RECT VIA3 ( -85 275 ) ( -35 325 )
+   + RECT VIA3 ( 35 275 ) ( 85 325 )
+   + RECT VIA3 ( 155 275 ) ( 205 325 )
+   + RECT VIA3 ( 275 275 ) ( 325 325 )
+   + RECT VIA3 ( 395 275 ) ( 445 325 )
+   + RECT VIA3 ( 515 275 ) ( 565 325 )
+   + RECT VIA3 ( 635 275 ) ( 685 325 )
+   + RECT VIA3 ( -685 395 ) ( -635 445 )
+   + RECT VIA3 ( -565 395 ) ( -515 445 )
+   + RECT VIA3 ( -445 395 ) ( -395 445 )
+   + RECT VIA3 ( -325 395 ) ( -275 445 )
+   + RECT VIA3 ( -205 395 ) ( -155 445 )
+   + RECT VIA3 ( -85 395 ) ( -35 445 )
+   + RECT VIA3 ( 35 395 ) ( 85 445 )
+   + RECT VIA3 ( 155 395 ) ( 205 445 )
+   + RECT VIA3 ( 275 395 ) ( 325 445 )
+   + RECT VIA3 ( 395 395 ) ( 445 445 )
+   + RECT VIA3 ( 515 395 ) ( 565 445 )
+   + RECT VIA3 ( 635 395 ) ( 685 445 )
+   + RECT VIA3 ( -685 515 ) ( -635 565 )
+   + RECT VIA3 ( -565 515 ) ( -515 565 )
+   + RECT VIA3 ( -445 515 ) ( -395 565 )
+   + RECT VIA3 ( -325 515 ) ( -275 565 )
+   + RECT VIA3 ( -205 515 ) ( -155 565 )
+   + RECT VIA3 ( -85 515 ) ( -35 565 )
+   + RECT VIA3 ( 35 515 ) ( 85 565 )
+   + RECT VIA3 ( 155 515 ) ( 205 565 )
+   + RECT VIA3 ( 275 515 ) ( 325 565 )
+   + RECT VIA3 ( 395 515 ) ( 445 565 )
+   + RECT VIA3 ( 515 515 ) ( 565 565 )
+   + RECT VIA3 ( 635 515 ) ( 685 565 )
+   + RECT VIA3 ( -685 635 ) ( -635 685 )
+   + RECT VIA3 ( -565 635 ) ( -515 685 )
+   + RECT VIA3 ( -445 635 ) ( -395 685 )
+   + RECT VIA3 ( -325 635 ) ( -275 685 )
+   + RECT VIA3 ( -205 635 ) ( -155 685 )
+   + RECT VIA3 ( -85 635 ) ( -35 685 )
+   + RECT VIA3 ( 35 635 ) ( 85 685 )
+   + RECT VIA3 ( 155 635 ) ( 205 685 )
+   + RECT VIA3 ( 275 635 ) ( 325 685 )
+   + RECT VIA3 ( 395 635 ) ( 445 685 )
+   + RECT VIA3 ( 515 635 ) ( 565 685 )
+   + RECT VIA3 ( 635 635 ) ( 685 685 ) ;
+ - VIA34LG_C_718_1412_ALL_4_8
+   + RECT M3 ( -359 -706 ) ( 359 706 )
+   + RECT M4 ( -359 -706 ) ( 359 706 )
+   + RECT VIA3 ( -329 -701 ) ( -229 -601 )
+   + RECT VIA3 ( -143 -701 ) ( -43 -601 )
+   + RECT VIA3 ( 43 -701 ) ( 143 -601 )
+   + RECT VIA3 ( 229 -701 ) ( 329 -601 )
+   + RECT VIA3 ( -329 -515 ) ( -229 -415 )
+   + RECT VIA3 ( -143 -515 ) ( -43 -415 )
+   + RECT VIA3 ( 43 -515 ) ( 143 -415 )
+   + RECT VIA3 ( 229 -515 ) ( 329 -415 )
+   + RECT VIA3 ( -329 -329 ) ( -229 -229 )
+   + RECT VIA3 ( -143 -329 ) ( -43 -229 )
+   + RECT VIA3 ( 43 -329 ) ( 143 -229 )
+   + RECT VIA3 ( 229 -329 ) ( 329 -229 )
+   + RECT VIA3 ( -329 -143 ) ( -229 -43 )
+   + RECT VIA3 ( -143 -143 ) ( -43 -43 )
+   + RECT VIA3 ( 43 -143 ) ( 143 -43 )
+   + RECT VIA3 ( 229 -143 ) ( 329 -43 )
+   + RECT VIA3 ( -329 43 ) ( -229 143 )
+   + RECT VIA3 ( -143 43 ) ( -43 143 )
+   + RECT VIA3 ( 43 43 ) ( 143 143 )
+   + RECT VIA3 ( 229 43 ) ( 329 143 )
+   + RECT VIA3 ( -329 229 ) ( -229 329 )
+   + RECT VIA3 ( -143 229 ) ( -43 329 )
+   + RECT VIA3 ( 43 229 ) ( 143 329 )
+   + RECT VIA3 ( 229 229 ) ( 329 329 )
+   + RECT VIA3 ( -329 415 ) ( -229 515 )
+   + RECT VIA3 ( -143 415 ) ( -43 515 )
+   + RECT VIA3 ( 43 415 ) ( 143 515 )
+   + RECT VIA3 ( 229 415 ) ( 329 515 )
+   + RECT VIA3 ( -329 601 ) ( -229 701 )
+   + RECT VIA3 ( -143 601 ) ( -43 701 )
+   + RECT VIA3 ( 43 601 ) ( 143 701 )
+   + RECT VIA3 ( 229 601 ) ( 329 701 ) ;
+ - VIA12SQ_C_1_3 + VIARULE VIA12SQ_C
+   + CUTSIZE 50 50
+   + LAYERS M1 VIA1 M2
+   + CUTSPACING 70 70
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 1 3
+   + PATTERN 1_E ;
+ - VIA12SQ_C_1_8 + VIARULE VIA12SQ_C
+   + CUTSIZE 50 50
+   + LAYERS M1 VIA1 M2
+   + CUTSPACING 70 70
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 1 8
+   + PATTERN 1_R2F ;
+ - VIA12BAR_C_1_11 + VIARULE VIA12BAR_C
+   + CUTSIZE 50 100
+   + LAYERS M1 VIA1 M2
+   + CUTSPACING 86 86
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 1 11
+   + PATTERN 1_R2FE ;
+ - VIA23SQ_C_1_8 + VIARULE VIA23SQ_C
+   + CUTSIZE 50 50
+   + LAYERS M2 VIA2 M3
+   + CUTSPACING 70 70
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 1 8
+   + PATTERN 1_R2F ;
+ - VIA23SQ_C_8_3 + VIARULE VIA23SQ_C
+   + CUTSIZE 50 50
+   + LAYERS M2 VIA2 M3
+   + CUTSPACING 70 70
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 8 3
+   + PATTERN 8_E ;
+ - VIA23BAR_C_1_11 + VIARULE VIA23BAR_C
+   + CUTSIZE 50 100
+   + LAYERS M2 VIA2 M3
+   + CUTSPACING 86 86
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 1 11
+   + PATTERN 1_R2FE ;
+ - VIA23BAR_C_8_3 + VIARULE VIA23BAR_C
+   + CUTSIZE 50 100
+   + LAYERS M2 VIA2 M3
+   + CUTSPACING 86 86
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 8 3
+   + PATTERN 8_E ;
+ - VIA34SQ_C_1_8 + VIARULE VIA34SQ_C
+   + CUTSIZE 50 50
+   + LAYERS M3 VIA3 M4
+   + CUTSPACING 70 70
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 1 8
+   + PATTERN 1_R2F ;
+ - VIA34SQ_C_12_12 + VIARULE VIA34SQ_C
+   + CUTSIZE 50 50
+   + LAYERS M3 VIA3 M4
+   + CUTSPACING 70 70
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 12 12
+   + PATTERN C_R3F ;
+ - VIA34BAR_C_1_11 + VIARULE VIA34BAR_C
+   + CUTSIZE 50 100
+   + LAYERS M3 VIA3 M4
+   + CUTSPACING 86 86
+   + ENCLOSURE 30 5 5 30
+   + ROWCOL 1 11
+   + PATTERN 1_R2FE ;
+ - VIA34LG_C_5_5 + VIARULE VIA34LG_C
+   + CUTSIZE 100 100
+   + LAYERS M3 VIA3 M4
+   + CUTSPACING 86 86
+   + ENCLOSURE 30 5 30 5
+   + ROWCOL 5 5
+   + PATTERN 5_F8 ;
+ - VIA34LG_C_5_8 + VIARULE VIA34LG_C
+   + CUTSIZE 100 100
+   + LAYERS M3 VIA3 M4
+   + CUTSPACING 86 86
+   + ENCLOSURE 30 5 30 5
+   + ROWCOL 5 8
+   + PATTERN 5_R2F ;
+ - VIA34LG_C_8_4 + VIARULE VIA34LG_C
+   + CUTSIZE 100 100
+   + LAYERS M3 VIA3 M4
+   + CUTSPACING 86 86
+   + ENCLOSURE 30 5 30 5
+   + ROWCOL 8 4
+   + PATTERN 8_F ;
+ - VIA34LG_C_8_5 + VIARULE VIA34LG_C
+   + CUTSIZE 100 100
+   + LAYERS M3 VIA3 M4
+   + CUTSPACING 86 86
+   + ENCLOSURE 30 5 30 5
+   + ROWCOL 8 5
+   + PATTERN 8_F8 ;
+END VIAS
+COMPONENTS 72 ;
+ - boundarycell!DCAP_HVT!0 DCAP_HVT + SOURCE DIST + FIXED ( 41784 30080 ) N ;
+ - boundarycell!DCAP_HVT!1 DCAP_HVT + SOURCE DIST + FIXED ( 41784 31752 ) FS ;
+ - boundarycell!DCAP_HVT!2 DCAP_HVT + SOURCE DIST + FIXED ( 41784 33424 ) N ;
+ - boundarycell!DCAP_HVT!3 DCAP_HVT + SOURCE DIST + FIXED ( 41784 35096 ) FS ;
+ - boundarycell!DCAP_HVT!4 DCAP_HVT + SOURCE DIST + FIXED ( 41784 36768 ) N ;
+ - boundarycell!DCAP_HVT!5 DCAP_HVT + SOURCE DIST + FIXED ( 41784 38440 ) FS ;
+ - boundarycell!DCAP_HVT!6 DCAP_HVT + SOURCE DIST + FIXED ( 41784 40112 ) N ;
+ - boundarycell!DCAP_HVT!7 DCAP_HVT + SOURCE DIST + FIXED ( 41784 41784 ) FS ;
+ - boundarycell!DCAP_HVT!8 DCAP_HVT + SOURCE DIST + FIXED ( 41784 43456 ) N ;
+ - boundarycell!DCAP_HVT!9 DCAP_HVT + SOURCE DIST + FIXED ( 41784 45128 ) FS ;
+ - boundarycell!DCAP_HVT!10 DCAP_HVT + SOURCE DIST + FIXED ( 41784 46800 ) N ;
+ - boundarycell!DCAP_HVT!11 DCAP_HVT + SOURCE DIST + FIXED ( 41784 48472 ) FS ;
+ - boundarycell!DCAP_HVT!12 DCAP_HVT + SOURCE DIST + FIXED ( 41784 50144 ) N ;
+ - boundarycell!DCAP_HVT!13 DCAP_HVT + SOURCE DIST + FIXED ( 41784 51816 ) FS ;
+ - boundarycell!DCAP_HVT!14 DCAP_HVT + SOURCE DIST + FIXED ( 41784 53488 ) N ;
+ - boundarycell!DCAP_HVT!15 DCAP_HVT + SOURCE DIST + FIXED ( 41784 55160 ) FS ;
+ - boundarycell!DCAP_HVT!16 DCAP_HVT + SOURCE DIST + FIXED ( 41784 56832 ) N ;
+ - boundarycell!DCAP_HVT!17 DCAP_HVT + SOURCE DIST + FIXED ( 41784 58504 ) FS ;
+ - boundarycell!DCAP_HVT!18 DCAP_HVT + SOURCE DIST + FIXED ( 41784 60176 ) N ;
+ - boundarycell!DCAP_HVT!19 DCAP_HVT + SOURCE DIST + FIXED ( 41784 61848 ) FS ;
+ - boundarycell!DCAP_HVT!20 DCAP_HVT + SOURCE DIST + FIXED ( 41784 63520 ) N ;
+ - boundarycell!DCAP_HVT!21 DCAP_HVT + SOURCE DIST + FIXED ( 55312 5000 ) FS ;
+ - boundarycell!DCAP_HVT!22 DCAP_HVT + SOURCE DIST + FIXED ( 55312 6672 ) N ;
+ - boundarycell!DCAP_HVT!23 DCAP_HVT + SOURCE DIST + FIXED ( 55312 8344 ) FS ;
+ - boundarycell!DCAP_HVT!24 DCAP_HVT + SOURCE DIST + FIXED ( 55312 10016 ) N ;
+ - boundarycell!DCAP_HVT!25 DCAP_HVT + SOURCE DIST + FIXED ( 55312 11688 ) FS ;
+ - boundarycell!DCAP_HVT!26 DCAP_HVT + SOURCE DIST + FIXED ( 55312 13360 ) N ;
+ - boundarycell!DCAP_HVT!27 DCAP_HVT + SOURCE DIST + FIXED ( 55312 15032 ) FS ;
+ - boundarycell!DCAP_HVT!28 DCAP_HVT + SOURCE DIST + FIXED ( 55312 16704 ) N ;
+ - boundarycell!DCAP_HVT!29 DCAP_HVT + SOURCE DIST + FIXED ( 55312 18376 ) FS ;
+ - boundarycell!DCAP_HVT!30 DCAP_HVT + SOURCE DIST + FIXED ( 55312 20048 ) N ;
+ - boundarycell!DCAP_HVT!31 DCAP_HVT + SOURCE DIST + FIXED ( 55312 21720 ) FS ;
+ - boundarycell!DCAP_HVT!32 DCAP_HVT + SOURCE DIST + FIXED ( 55312 23392 ) N ;
+ - boundarycell!DCAP_HVT!33 DCAP_HVT + SOURCE DIST + FIXED ( 55312 25064 ) FS ;
+ - boundarycell!DCAP_HVT!34 DCAP_HVT + SOURCE DIST + FIXED ( 55312 26736 ) N ;
+ - boundarycell!DCAP_HVT!35 DCAP_HVT + SOURCE DIST + FIXED ( 55312 28408 ) FS ;
+ - boundarycell!DCAP_HVT!36 DCAP_HVT + SOURCE DIST + FIXED ( 5000 5000 ) FS ;
+ - boundarycell!DCAP_HVT!37 DCAP_HVT + SOURCE DIST + FIXED ( 5000 6672 ) N ;
+ - boundarycell!DCAP_HVT!38 DCAP_HVT + SOURCE DIST + FIXED ( 5000 8344 ) FS ;
+ - boundarycell!DCAP_HVT!39 DCAP_HVT + SOURCE DIST + FIXED ( 5000 10016 ) N ;
+ - boundarycell!DCAP_HVT!40 DCAP_HVT + SOURCE DIST + FIXED ( 5000 11688 ) FS ;
+ - boundarycell!DCAP_HVT!41 DCAP_HVT + SOURCE DIST + FIXED ( 5000 13360 ) N ;
+ - boundarycell!DCAP_HVT!42 DCAP_HVT + SOURCE DIST + FIXED ( 5000 15032 ) FS ;
+ - boundarycell!DCAP_HVT!43 DCAP_HVT + SOURCE DIST + FIXED ( 5000 16704 ) N ;
+ - boundarycell!DCAP_HVT!44 DCAP_HVT + SOURCE DIST + FIXED ( 5000 18376 ) FS ;
+ - boundarycell!DCAP_HVT!45 DCAP_HVT + SOURCE DIST + FIXED ( 5000 20048 ) N ;
+ - boundarycell!DCAP_HVT!46 DCAP_HVT + SOURCE DIST + FIXED ( 5000 21720 ) FS ;
+ - boundarycell!DCAP_HVT!47 DCAP_HVT + SOURCE DIST + FIXED ( 5000 23392 ) N ;
+ - boundarycell!DCAP_HVT!48 DCAP_HVT + SOURCE DIST + FIXED ( 5000 25064 ) FS ;
+ - boundarycell!DCAP_HVT!49 DCAP_HVT + SOURCE DIST + FIXED ( 5000 26736 ) N ;
+ - boundarycell!DCAP_HVT!50 DCAP_HVT + SOURCE DIST + FIXED ( 5000 28408 ) FS ;
+ - boundarycell!DCAP_HVT!51 DCAP_HVT + SOURCE DIST + FIXED ( 5000 30080 ) N ;
+ - boundarycell!DCAP_HVT!52 DCAP_HVT + SOURCE DIST + FIXED ( 5000 31752 ) FS ;
+ - boundarycell!DCAP_HVT!53 DCAP_HVT + SOURCE DIST + FIXED ( 5000 33424 ) N ;
+ - boundarycell!DCAP_HVT!54 DCAP_HVT + SOURCE DIST + FIXED ( 5000 35096 ) FS ;
+ - boundarycell!DCAP_HVT!55 DCAP_HVT + SOURCE DIST + FIXED ( 5000 36768 ) N ;
+ - boundarycell!DCAP_HVT!56 DCAP_HVT + SOURCE DIST + FIXED ( 5000 38440 ) FS ;
+ - boundarycell!DCAP_HVT!57 DCAP_HVT + SOURCE DIST + FIXED ( 5000 40112 ) N ;
+ - boundarycell!DCAP_HVT!58 DCAP_HVT + SOURCE DIST + FIXED ( 5000 41784 ) FS ;
+ - boundarycell!DCAP_HVT!59 DCAP_HVT + SOURCE DIST + FIXED ( 5000 43456 ) N ;
+ - boundarycell!DCAP_HVT!60 DCAP_HVT + SOURCE DIST + FIXED ( 5000 45128 ) FS ;
+ - boundarycell!DCAP_HVT!61 DCAP_HVT + SOURCE DIST + FIXED ( 5000 46800 ) N ;
+ - boundarycell!DCAP_HVT!62 DCAP_HVT + SOURCE DIST + FIXED ( 5000 48472 ) FS ;
+ - boundarycell!DCAP_HVT!63 DCAP_HVT + SOURCE DIST + FIXED ( 5000 50144 ) N ;
+ - boundarycell!DCAP_HVT!64 DCAP_HVT + SOURCE DIST + FIXED ( 5000 51816 ) FS ;
+ - boundarycell!DCAP_HVT!65 DCAP_HVT + SOURCE DIST + FIXED ( 5000 53488 ) N ;
+ - boundarycell!DCAP_HVT!66 DCAP_HVT + SOURCE DIST + FIXED ( 5000 55160 ) FS ;
+ - boundarycell!DCAP_HVT!67 DCAP_HVT + SOURCE DIST + FIXED ( 5000 56832 ) N ;
+ - boundarycell!DCAP_HVT!68 DCAP_HVT + SOURCE DIST + FIXED ( 5000 58504 ) FS ;
+ - boundarycell!DCAP_HVT!69 DCAP_HVT + SOURCE DIST + FIXED ( 5000 60176 ) N ;
+ - boundarycell!DCAP_HVT!70 DCAP_HVT + SOURCE DIST + FIXED ( 5000 61848 ) FS ;
+ - boundarycell!DCAP_HVT!71 DCAP_HVT + SOURCE DIST + FIXED ( 5000 63520 ) N ;
+END COMPONENTS
+PINS 36 ;
+ - VDD + NET VDD + SPECIAL + DIRECTION INPUT + USE POWER
+   + LAYER M3 ( 0 0 ) ( 56 56 )
+   + PLACED ( 0 39340 ) N ;
+ - VSS + NET VSS + SPECIAL + DIRECTION INPUT + USE GROUND
+   + LAYER M3 ( 0 0 ) ( 56 56 )
+   + PLACED ( 0 39036 ) N ;
+ - reset + NET reset + DIRECTION INPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 52700 ) N ;
+ - clk + NET clk + DIRECTION INPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 146 110 )
+   + PLACED ( 0 54497 ) N ;
+ - mem_data_in[7] + NET mem_data_in[7] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 38108 ) N ;
+ - mem_data_in[6] + NET mem_data_in[6] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 37500 ) N ;
+ - mem_data_in[5] + NET mem_data_in[5] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 36892 ) N ;
+ - mem_data_in[4] + NET mem_data_in[4] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 36284 ) N ;
+ - mem_data_in[3] + NET mem_data_in[3] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 35676 ) N ;
+ - mem_data_in[2] + NET mem_data_in[2] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 35068 ) N ;
+ - mem_data_in[1] + NET mem_data_in[1] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 34460 ) N ;
+ - mem_data_in[0] + NET mem_data_in[0] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 33852 ) N ;
+ - mem_data_out[7] + NET mem_data1[7] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 28988 0 ) N ;
+ - mem_data_out[6] + NET mem_data_out[6] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 27772 0 ) N ;
+ - mem_data_out[5] + NET mem_data_out[5] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 26556 0 ) N ;
+ - mem_data_out[4] + NET mem_data_out[4] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 25340 0 ) N ;
+ - mem_data_out[3] + NET mem_data_out[3] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 24124 0 ) N ;
+ - mem_data_out[2] + NET mem_data_out[2] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 22908 0 ) N ;
+ - mem_data_out[1] + NET mem_data_out[1] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 21692 0 ) N ;
+ - mem_data_out[0] + NET mem_data_out[0] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 20476 0 ) N ;
+ - mem_data1[7] + NET mem_data1[7] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 29596 0 ) N ;
+ - mem_data1[6] + NET mem_data_out[6] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 28380 0 ) N ;
+ - mem_data1[5] + NET mem_data_out[5] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 27164 0 ) N ;
+ - mem_data1[4] + NET mem_data_out[4] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 25948 0 ) N ;
+ - mem_data1[3] + NET mem_data_out[3] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 24732 0 ) N ;
+ - mem_data1[2] + NET mem_data_out[2] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 23516 0 ) N ;
+ - mem_data1[1] + NET mem_data_out[1] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 22300 0 ) N ;
+ - mem_data1[0] + NET mem_data_out[0] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M4 ( 0 0 ) ( 56 286 )
+   + PLACED ( 21084 0 ) N ;
+ - mem_data2[7] + NET mem_data2[7] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 48140 ) N ;
+ - mem_data2[6] + NET mem_data2[6] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 47532 ) N ;
+ - mem_data2[5] + NET mem_data2[5] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 46924 ) N ;
+ - mem_data2[4] + NET mem_data2[4] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 46316 ) N ;
+ - mem_data2[3] + NET mem_data2[3] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 45708 ) N ;
+ - mem_data2[2] + NET mem_data2[2] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 45100 ) N ;
+ - mem_data2[1] + NET mem_data2[1] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 44492 ) N ;
+ - mem_data2[0] + NET mem_data2[0] + DIRECTION OUTPUT + USE SIGNAL
+   + LAYER M3 ( 0 0 ) ( 286 56 )
+   + PLACED ( 0 43884 ) N ;
+END PINS
+PINPROPERTIES 34 ;
+ - PIN reset
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN clk
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_in[7]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_in[6]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_in[5]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_in[4]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_in[3]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_in[2]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_in[1]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_in[0]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data_out[7]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data_out[6]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data_out[5]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data_out[4]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data_out[3]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data_out[2]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data_out[1]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data_out[0]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data1[7]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data1[6]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data1[5]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data1[4]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data1[3]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data1[2]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data1[1]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data1[0]
+   + PROPERTY ACCESS_DIRECTION "0 bottom" ;
+ - PIN mem_data2[7]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data2[6]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data2[5]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data2[4]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data2[3]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data2[2]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data2[1]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+ - PIN mem_data2[0]
+   + PROPERTY ACCESS_DIRECTION "0 left" ;
+END PINPROPERTIES
+SPECIALNETS 2 ;
+ - VDD
+   ( PIN VDD )
+   ( * VDD )
+   + ROUTED M4 1500 + SHAPE RING ( 3550 2800 ) ( * 67392 )
+   NEW M3 1500 + SHAPE RING ( 2800 66642 ) ( 44744 * )
+   NEW M4 1500 + SHAPE RING ( 43994 30780 ) ( * 67392 )
+   NEW M3 1500 + SHAPE RING ( 43244 31530 ) ( 58272 * )
+   NEW M4 1500 + SHAPE RING ( 57522 2800 ) ( * 32280 )
+   NEW M3 1500 + SHAPE RING ( 2800 3550 ) ( 58272 * )
+   NEW M3 56 + SHAPE RING ( 3550 66642 ) VIA34SQ_C_12_12 DO 1 BY 2 STEP 0 -63092
+   NEW M3 56 + SHAPE RING ( 43994 66642 ) VIA34SQ_C_12_12 DO 1 BY 2 STEP 0 -35112
+   NEW M3 56 + SHAPE RING ( 57522 31530 ) VIA34SQ_C_12_12 DO 1 BY 2 STEP 0 -27980
+   NEW M4 1000 + SHAPE STRIPE ( 15032 2800 ) ( * 67392 )
+   NEW M4 1000 + SHAPE STRIPE ( 25064 2800 ) ( * 67392 )
+   NEW M4 1000 + SHAPE STRIPE ( 35096 2800 ) ( * 67392 )
+   NEW M4 1000 + SHAPE STRIPE ( 45128 2800 ) ( * 32280 )
+   NEW M4 1000 + SHAPE STRIPE ( 55160 2800 ) ( * 32280 )
+   NEW M3 1000 + SHAPE STRIPE ( 2800 15032 ) ( 58272 * )
+   NEW M3 1000 + SHAPE STRIPE ( 2800 25064 ) ( 58272 * )
+   NEW M3 1000 + SHAPE STRIPE ( 2800 35096 ) ( 44744 * )
+   NEW M3 1000 + SHAPE STRIPE ( 2800 45128 ) ( 44744 * )
+   NEW M3 1000 + SHAPE STRIPE ( 2800 55160 ) ( 44744 * )
+   NEW M3 56 + SHAPE STRIPE ( 15032 15032 ) VIA34LG_C_5_5 DO 5 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 15032 25064 ) VIA34LG_C_5_5 DO 5 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 15032 35096 ) VIA34LG_C_5_5 DO 3 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 15032 45128 ) VIA34LG_C_5_5 DO 3 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 15032 55160 ) VIA34LG_C_5_5 DO 3 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 15032 3550 ) VIA34LG_C_8_5 DO 5 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 3550 15032 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 53972 0
+   NEW M3 56 + SHAPE STRIPE ( 3550 25064 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 53972 0
+   NEW M3 56 + SHAPE STRIPE ( 45193 31530 ) VIA34LG_C_8_4
+   NEW M3 56 + SHAPE STRIPE ( 55160 31530 ) VIA34LG_C_8_5
+   NEW M3 56 + SHAPE STRIPE ( 3550 35096 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 40444 0
+   NEW M3 56 + SHAPE STRIPE ( 3550 45128 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 40444 0
+   NEW M3 56 + SHAPE STRIPE ( 3550 55160 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 40444 0
+   NEW M3 56 + SHAPE STRIPE ( 15032 66642 ) VIA34LG_C_8_5 DO 3 BY 1 STEP 10032 0
+   NEW M1 60 + SHAPE IOWIRE ( 2800 5000 ) ( 58272 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 8344 ) ( 58272 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 11688 ) ( 58272 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 15032 ) ( 58272 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 18376 ) ( 58272 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 21720 ) ( 58272 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 25064 ) ( 58272 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 28408 ) ( 58272 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 31752 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 35096 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 38440 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 41784 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 45128 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 48472 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 51816 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 55160 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 58504 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 61848 ) ( 44744 * )
+   NEW M1 60 + SHAPE IOWIRE ( 2800 65192 ) ( 44744 * )
+   NEW M1 50 + SHAPE IOWIRE ( 3550 5000 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 5000 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 5000 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 5000 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 45128 5000 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 55160 5000 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 57522 5000 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 8344 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 8344 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 8344 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 8344 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 45128 8344 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 55160 8344 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 57522 8344 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 11688 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 11688 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 11688 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 11688 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 45128 11688 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 55160 11688 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 57522 11688 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 18376 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 18376 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 18376 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 18376 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 45128 18376 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 55160 18376 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 57522 18376 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 21720 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 21720 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 21720 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 21720 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 45128 21720 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 55160 21720 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 57522 21720 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 28408 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 28408 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 28408 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 28408 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 45128 28408 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 55160 28408 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 57522 28408 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 31752 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 31752 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 31752 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 31752 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 3550 38440 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 38440 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 38440 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 38440 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 43994 38440 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 41784 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 41784 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 41784 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 41784 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 43994 41784 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 48472 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 48472 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 48472 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 48472 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 43994 48472 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 51816 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 51816 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 51816 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 51816 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 43994 51816 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 58504 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 58504 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 58504 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 58504 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 43994 58504 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 61848 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 61848 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 61848 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 61848 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 43994 61848 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 3550 65192 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 15032 65192 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 25064 65192 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 35096 65192 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 43994 65192 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M2 440 + SHAPE STRIPE ( 6976 2800 ) ( * 67392 )
+   NEW M2 440 + SHAPE STRIPE ( 27040 2800 ) ( * 67392 )
+   NEW M2 440 + SHAPE STRIPE ( 47104 2800 ) ( * 32280 )
+   NEW M2 56 + SHAPE STRIPE ( 6976 3550 ) VIA23BAR_C_8_3 DO 1 BY 2 STEP 0 63092
+   NEW M2 56 + SHAPE STRIPE ( 27040 3550 ) VIA23BAR_C_8_3 DO 1 BY 2 STEP 0 63092
+   NEW M2 56 + SHAPE STRIPE ( 47104 3550 ) VIA23BAR_C_8_3 DO 1 BY 2 STEP 0 27980
+   NEW M1 50 + SHAPE STRIPE ( 6976 5000 ) VIA12SQ_C_1_3 DO 3 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 8344 ) VIA12SQ_C_1_3 DO 3 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 11688 ) VIA12SQ_C_1_3 DO 3 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 6976 15032 ) VIA23SQ_C_8_3 DO 3 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 15032 ) VIA12SQ_C_1_3 DO 3 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 18376 ) VIA12SQ_C_1_3 DO 3 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 21720 ) VIA12SQ_C_1_3 DO 3 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 6976 25064 ) VIA23SQ_C_8_3 DO 3 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 25064 ) VIA12SQ_C_1_3 DO 3 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 28408 ) VIA12SQ_C_1_3 DO 3 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 31752 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 6976 35096 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 35096 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 38440 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 41784 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 6976 45128 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 45128 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 48472 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 51816 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 6976 55160 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 55160 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 58504 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 61848 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 6976 65192 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   + USE POWER ;
+ - VSS
+   ( PIN VSS )
+   ( * VSS )
+   + ROUTED M4 1500 + SHAPE RING ( 1450 700 ) ( * 69492 )
+   NEW M3 1500 + SHAPE RING ( 700 68742 ) ( 46844 * )
+   NEW M4 1500 + SHAPE RING ( 46094 32880 ) ( * 69492 )
+   NEW M3 1500 + SHAPE RING ( 45344 33630 ) ( 60372 * )
+   NEW M4 1500 + SHAPE RING ( 59622 700 ) ( * 34380 )
+   NEW M3 1500 + SHAPE RING ( 700 1450 ) ( 60372 * )
+   NEW M3 56 + SHAPE RING ( 1450 68742 ) VIA34SQ_C_12_12 DO 1 BY 2 STEP 0 -67292
+   NEW M3 56 + SHAPE RING ( 46094 68742 ) VIA34SQ_C_12_12 DO 1 BY 2 STEP 0 -35112
+   NEW M3 56 + SHAPE RING ( 59622 33630 ) VIA34SQ_C_12_12 DO 1 BY 2 STEP 0 -32180
+   NEW M4 1000 + SHAPE STRIPE ( 10168 700 ) ( * 69492 )
+   NEW M4 1000 + SHAPE STRIPE ( 20200 700 ) ( * 69492 )
+   NEW M4 1000 + SHAPE STRIPE ( 30232 700 ) ( * 69492 )
+   NEW M4 1000 + SHAPE STRIPE ( 40264 700 ) ( * 69492 )
+   NEW M4 1000 + SHAPE STRIPE ( 50296 700 ) ( * 34380 )
+   NEW M3 1000 + SHAPE STRIPE ( 700 10168 ) ( 60372 * )
+   NEW M3 1000 + SHAPE STRIPE ( 700 20200 ) ( 60372 * )
+   NEW M3 1000 + SHAPE STRIPE ( 700 30232 ) ( 42544 * )
+   NEW M3 1000 + SHAPE STRIPE ( 700 40264 ) ( 46844 * )
+   NEW M3 1000 + SHAPE STRIPE ( 700 50296 ) ( 46844 * )
+   NEW M3 1000 + SHAPE STRIPE ( 700 60328 ) ( 46844 * )
+   NEW M3 56 + SHAPE STRIPE ( 10168 10168 ) VIA34LG_C_5_5 DO 5 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 10168 20200 ) VIA34LG_C_5_5 DO 5 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 10168 30232 ) VIA34LG_C_5_5 DO 4 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 10168 40264 ) VIA34LG_C_5_5 DO 4 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 10168 50296 ) VIA34LG_C_5_5 DO 4 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 10168 60328 ) VIA34LG_C_5_5 DO 4 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 10168 1450 ) VIA34LG_C_8_5 DO 5 BY 1 STEP 10032 0
+   NEW M3 56 + SHAPE STRIPE ( 1450 10168 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 58172 0
+   NEW M3 56 + SHAPE STRIPE ( 1450 20200 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 58172 0
+   NEW M3 56 + SHAPE STRIPE ( 1450 30232 ) VIA34LG_C_5_8
+   NEW M3 56 + SHAPE STRIPE ( 50296 33630 ) VIA34LG_C_8_5
+   NEW M3 56 + SHAPE STRIPE ( 1450 40264 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 44644 0
+   NEW M3 56 + SHAPE STRIPE ( 1450 50296 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 44644 0
+   NEW M3 56 + SHAPE STRIPE ( 1450 60328 ) VIA34LG_C_5_8 DO 2 BY 1 STEP 44644 0
+   NEW M3 56 + SHAPE STRIPE ( 10168 68742 ) VIA34LG_C_8_5 DO 4 BY 1 STEP 10032 0
+   NEW M1 60 + SHAPE IOWIRE ( 700 6672 ) ( 60372 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 10016 ) ( 60372 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 13360 ) ( 60372 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 16704 ) ( 60372 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 20048 ) ( 60372 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 23392 ) ( 60372 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 26736 ) ( 60372 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 30080 ) ( 60372 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 33424 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 36768 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 40112 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 43456 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 46800 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 50144 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 53488 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 56832 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 60176 ) ( 46844 * )
+   NEW M1 60 + SHAPE IOWIRE ( 700 63520 ) ( 46844 * )
+   NEW M1 50 + SHAPE IOWIRE ( 1450 6672 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 6672 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 6672 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 6672 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 6672 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 50296 6672 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 59622 6672 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 13360 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 13360 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 13360 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 13360 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 13360 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 50296 13360 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 59622 13360 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 16704 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 16704 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 16704 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 16704 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 16704 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 50296 16704 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 59622 16704 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 23392 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 23392 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 23392 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 23392 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 23392 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 50296 23392 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 59622 23392 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 26736 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 26736 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 26736 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 26736 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 26736 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 50296 26736 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 59622 26736 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 50296 30080 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 59622 30080 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 33424 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 33424 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 33424 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 33424 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 33424 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 1450 36768 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 36768 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 36768 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 36768 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 36768 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 46094 36768 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 43456 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 43456 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 43456 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 43456 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 43456 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 46094 43456 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 46800 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 46800 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 46800 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 46800 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 46800 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 46094 46800 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 53488 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 53488 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 53488 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 53488 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 53488 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 46094 53488 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 56832 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 56832 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 56832 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 56832 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 56832 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 46094 56832 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 1450 63520 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M1 50 + SHAPE IOWIRE ( 10168 63520 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 20200 63520 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 30232 63520 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 40264 63520 ) VIA12SQ_C_1_8 VIA23SQ_C_1_8 VIA34SQ_C_1_8
+   NEW M1 50 + SHAPE IOWIRE ( 46094 63520 ) VIA12BAR_C_1_11 VIA23BAR_C_1_11 VIA34BAR_C_1_11
+   NEW M2 440 + SHAPE STRIPE ( 17008 700 ) ( * 69492 )
+   NEW M2 440 + SHAPE STRIPE ( 37072 700 ) ( * 69492 )
+   NEW M2 56 + SHAPE STRIPE ( 17008 1450 ) VIA23BAR_C_8_3 DO 1 BY 2 STEP 0 67292
+   NEW M2 56 + SHAPE STRIPE ( 37072 1450 ) VIA23BAR_C_8_3 DO 1 BY 2 STEP 0 67292
+   NEW M1 50 + SHAPE STRIPE ( 17008 6672 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 17008 10168 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 10016 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 13360 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 16704 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 17008 20200 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 20048 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 23392 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 26736 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 17008 30232 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 30080 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 33424 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 36768 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 17008 40264 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 40112 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 43456 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 46800 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 17008 50296 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 50144 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 53488 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 56832 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M2 56 + SHAPE STRIPE ( 17008 60328 ) VIA23SQ_C_8_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 60176 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   NEW M1 50 + SHAPE STRIPE ( 17008 63520 ) VIA12SQ_C_1_3 DO 2 BY 1 STEP 20064 0
+   + USE GROUND ;
+END SPECIALNETS
+NETS 2 ;
+ - VDD
+   + USE POWER ;
+ - VSS
+   + USE GROUND ;
+END NETS
+END DESIGN

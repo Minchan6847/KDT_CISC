@@ -1,0 +1,63 @@
+****************************************
+Report : design
+        -nosplit
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:10 2026
+****************************************
+
+Total number of std cells in library : 1077
+Total number of dont_use lib cells   : 208
+Total number of dont_touch lib cells : 208
+Total number of buffers              : 77
+Total number of inverters            : 45
+Total number of flip-flops           : 318
+Total number of latches              : 36
+Total number of ICGs                 : 36
+
+Cell Instance Type  Count         Area
+--------------------------------------
+TOTAL LEAF CELLS      636  1814.334016
+Standard cells        636  1814.334016
+Hard macro cells        0     0.000000
+Soft macro cells        0     0.000000
+Always on cells         0     0.000000
+Physical only          72    91.491840
+Fixed cells            72    91.491840
+Moveable cells        564  1722.842176
+Sequential             94   648.321344
+Buffer/inverter        99   173.072064
+ICG cells               0     0.000000
+
+Logic Hierarchies                    : 1
+Design Masters count                 : 93
+Total Flat nets count                : 550
+Total FloatingNets count             : 0
+Total no of Ports                    : 36
+Number of Master Clocks in design    : 1
+Number of Generated Clocks in design : 2
+Number of Path Groups in design      : 12 (6 of them Non Default)
+Number of Scan Chains in design      : 0
+List of Modes                        : func
+List of Corners                      : 0p78v, 0p78v_bc, 0p85v, 0p85v_bc, 1p05v, 1p05v_bc
+List of Scenarios                    : func_0p78v, func_0p78v_bc, func_0p85v, func_0p85v_bc, func_1p05v, func_1p05v_bc
+
+Core Area                            : 2599.130688
+Chip Area                            : 3811.770688
+Total Site Row Area                  : 2599.131
+Number of Blockages                  : 0
+Total area of Blockages              : 0.000
+Number of Power Domains              : 1
+Number of Voltage Areas              : 1
+Number of Group Bounds               : 0
+Number of Exclusive MoveBounds       : 0
+Number of Hard or Soft MoveBounds    : 0
+Number of Multibit Registers         : 0
+Number of Multibit LS/ISO Cells      : 0
+Number of Top Level RP Groups        : 0
+Number of Tech Layers                : 71 (60 of them have unknown routing dir.)
+
+Total wire length                    : 0.000000 micron
+Total number of wires                : 0
+Total number of contacts             : 691
+1

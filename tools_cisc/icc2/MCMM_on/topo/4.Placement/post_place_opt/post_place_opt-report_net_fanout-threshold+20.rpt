@@ -1,0 +1,16 @@
+****************************************
+Report : net_fanout
+        -threshold
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:04 2026
+****************************************
+
+NetName                Fanout Driver
+-------                ------ ------
+clk                        38 clk
+sig_n_clk                  57 clk_gen1/U1/Y
+n571                       29 U285/Y
+n573                       24 U287/Y
+n578                       20 U323/Y
+1

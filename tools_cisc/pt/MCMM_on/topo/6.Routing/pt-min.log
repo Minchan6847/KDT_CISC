@@ -1,0 +1,3113 @@
+
+                                 PrimeTime (R)
+
+               Version L-2016.06-SP2 for linux64 - Aug 25, 2016 
+
+                    Copyright (c) 1988 - 2016 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+
+Warning: no aliases matched 'q' (CMD-029)
+#set upf_create_implicit_supply_sets false
+puts "RM-Info: Running script [info script]\n"
+RM-Info: Running script ./rm_setup/common_setup.tcl
+
+##########################################################################################
+# Variables common to all reference methodology scripts
+# Script: common_setup.tcl
+# Version: G-2012.06 (July 2, 2012)
+# Copyright (C) 2007-2012 Synopsys, Inc. All rights reserved.
+##########################################################################################
+set wd [pwd]
+/home/user/Desktop/all_lab_student/tools_cisc/pt
+set DESIGN_NAME "cisc" ;#  The name of the top-level design
+cisc
+# Script to set the DESIGN_REF_DATA_PATH and SPEF_PATH variables
+source -echo -verbose ./rm_setup/design_ref_data_path/design_ref_data_path.tcl
+set DESIGN_REF_DATA_PATH "../icc2/MCMM_on/topo/write_6.Routing"
+../icc2/MCMM_on/topo/write_6.Routing
+set SPEF_PATH "../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/6.Routing/spef"
+../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/6.Routing/spef
+../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/6.Routing/spef
+../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/6.Routing/spef
+#  Absolute path prefix variable for library/design data.
+#  Use this variable to prefix the common absolute path
+#  to the common variables defined below.
+#  Absolute paths are mandatory for hierarchical
+#  reference methodology flow.
+set INPUT_FORMAT ""
+##########################################################################################
+# Hierarchical Flow Design Variables
+##########################################################################################
+set HIERARCHICAL_DESIGNS "" ;# List of hierarchical block design names "DesignA DesignB" ...
+set HIERARCHICAL_CELLS ""
+##########################################################################################
+# Library Setup Variables
+##########################################################################################
+# For the following variables, use a blank space to separate multiple entries.
+# Example: set TARGET_LIBRARY_FILES "lib1.db lib2.db lib3.db"
+set skip_local_link_library true
+true
+set ADDITIONAL_SEARCH_PATH [list   $DESIGN_REF_DATA_PATH/netlist   $DESIGN_REF_DATA_PATH/upf   $DESIGN_REF_DATA_PATH/sdc   $DESIGN_REF_DATA_PATH/cisc_fp_dir   $SPEF_PATH   ../../lib/stdcell_hvt/db_nldm_gm   ../../lib/stdcell_rvt/db_nldm   ../../lib/stdcell_lvt/db_nldm   ../../tech/star_rcxt]
+../icc2/MCMM_on/topo/write_6.Routing/netlist ../icc2/MCMM_on/topo/write_6.Routing/upf ../icc2/MCMM_on/topo/write_6.Routing/sdc ../icc2/MCMM_on/topo/write_6.Routing/cisc_fp_dir ../starrc/STARRC-RM_Q-2019.12-SP4/MCMM_on/topo/6.Routing/spef ../../lib/stdcell_hvt/db_nldm_gm ../../lib/stdcell_rvt/db_nldm ../../lib/stdcell_lvt/db_nldm ../../tech/star_rcxt
+set hvt_libs "saed32hvt_tt0p78v125c.db saed32hvt_tt0p85v125c.db saed32hvt_tt1p05v125c.db saed32hvt_ulvl_tt0p78v125c_i0p78v.db saed32hvt_ulvl_tt0p85v125c_i0p85v.db saed32hvt_ulvl_tt1p05v125c_i0p78v.db saed32hvt_dlvl_tt0p78v125c_i0p78v.db saed32hvt_dlvl_tt0p85v125c_i0p85v.db saed32hvt_pg_tt0p78v125c.db saed32hvt_pg_tt0p85v125c.db saed32hvt_pg_tt1p05v125c.db"
+saed32hvt_tt0p78v125c.db saed32hvt_tt0p85v125c.db saed32hvt_tt1p05v125c.db saed32hvt_ulvl_tt0p78v125c_i0p78v.db saed32hvt_ulvl_tt0p85v125c_i0p85v.db saed32hvt_ulvl_tt1p05v125c_i0p78v.db saed32hvt_dlvl_tt0p78v125c_i0p78v.db saed32hvt_dlvl_tt0p85v125c_i0p85v.db saed32hvt_pg_tt0p78v125c.db saed32hvt_pg_tt0p85v125c.db saed32hvt_pg_tt1p05v125c.db
+set rvt_libs "saed32rvt_tt0p78v125c.db saed32rvt_tt0p85v125c.db saed32rvt_tt1p05v125c.db saed32rvt_ulvl_tt0p78v125c_i0p78v.db saed32rvt_ulvl_tt0p85v125c_i0p85v.db saed32rvt_ulvl_tt1p05v125c_i0p78v.db saed32rvt_dlvl_tt0p78v125c_i0p78v.db saed32rvt_dlvl_tt0p85v125c_i0p85v.db saed32rvt_pg_tt0p78v125c.db saed32rvt_pg_tt0p85v125c.db saed32rvt_pg_tt1p05v125c.db"
+saed32rvt_tt0p78v125c.db saed32rvt_tt0p85v125c.db saed32rvt_tt1p05v125c.db saed32rvt_ulvl_tt0p78v125c_i0p78v.db saed32rvt_ulvl_tt0p85v125c_i0p85v.db saed32rvt_ulvl_tt1p05v125c_i0p78v.db saed32rvt_dlvl_tt0p78v125c_i0p78v.db saed32rvt_dlvl_tt0p85v125c_i0p85v.db saed32rvt_pg_tt0p78v125c.db saed32rvt_pg_tt0p85v125c.db saed32rvt_pg_tt1p05v125c.db
+set lvt_libs "saed32lvt_tt0p78v125c.db saed32lvt_tt0p85v125c.db saed32lvt_tt1p05v125c.db saed32lvt_ulvl_tt0p78v125c_i0p78v.db saed32lvt_ulvl_tt0p85v125c_i0p85v.db saed32lvt_ulvl_tt1p05v125c_i0p78v.db saed32lvt_dlvl_tt0p78v125c_i0p78v.db saed32lvt_dlvl_tt0p85v125c_i0p85v.db saed32lvt_pg_tt0p78v125c.db saed32lvt_pg_tt0p85v125c.db saed32lvt_pg_tt1p05v125c.db"
+saed32lvt_tt0p78v125c.db saed32lvt_tt0p85v125c.db saed32lvt_tt1p05v125c.db saed32lvt_ulvl_tt0p78v125c_i0p78v.db saed32lvt_ulvl_tt0p85v125c_i0p85v.db saed32lvt_ulvl_tt1p05v125c_i0p78v.db saed32lvt_dlvl_tt0p78v125c_i0p78v.db saed32lvt_dlvl_tt0p85v125c_i0p85v.db saed32lvt_pg_tt0p78v125c.db saed32lvt_pg_tt0p85v125c.db saed32lvt_pg_tt1p05v125c.db
+set LIB_0P78V [list   saed32hvt_tt0p78v125c.db   saed32rvt_tt0p78v125c.db   saed32lvt_tt0p78v125c.db]
+saed32hvt_tt0p78v125c.db saed32rvt_tt0p78v125c.db saed32lvt_tt0p78v125c.db
+set LIB_0P85V [list   saed32hvt_tt0p85v125c.db   saed32rvt_tt0p85v125c.db   saed32lvt_tt0p85v125c.db]
+saed32hvt_tt0p85v125c.db saed32rvt_tt0p85v125c.db saed32lvt_tt0p85v125c.db
+set LIB_1P05V [list   saed32hvt_tt1p05v125c.db   saed32rvt_tt1p05v125c.db   saed32lvt_tt1p05v125c.db]
+saed32hvt_tt1p05v125c.db saed32rvt_tt1p05v125c.db saed32lvt_tt1p05v125c.db
+set TARGET_LIBRARY_FILES "$hvt_libs $rvt_libs $lvt_libs" ;#  Target technology logical libraries
+saed32hvt_tt0p78v125c.db saed32hvt_tt0p85v125c.db saed32hvt_tt1p05v125c.db saed32hvt_ulvl_tt0p78v125c_i0p78v.db saed32hvt_ulvl_tt0p85v125c_i0p85v.db saed32hvt_ulvl_tt1p05v125c_i0p78v.db saed32hvt_dlvl_tt0p78v125c_i0p78v.db saed32hvt_dlvl_tt0p85v125c_i0p85v.db saed32hvt_pg_tt0p78v125c.db saed32hvt_pg_tt0p85v125c.db saed32hvt_pg_tt1p05v125c.db saed32rvt_tt0p78v125c.db saed32rvt_tt0p85v125c.db saed32rvt_tt1p05v125c.db saed32rvt_ulvl_tt0p78v125c_i0p78v.db saed32rvt_ulvl_tt0p85v125c_i0p85v.db saed32rvt_ulvl_tt1p05v125c_i0p78v.db saed32rvt_dlvl_tt0p78v125c_i0p78v.db saed32rvt_dlvl_tt0p85v125c_i0p85v.db saed32rvt_pg_tt0p78v125c.db saed32rvt_pg_tt0p85v125c.db saed32rvt_pg_tt1p05v125c.db saed32lvt_tt0p78v125c.db saed32lvt_tt0p85v125c.db saed32lvt_tt1p05v125c.db saed32lvt_ulvl_tt0p78v125c_i0p78v.db saed32lvt_ulvl_tt0p85v125c_i0p85v.db saed32lvt_ulvl_tt1p05v125c_i0p78v.db saed32lvt_dlvl_tt0p78v125c_i0p78v.db saed32lvt_dlvl_tt0p85v125c_i0p85v.db saed32lvt_pg_tt0p78v125c.db saed32lvt_pg_tt0p85v125c.db saed32lvt_pg_tt1p05v125c.db
+set ADDITIONAL_LINK_LIB_FILES "" ;#  Extra link logical libraries not included in TARGET_LIBRARY_FILES
+set MIN_LIBRARY_FILES "" ;#  List of max min library pairs "max1 min1 max2 min2 max3 min3"...
+set MW_REFERENCE_LIB_DIRS "../../lib/stdcell_hvt/milkyway/saed32nm_hvt_1p9m ../../lib/stdcell_rvt/milkyway/saed32nm_rvt_1p9m ../../lib/stdcell_lvt/milkyway/saed32nm_lvt_1p9m ../../lib/sram/milkyway_gmaben/SRAM32NM" ;#  Milkyway reference libraries (include IC Compiler ILMs here)
+../../lib/stdcell_hvt/milkyway/saed32nm_hvt_1p9m ../../lib/stdcell_rvt/milkyway/saed32nm_rvt_1p9m ../../lib/stdcell_lvt/milkyway/saed32nm_lvt_1p9m ../../lib/sram/milkyway_gmaben/SRAM32NM
+set MW_REFERENCE_CONTROL_FILE "" ;#  Reference Control file to define the Milkyway reference libs
+set TECH_FILE "../../tech/milkyway/saed32nm_1p9m_mw.tf" ;#  Milkyway technology file
+../../tech/milkyway/saed32nm_1p9m_mw.tf
+set MAP_FILE "saed32nm_tf_itf_tluplus.map" ;#  Mapping file for TLUplus
+saed32nm_tf_itf_tluplus.map
+set TLUPLUS_MAX_FILE "saed32nm_1p9m_Cmax.tluplus" ;#  Max TLUplus file
+saed32nm_1p9m_Cmax.tluplus
+set TLUPLUS_MIN_FILE "saed32nm_1p9m_Cmin.tluplus" ;#  Min TLUplus file
+saed32nm_1p9m_Cmin.tluplus
+set MW_POWER_NET "VDD" ;#
+VDD
+set MW_POWER_PORT "VDD" ;#
+VDD
+set MW_GROUND_NET "VSS" ;#
+VSS
+set MW_GROUND_PORT "VSS" ;#
+VSS
+set MIN_ROUTING_LAYER "M1" ;# Min routing layer
+M1
+set MAX_ROUTING_LAYER "M4" ;# Max routing layer
+M4
+set LIBRARY_DONT_USE_FILE "" ;# Tcl file with library modifications for dont_use
+##########################################################################################
+# Multivoltage Common Variables
+#
+# Define the following multivoltage common variables for the reference methodology scripts
+# for multivoltage flows.
+# Use as few or as many of the following definitions as needed by your design.
+##########################################################################################
+set PD1 "" ;# Name of power domain/voltage area  1
+set VA1_COORDINATES {} ;# Coordinates for voltage area 1
+set MW_POWER_NET1 "VDD1" ;# Power net for voltage area 1
+VDD1
+set PD2 "" ;# Name of power domain/voltage area  2
+set VA2_COORDINATES {} ;# Coordinates for voltage area 2
+set MW_POWER_NET2 "VDD2" ;# Power net for voltage area 2
+VDD2
+set PD3 "" ;# Name of power domain/voltage area  3
+set VA3_COORDINATES {} ;# Coordinates for voltage area 3
+set MW_POWER_NET3 "VDD3" ;# Power net for voltage area 3
+VDD3
+set PD4 "" ;# Name of power domain/voltage area  4
+set VA4_COORDINATES {} ;# Coordinates for voltage area 4
+set MW_POWER_NET4 "VDD4" ;# Power net for voltage area 4
+VDD4
+puts "RM-Info: Completed script [info script]\n"
+RM-Info: Completed script ./rm_setup/common_setup.tcl
+
+# pt_shell -multi_scenario -f Tcl/pt.tcl | tee -i pt.log
+#    run PrimeTime in distributed  multi-scenario  analysis  (DMSA) mode
+#    by invoking pt_shell with the -multi_scenario option.
+#==================================================================================#
+# Physically Aware ECO in PT
+#==================================================================================#
+# pt_shell -f Tcl/pt.tcl | tee -i reports/pt-max.log
+# pt_shell -f Tcl/pt.tcl | tee -i reports/pt-min.log
+#==================================================================================#
+# min_max variable: Select Setup or Hold Analysis
+# REPORTS_DIR variable: Specify the directory for saving reports
+#==================================================================================#
+# Set min_max variable to "max" or "min" to select the scenario and constraints for setup or hold analysis, respectively.
+source -echo -verbose Tcl/min_max_setting/min_max_setting.tcl
+#==================================================================================#
+# MIN MAX Setting
+#==================================================================================#
+#set ENABLE_SETUP 1
+set ENABLE_SETUP 0
+0
+if { $ENABLE_SETUP } {
+  set min_max max
+} else {
+  set min_max min
+}
+min
+min
+min
+# set REPORTS_DIR "MCMM_on/topo/6.Routing/"
+# or
+# set REPORTS_DIR "MCMM_on/topo/7.PT_ECO/"
+source -echo -verbose Tcl/reports_dir_setting/reports_dir_setting.tcl
+set REPORTS_DIR "MCMM_on/topo/6.Routing"
+MCMM_on/topo/6.Routing
+MCMM_on/topo/6.Routing
+MCMM_on/topo/6.Routing
+#==================================================================================#
+# Global Options Setting
+#==================================================================================#
+set sh_source_emits_line_numbers E
+E
+set sh_continue_on_error true
+true
+# Allow source to use search_path
+set sh_source_uses_search_path true
+true
+set report_default_significant_digits 6
+6
+#==================================================================================#
+# Variables Setting
+#==================================================================================#
+set NETLIST_FILES "cisc.v"
+cisc.v
+set SPEF_MAX_FILE cisc.0p78v
+cisc.0p78v
+set SPEF_MIN_FILE cisc.1p05v_bc
+cisc.1p05v_bc
+set SDC_MAX_FILE cisc_func_0p78v.sdc
+cisc_func_0p78v.sdc
+set SDC_MIN_FILE cisc_func_1p05v_bc.sdc
+cisc_func_1p05v_bc.sdc
+set UPF_FILE cisc.upf
+cisc.upf
+#==================================================================================#
+# Library Setting
+#==================================================================================#
+if { $ENABLE_SETUP } {
+  set TARGET_LIBRARY_FILES $LIB_0P78V
+} else {
+  set TARGET_LIBRARY_FILES $LIB_1P05V
+}
+saed32hvt_tt1p05v125c.db saed32rvt_tt1p05v125c.db saed32lvt_tt1p05v125c.db
+set target_library $TARGET_LIBRARY_FILES
+saed32hvt_tt1p05v125c.db saed32rvt_tt1p05v125c.db saed32lvt_tt1p05v125c.db
+set link_path "* $target_library $ADDITIONAL_LINK_LIB_FILES"
+* saed32hvt_tt1p05v125c.db saed32rvt_tt1p05v125c.db saed32lvt_tt1p05v125c.db 
+#==================================================================================#
+# Read
+#==================================================================================#
+# ---------- Netlist ----------#
+read_verilog $NETLIST_FILES
+1
+current_design $DESIGN_NAME
+Information: current_design won't return any data before link (DES-071)
+# link_design -verbose
+# ---------- Back Annotation ----------#
+set_app_var read_parasitics_load_locations true
+true
+# default: false
+#    Specifies  that read_parasitics should load location information
+#    during the reading of a parasitics file.
+if { $ENABLE_SETUP } {
+  read_parasitics -format SPEF -keep_capacitive_coupling $SPEF_MAX_FILE
+} else {
+  read_parasitics -format SPEF -keep_capacitive_coupling $SPEF_MIN_FILE
+}
+Loading verilog file '/home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_6.Routing/netlist/cisc.v'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt1p05v125c.db'
+Linking design cisc...
+Removed 72 unconnected cells and blackboxes.
+Information: Removing 1 unneeded designs..... (LNK-034)
+Information: 262 (88.81%) library cells are unused in library saed32hvt_tt1p05v125c..... (LNK-045)
+Information: 256 (87.07%) library cells are unused in library saed32rvt_tt1p05v125c..... (LNK-045)
+Information: 266 (90.48%) library cells are unused in library saed32lvt_tt1p05v125c..... (LNK-045)
+Information: total 784 library cells are unused (LNK-046)
+Information: Checked out license 'PrimeTime-SI' (PT-019)
+Information: Log for 'read_parasitics command' will be generated in 'parasitics_command.log'. (PARA-107)
+1
+#    -keep_capacitive_coupling: Indicates  that  the  cross  capacitors are to be kept in the RC
+#                               networks  data  structure.   This  facilitates  the   capacitive
+#                               crosstalk  analysis,  but  does not turn it on.
+redirect -tee -file $REPORTS_DIR/$min_max/report_annotated_parasitics.rpt   {report_annotated_parasitics}
+Information: Log for 'report_annotated_parasitics command' will be generated in 'parasitics_command.log'. (PARA-107)
+1
+if { [file exists ./parasitics_command.log] } {
+  sh mv ./parasitics_command.log ./$REPORTS_DIR/$min_max/parasitics_command.log
+}
+# ---------- UPF ----------#
+load_upf -echo $UPF_FILE
+source -echo /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write_6.Routing/upf/cisc.upf
+################################################################################
+#
+# Created by icc2 (T-2022.03-SP5) save_upf on Fri May  1 19:07:20 2026
+#
+################################################################################
+################################################################################
+#
+# Units
+# time_unit               : 1e-09
+# resistance_unit         : 1000000
+# capacitive_load_unit    : 1e-15
+# voltage_unit            : 1
+# current_unit            : 1e-06
+# power_unit              : 1e-12
+################################################################################
+1
+# ---------- Constraints ----------#
+if { $ENABLE_SETUP } {
+  read_sdc -echo $SDC_MAX_FILE
+} else {
+  read_sdc -echo $SDC_MIN_FILE
+}
+
+Reading SDC version 2.0...
+################################################################################
+#
+# Design name:  cisc
+#
+# Created by icc2 write_sdc on Fri May  1 19:07:20 2026
+#
+################################################################################
+set sdc_version 2.0
+set_units -time ns -resistance MOhm -capacitance fF -voltage V -current uA
+################################################################################
+#
+# Units
+# time_unit               : 1e-09
+# resistance_unit         : 1000000
+# capacitive_load_unit    : 1e-15
+# voltage_unit            : 1
+# current_unit            : 1e-06
+# power_unit              : 1e-12
+################################################################################
+# Mode: func
+# Corner: 1p05v_bc
+# Scenario: func_1p05v_bc
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 45; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p78v.tcl, #   line 19; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p78v.tcl, #   line 21; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p78v_bc.tcl, #   line 19; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p78v_bc.tcl, #   line 21; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p85v.tcl, #   line 19; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p85v.tcl, #   line 21; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p85v_bc.tcl, #   line 19; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p85v_bc.tcl, #   line 21; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v.tcl, #   line 19; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v.tcl, #   line 21; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 19; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 21
+create_clock -name CLK -period 1.4 -waveform {0 0.7} [get_ports {clk}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 61; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p78v.tcl, #   line 23; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p78v_bc.tcl, #   line 23; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p85v.tcl, #   line 23; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p85v_bc.tcl, #   line 23; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v.tcl, #   line 23; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 23
+create_generated_clock -name P_CLK -divide_by 1 -combinational -source     [get_ports {clk}] [get_pins {clk_gen1/p_clk}]
+Warning: Creating a generated clock on hierarchical pin 'clk_gen1/p_clk'. (UITE-136)
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 77; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p78v.tcl, #   line 25; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p78v_bc.tcl, #   line 25; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p85v.tcl, #   line 25; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_0p85v_bc.tcl, #   line 25; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v.tcl, #   line 25; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 25
+create_generated_clock -name N_CLK -divide_by 1 -combinational -invert -source     [get_ports {clk}] [get_pins {clk_gen1/n_clk}]
+Warning: Creating a generated clock on hierarchical pin 'clk_gen1/n_clk'. (UITE-136)
+set_propagated_clock [get_clocks {CLK}]
+set_propagated_clock [get_clocks {P_CLK}]
+set_propagated_clock [get_clocks {N_CLK}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 45; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 82
+group_path -name CLK -weight 5 -to [get_clocks {CLK}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 61; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 87
+group_path -name P_CLK -weight 5 -to [get_clocks {P_CLK}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 77; #   /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 92
+group_path -name N_CLK -weight 5 -to [get_clocks {N_CLK}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 102
+group_path -name COMBO -from [get_ports {VDD VSS reset clk}] -to [get_ports     {mem_data_in[7] mem_data_in[6] mem_data_in[5] mem_data_in[4] mem_data_in[3]     mem_data_in[2] mem_data_in[1] mem_data_in[0] mem_data_out[7]     mem_data_out[6] mem_data_out[5] mem_data_out[4] mem_data_out[3]     mem_data_out[2] mem_data_out[1] mem_data_out[0] mem_data1[7] mem_data1[6]     mem_data1[5] mem_data1[4] mem_data1[3] mem_data1[2] mem_data1[1]     mem_data1[0] mem_data2[7] mem_data2[6] mem_data2[5] mem_data2[4]     mem_data2[3] mem_data2[2] mem_data2[1] mem_data2[0]}]
+Warning: No port objects matched 'VDD' (SEL-004)
+Warning: No port objects matched 'VSS' (SEL-004)
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 105
+group_path -name INPUTS -from [get_ports {VDD VSS reset clk}]
+Warning: No port objects matched 'VDD' (SEL-004)
+Warning: No port objects matched 'VSS' (SEL-004)
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 115
+group_path -name OUTPUTS -to [get_ports {mem_data_in[7] mem_data_in[6]     mem_data_in[5] mem_data_in[4] mem_data_in[3] mem_data_in[2] mem_data_in[1]     mem_data_in[0] mem_data_out[7] mem_data_out[6] mem_data_out[5]     mem_data_out[4] mem_data_out[3] mem_data_out[2] mem_data_out[1]     mem_data_out[0] mem_data1[7] mem_data1[6] mem_data1[5] mem_data1[4]     mem_data1[3] mem_data1[2] mem_data1[1] mem_data1[0] mem_data2[7]     mem_data2[6] mem_data2[5] mem_data2[4] mem_data2[3] mem_data2[2]     mem_data2[1] mem_data2[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 119
+set_false_path -from [get_clocks {P_CLK}] -through [get_ports {reset     mem_data_in[7] mem_data_in[6] mem_data_in[5] mem_data_in[4] mem_data_in[3]     mem_data_in[2] mem_data_in[1] mem_data_in[0] mem_data_out[7]     mem_data_out[6] mem_data_out[5] mem_data_out[4] mem_data_out[3]     mem_data_out[2] mem_data_out[1] mem_data_out[0] mem_data1[7] mem_data1[6]     mem_data1[5] mem_data1[4] mem_data1[3] mem_data1[2] mem_data1[1]     mem_data1[0] mem_data2[7] mem_data2[6] mem_data2[5] mem_data2[4]     mem_data2[3] mem_data2[2] mem_data2[1] mem_data2[0]}] -to [get_clocks {N_CLK}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/mode_func.tcl, #   line 123
+set_false_path -from [get_clocks {N_CLK}] -through [get_ports {reset     mem_data_in[7] mem_data_in[6] mem_data_in[5] mem_data_in[4] mem_data_in[3]     mem_data_in[2] mem_data_in[1] mem_data_in[0] mem_data_out[7]     mem_data_out[6] mem_data_out[5] mem_data_out[4] mem_data_out[3]     mem_data_out[2] mem_data_out[1] mem_data_out[0] mem_data1[7] mem_data1[6]     mem_data1[5] mem_data1[4] mem_data1[3] mem_data1[2] mem_data1[1]     mem_data1[0] mem_data2[7] mem_data2[6] mem_data2[5] mem_data2[4]     mem_data2[3] mem_data2[2] mem_data2[1] mem_data2[0]}] -to [get_clocks {P_CLK}]
+set_load -pin_load 2.66978 [get_ports {mem_data_in[7]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_in[6]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_in[5]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_in[4]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_in[3]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_in[2]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_in[1]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_in[0]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_out[7]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_out[6]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_out[5]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_out[4]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_out[3]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_out[2]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_out[1]}]
+set_load -pin_load 2.66978 [get_ports {mem_data_out[0]}]
+set_load -pin_load 2.66978 [get_ports {mem_data1[7]}]
+set_load -pin_load 2.66978 [get_ports {mem_data1[6]}]
+set_load -pin_load 2.66978 [get_ports {mem_data1[5]}]
+set_load -pin_load 2.66978 [get_ports {mem_data1[4]}]
+set_load -pin_load 2.66978 [get_ports {mem_data1[3]}]
+set_load -pin_load 2.66978 [get_ports {mem_data1[2]}]
+set_load -pin_load 2.66978 [get_ports {mem_data1[1]}]
+set_load -pin_load 2.66978 [get_ports {mem_data1[0]}]
+set_load -pin_load 2.66978 [get_ports {mem_data2[7]}]
+set_load -pin_load 2.66978 [get_ports {mem_data2[6]}]
+set_load -pin_load 2.66978 [get_ports {mem_data2[5]}]
+set_load -pin_load 2.66978 [get_ports {mem_data2[4]}]
+set_load -pin_load 2.66978 [get_ports {mem_data2[3]}]
+set_load -pin_load 2.66978 [get_ports {mem_data2[2]}]
+set_load -pin_load 2.66978 [get_ports {mem_data2[1]}]
+set_load -pin_load 2.66978 [get_ports {mem_data2[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/corner_1p05v_bc.tcl, #   line 54
+set_operating_conditions -library saed32rvt_tt1p05v125c -analysis_type     on_chip_variation tt1p05v125c
+# Warning: Libcell power domain derates are skipped!
+set_clock_latency -source 0.1 [get_clocks {CLK}]
+# Set latency for io paths.
+# -origin useful_skew
+set_clock_latency 0.0440132 [get_clocks {P_CLK}]
+Warning: Converting a propagated clock 'P_CLK' to an ideal clock. (UITE-305)
+# -origin useful_skew
+set_clock_latency -min 0.0621047 [get_clocks {N_CLK}]
+Warning: Converting a propagated clock 'N_CLK' to an ideal clock. (UITE-305)
+# -origin useful_skew
+set_clock_latency -max 0.063869 [get_clocks {N_CLK}]
+# Set propagated on clock sources to avoid removing latency for IO paths.
+set_propagated_clock  [get_pins {clk_gen1/n_clk}]
+set_propagated_clock  [get_pins {clk_gen1/p_clk}]
+set_clock_uncertainty -setup 0.03 [get_clocks {CLK}]
+set_clock_uncertainty -hold 0.02 [get_clocks {CLK}]
+set_clock_uncertainty -setup 0.03 [get_clocks {P_CLK}]
+set_clock_uncertainty -hold 0.02 [get_clocks {P_CLK}]
+set_clock_uncertainty -setup 0.03 [get_clocks {N_CLK}]
+set_clock_uncertainty -hold 0.02 [get_clocks {N_CLK}]
+set_clock_transition 0.14 [get_clocks {CLK}]
+set_clock_transition 0.14 [get_clocks {P_CLK}]
+set_clock_transition 0.14 [get_clocks {N_CLK}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/5-a.cts_ex_ndr.tcl, #   line 125
+set_driving_cell -lib_cell NBUFFX16_RVT -library     saed32rvt_tt1p05v125c.db:saed32rvt_tt1p05v125c [get_ports {clk}]
+Information: Loading library 'saed32rvt_tt1p05v125c' data due to accessing lib cells not linked in the current design. (LNK-041)
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 38
+set_input_delay -clock [get_clocks {P_CLK}] 0.02 [get_ports {reset}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 41
+set_input_delay -clock [get_clocks {N_CLK}] -add_delay 0.02 [get_ports {reset}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 44
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_in[7]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 48
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_in[7]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 51
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_in[6]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 55
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_in[6]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 58
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_in[5]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 62
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_in[5]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 65
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_in[4]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 69
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_in[4]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 72
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_in[3]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 76
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_in[3]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 79
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_in[2]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 83
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_in[2]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 86
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_in[1]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 90
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_in[1]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 93
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_in[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 97
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_in[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 100
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_out[7]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 104
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_out[7]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 107
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_out[6]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 111
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_out[6]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 114
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_out[5]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 118
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_out[5]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 121
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_out[4]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 125
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_out[4]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 128
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_out[3]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 132
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_out[3]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 135
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_out[2]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 139
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_out[2]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 142
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_out[1]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 146
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_out[1]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 149
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data_out[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 153
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data_out[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 156
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data1[7]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 160
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data1[7]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 163
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data1[6]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 167
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data1[6]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 170
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data1[5]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 174
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data1[5]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 177
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data1[4]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 181
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data1[4]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 184
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data1[3]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 188
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data1[3]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 191
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data1[2]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 195
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data1[2]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 198
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data1[1]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 202
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data1[1]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 205
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data1[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 209
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data1[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 212
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data2[7]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 216
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data2[7]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 219
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data2[6]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 223
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data2[6]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 226
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data2[5]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 230
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data2[5]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 233
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data2[4]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 237
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data2[4]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 240
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data2[3]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 244
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data2[3]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 247
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data2[2]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 251
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data2[2]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 254
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data2[1]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 258
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data2[1]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 261
+set_output_delay -clock [get_clocks {P_CLK}] -0.02 [get_ports {mem_data2[0]}]
+# /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/scenario_func_1p05v_bc.tcl, #   line 265
+set_output_delay -clock [get_clocks {N_CLK}] -add_delay -0.02 [get_ports     {mem_data2[0]}]
+set_max_transition 0.14 [get_clocks {CLK}] -clock_path
+set_max_transition 0.14 [get_clocks {P_CLK}] -clock_path
+set_max_transition 0.14 [get_clocks {N_CLK}] -clock_path
+set_max_capacitance 5 [get_ports {reset}]
+1
+1
+# ---------- set_dont_touch ----------#
+# source -echo -verbose ../icc2/MCMM_on/topo/write/wscript_PT/design.tcl
+# Clock Tree Synthesis
+# set_propagated_clock [all_clocks]
+set_case_analysis 0 [get_ports reset]
+1
+#==================================================================================#
+# Update timing
+# with pin slack and arrival info
+#==================================================================================#
+set_app_var timing_save_pin_arrival_and_slack true
+true
+# default: false
+#    Specifies whether the slacks of all pins are kept in memory.
+#    When set to false (the default), the slacks are preserved only for endpoints of the design.
+set_app_var si_enable_analysis true
+true
+# default: false
+#    Enables or disables PrimeTime SI, which performs crosstalk analysis.
+# set_app_var power_enable_analysis true
+# default: false
+#    Enables or disables PrimeTime PX, which provides power analysis.
+redirect -tee -file $REPORTS_DIR/$min_max/update_timing-full.rpt   {update_timing -full}
+Information: Setting rc_cache_min_max_rise_fall_ceff to TRUE. (XTALK-015)
+Information: Using automatic max wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Warning: Some timing arcs have been disabled for breaking timing loops or because of constant propagation. Use the 'report_disable_timing' command to get the list of these disabled timing arcs. (PTE-003)
+Information: Starting crosstalk aware timing iteration 1. (XTALK-001)
+Information: Starting crosstalk aware timing iteration 2. (XTALK-001)
+Information: Number of nets evaluated in the previous iteration: 536. (XTALK-105)
+1
+#    update_timing: Updates timing information on the current design.
+#    -full: Indicates  that  the  entire  timing analysis is to be performed
+#           from the beginning. The default is  to  perform  an  incremental
+#           analysis,  which  updates  only out-of-date information and runs
+#           more quickly.
+redirect -tee -file $REPORTS_DIR/$min_max/report_disable_timing.rpt   {report_disable_timing}
+****************************************
+Report : disable_timing
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+Flags :     c  case-analysis
+            C  Conditional arc
+            d  default conditional arc
+            f  false net-arc
+            l  loop breaking
+            L  db inherited loop breaking
+	    m  mode
+            p  propagated constant
+            u  user-defined
+            U  User-defined library arcs
+
+Cell or Port                From    To      Sense           Flag  Reason
+--------------------------------------------------------------------------------
+SPARE_11_0                  S0      Y       negative_unate  c     S0 = 0; Y = 0
+SPARE_11_1                  S0      Y       negative_unate  c     S0 = 0; Y = 0
+R_0                         CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+R_0                         CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+R_0                         RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+R_0                         RSTB    Q       clear_low       c     RSTB = 1
+R_0                         RSTB    QN      preset_low      c     RSTB = 1
+ctmTdsLR_2_2224             A2      Y       negative_unate  c     A2 = 1
+ctmTdsLR_2_2224             A2      Y       negative_unate  c     A2 = 1
+top_mc1/state1/state_out_reg[2]
+                            CLK     D       hold_clk_rise   p     SETB = 1, D = 0
+top_mc1/state1/state_out_reg[2]
+                            CLK     D       setup_clk_rise  p     SETB = 1, D = 0
+top_mc1/state1/state_out_reg[2]
+                            CLK     SETB    removal_rise_clk_rise
+                                                            c     SETB = 1, D = 0
+top_mc1/state1/state_out_reg[2]
+                            CLK     SETB    recovery_rise_clk_rise
+                                                            c     SETB = 1, D = 0
+top_mc1/state1/state_out_reg[2]
+                            SETB    SETB    clock_pulse_width_low
+                                                            c     SETB = 1
+top_mc1/state1/state_out_reg[2]
+                            SETB    Q       preset_low      c     SETB = 1
+top_mc1/state1/state_out_reg[2]
+                            SETB    QN      clear_low       c     SETB = 1
+R_1                         CLK     SETB    removal_rise_clk_rise
+                                                            c     SETB = 1
+R_1                         CLK     SETB    recovery_rise_clk_rise
+                                                            c     SETB = 1
+R_1                         SETB    SETB    clock_pulse_width_low
+                                                            c     SETB = 1
+R_1                         SETB    Q       preset_low      c     SETB = 1
+R_1                         SETB    QN      clear_low       c     SETB = 1
+mem1/temp_reg               CLK     D       hold_clk_rise   p     D = 1, RSTB = 1
+mem1/temp_reg               CLK     D       setup_clk_rise  p     D = 1, RSTB = 1
+mem1/temp_reg               CLK     RSTB    removal_rise_clk_rise
+                                                            c     D = 1, RSTB = 1
+mem1/temp_reg               CLK     RSTB    recovery_rise_clk_rise
+                                                            c     D = 1, RSTB = 1
+mem1/temp_reg               RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/temp_reg               RSTB    Q       clear_low       c     RSTB = 1
+mem1/temp_reg               RSTB    QN      preset_low      c     RSTB = 1
+U384                        A2      Y       positive_unate  c     A2 = 1
+U384                        A2      Y       positive_unate  c     A2 = 1
+U342                        A2      Y       positive_unate  c     A2 = 1
+U342                        A2      Y       positive_unate  c     A2 = 1
+ctmTdsLR_2_2257             A1      Y       negative_unate  c     A1 = 1
+ctmTdsLR_2_2257             A1      Y       negative_unate  c     A1 = 1
+top_mc1/mdr1/mdr_out_reg[0] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[0] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[0] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[0] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[0] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] RSTB    QN      preset_low      c     RSTB = 1
+ctmTdsLR_2_2240             A2      Y       positive_unate  c     A2 = 0
+ctmTdsLR_2_2240             A2      Y       positive_unate  c     A2 = 0
+top_mc1/state1/state_out_reg[1]_rep1
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]_rep1
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]_rep1
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]_rep1
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/state1/state_out_reg[1]_rep1
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   RSTB    QN      preset_low      c     RSTB = 1
+U344                        A2      Y       positive_unate  c     A2 = 0
+U344                        A2      Y       positive_unate  c     A2 = 0
+top_mc1/mdr1/mdr_out_reg[5] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[5] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[5] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[5] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[5] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] RSTB    QN      preset_low      c     RSTB = 1
+U371                        A2      Y       positive_unate  c     A2 = 1
+U371                        A2      Y       positive_unate  c     A2 = 1
+U357                        A2      Y       positive_unate  c     A2 = 1
+U357                        A2      Y       positive_unate  c     A2 = 1
+top_mc1/ir1/ir_out_reg[7]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[7]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[7]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[7]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[7]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] RSTB    QN      preset_low      c     RSTB = 1
+U379                        A2      Y       positive_unate  c     A2 = 1
+U379                        A2      Y       positive_unate  c     A2 = 1
+top_mc1/acc1/acc_out_reg[3] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[3] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[3] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[3] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[3] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[6]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[6]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[6]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[6]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[6]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[0]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[0]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[0]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[0]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[0]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[5]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[5]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[5]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[5]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[5]       RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[7]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[7]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[7]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[7]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[7]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[1]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[1]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[1]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[1]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[1]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[3]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[3]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[3]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[3]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[3]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[4]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[4]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[4]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[4]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[4]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[2]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[2]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[2]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[2]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[2]       RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] RSTB    QN      preset_low      c     RSTB = 1
+R_2                         CLK     SETB    removal_rise_clk_rise
+                                                            c     SETB = 1
+R_2                         CLK     SETB    recovery_rise_clk_rise
+                                                            c     SETB = 1
+R_2                         SETB    SETB    clock_pulse_width_low
+                                                            c     SETB = 1
+R_2                         SETB    Q       preset_low      c     SETB = 1
+R_2                         SETB    QN      clear_low       c     SETB = 1
+R_3                         CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+R_3                         CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+R_3                         RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+R_3                         RSTB    Q       clear_low       c     RSTB = 1
+R_3                         RSTB    QN      preset_low      c     RSTB = 1
+
+1
+#==================================================================================#
+# Configure Physical Information
+# needed for ECO along with Voltage Areas
+#==================================================================================#
+# set TECH_LEF_FILES saed32_tech.lef
+# set TECH_LEF_FILES /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/lef/saed32_tech.lef
+set TECH_LEF_FILES ../$DESIGN_REF_DATA_PATH/lef/saed32_tech.lef
+../../icc2/MCMM_on/topo/write_6.Routing/lef/saed32_tech.lef
+#set LEF_FILES [list   ../../../lib/stdcell_hvt/lef/saed32nm_hvt_1p9m.lef   ../../../lib/stdcell_rvt/lef/saed32nm_rvt_1p9m.lef   ../../../lib/stdcell_lvt/lef/saed32nm_lvt_1p9m.lef]
+#set LEF_FILES [list   /home/user/Desktop/all_lab_student/lib/stdcell_hvt/lef/saed32nm_hvt_1p9m.lef   /home/user/Desktop/all_lab_student/lib/stdcell_rvt/lef/saed32nm_rvt_1p9m.lef   /home/user/Desktop/all_lab_student/lib/stdcell_lvt/lef/saed32nm_lvt_1p9m.lef]
+#set LEF_FILES [list   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_dlvl_tt0p_v.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_dlvl_v.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_pg_tt_v125c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_pg_v125c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_tt0p_v125c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_tt_v125c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_ulvl_tt_v.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_v125c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32lvt_c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32lvt_dlvl_v.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32lvt_pg_c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32lvt_ulvl_v.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32rvt_c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32rvt_dlvl_v.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32rvt_pg_c.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32rvt_ulvl_v.lef   ../../icc2/MCMM_on/topo/write/lef/stdcell-sram2rw16x4_tt1p_v125c.lef]
+set LEF_FILES ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32nm.lef
+../../icc2/MCMM_on/topo/write_6.Routing/lef/stdcell-saed32nm.lef
+set LIB_SPACING_RULE ../$DESIGN_REF_DATA_PATH/lib_spacing_rules.tcl.enc.gz
+../../icc2/MCMM_on/topo/write_6.Routing/lib_spacing_rules.tcl.enc.gz
+# set LIB_SPACING_RULE /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/lib_spacing_rules.tcl.enc.gz
+set DESIGN_DEF ../$DESIGN_REF_DATA_PATH/cisc_fp_dir/floorplan.def.gz
+../../icc2/MCMM_on/topo/write_6.Routing/cisc_fp_dir/floorplan.def.gz
+# set DESIGN_DEF /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/cisc_fp_dir/floorplan.def.gz
+set_eco_options -physical_tech_lib_path $TECH_LEF_FILES   -physical_lib_path $LEF_FILES   -physical_design_path $DESIGN_DEF   -physical_lib_constraint_file $LIB_SPACING_RULE   -log_file ./lef_def.log
+1
+# -log_file $REPORTS_DIR/$min_max/lef_def.log
+# -physical_constraint_file va.tcl
+report_eco_options
+****************************************
+Report : eco_options
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+Technology LEF files
+------------------------------
+../../icc2/MCMM_on/topo/write_6.Routing/lef/saed32_tech.lef
+
+
+Cell LEF files
+------------------------------
+../../icc2/MCMM_on/topo/write_6.Routing/lef/stdcell-saed32nm.lef
+
+DEF files                                                            Physical constraint files
+------------------------------                                       --------------------------
+../../icc2/MCMM_on/topo/write_6.Routing/cisc_fp_dir/floorplan.def.gz 
+
+User Filler Cell Names
+------------------------------
+
+Programmable Spare Cell Names
+------------------------------
+
+Log file                                                             Log format
+------------------------------                                       --------------------------
+./lef_def.log                                                        summary
+
+Library constraint files
+------------------------------
+../../icc2/MCMM_on/topo/write_6.Routing/lib_spacing_rules.tcl.enc.gz
+
+ECO margins
+---------------------------------------
+drc_setup_margin             -INFINITY
+drc_hold_margin              -INFINITY
+timing_setup_margin              0.000
+timing_hold_margin               0.000
+power_setup_margin               0.000
+power_hold_margin                0.000
+
+1
+#==================================================================================#
+# Sanity Checks
+#==================================================================================#
+# Ensure design is properly constrained
+redirect -tee -file $REPORTS_DIR/$min_max/check_timing-verbose.rpt   {check_timing -verbose}
+Information: Checking 'no_input_delay'.
+Information: Checking 'no_driving_cell'.
+Warning: There is 1 port with parasitics but with no driving cell.
+
+Ports
+------------------------------------------------------------
+reset
+
+Information: Checking 'unconstrained_endpoints'.
+Information: Checking 'unexpandable_clocks'.
+Information: Checking 'latch_fanout'.
+Information: Checking 'no_clock'.
+Information: Checking 'partial_input_delay'.
+Information: Checking 'generic'.
+Information: Checking 'loops'.
+Information: Checking 'generated_clocks'.
+Information: Checking 'pulse_clock_non_pulse_clock_merge'.
+Information: Checking 'pll_configuration'.
+0
+redirect -tee -file $REPORTS_DIR/$min_max/report_design.rpt   {report_design}
+****************************************
+Report : design
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+Design Attribute                         Value
+---------------------------------------------------------------------------
+Operating Conditions:
+  analysis_type                          on_chip_variation
+  operating_condition_min_name           tt1p05v125c
+  process_min                            1
+  temperature_min                        125
+  voltage_min                            1.05
+  tree_type_min                          balanced_case
+
+  operating_condition_max_name           tt1p05v125c
+  process_max                            1
+  temperature_max                        125
+  voltage_max                            1.05
+  tree_type_max                          balanced_case
+
+Wire Load:                               (use report_wire_load for more information)
+  wire_load_mode                         enclosed
+  wire_load_model_max                    8000
+  wire_load_model_library_max            saed32hvt_tt1p05v125c
+  wire_load_selection_type_max           automatic-by-area
+  wire_load_model_min                    8000
+  wire_load_model_library_min            saed32hvt_tt1p05v125c
+  wire_load_selection_type_min           automatic-by-area
+  wire_load_selection_group_max          predcaps
+  wire_load_selection_group_min          predcaps
+  wire_load_min_block_size               0
+
+Design Rules:
+  max_capacitance                        --
+  min_capacitance                        --
+  max_fanout                             --
+  max_transition                         --
+  static_integrity                       --
+  dynamic_integrity                      --
+  delay_penalty_limit                    --
+  max_area                               --
+
+Timing Ranges:
+  early_factor                           --
+  late_factor                            --
+
+Pin Input Delays:
+None specified.
+
+Pin Output Delays:
+None specified.
+Fast Analysis:                           disabled
+
+1
+#==================================================================================#
+# Identify Violations
+#==================================================================================#
+redirect -tee -file $REPORTS_DIR/$min_max/report_constraint-all_violators.rpt   {report_constraint -all_violators -nosplit}
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_constraint-all_violators-pba_mode+exhaustive.rpt   {report_constraint -all_violators -pba_mode exhaustive -nosplit}
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+	-pba_mode exhaustive
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_noise.rpt   {report_noise}
+Information: Starting crosstalk aware static noise analysis. (NOISE-014)
+Information: Activating steady state resistance estimation mode for library saed32hvt_tt1p05v125c. (NOISE-001)
+****************************************
+Report : noise
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+ analysis mode: report_at_source
+ slack type: height
+
+ noise_region: above_low
+ pin name (net name)       width    height     slack
+ -----------------------------------------------------
+ U287/A (n572)          0.130901  0.013557  POSITIVE
+
+ noise_region: below_high
+ pin name (net name)       width    height     slack
+ -----------------------------------------------------
+ mem1/temp_reg/RSTB (n573)
+                        0.000000  0.000000
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_timing.rpt   {report_timing -delay_type $min_max}
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-max_paths 1
+	-sort_by slack
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000
+  clock network delay (propagated)                    0.105889   0.105889
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)       0.000000   0.105889 r
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)        0.074764 & 0.180653 f
+  U305/Y (NOR2X4_RVT)                                 0.073467 H 0.254120 r
+  mem_data1[2] (out)                                  0.000092   0.254212 r
+  data arrival time                                              0.254212
+
+  clock P_CLK (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.150474   0.150474
+  clock reconvergence pessimism                       -0.000993  0.149482
+  clock uncertainty                                   0.020000   0.169482
+  output external delay                               0.020000   0.189482
+  data required time                                             0.189482
+  ------------------------------------------------------------------------------
+  data required time                                             0.189482
+  data arrival time                                              -0.254212
+  ------------------------------------------------------------------------------
+  slack (MET)                                                    0.064731
+
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_timing-SI.rpt   {report_timing -crosstalk_delta -transition_time -delay_type $min_max}
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-input_pins
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-sort_by slack
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.105889   0.105889
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)
+                                       0.018200          0.000000   0.105889 r
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)
+                                       0.033479          0.074764 & 0.180653 f
+  U305/A1 (NOR2X4_RVT)        -0.006868
+                                       0.033479 -0.005020
+                                                         -0.004995 &
+                                                                    0.175657 f
+  U305/Y (NOR2X4_RVT)                  0.039292          0.078462   0.254120 r
+  mem_data1[2] (out)          0.000000 0.039292 0.000000 0.000092   0.254212 r
+  data arrival time                                                 0.254212
+
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (ideal)                            0.150474   0.150474
+  clock reconvergence pessimism                          -0.000993  0.149482
+  clock uncertainty                                      0.020000   0.169482
+  output external delay                                  0.020000   0.189482
+  data required time                                                0.189482
+  -----------------------------------------------------------------------------
+  data required time                                                0.189482
+  data arrival time                                                 -0.254212
+  -----------------------------------------------------------------------------
+  slack (MET)                                                       0.064731
+
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_timing-2.rpt   {report_timing     -crosstalk_delta     -transition_time     -delay_type $min_max     -max_paths 20     -path_type full_clock_expanded     -input_pins     -nets     -transition_time     -capacitance     -slack_lesser_than 10     -pba_mode exhaustive}
+Warning: duplicate option '-transition_time' overrides previous value. (CMD-018)
+****************************************
+Report : timing
+	-path_type full_clock_expanded
+	-delay_type min
+	-input_pins
+	-nets
+	-slack_lesser_than 10.000000
+	-max_paths 20
+	-transition_time
+	-capacitance
+	-crosstalk_delta
+	-pba_mode exhaustive
+	-sort_by slack
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_out[2]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000420 & 0.105889 r
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)     0.033479          0.074764 & 0.180653 f
+  n702 (net)                   1 2.144419 
+  U305/A1 (NOR2X4_RVT)                    -0.006857
+                                                   0.033479 -0.005006
+                                                                     -0.004982 &
+                                                                                0.175671 f
+  U305/Y (NOR2X4_RVT)                              0.039292          0.078462   0.254133 r
+  mem_data_out[2] (net)        8 16.707066 
+  mem_data_out[2] (out)                   0.000000 0.039292 0.000000 0.000092   0.254226 r
+  data arrival time                                                             0.254226
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.254226
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.064744
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000420 & 0.105889 r
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)     0.033479          0.074764 & 0.180653 f
+  n702 (net)                   1 2.144419 
+  U305/A1 (NOR2X4_RVT)                    -0.006857
+                                                   0.033479 -0.005006
+                                                                     -0.004982 &
+                                                                                0.175671 f
+  U305/Y (NOR2X4_RVT)                              0.039292          0.078462   0.254133 r
+  mem_data_out[2] (net)        8 16.707066 
+  mem_data1[2] (out)                      0.000000 0.039292 0.000000 0.000092   0.254226 r
+  data arrival time                                                             0.254226
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.254226
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.064744
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[1]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_out[1]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[1]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000440 & 0.105909 r
+  top_mc1/acc1/acc_out_reg[1]/QN (DFFARX1_RVT)     0.039360          0.080140 & 0.186049 f
+  n706 (net)                   2 3.083579 
+  U303/A1 (NOR2X4_RVT)                    -0.006558
+                                                   0.039360 -0.006094
+                                                                     -0.006067 &
+                                                                                0.179982 f
+  U303/Y (NOR2X4_RVT)                              0.039354          0.079527   0.259509 r
+  mem_data_out[1] (net)        7 16.724024 
+  mem_data_out[1] (out)                   0.000000 0.039354 0.000000 0.000108   0.259617 r
+  data arrival time                                                             0.259617
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.259617
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.070135
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[1]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[1]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[1]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000440 & 0.105909 r
+  top_mc1/acc1/acc_out_reg[1]/QN (DFFARX1_RVT)     0.039360          0.080140 & 0.186049 f
+  n706 (net)                   2 3.083579 
+  U303/A1 (NOR2X4_RVT)                    -0.006558
+                                                   0.039360 -0.006094
+                                                                     -0.006067 &
+                                                                                0.179982 f
+  U303/Y (NOR2X4_RVT)                              0.039354          0.079527   0.259509 r
+  mem_data_out[1] (net)        7 16.724024 
+  mem_data1[1] (out)                      0.000000 0.039354 0.000000 0.000108   0.259617 r
+  data arrival time                                                             0.259617
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.259617
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.070135
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_out[3]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[3]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000415 & 0.105883 r
+  top_mc1/acc1/acc_out_reg[3]/QN (DFFARX1_RVT)     0.033083          0.074404 & 0.180287 f
+  n708 (net)                   1 2.081865 
+  U658/A1 (OR2X2_RVT)                     0.000000 0.033083 0.000000 0.000031 & 0.180318 f
+  U658/Y (OR2X2_RVT)                               0.033080          0.053251 & 0.233569 f
+  n603 (net)                   3 7.289577 
+  U315/A (INVX4_HVT)                      0.000000 0.033080 0.000000 0.000094 & 0.233662 f
+  U315/Y (INVX4_HVT)                               0.027283          0.026339   0.260001 r
+  mem_data_out[3] (net)        4 10.176723 
+  mem_data_out[3] (out)                   0.000000 0.027283 0.000000 0.000064   0.260065 r
+  data arrival time                                                             0.260065
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.260065
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.070583
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[3]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[3]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000415 & 0.105883 r
+  top_mc1/acc1/acc_out_reg[3]/QN (DFFARX1_RVT)     0.033083          0.074404 & 0.180287 f
+  n708 (net)                   1 2.081865 
+  U658/A1 (OR2X2_RVT)                     0.000000 0.033083 0.000000 0.000031 & 0.180318 f
+  U658/Y (OR2X2_RVT)                               0.033080          0.053251 & 0.233569 f
+  n603 (net)                   3 7.289577 
+  U315/A (INVX4_HVT)                      0.000000 0.033080 0.000000 0.000094 & 0.233662 f
+  U315/Y (INVX4_HVT)                               0.027283          0.026339   0.260001 r
+  mem_data_out[3] (net)        4 10.176723 
+  mem_data1[3] (out)                      0.000000 0.027283 0.000000 0.000064   0.260065 r
+  data arrival time                                                             0.260065
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.260065
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.070583
+
+
+  Startpoint: mem1/mem_data2_reg[3]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[3]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.029233          0.035790 & 0.853115 r
+  ZCTSNET_1 (net)             36 31.775532 
+  mem1/mem_data2_reg[3]/CLK (DFFARX1_RVT) 0.000000 0.029311 0.000000 0.000595 & 0.853710 r
+  mem1/mem_data2_reg[3]/Q (DFFARX1_RVT)            0.021210          0.101375 & 0.955085 f
+  n699 (net)                   1 0.767762 
+  U333/A (NBUFFX4_HVT)                    0.000000 0.021210 0.000000 0.000002 & 0.955087 f
+  U333/Y (NBUFFX4_HVT)                             0.032594          0.046145 & 1.001232 f
+  mem_data2[3] (net)           5 11.174074 
+  mem_data2[3] (out)                      0.000000 0.032596 0.000000 0.000179 & 1.001411 f
+  data arrival time                                                             1.001411
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.001411
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.080286
+
+
+  Startpoint: mem1/mem_data2_reg[0]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[0]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.029233          0.035790 & 0.853115 r
+  ZCTSNET_1 (net)             36 31.775532 
+  mem1/mem_data2_reg[0]/CLK (DFFARX1_RVT) 0.000000 0.029308 0.000000 0.000562 & 0.853677 r
+  mem1/mem_data2_reg[0]/Q (DFFARX1_RVT)            0.022471          0.102806 & 0.956483 f
+  n701 (net)                   1 1.005496 
+  U332/A (NBUFFX4_HVT)                    -0.001158
+                                                   0.022471 -0.000202
+                                                                     -0.000199 &
+                                                                                0.956284 f
+  U332/Y (NBUFFX4_HVT)                             0.032920          0.046807 & 1.003091 f
+  mem_data2[0] (net)           5 11.322451 
+  mem_data2[0] (out)                      0.000000 0.032922 0.000000 0.000191 & 1.003282 f
+  data arrival time                                                             1.003282
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.003282
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.082157
+
+
+  Startpoint: mem1/mem_data2_reg[2]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[2]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.029233          0.035790 & 0.853115 r
+  ZCTSNET_1 (net)             36 31.775532 
+  mem1/mem_data2_reg[2]/CLK (DFFARX1_RVT) 0.000000 0.029274 0.000000 0.000274 & 0.853390 r
+  mem1/mem_data2_reg[2]/Q (DFFARX1_RVT)            0.021436          0.101623 & 0.955013 f
+  n585 (net)                   1 0.810421 
+  U513/A (NBUFFX4_HVT)                    0.000000 0.021436 0.000000 0.000002 & 0.955015 f
+  U513/Y (NBUFFX4_HVT)                             0.036221          0.048839 & 1.003854 f
+  mem_data2[2] (net)           5 13.148410 
+  mem_data2[2] (out)                      0.000000 0.036225 0.000000 0.000283 & 1.004137 f
+  data arrival time                                                             1.004137
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.004137
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.083012
+
+
+  Startpoint: mem1/mem_data2_reg[6]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[6]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/mem_data2_reg[6]/CLK (DFFARX1_LVT) 0.000000 0.037103 0.000000 0.000102 & 0.862675 r
+  mem1/mem_data2_reg[6]/Q (DFFARX1_LVT)            0.035857          0.090727 & 0.953401 r
+  n696 (net)                   4 5.233081 
+  U734/A (NBUFFX2_HVT)                    0.000000 0.035857 0.000000 0.000062 & 0.953463 r
+  U734/Y (NBUFFX2_HVT)                             0.036443          0.063280 & 1.016744 r
+  mem_data2[6] (net)           2 6.881853 
+  mem_data2[6] (out)                      0.000000 0.036445 0.000000 0.000144 & 1.016888 r
+  data arrival time                                                             1.016888
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.016888
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.095762
+
+
+  Startpoint: mem1/n_reg[5]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/n_reg[5]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/n_reg[5]/CLK (DFFX1_RVT)           0.000000 0.037156 0.000000 0.000245 & 0.862817 r
+  mem1/n_reg[5]/Q (DFFX1_RVT)                      0.020052          0.094930 & 0.957748 f
+  mem1/n[5] (net)              1 0.837501 
+  U398/A4 (AO22X1_RVT)                    0.000000 0.020052 0.000000 0.000003 & 0.957751 f
+  U398/Y (AO22X1_RVT)                              0.015622          0.030902 & 0.988653 f
+  n222 (net)                   1 0.679973 
+  mem1/n_reg[5]/D (DFFX1_RVT)             0.000000 0.015622 0.000000 0.000002 & 0.988655 f
+  data arrival time                                                             0.988655
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/n_reg[5]/CLK (DFFX1_RVT)           0.000000 0.041702 0.000000 0.000291 & 0.868059 r
+  clock reconvergence pessimism                                      -0.001855  0.866204
+  clock uncertainty                                                  0.020000   0.886204
+  library hold time                                                  0.000987   0.887191
+  data required time                                                            0.887191
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.887191
+  data arrival time                                                             -0.988655
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.101464
+
+Information: Recalculated 23 paths and returned 20 paths.The maximum number of paths recalculated at an endpoint was 1.
+
+  Startpoint: mem1/one_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/one_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/one_reg[7]/CLK (DFFX1_RVT)         0.000000 0.037185 0.000000 0.000373 & 0.862945 r
+  mem1/one_reg[7]/Q (DFFX1_RVT)                    0.025309          0.100078 & 0.963024 f
+  mem1/one[7] (net)            2 1.798424 
+  U430/A4 (AO22X1_RVT)                    0.000000 0.025309 0.000000 0.000010 & 0.963033 f
+  U430/Y (AO22X1_RVT)                              0.016229          0.032518 & 0.995551 f
+  n204 (net)                   1 0.682981 
+  mem1/one_reg[7]/D (DFFX1_RVT)           0.000000 0.016229 0.000000 0.000002 & 0.995553 f
+  data arrival time                                                             0.995553
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/one_reg[7]/CLK (DFFX1_RVT)         0.000000 0.041731 0.000000 0.000443 & 0.868211 r
+  clock reconvergence pessimism                                      -0.001855  0.866356
+  clock uncertainty                                                  0.020000   0.886356
+  library hold time                                                  0.000694   0.887049
+  data required time                                                            0.887049
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.887049
+  data arrival time                                                             -0.995553
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.108503
+
+
+  Startpoint: mem1/one_reg[6]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/one_reg[6]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/one_reg[6]/CLK (DFFX1_RVT)         0.000000 0.037107 0.000000 0.000452 & 0.863025 r
+  mem1/one_reg[6]/Q (DFFX1_RVT)                    0.023202          0.098048 & 0.961072 f
+  mem1/one[6] (net)            2 1.413511 
+  U390/A4 (AO22X1_RVT)                    0.000000 0.023202 0.000000 0.000005 & 0.961077 f
+  U390/Y (AO22X1_RVT)                              0.017934          0.033855 & 0.994932 f
+  n205 (net)                   1 1.042137 
+  mem1/one_reg[6]/D (DFFX1_RVT)           0.000000 0.017934 0.000000 0.000006 & 0.994938 f
+  data arrival time                                                             0.994938
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/one_reg[6]/CLK (DFFX1_RVT)         0.000000 0.041641 0.000000 0.000537 & 0.868305 r
+  clock reconvergence pessimism                                      -0.001855  0.866450
+  clock uncertainty                                                  0.020000   0.886450
+  library hold time                                                  -0.000148  0.886302
+  data required time                                                            0.886302
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.886302
+  data arrival time                                                             -0.994938
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.108636
+
+
+  Startpoint: mem1/mem_data2_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[7]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.029233          0.035790 & 0.853115 r
+  ZCTSNET_1 (net)             36 31.775532 
+  ccd_setup_inst_2446/A (NBUFFX2_RVT)     0.000000 0.029270 0.000000 0.000240 & 0.853356 r
+  ccd_setup_inst_2446/Y (NBUFFX2_RVT)              0.016290          0.029292 & 0.882648 r
+  ccd_setup_0 (net)            1 0.922041 
+  mem1/mem_data2_reg[7]/CLK (DFFARX1_RVT) -0.000104
+                                                   0.016290 -0.000016
+                                                                     -0.000014 &
+                                                                                0.882634 r
+  mem1/mem_data2_reg[7]/Q (DFFARX1_RVT)            0.021878          0.099014 & 0.981648 f
+  n584 (net)                   1 0.900025 
+  U635/A (NBUFFX4_HVT)                    0.000000 0.021878 0.000000 0.000003 & 0.981651 f
+  U635/Y (NBUFFX4_HVT)                             0.034933          0.048063 & 1.029714 f
+  mem_data2[7] (net)           5 12.442837 
+  mem_data2[7] (out)                      0.000000 0.034937 0.000000 0.000267 & 1.029981 f
+  data arrival time                                                             1.029981
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.029981
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.108856
+
+
+  Startpoint: mem1/one_reg[1]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/one_reg[1]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/one_reg[1]/CLK (DFFX1_RVT)         0.000000 0.037107 0.000000 0.000450 & 0.863023 r
+  mem1/one_reg[1]/Q (DFFX1_RVT)                    0.024239          0.099041 & 0.962064 f
+  mem1/one[1] (net)            2 1.602918 
+  U402/A4 (AO22X1_RVT)                    0.000000 0.024239 0.000000 0.000007 & 0.962071 f
+  U402/Y (AO22X1_RVT)                              0.017522          0.033665 & 0.995737 f
+  n210 (net)                   1 0.947024 
+  mem1/one_reg[1]/D (DFFX1_RVT)           0.000000 0.017522 0.000000 0.000005 & 0.995742 f
+  data arrival time                                                             0.995742
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/one_reg[1]/CLK (DFFX1_RVT)         0.000000 0.041641 0.000000 0.000535 & 0.868303 r
+  clock reconvergence pessimism                                      -0.001855  0.866448
+  clock uncertainty                                                  0.020000   0.886448
+  library hold time                                                  0.000053   0.886501
+  data required time                                                            0.886501
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.886501
+  data arrival time                                                             -0.995742
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109240
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[7]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_out[7]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  ZCTSBUF_770_1372/A (NBUFFX16_LVT)       0.000000 0.018197 0.000000 0.000273 & 0.105741 r
+  ZCTSBUF_770_1372/Y (NBUFFX16_LVT)                0.019673          0.030554 & 0.136295 r
+  ZCTSNET_2 (net)             24 21.212706 
+  top_mc1/acc1/acc_out_reg[7]/CLK (DFFARX1_RVT)
+                                          0.000000 0.019689 0.000000 0.000487 & 0.136782 r
+  top_mc1/acc1/acc_out_reg[7]/QN (DFFARX1_RVT)     0.042007          0.082921 & 0.219703 f
+  n705 (net)                   1 3.510328 
+  U308/A1 (NOR2X4_RVT)                    0.000000 0.042007 0.000000 0.000089 & 0.219792 f
+  U308/Y (NOR2X4_RVT)                              0.038034          0.078862   0.298654 r
+  mem_data1[7] (net)           8 15.571523 
+  mem_data_out[7] (out)                   0.000000 0.038034 0.000000 0.000070   0.298724 r
+  data arrival time                                                             0.298724
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.298724
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109242
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[7]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[7]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  ZCTSBUF_770_1372/A (NBUFFX16_LVT)       0.000000 0.018197 0.000000 0.000273 & 0.105741 r
+  ZCTSBUF_770_1372/Y (NBUFFX16_LVT)                0.019673          0.030554 & 0.136295 r
+  ZCTSNET_2 (net)             24 21.212706 
+  top_mc1/acc1/acc_out_reg[7]/CLK (DFFARX1_RVT)
+                                          0.000000 0.019689 0.000000 0.000487 & 0.136782 r
+  top_mc1/acc1/acc_out_reg[7]/QN (DFFARX1_RVT)     0.042007          0.082921 & 0.219703 f
+  n705 (net)                   1 3.510328 
+  U308/A1 (NOR2X4_RVT)                    0.000000 0.042007 0.000000 0.000089 & 0.219792 f
+  U308/Y (NOR2X4_RVT)                              0.038034          0.078862   0.298654 r
+  mem_data1[7] (net)           8 15.571523 
+  mem_data1[7] (out)                      0.000000 0.038034 0.000000 0.000070   0.298724 r
+  data arrival time                                                             0.298724
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.298724
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109242
+
+
+  Startpoint: mem1/mem_data2_reg[6]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data_in[6]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/mem_data2_reg[6]/CLK (DFFARX1_LVT) 0.000000 0.037103 0.000000 0.000102 & 0.862675 r
+  mem1/mem_data2_reg[6]/Q (DFFARX1_LVT)            0.035857          0.090727 & 0.953401 r
+  n696 (net)                   4 5.233081 
+  U330/A2 (AND2X1_HVT)                    0.000000 0.035857 0.000000 0.000062 & 0.953463 r
+  U330/Y (AND2X1_HVT)                              0.041594          0.076951 & 1.030414 r
+  mem_data_in[6] (net)         1 4.405227 
+  mem_data_in[6] (out)                    0.000000 0.041595 0.000000 0.000087 & 1.030501 r
+  data arrival time                                                             1.030501
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.030501
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109375
+
+
+  Startpoint: mem1/tmp_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/tmp_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/tmp_reg[7]/CLK (DFFX1_RVT)         0.000000 0.037125 0.000000 0.000294 & 0.862867 r
+  mem1/tmp_reg[7]/Q (DFFX1_RVT)                    0.027080          0.101664 & 0.964531 f
+  mem1/tmp[7] (net)            2 2.115698 
+  U428/A4 (AO22X1_RVT)                    0.000000 0.027080 0.000000 0.000015 & 0.964545 f
+  U428/Y (AO22X1_RVT)                              0.015830          0.032421 & 0.996967 f
+  n196 (net)                   1 0.569349 
+  mem1/tmp_reg[7]/D (DFFX1_RVT)           0.000000 0.015830 0.000000 0.000001 & 0.996968 f
+  data arrival time                                                             0.996968
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/tmp_reg[7]/CLK (DFFX1_RVT)         0.000000 0.041666 0.000000 0.000353 & 0.868121 r
+  clock reconvergence pessimism                                      -0.001855  0.866266
+  clock uncertainty                                                  0.020000   0.886266
+  library hold time                                                  0.000882   0.887148
+  data required time                                                            0.887148
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.887148
+  data arrival time                                                             -0.996968
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109820
+
+
+  Startpoint: mem1/n_reg[2]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/n_reg[2]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/n_reg[2]/CLK (DFFX1_RVT)           0.000000 0.037152 0.000000 0.000294 & 0.862867 r
+  mem1/n_reg[2]/Q (DFFX1_RVT)                      0.026106          0.100837 & 0.963704 f
+  mem1/n[2] (net)              2 1.943928 
+  U381/A4 (AO22X1_RVT)                    0.000000 0.026106 0.000000 0.000010 & 0.963713 f
+  U381/Y (AO22X1_RVT)                              0.016619          0.033077 & 0.996791 f
+  n225 (net)                   1 0.739718 
+  mem1/n_reg[2]/D (DFFX1_RVT)             0.000000 0.016619 0.000000 0.000002 & 0.996793 f
+  data arrival time                                                             0.996793
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/n_reg[2]/CLK (DFFX1_RVT)           0.000000 0.041697 0.000000 0.000296 & 0.868064 r
+  clock reconvergence pessimism                                      -0.001855  0.866209
+  clock uncertainty                                                  0.020000   0.886209
+  library hold time                                                  0.000500   0.886708
+  data required time                                                            0.886708
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.886708
+  data arrival time                                                             -0.996793
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.110084
+
+
+1
+# report_power
+redirect -tee -file $REPORTS_DIR/$min_max/report_qor.rpt   {report_qor}
+****************************************
+Report : qor
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+  Timing Path Group 'N_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                           10
+  Critical Path Length:                0.571266
+  Critical Path Slack:                 0.223035
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'OUTPUTS' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            7
+  Critical Path Length:                0.481460
+  Critical Path Slack:                 1.059015
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'P_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            3
+  Critical Path Length:                0.400346
+  Critical Path Slack:                 0.351552
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'N_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                0.288655
+  Critical Path Slack:                 0.101464
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'OUTPUTS' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                0.254212
+  Critical Path Slack:                 0.064731
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'P_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                0.280823
+  Critical Path Slack:                 0.126515
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Cell Count
+  ---------------------------------------------
+  Hierarchical Cell Count:                    1
+  Hierarchical Port Count:                    3
+  Leaf Cell Count:                          552
+  ---------------------------------------------
+
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:             313.256775
+  Total cell area:                  1704.541870
+  Design Area:                      2017.798584
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:             1991
+  Total DRC Cost:                      0.000000
+  ---------------------------------------------
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_qor-pba_mode+exhaustive.rpt   {report_qor -pba_mode exhaustive}
+****************************************
+Report : qor
+	-pba_mode exhaustive
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+Information: Recalculated 15 paths and returned 1 paths for group 'N_CLK'. The maximum number of paths recalculated at an endpoint was 6.
+Information: Recalculated 4 paths and returned 1 paths for group 'OUTPUTS'. The maximum number of paths recalculated at an endpoint was 1.
+Information: Recalculated 3 paths and returned 1 paths for group 'P_CLK'. The maximum number of paths recalculated at an endpoint was 2.
+  Timing Path Group 'N_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                           10
+  Critical Path Length:                0.562517
+  Critical Path Slack:                 0.232680
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'OUTPUTS' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            7
+  Critical Path Length:                0.480786
+  Critical Path Slack:                 1.059688
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'P_CLK' (max_delay/setup)
+  ---------------------------------------------
+  Levels of Logic:                            3
+  Critical Path Length:                0.400257
+  Critical Path Slack:                 0.353491
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+Information: Recalculated 2 paths and returned 1 paths for group 'N_CLK'. The maximum number of paths recalculated at an endpoint was 1.
+Information: Recalculated 4 paths and returned 1 paths for group 'OUTPUTS'. The maximum number of paths recalculated at an endpoint was 1.
+Information: Recalculated 3 paths and returned 1 paths for group 'P_CLK'. The maximum number of paths recalculated at an endpoint was 1.
+  Timing Path Group 'N_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                0.288655
+  Critical Path Slack:                 0.101464
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'OUTPUTS' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                0.254226
+  Critical Path Slack:                 0.064744
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Timing Path Group 'P_CLK' (min_delay/hold)
+  ---------------------------------------------
+  Levels of Logic:                            2
+  Critical Path Length:                0.280823
+  Critical Path Slack:                 0.126515
+  Total Negative Slack:                0.000000
+  No. of Violating Paths:                     0
+  ---------------------------------------------
+
+  Cell Count
+  ---------------------------------------------
+  Hierarchical Cell Count:                    1
+  Hierarchical Port Count:                    3
+  Leaf Cell Count:                          552
+  ---------------------------------------------
+
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:             313.256775
+  Total cell area:                  1704.541870
+  Design Area:                      2017.798584
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:             1991
+  Total DRC Cost:                      0.000000
+  ---------------------------------------------
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_qor-summary.rpt   {report_qor -summary}
+****************************************
+Report : qor
+	-summary
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+  Summary of timing violations
+  -----------------------------------------------------------------------------
+  No setup violations found
+  No hold violations found
+  -----------------------------------------------------------------------------
+
+  Cell Count
+  ---------------------------------------------
+  Hierarchical Cell Count:                    1
+  Hierarchical Port Count:                    3
+  Leaf Cell Count:                          552
+  ---------------------------------------------
+
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:             313.256775
+  Total cell area:                  1704.541870
+  Design Area:                      2017.798584
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:             1991
+  Total DRC Cost:                      0.000000
+  ---------------------------------------------
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_qor-summary-pba_mode+exhaustive.rpt   {report_qor -summary -pba_mode exhaustive}
+****************************************
+Report : qor
+	-summary
+	-pba_mode exhaustive
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+  Summary of timing violations
+  -----------------------------------------------------------------------------
+  No setup violations found
+  No hold violations found
+  -----------------------------------------------------------------------------
+
+  Cell Count
+  ---------------------------------------------
+  Hierarchical Cell Count:                    1
+  Hierarchical Port Count:                    3
+  Leaf Cell Count:                          552
+  ---------------------------------------------
+
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:             313.256775
+  Total cell area:                  1704.541870
+  Design Area:                      2017.798584
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:             1991
+  Total DRC Cost:                      0.000000
+  ---------------------------------------------
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_global_timing.rpt   {report_global_timing}
+****************************************
+Report : global_timing
+	-format { narrow }
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+No setup violations found.
+
+No hold violations found.
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_global_timing-pba_mode+exhaustive.rpt   {report_global_timing -pba_mode exhaustive}
+****************************************
+Report : global_timing
+	-format { narrow }
+	-pba_mode exhaustive
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+No setup violations found.
+
+No hold violations found.
+1
+#==================================================================================#
+# Set Scenario and Constraints
+#==================================================================================#
+# source -echo -verbose ../icc2/MCMM_on/topo/write/wscript_PT/top_modified.tcl
+#==================================================================================#
+# Report
+#==================================================================================#
+redirect -tee -file $REPORTS_DIR/$min_max/report_clock-skew-attribute.rpt   {report_clock -skew -attribute}
+****************************************
+Report : clock_skew
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+              Min Rise  Min Fall  Max Rise  Max Fall     Hold          Setup        Related
+Object          Delay     Delay     Delay     Delay   Uncertainty   Uncertainty      Clock
+----------------------------------------------------------------------------------
+CLK                 -         -         -         -   0.020000      0.030000          -- 
+P_CLK         0.044013  0.044013  0.044013  0.044013  0.020000      0.030000          -- 
+N_CLK         0.062105  0.062105  0.063869  0.063869  0.020000      0.030000          -- 
+
+                Min Condition Source Latency      Max Condition Source Latency
+------------------------------------------------------------------------------------------
+Object        Early_r Early_f  Late_r  Late_f   Early_r Early_f  Late_r  Late_f  Rel_clk
+------------------------------------------------------------------------------------------
+CLK           0.100000
+                      0.100000
+                              0.100000
+                                      0.100000  0.100000
+                                                        0.100000
+                                                                0.100000
+                                                                        0.100000
+                                                                                 -- 
+P_CLK         0.105468
+                      0.106197
+                              0.106461
+                                      0.107308  0.105468
+                                                        0.106197
+                                                                0.106461
+                                                                        0.107308
+                                                                                 -- 
+N_CLK         0.117256
+                      0.115887
+                              0.119112
+                                      0.117517  0.117256
+                                                        0.115887
+                                                                0.119112
+                                                                        0.117517
+                                                                                 -- 
+
+              Min Rise  Min Fall  Max Rise  Max Fall
+Object          Transition   Transition   Transition   Transition
+--------------------------------------------------------------------------------
+CLK           0.140000  0.140000  0.140000  0.140000
+P_CLK         0.140000  0.140000  0.140000  0.140000
+N_CLK         0.140000  0.140000  0.140000  0.140000
+
+****************************************
+Report : clock
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+Attributes:
+    p - Propagated clock
+    G - Generated  clock
+    I - Inactive   clock
+
+Clock          Period   Waveform            Attrs     Sources
+-------------------------------------------------------------------------------
+CLK           1.400000  {0 0.7}             p         {clk}
+N_CLK         1.400000  {0.7 1.4}           G         {clk_gen1/n_clk}
+P_CLK         1.400000  {0 0.7}             G         {clk_gen1/p_clk}
+
+
+
+Generated     Master          Generated       Master          Waveform
+Clock         Source          Source          Clock           Modification
+-------------------------------------------------------------------------------
+N_CLK         clk             clk_gen1/n_clk  CLK             div(1), combinational, inv
+P_CLK         clk             clk_gen1/p_clk  CLK             div(1), combinational
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_analysis_coverage.rpt   {report_analysis_coverage}
+****************************************
+Report : analysis_coverage
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+Type of Check         Total              Met         Violated         Untested
+--------------------------------------------------------------------------------
+setup                    94        92 ( 98%)         0 (  0%)         2 (  2%)
+hold                     94        92 ( 98%)         0 (  0%)         2 (  2%)
+recovery                 46         0 (  0%)         0 (  0%)        46 (100%)
+removal                  46         0 (  0%)         0 (  0%)        46 (100%)
+min_pulse_width         234       188 ( 80%)         0 (  0%)        46 ( 20%)
+out_setup                64        40 ( 63%)         0 (  0%)        24 ( 38%)
+out_hold                 64        40 ( 63%)         0 (  0%)        24 ( 38%)
+--------------------------------------------------------------------------------
+All Checks              642       452 ( 70%)         0 (  0%)       190 ( 30%)
+
+1
+redirect -tee -file $REPORTS_DIR/$min_max/report_reference.rpt   {report_reference}
+****************************************
+Report : reference
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+Attributes:
+    b - black-box (unknown)
+    h - hierarchical
+    n - noncombinational
+    u - contains unmapped logic
+    A - abstracted timing model
+    E - extracted timing model
+    S - Stamp timing model
+    Q - Quick timing model (QTM)
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+--------------------------------------------------------------------------------
+AND2X1_HVT         saed32hvt_tt1p05v125c
+                                    2.03     9          18.30      
+AND2X1_LVT         saed32lvt_tt1p05v125c
+                                    2.03     8          16.27      
+AND2X1_RVT         saed32rvt_tt1p05v125c
+                                    2.03     7          14.23      
+AND2X2_HVT         saed32hvt_tt1p05v125c
+                                    2.29     1           2.29      
+AND2X2_LVT         saed32lvt_tt1p05v125c
+                                    2.29     3           6.86      
+AND2X2_RVT         saed32rvt_tt1p05v125c
+                                    2.29     3           6.86      
+AND2X4_LVT         saed32lvt_tt1p05v125c
+                                    2.80     2           5.59      
+AND3X1_RVT         saed32rvt_tt1p05v125c
+                                    2.29     2           4.57      
+AND3X2_HVT         saed32hvt_tt1p05v125c
+                                    2.54     1           2.54      
+AND3X4_LVT         saed32lvt_tt1p05v125c
+                                    3.05     2           6.10      
+AND4X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     3           7.62      
+AND4X4_LVT         saed32lvt_tt1p05v125c
+                                    4.32     1           4.32      
+AO21X1_HVT         saed32hvt_tt1p05v125c
+                                    2.54     5          12.71      
+AO21X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     1           2.54      
+AO21X1_RVT         saed32rvt_tt1p05v125c
+                                    2.54     5          12.71      
+AO221X1_LVT        saed32lvt_tt1p05v125c
+                                    3.05     2           6.10      
+AO222X1_HVT        saed32hvt_tt1p05v125c
+                                    3.30     1           3.30      
+AO222X1_RVT        saed32rvt_tt1p05v125c
+                                    3.30     1           3.30      
+AO22X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     4          10.17      
+AO22X1_RVT         saed32rvt_tt1p05v125c
+                                    2.54     47        119.45      
+AOI21X1_HVT        saed32hvt_tt1p05v125c
+                                    3.05     2           6.10      
+AOI22X1_LVT        saed32lvt_tt1p05v125c
+                                    3.05     1           3.05      
+AOI22X1_RVT        saed32rvt_tt1p05v125c
+                                    3.05     2           6.10      
+DFFARX1_HVT        saed32hvt_tt1p05v125c
+                                    7.12     6          42.70      n
+DFFARX1_LVT        saed32lvt_tt1p05v125c
+                                    7.12     8          56.93      n
+DFFARX1_RVT        saed32rvt_tt1p05v125c
+                                    7.12     28        199.25      n
+DFFARX2_HVT        saed32hvt_tt1p05v125c
+                                    7.88     1           7.88      n
+DFFASX1_RVT        saed32rvt_tt1p05v125c
+                                    7.12     3          21.35      n
+DFFX1_RVT          saed32rvt_tt1p05v125c
+                                    6.61     48        317.17      n
+FADDX1_RVT         saed32rvt_tt1p05v125c
+                                    4.83     6          28.97      
+HADDX1_HVT         saed32hvt_tt1p05v125c
+                                    3.30     1           3.30      
+HADDX1_RVT         saed32rvt_tt1p05v125c
+                                    3.30     1           3.30      
+INVX0_HVT          saed32hvt_tt1p05v125c
+                                    1.27     16         20.33      
+INVX0_LVT          saed32lvt_tt1p05v125c
+                                    1.27     2           2.54      
+INVX0_RVT          saed32rvt_tt1p05v125c
+                                    1.27     15         19.06      
+INVX1_HVT          saed32hvt_tt1p05v125c
+                                    1.27     5           6.35      
+INVX1_LVT          saed32lvt_tt1p05v125c
+                                    1.27     1           1.27      
+INVX1_RVT          saed32rvt_tt1p05v125c
+                                    1.27     7           8.90      
+INVX2_HVT          saed32hvt_tt1p05v125c
+                                    1.52     6           9.15      
+INVX2_RVT          saed32rvt_tt1p05v125c
+                                    1.52     9          13.72      
+INVX4_HVT          saed32hvt_tt1p05v125c
+                                    2.03     5          10.17      
+INVX4_RVT          saed32rvt_tt1p05v125c
+                                    2.03     2           4.07      
+INVX8_HVT          saed32hvt_tt1p05v125c
+                                    3.05     2           6.10      
+MUX21X1_HVT        saed32hvt_tt1p05v125c
+                                    3.30     15         49.56      
+MUX21X1_RVT        saed32rvt_tt1p05v125c
+                                    3.30     20         66.08      
+MUX21X2_LVT        saed32lvt_tt1p05v125c
+                                    3.56     5          17.79      
+MUX41X1_HVT        saed32hvt_tt1p05v125c
+                                    5.59     2          11.18      
+MUX41X1_RVT        saed32rvt_tt1p05v125c
+                                    5.59     5          27.96      
+NAND2X0_HVT        saed32hvt_tt1p05v125c
+                                    1.52     10         15.25      
+NAND2X0_LVT        saed32lvt_tt1p05v125c
+                                    1.52     9          13.72      
+NAND2X0_RVT        saed32rvt_tt1p05v125c
+                                    1.52     29         44.22      
+NAND2X1_HVT        saed32hvt_tt1p05v125c
+                                    2.54     3           7.62      
+NAND2X1_LVT        saed32lvt_tt1p05v125c
+                                    2.54     1           2.54      
+NAND2X1_RVT        saed32rvt_tt1p05v125c
+                                    2.54     1           2.54      
+NAND3X0_HVT        saed32hvt_tt1p05v125c
+                                    1.78     2           3.56      
+NAND3X0_LVT        saed32lvt_tt1p05v125c
+                                    1.78     9          16.01      
+NAND3X0_RVT        saed32rvt_tt1p05v125c
+                                    1.78     17         30.24      
+NAND3X1_HVT        saed32hvt_tt1p05v125c
+                                    2.80     4          11.18      
+NAND3X1_RVT        saed32rvt_tt1p05v125c
+                                    2.80     5          13.98      
+NAND4X0_LVT        saed32lvt_tt1p05v125c
+                                    2.03     8          16.27      
+NAND4X0_RVT        saed32rvt_tt1p05v125c
+                                    2.03     4           8.13      
+NAND4X1_LVT        saed32lvt_tt1p05v125c
+                                    3.05     1           3.05      
+NAND4X1_RVT        saed32rvt_tt1p05v125c
+                                    3.05     1           3.05      
+NBUFFX16_LVT       saed32lvt_tt1p05v125c
+                                    6.10     1           6.10      
+NBUFFX2_HVT        saed32hvt_tt1p05v125c
+                                    2.03     18         36.60      
+NBUFFX2_RVT        saed32rvt_tt1p05v125c
+                                    2.03     2           4.07      
+NBUFFX4_HVT        saed32hvt_tt1p05v125c
+                                    2.54     9          22.87      
+NBUFFX4_RVT        saed32rvt_tt1p05v125c
+                                    2.54     4          10.17      
+NBUFFX8_HVT        saed32hvt_tt1p05v125c
+                                    3.81     2           7.62      
+NBUFFX8_LVT        saed32lvt_tt1p05v125c
+                                    3.81     1           3.81      
+NOR2X0_HVT         saed32hvt_tt1p05v125c
+                                    2.54     2           5.08      
+NOR2X1_HVT         saed32hvt_tt1p05v125c
+                                    2.54     3           7.62      
+NOR2X2_HVT         saed32hvt_tt1p05v125c
+                                    2.80     1           2.80      
+NOR2X2_LVT         saed32lvt_tt1p05v125c
+                                    2.80     1           2.80      
+NOR2X4_RVT         saed32rvt_tt1p05v125c
+                                    3.30     6          19.82      
+NOR3X1_HVT         saed32hvt_tt1p05v125c
+                                    2.80     2           5.59      
+NOR4X1_HVT         saed32hvt_tt1p05v125c
+                                    3.05     1           3.05      
+NOR4X1_RVT         saed32rvt_tt1p05v125c
+                                    3.05     2           6.10      
+OA21X1_HVT         saed32hvt_tt1p05v125c
+                                    2.54     3           7.62      
+OA21X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     1           2.54      
+OA21X1_RVT         saed32rvt_tt1p05v125c
+                                    2.54     2           5.08      
+OA22X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     6          15.25      
+OA22X1_RVT         saed32rvt_tt1p05v125c
+                                    2.54     3           7.62      
+OAI21X1_HVT        saed32hvt_tt1p05v125c
+                                    3.05     2           6.10      
+OAI21X2_LVT        saed32lvt_tt1p05v125c
+                                    3.30     1           3.30      
+OAI21X2_RVT        saed32rvt_tt1p05v125c
+                                    3.30     1           3.30      
+OAI221X1_RVT       saed32rvt_tt1p05v125c
+                                    3.56     1           3.56      
+OR2X1_HVT          saed32hvt_tt1p05v125c
+                                    2.03     3           6.10      
+OR2X1_LVT          saed32lvt_tt1p05v125c
+                                    2.03     2           4.07      
+OR2X1_RVT          saed32rvt_tt1p05v125c
+                                    2.03     9          18.30      
+OR2X2_LVT          saed32lvt_tt1p05v125c
+                                    2.29     4           9.15      
+OR2X2_RVT          saed32rvt_tt1p05v125c
+                                    2.29     2           4.57      
+OR2X4_RVT          saed32rvt_tt1p05v125c
+                                    2.80     1           2.80      
+OR3X1_HVT          saed32hvt_tt1p05v125c
+                                    2.29     1           2.29      
+TIEH_RVT           saed32rvt_tt1p05v125c
+                                    1.27     1           1.27      
+TIEL_HVT           saed32hvt_tt1p05v125c
+                                    1.27     15         19.06      
+XNOR2X1_RVT        saed32rvt_tt1p05v125c
+                                    4.32     1           4.32      
+XOR2X2_RVT         saed32rvt_tt1p05v125c
+                                    4.57     1           4.57      
+clk_gen                             2.03     1           2.03      h
+--------------------------------------------------------------------------------
+Total 99 references                                   1704.54
+1
+#==================================================================================#
+# Write SDF for VCS simulation
+#==================================================================================#
+set timing_reduce_parallel_cell_arcs false ;# default: true
+Information: Abandoning fast timing updates. (PTE-018)
+false
+#    Enables merging parallel cell arcs to reduce the memory footprint.
+#    Multiple parallel cell arcs of the same sense can exist between the same pair of pins.
+#    When you set this variable to false, each parallel cell arc might have a different delay.
+#remove_case_analysis -all
+write_sdf -version 2.1 -significant_digits 6   $REPORTS_DIR/sdf/cisc-$min_max-2.1.sdf
+Information: Using automatic max wire load selection group 'predcaps'. (ENV-003)
+Information: Using automatic min wire load selection group 'predcaps'. (ENV-003)
+Information: Starting crosstalk aware timing iteration 1. (XTALK-001)
+Information: Starting crosstalk aware timing iteration 2. (XTALK-001)
+Information: Number of nets evaluated in the previous iteration: 536. (XTALK-105)
+1
+write_sdf -version 3.0 -significant_digits 6   $REPORTS_DIR/sdf/cisc-$min_max-3.0.sdf
+1
+#    write_sdf: Writes the Standard Delay Format (SDF) file
+#set_case_analysis 0 [get_ports reset]
+#==================================================================================#
+# Save Session
+#==================================================================================#
+if { $ENABLE_SETUP } {
+  save_session $REPORTS_DIR/session/cisc_max_state
+} else {
+  save_session $REPORTS_DIR/session/cisc_min_state
+}
+Information: Cleaning and overwriting all data in the existing directory '/home/user/Desktop/all_lab_student/tools_cisc/pt/MCMM_on/topo/6.Routing/session/cisc_min_state'. (SR-002)
+Saving netlist information.....
+Saving environmental constraints.....
+Saving miscellaneous application information.....
+Saving noise information.....
+Saving timing information.....
+Saving variable information.....
+1
+#==================================================================================#
+# Exit
+#==================================================================================#
+exit
+Information: Defining new variable 'LEF_FILES'. (CMD-041)
+Information: Defining new variable 'LIB_SPACING_RULE'. (CMD-041)
+Information: Defining new variable 'REPORTS_DIR'. (CMD-041)
+Information: Defining new variable 'SDC_MIN_FILE'. (CMD-041)
+Information: Defining new variable 'SPEF_MIN_FILE'. (CMD-041)
+Information: Defining new variable 'UPF_FILE'. (CMD-041)
+Information: Defining new variable 'min_max'. (CMD-041)
+Information: Defining new variable 'ENABLE_SETUP'. (CMD-041)
+Information: Defining new variable 'DESIGN_DEF'. (CMD-041)
+Information: Defining new variable 'TECH_LEF_FILES'. (CMD-041)
+Information: Defining new variable 'NETLIST_FILES'. (CMD-041)
+Information: Defining new variable 'SDC_MAX_FILE'. (CMD-041)
+Information: Defining new variable 'SPEF_MAX_FILE'. (CMD-041)
+Suppressed Messages Summary:
+Id          Severity      Occurrences   Suppressed
+-------------------------------------------------------------------------------
+PARA-045    Information           349          249
+Total 1 type of message is suppressed
+
+Timing updates: 2 (1 implicit, 1 explicit) (0 incremental, 2 full, 0 logical)
+Noise updates: 1 (1 implicit, 0 explicit) (0 incremental, 1 full)
+Maximum memory usage for this session: 698.08 MB
+CPU usage for this session: 1 seconds 
+Elapsed time for this session: 1 seconds
+Diagnostics summary: 11 warnings, 38 informationals
+
+Thank you for using pt_shell!

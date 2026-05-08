@@ -1,0 +1,33 @@
+**************************************************
+Report         : guidance
+                 -summary 
+
+Reference      : r:/WORK/cisc
+Implementation : i:/WORK/cisc
+Version        : T-2022.03-SP5
+Date           : Fri May  1 19:03:30 2026
+**************************************************
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+change_names        :          2          0          0          0          2
+constant            :          1          0          0          0          1
+environment         :          3          0          0          0          3
+mark                :          4          0          0          0          4
+reg_duplication     :          1          0          0          0          1
+retiming            :          1          0          0          0          1
+retiming_finished   :          1          0          0          0          1
+ungroup             :         13          0          0          0         13
+----------------------------------------------------------------------------
+Total               :         26          0          0          0         26
+
+
+SVF files read:
+      /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/cisc-topo.svf
+
+SVF files produced:
+  /home/user/Desktop/all_lab_student/tools_cisc/fm/formality3_svf/
+    svf.txt
+1

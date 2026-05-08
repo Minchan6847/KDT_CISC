@@ -1,0 +1,3309 @@
+Information: Starting 'route_opt' (FLW-8000)
+Information: Time: 2026-05-01 19:07:08 / Session: 0.01 hr / Command: 0.00 hr / Memory: 2562 MB (FLW-8100)
+INFO: route_opt is running in balanced flow mode
+Warning: Cannot find any max transition constraint on the design. (OPT-070)
+INFO: Total Power Aware Optimization Enabled (Dynamic + Leakage)
+Route-opt command begin                   CPU:    87 s (  0.02 hr )  ELAPSE:    21 s (  0.01 hr )  MEM-PEAK:  2561 MB
+Warning: Cannot find any max transition constraint on the design. (OPT-070)
+INFO: place.legalize.enable_advanced_legalizer not set - need to revert CLO
+INFO: Concurrent Legalization and Optimization (CLO) Reverted
+INFO: Running percentage vth flow with lvt limit 24.500 % and cell_count cost type
+INFO: Dynamic Scenario ASR Mode:  0
+INFO: place.legalize.enable_advanced_legalizer not set - need to revert CLO
+Info: update em.
+
+Route-opt timing update complete          CPU:    87 s (  0.02 hr )  ELAPSE:    21 s (  0.01 hr )  MEM-PEAK:  2561 MB
+INFO: Propagating Switching Activities
+INFO: Switching Activity propagation took     0.00001 sec
+INFO: Propagating Switching Activity for all power flows 
+
+Route-opt initial QoR
+_____________________
+Scenario Mapping Table
+1: func_0p78v
+2: func_0p78v_bc
+3: func_0p85v
+4: func_0p85v_bc
+5: func_1p05v
+6: func_1p05v_bc
+
+Pathgroup Mapping Table
+1: **default**
+2: **async_default**
+3: **clock_gating_default**
+4: **in2reg_default**
+5: **reg2out_default**
+6: **in2out_default**
+7: CLK
+8: P_CLK
+9: N_CLK
+10: COMBO
+11: INPUTS
+12: OUTPUTS
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+PATHGROUP QOR 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS    NSV      WHV        THV    NHV
+    1   1   0.0000     0.0000      0        -          -      -
+    1   2   0.0000     0.0000      0        -          -      -
+    1   3   0.0000     0.0000      0        -          -      -
+    1   4   0.0000     0.0000      0        -          -      -
+    1   5   0.0000     0.0000      0        -          -      -
+    1   6   0.0000     0.0000      0        -          -      -
+    1   7   0.0000     0.0000      0        -          -      -
+    1   8   0.0155     0.0230      2        -          -      -
+    1   9   0.0121     0.0121      1        -          -      -
+    1  10   0.0000     0.0000      0        -          -      -
+    1  11   0.0000     0.0000      0        -          -      -
+    1  12   0.0000     0.0000      0        -          -      -
+    2   1        -          -      -   0.0000     0.0000      0
+    2   2        -          -      -   0.0000     0.0000      0
+    2   3        -          -      -   0.0000     0.0000      0
+    2   4        -          -      -   0.0000     0.0000      0
+    2   5        -          -      -   0.0000     0.0000      0
+    2   6        -          -      -   0.0000     0.0000      0
+    2   7        -          -      -   0.0000     0.0000      0
+    2   8        -          -      -   0.0000     0.0000      0
+    2   9        -          -      -   0.0000     0.0000      0
+    2  10        -          -      -   0.0000     0.0000      0
+    2  11        -          -      -   0.0000     0.0000      0
+    2  12        -          -      -   0.0000     0.0000      0
+    3   1   0.0000     0.0000      0        -          -      -
+    3   2   0.0000     0.0000      0        -          -      -
+    3   3   0.0000     0.0000      0        -          -      -
+    3   4   0.0000     0.0000      0        -          -      -
+    3   5   0.0000     0.0000      0        -          -      -
+    3   6   0.0000     0.0000      0        -          -      -
+    3   7   0.0000     0.0000      0        -          -      -
+    3   8   0.0000     0.0000      0        -          -      -
+    3   9   0.0000     0.0000      0        -          -      -
+    3  10   0.0000     0.0000      0        -          -      -
+    3  11   0.0000     0.0000      0        -          -      -
+    3  12   0.0000     0.0000      0        -          -      -
+    4   1        -          -      -   0.0000     0.0000      0
+    4   2        -          -      -   0.0000     0.0000      0
+    4   3        -          -      -   0.0000     0.0000      0
+    4   4        -          -      -   0.0000     0.0000      0
+    4   5        -          -      -   0.0000     0.0000      0
+    4   6        -          -      -   0.0000     0.0000      0
+    4   7        -          -      -   0.0000     0.0000      0
+    4   8        -          -      -   0.0000     0.0000      0
+    4   9        -          -      -   0.0000     0.0000      0
+    4  10        -          -      -   0.0000     0.0000      0
+    4  11        -          -      -   0.0000     0.0000      0
+    4  12        -          -      -   0.0000     0.0000      0
+    5   1   0.0000     0.0000      0        -          -      -
+    5   2   0.0000     0.0000      0        -          -      -
+    5   3   0.0000     0.0000      0        -          -      -
+    5   4   0.0000     0.0000      0        -          -      -
+    5   5   0.0000     0.0000      0        -          -      -
+    5   6   0.0000     0.0000      0        -          -      -
+    5   7   0.0000     0.0000      0        -          -      -
+    5   8   0.0000     0.0000      0        -          -      -
+    5   9   0.0000     0.0000      0        -          -      -
+    5  10   0.0000     0.0000      0        -          -      -
+    5  11   0.0000     0.0000      0        -          -      -
+    5  12   0.0000     0.0000      0        -          -      -
+    6   1        -          -      -   0.0000     0.0000      0
+    6   2        -          -      -   0.0000     0.0000      0
+    6   3        -          -      -   0.0000     0.0000      0
+    6   4        -          -      -   0.0000     0.0000      0
+    6   5        -          -      -   0.0000     0.0000      0
+    6   6        -          -      -   0.0000     0.0000      0
+    6   7        -          -      -   0.0000     0.0000      0
+    6   8        -          -      -   0.0000     0.0000      0
+    6   9        -          -      -   0.0000     0.0000      0
+    6  10        -          -      -   0.0000     0.0000      0
+    6  11        -          -      -   0.0000     0.0000      0
+    6  12        -          -      -   0.0000     0.0000      0
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SCENARIO QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage
+    1   *   0.0155     0.0350   0.0350      3        -          -      -        0     0.0000        0  411651200
+    2   *        -          -        -      -   0.0000     0.0000      0        -          -        -  411651200
+    3   *   0.0000     0.0000   0.0000      0        -          -      -        0     0.0000        0  594249984
+    4   *        -          -        -      -   0.0000     0.0000      0        -          -        -  594249984
+    5   *   0.0000     0.0000   0.0000      0        -          -      -        0     0.0000        1 1558656512
+    6   *        -          -        -      -   0.0000     0.0000      0        -          -        - 1558656512
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DESIGN QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage         Area    InstCnt
+    *   *   0.0155     0.0350   0.0350      3   0.0000     0.0000      0        0     0.0000        1 1558656512      1699.97        550
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Route-opt initial QoR Summary       WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV  MaxCapV    Leakage         Area    InstCnt
+Route-opt initial QoR Summary    0.0155     0.0350   0.0350      3   0.0000     0.0000      0        0        1 1558656512      1699.97        550
+Information: The netlist change observers are disabled for incremental extraction. (TIM-126)
+INFO: using 16 threads
+xDensity is not ready for site component checking. The min area module collection degenerate into union-row mode.
+Route-opt initialization complete         CPU:    95 s (  0.03 hr )  ELAPSE:    22 s (  0.01 hr )  MEM-PEAK:  2561 MB
+Information: Initializing classic cellmap without advanced rules enabled and with PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Information: Creating classic rule checker.
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+	place.legalize.num_tracks_for_access_check: 1
+	place.legalize.use_eol_spacing_for_access_check: 0
+	place.legalize.allow_touch_track_for_access_check: 1
+	place.legalize.reduce_conservatism_in_eol_check: 0
+	place.legalize.preroute_shape_merge_distance: 0.0
+	place.legalize.enable_non_preferred_direction_span_check: 0
+
+Warning: No tracks defined on metal layer PO. Pin access checking disabled for this layer. (PDC-007)
+Layer M1: cached 0 shapes out of 1213 total shapes.
+Layer M2: cached 5 shapes out of 2785 total shapes.
+Cached 349 vias out of 4569 total vias.
+Total 0.0266 seconds to build cellmap data
+INFO: creating 14(r) x 13(c) GridCells YDim 5.016 XDim 5.016
+INFO: creating 14(r) x 13(c) GridCells YDim 5.016 XDim 5.016
+Total 0.0059 seconds to load 622 cell instances into cellmap
+Moveable cells: 546; Application fixed cells: 4; Macro cells: 0; User fixed cells: 72
+529 out of 529 data nets are detail routed, 5 out of 5 clock nets are detail routed and total 534 nets have been analyzed
+Estimated current stage is after clock and data detail route stage
+Average cell width 1.8486, cell height 1.6720, cell area 3.0909 for total 550 placed and application fixed cells
+Route-opt optimization summary            SETUP-COST    R2R-COST HOLD-COST LDRC-COST          AREA     LEAKAGE     INSTCNT            ELAPSE       MEM
+Warning: Cannot find any max transition constraint on the design. (OPT-070)
+INFO: place.legalize.enable_advanced_legalizer not set - need to revert CLO
+
+
+INFO: New Levelizer turned on
+Route-opt optimization Phase 2 Iter  1          0.05        0.05      0.00         -       1699.97  1558656512.00         550              0.01      2561
+Route-opt optimization summary            SETUP-COST    R2R-COST HOLD-COST LDRC-COST          AREA     LEAKAGE     INSTCNT            ELAPSE       MEM
+Route-opt optimization Phase 2 Iter  2          0.05        0.05      0.00         -       1699.97  1558656512.00         550              0.01      2561
+
+Route-opt optimization Phase 3 Iter  1          0.05        0.05      0.00         0       1699.97  1558656512.00         550              0.01      2561
+Route-opt optimization Phase 3 Iter  2          0.05        0.05      0.00         0       1699.97  1558656512.00         550              0.01      2561
+Route-opt optimization Phase 3 Iter  3          0.05        0.05      0.00         0       1699.97  1558656512.00         550              0.01      2561
+Route-opt optimization Phase 3 Iter  4          0.05        0.05      0.00         0       1699.97  1558656512.00         550              0.01      2561
+Route-opt optimization Phase 3 Iter  5          0.05        0.05      0.00         0       1699.97  1558656512.00         550              0.01      2561
+Route-opt optimization Phase 3 Iter  6          0.05        0.05      0.00         0       1699.97  1558656512.00         550              0.01      2561
+Route-opt optimization Phase 3 Iter  7          0.05        0.05      0.00         0       1699.97  1558656512.00         550              0.01      2561
+Route-opt optimization Phase 3 Iter  8          0.05        0.05      0.00         0       1699.97  1558656512.00         550              0.01      2561
+
+
+INFO: Running new GCCD based route_opt flow
+Route-opt optimization Phase 5 Iter  1          0.02        0.02      0.00         0       1700.48  1561481856.00         550              0.01      2561
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: time.si_enable_analysis is on, it could increase the runtime and memory usage. 
+Information: CTS will work on the following scenarios. (CTS-101)
+   func_0p78v	(Mode: func; Corner: 0p78v)
+   func_0p78v_bc	(Mode: func; Corner: 0p78v_bc)
+   func_0p85v	(Mode: func; Corner: 0p85v)
+   func_0p85v_bc	(Mode: func; Corner: 0p85v_bc)
+   func_1p05v	(Mode: func; Corner: 1p05v)
+   func_1p05v_bc	(Mode: func; Corner: 1p05v_bc)
+Information: CTS will work on all clocks in active scenarios, including 1 master clocks and 2 generated clocks. (CTS-107)
+Output units used in this log:
+   Time        : 1.00ns
+   Resistance  : 1.00MOhm
+   Capacitance : 1.00fF
+   Power       : 1.00pW
+   Length      : 1.00um
+Information: Clock derating is enabled
+
+CTS related app options set by user:
+   cts.common.max_fanout = 40
+   cts.compile.enable_global_route = true
+   cts.compile.enable_local_skew = true
+   cts.compile.remove_existing_clock_trees = true
+   cts.optimize.enable_local_skew = true
+   time.enable_ccs_rcv_cap = true
+
+Buffer/Inverter reference list for clock tree synthesis:
+   saed32lvt_c/NBUFFX16_LVT
+   saed32lvt_c/NBUFFX2_LVT
+   saed32lvt_c/NBUFFX32_LVT
+   saed32lvt_c/NBUFFX4_LVT
+   saed32lvt_c/NBUFFX8_LVT
+   saed32rvt_c/NBUFFX16_RVT
+   saed32rvt_c/NBUFFX2_RVT
+   saed32rvt_c/NBUFFX32_RVT
+   saed32rvt_c/NBUFFX4_RVT
+   saed32rvt_c/NBUFFX8_RVT
+   saed32lvt_c/AOBUFX1_LVT
+   saed32lvt_c/AOBUFX2_LVT
+   saed32lvt_c/AOBUFX4_LVT
+   saed32hvt_v125c/INVX1_HVT
+   saed32lvt_c/INVX0_LVT
+   saed32lvt_c/INVX16_LVT
+   saed32lvt_c/INVX1_LVT
+   saed32lvt_c/INVX2_LVT
+   saed32lvt_c/INVX32_LVT
+   saed32lvt_c/INVX4_LVT
+   saed32lvt_c/INVX8_LVT
+   saed32rvt_c/INVX0_RVT
+   saed32rvt_c/INVX16_RVT
+   saed32rvt_c/INVX1_RVT
+   saed32rvt_c/INVX2_RVT
+   saed32rvt_c/INVX32_RVT
+   saed32rvt_c/INVX4_RVT
+   saed32rvt_c/INVX8_RVT
+   saed32hvt_v125c/AOINVX1_HVT
+   saed32hvt_v125c/AOINVX2_HVT
+   saed32hvt_v125c/AOINVX4_HVT
+   saed32lvt_c/AOINVX1_LVT
+   saed32lvt_c/AOINVX2_LVT
+   saed32lvt_c/AOINVX4_LVT
+   saed32rvt_c/AOINVX1_RVT
+   saed32rvt_c/AOINVX2_RVT
+   saed32rvt_c/AOINVX4_RVT
+
+ICG reference list:
+   saed32hvt_v125c/CGLNPRX2_HVT
+   saed32hvt_v125c/CGLNPRX8_HVT
+   saed32lvt_c/CGLNPRX2_LVT
+   saed32lvt_c/CGLNPRX8_LVT
+   saed32rvt_c/CGLNPRX2_RVT
+   saed32rvt_c/CGLNPRX8_RVT
+   saed32hvt_v125c/CGLNPSX16_HVT
+   saed32hvt_v125c/CGLNPSX2_HVT
+   saed32hvt_v125c/CGLNPSX4_HVT
+   saed32hvt_v125c/CGLNPSX8_HVT
+   saed32lvt_c/CGLNPSX16_LVT
+   saed32lvt_c/CGLNPSX2_LVT
+   saed32lvt_c/CGLNPSX4_LVT
+   saed32lvt_c/CGLNPSX8_LVT
+   saed32rvt_c/CGLNPSX16_RVT
+   saed32rvt_c/CGLNPSX2_RVT
+   saed32rvt_c/CGLNPSX4_RVT
+   saed32rvt_c/CGLNPSX8_RVT
+   saed32hvt_v125c/CGLPPRX2_HVT
+   saed32hvt_v125c/CGLPPRX8_HVT
+   saed32lvt_c/CGLPPRX2_LVT
+   saed32lvt_c/CGLPPRX8_LVT
+   saed32rvt_c/CGLPPRX2_RVT
+   saed32rvt_c/CGLPPRX8_RVT
+   saed32hvt_v125c/CGLPPSX16_HVT
+   saed32hvt_v125c/CGLPPSX2_HVT
+   saed32hvt_v125c/CGLPPSX4_HVT
+   saed32hvt_v125c/CGLPPSX8_HVT
+   saed32lvt_c/CGLPPSX16_LVT
+   saed32lvt_c/CGLPPSX2_LVT
+   saed32lvt_c/CGLPPSX4_LVT
+   saed32lvt_c/CGLPPSX8_LVT
+   saed32rvt_c/CGLPPSX16_RVT
+   saed32rvt_c/CGLPPSX2_RVT
+   saed32rvt_c/CGLPPSX4_RVT
+   saed32rvt_c/CGLPPSX8_RVT
+
+
+register reference list:
+   saed32hvt_v125c/AODFFARX1_HVT
+   saed32hvt_v125c/AODFFARX2_HVT
+   saed32lvt_c/AODFFARX1_LVT
+   saed32lvt_c/AODFFARX2_LVT
+   saed32rvt_c/AODFFARX1_RVT
+   saed32rvt_c/AODFFARX2_RVT
+   saed32hvt_v125c/AODFFNARX1_HVT
+   saed32hvt_v125c/AODFFNARX2_HVT
+   saed32lvt_c/AODFFNARX1_LVT
+   saed32lvt_c/AODFFNARX2_LVT
+   saed32rvt_c/AODFFNARX1_RVT
+   saed32rvt_c/AODFFNARX2_RVT
+   saed32hvt_v125c/DFFARX1_HVT
+   saed32hvt_v125c/DFFARX2_HVT
+   saed32lvt_c/DFFARX1_LVT
+   saed32lvt_c/DFFARX2_LVT
+   saed32rvt_c/DFFARX1_RVT
+   saed32rvt_c/DFFARX2_RVT
+   saed32hvt_v125c/DFFASRX1_HVT
+   saed32hvt_v125c/DFFASRX2_HVT
+   saed32lvt_c/DFFASRX1_LVT
+   saed32lvt_c/DFFASRX2_LVT
+   saed32rvt_c/DFFASRX1_RVT
+   saed32rvt_c/DFFASRX2_RVT
+   saed32hvt_v125c/DFFASX1_HVT
+   saed32hvt_v125c/DFFASX2_HVT
+   saed32lvt_c/DFFASX1_LVT
+   saed32lvt_c/DFFASX2_LVT
+   saed32rvt_c/DFFASX1_RVT
+   saed32rvt_c/DFFASX2_RVT
+   saed32hvt_v125c/DFFNARX1_HVT
+   saed32hvt_v125c/DFFNARX2_HVT
+   saed32lvt_c/DFFNARX1_LVT
+   saed32lvt_c/DFFNARX2_LVT
+   saed32rvt_c/DFFNARX1_RVT
+   saed32rvt_c/DFFNARX2_RVT
+   saed32hvt_v125c/DFFNASRNX1_HVT
+   saed32hvt_v125c/DFFNASRNX2_HVT
+   saed32lvt_c/DFFNASRNX1_LVT
+   saed32lvt_c/DFFNASRNX2_LVT
+   saed32rvt_c/DFFNASRNX1_RVT
+   saed32rvt_c/DFFNASRNX2_RVT
+   saed32hvt_v125c/DFFNASRQX1_HVT
+   saed32hvt_v125c/DFFNASRQX2_HVT
+   saed32lvt_c/DFFNASRQX1_LVT
+   saed32lvt_c/DFFNASRQX2_LVT
+   saed32rvt_c/DFFNASRQX1_RVT
+   saed32rvt_c/DFFNASRQX2_RVT
+   saed32hvt_v125c/DFFNASRX1_HVT
+   saed32hvt_v125c/DFFNASRX2_HVT
+   saed32lvt_c/DFFNASRX1_LVT
+   saed32lvt_c/DFFNASRX2_LVT
+   saed32rvt_c/DFFNASRX1_RVT
+   saed32rvt_c/DFFNASRX2_RVT
+   saed32hvt_v125c/DFFNASX1_HVT
+   saed32hvt_v125c/DFFNASX2_HVT
+   saed32lvt_c/DFFNASX1_LVT
+   saed32lvt_c/DFFNASX2_LVT
+   saed32rvt_c/DFFNASX1_RVT
+   saed32rvt_c/DFFNASX2_RVT
+   saed32hvt_v125c/DFFNX1_HVT
+   saed32hvt_v125c/DFFNX2_HVT
+   saed32lvt_c/DFFNX1_LVT
+   saed32lvt_c/DFFNX2_LVT
+   saed32rvt_c/DFFNX1_RVT
+   saed32rvt_c/DFFNX2_RVT
+   saed32hvt_v125c/DFFSSRX1_HVT
+   saed32hvt_v125c/DFFSSRX2_HVT
+   saed32lvt_c/DFFSSRX1_LVT
+   saed32lvt_c/DFFSSRX2_LVT
+   saed32rvt_c/DFFSSRX1_RVT
+   saed32rvt_c/DFFSSRX2_RVT
+   saed32hvt_v125c/DFFX1_HVT
+   saed32hvt_v125c/DFFX2_HVT
+   saed32lvt_c/DFFX1_LVT
+   saed32lvt_c/DFFX2_LVT
+   saed32rvt_c/DFFX1_RVT
+   saed32rvt_c/DFFX2_RVT
+   saed32hvt_v125c/RDFFARX1_HVT
+   saed32hvt_v125c/RDFFARX2_HVT
+   saed32lvt_c/RDFFARX1_LVT
+   saed32lvt_c/RDFFARX2_LVT
+   saed32rvt_c/RDFFARX1_RVT
+   saed32rvt_c/RDFFARX2_RVT
+   saed32hvt_v125c/RDFFNARX1_HVT
+   saed32hvt_v125c/RDFFNARX2_HVT
+   saed32lvt_c/RDFFNARX1_LVT
+   saed32lvt_c/RDFFNARX2_LVT
+   saed32rvt_c/RDFFNARX1_RVT
+   saed32rvt_c/RDFFNARX2_RVT
+   saed32hvt_v125c/RDFFNSRARX1_HVT
+   saed32hvt_v125c/RDFFNSRARX2_HVT
+   saed32lvt_c/RDFFNSRARX1_LVT
+   saed32lvt_c/RDFFNSRARX2_LVT
+   saed32rvt_c/RDFFNSRARX1_RVT
+   saed32rvt_c/RDFFNSRARX2_RVT
+   saed32hvt_v125c/RDFFNSRASRNX1_HVT
+   saed32hvt_v125c/RDFFNSRASRNX2_HVT
+   saed32lvt_c/RDFFNSRASRNX1_LVT
+   saed32lvt_c/RDFFNSRASRNX2_LVT
+   saed32rvt_c/RDFFNSRASRNX1_RVT
+   saed32rvt_c/RDFFNSRASRNX2_RVT
+   saed32hvt_v125c/RDFFNSRASRQX1_HVT
+   saed32hvt_v125c/RDFFNSRASRQX2_HVT
+   saed32lvt_c/RDFFNSRASRQX1_LVT
+   saed32lvt_c/RDFFNSRASRQX2_LVT
+   saed32rvt_c/RDFFNSRASRQX1_RVT
+   saed32rvt_c/RDFFNSRASRQX2_RVT
+   saed32hvt_v125c/RDFFNSRASRX1_HVT
+   saed32hvt_v125c/RDFFNSRASRX2_HVT
+   saed32lvt_c/RDFFNSRASRX1_LVT
+   saed32lvt_c/RDFFNSRASRX2_LVT
+   saed32rvt_c/RDFFNSRASRX1_RVT
+   saed32rvt_c/RDFFNSRASRX2_RVT
+   saed32hvt_v125c/RDFFNSRASX1_HVT
+   saed32hvt_v125c/RDFFNSRASX2_HVT
+   saed32lvt_c/RDFFNSRASX1_LVT
+   saed32lvt_c/RDFFNSRASX2_LVT
+   saed32rvt_c/RDFFNSRASX1_RVT
+   saed32rvt_c/RDFFNSRASX2_RVT
+   saed32hvt_v125c/RDFFNSRX1_HVT
+   saed32hvt_v125c/RDFFNSRX2_HVT
+   saed32lvt_c/RDFFNSRX1_LVT
+   saed32lvt_c/RDFFNSRX2_LVT
+   saed32rvt_c/RDFFNSRX1_RVT
+   saed32rvt_c/RDFFNSRX2_RVT
+   saed32hvt_v125c/RDFFNX1_HVT
+   saed32hvt_v125c/RDFFNX2_HVT
+   saed32lvt_c/RDFFNX1_LVT
+   saed32lvt_c/RDFFNX2_LVT
+   saed32rvt_c/RDFFNX1_RVT
+   saed32rvt_c/RDFFNX2_RVT
+   saed32hvt_v125c/RDFFSRARX1_HVT
+   saed32hvt_v125c/RDFFSRARX2_HVT
+   saed32lvt_c/RDFFSRARX1_LVT
+   saed32lvt_c/RDFFSRARX2_LVT
+   saed32rvt_c/RDFFSRARX1_RVT
+   saed32rvt_c/RDFFSRARX2_RVT
+   saed32hvt_v125c/RDFFSRASRX1_HVT
+   saed32hvt_v125c/RDFFSRASRX2_HVT
+   saed32lvt_c/RDFFSRASRX1_LVT
+   saed32lvt_c/RDFFSRASRX2_LVT
+   saed32rvt_c/RDFFSRASRX1_RVT
+   saed32rvt_c/RDFFSRASRX2_RVT
+   saed32hvt_v125c/RDFFSRASX1_HVT
+   saed32hvt_v125c/RDFFSRASX2_HVT
+   saed32lvt_c/RDFFSRASX1_LVT
+   saed32lvt_c/RDFFSRASX2_LVT
+   saed32rvt_c/RDFFSRASX1_RVT
+   saed32rvt_c/RDFFSRASX2_RVT
+   saed32hvt_v125c/RDFFSRSSRX1_HVT
+   saed32lvt_c/RDFFSRSSRX1_LVT
+   saed32rvt_c/RDFFSRSSRX1_RVT
+   saed32hvt_v125c/RDFFSRX1_HVT
+   saed32hvt_v125c/RDFFSRX2_HVT
+   saed32lvt_c/RDFFSRX1_LVT
+   saed32lvt_c/RDFFSRX2_LVT
+   saed32rvt_c/RDFFSRX1_RVT
+   saed32rvt_c/RDFFSRX2_RVT
+   saed32hvt_v125c/RDFFX1_HVT
+   saed32hvt_v125c/RDFFX2_HVT
+   saed32lvt_c/RDFFX1_LVT
+   saed32lvt_c/RDFFX2_LVT
+   saed32rvt_c/RDFFX1_RVT
+   saed32rvt_c/RDFFX2_RVT
+   saed32hvt_v125c/RSDFFARX1_HVT
+   saed32hvt_v125c/RSDFFARX2_HVT
+   saed32lvt_c/RSDFFARX1_LVT
+   saed32lvt_c/RSDFFARX2_LVT
+   saed32rvt_c/RSDFFARX1_RVT
+   saed32rvt_c/RSDFFARX2_RVT
+   saed32hvt_v125c/RSDFFNARX1_HVT
+   saed32hvt_v125c/RSDFFNARX2_HVT
+   saed32lvt_c/RSDFFNARX1_LVT
+   saed32lvt_c/RSDFFNARX2_LVT
+   saed32rvt_c/RSDFFNARX1_RVT
+   saed32rvt_c/RSDFFNARX2_RVT
+   saed32hvt_v125c/RSDFFNSRARX1_HVT
+   saed32hvt_v125c/RSDFFNSRARX2_HVT
+   saed32lvt_c/RSDFFNSRARX1_LVT
+   saed32lvt_c/RSDFFNSRARX2_LVT
+   saed32rvt_c/RSDFFNSRARX1_RVT
+   saed32rvt_c/RSDFFNSRARX2_RVT
+   saed32hvt_v125c/RSDFFNSRASRNX1_HVT
+   saed32hvt_v125c/RSDFFNSRASRNX2_HVT
+   saed32hvt_v125c/RSDFFNSRASRQX1_HVT
+   saed32hvt_v125c/RSDFFNSRASRQX2_HVT
+   saed32hvt_v125c/RSDFFNSRASRX1_HVT
+   saed32hvt_v125c/RSDFFNSRASRX2_HVT
+   saed32hvt_v125c/RSDFFNSRASX1_HVT
+   saed32hvt_v125c/RSDFFNSRASX2_HVT
+   saed32hvt_v125c/RSDFFNSRX1_HVT
+   saed32hvt_v125c/RSDFFNSRX2_HVT
+   saed32lvt_c/RSDFFNSRX1_LVT
+   saed32lvt_c/RSDFFNSRX2_LVT
+   saed32rvt_c/RSDFFNSRX1_RVT
+   saed32rvt_c/RSDFFNSRX2_RVT
+   saed32hvt_v125c/RSDFFNX1_HVT
+   saed32hvt_v125c/RSDFFNX2_HVT
+   saed32lvt_c/RSDFFNX1_LVT
+   saed32lvt_c/RSDFFNX2_LVT
+   saed32rvt_c/RSDFFNX1_RVT
+   saed32rvt_c/RSDFFNX2_RVT
+   saed32hvt_v125c/RSDFFSRARX1_HVT
+   saed32hvt_v125c/RSDFFSRARX2_HVT
+   saed32lvt_c/RSDFFSRARX1_LVT
+   saed32lvt_c/RSDFFSRARX2_LVT
+   saed32rvt_c/RSDFFSRARX1_RVT
+   saed32rvt_c/RSDFFSRARX2_RVT
+   saed32hvt_v125c/RSDFFSRASRX1_HVT
+   saed32hvt_v125c/RSDFFSRASRX2_HVT
+   saed32hvt_v125c/RSDFFSRASX1_HVT
+   saed32hvt_v125c/RSDFFSRASX2_HVT
+   saed32hvt_v125c/RSDFFSRSSRX1_HVT
+   saed32hvt_v125c/RSDFFSRSSRX2_HVT
+   saed32hvt_v125c/RSDFFSRX1_HVT
+   saed32hvt_v125c/RSDFFSRX2_HVT
+   saed32lvt_c/RSDFFSRX1_LVT
+   saed32lvt_c/RSDFFSRX2_LVT
+   saed32rvt_c/RSDFFSRX1_RVT
+   saed32rvt_c/RSDFFSRX2_RVT
+   saed32hvt_v125c/RSDFFX1_HVT
+   saed32hvt_v125c/RSDFFX2_HVT
+   saed32lvt_c/RSDFFX1_LVT
+   saed32lvt_c/RSDFFX2_LVT
+   saed32rvt_c/RSDFFX1_RVT
+   saed32rvt_c/RSDFFX2_RVT
+   saed32hvt_v125c/SDFFARX1_HVT
+   saed32hvt_v125c/SDFFARX2_HVT
+   saed32lvt_c/SDFFARX1_LVT
+   saed32lvt_c/SDFFARX2_LVT
+   saed32hvt_v125c/SDFFASRSX1_HVT
+   saed32hvt_v125c/SDFFASRSX2_HVT
+   saed32lvt_c/SDFFASRSX1_LVT
+   saed32lvt_c/SDFFASRSX2_LVT
+   saed32hvt_v125c/SDFFASRX1_HVT
+   saed32hvt_v125c/SDFFASRX2_HVT
+   saed32lvt_c/SDFFASRX1_LVT
+   saed32lvt_c/SDFFASRX2_LVT
+   saed32hvt_v125c/SDFFASX1_HVT
+   saed32hvt_v125c/SDFFASX2_HVT
+   saed32lvt_c/SDFFASX1_LVT
+   saed32lvt_c/SDFFASX2_LVT
+   saed32hvt_v125c/SDFFNARX1_HVT
+   saed32hvt_v125c/SDFFNARX2_HVT
+   saed32lvt_c/SDFFNARX1_LVT
+   saed32lvt_c/SDFFNARX2_LVT
+   saed32hvt_v125c/SDFFNASRX1_HVT
+   saed32hvt_v125c/SDFFNASRX2_HVT
+   saed32lvt_c/SDFFNASRX1_LVT
+   saed32lvt_c/SDFFNASRX2_LVT
+   saed32hvt_v125c/SDFFNASX1_HVT
+   saed32hvt_v125c/SDFFNASX2_HVT
+   saed32lvt_c/SDFFNASX1_LVT
+   saed32lvt_c/SDFFNASX2_LVT
+   saed32hvt_v125c/SDFFNX1_HVT
+   saed32hvt_v125c/SDFFNX2_HVT
+   saed32lvt_c/SDFFNX1_LVT
+   saed32lvt_c/SDFFNX2_LVT
+   saed32hvt_v125c/SDFFSSRX1_HVT
+   saed32hvt_v125c/SDFFSSRX2_HVT
+   saed32lvt_c/SDFFSSRX1_LVT
+   saed32lvt_c/SDFFSSRX2_LVT
+   saed32hvt_v125c/SDFFX1_HVT
+   saed32hvt_v125c/SDFFX2_HVT
+   saed32lvt_c/SDFFX1_LVT
+   saed32lvt_c/SDFFX2_LVT
+   saed32lvt_c/RSDFFNSRASRNX1_LVT
+   saed32lvt_c/RSDFFNSRASRNX2_LVT
+   saed32rvt_c/RSDFFNSRASRNX1_RVT
+   saed32rvt_c/RSDFFNSRASRNX2_RVT
+   saed32lvt_c/RSDFFNSRASRQX1_LVT
+   saed32lvt_c/RSDFFNSRASRQX2_LVT
+   saed32rvt_c/RSDFFNSRASRQX1_RVT
+   saed32rvt_c/RSDFFNSRASRQX2_RVT
+   saed32lvt_c/RSDFFNSRASRX1_LVT
+   saed32lvt_c/RSDFFNSRASRX2_LVT
+   saed32rvt_c/RSDFFNSRASRX1_RVT
+   saed32rvt_c/RSDFFNSRASRX2_RVT
+   saed32lvt_c/RSDFFNSRASX1_LVT
+   saed32lvt_c/RSDFFNSRASX2_LVT
+   saed32rvt_c/RSDFFNSRASX1_RVT
+   saed32rvt_c/RSDFFNSRASX2_RVT
+   saed32lvt_c/RSDFFSRASRX1_LVT
+   saed32lvt_c/RSDFFSRASRX2_LVT
+   saed32rvt_c/RSDFFSRASRX1_RVT
+   saed32rvt_c/RSDFFSRASRX2_RVT
+   saed32lvt_c/RSDFFSRASX1_LVT
+   saed32lvt_c/RSDFFSRASX2_LVT
+   saed32rvt_c/RSDFFSRASX1_RVT
+   saed32rvt_c/RSDFFSRASX2_RVT
+   saed32lvt_c/RSDFFSRSSRX1_LVT
+   saed32lvt_c/RSDFFSRSSRX2_LVT
+   saed32rvt_c/RSDFFSRSSRX1_RVT
+   saed32rvt_c/RSDFFSRSSRX2_RVT
+   saed32rvt_c/SDFFARX1_RVT
+   saed32rvt_c/SDFFARX2_RVT
+   saed32rvt_c/SDFFASRSX1_RVT
+   saed32rvt_c/SDFFASRSX2_RVT
+   saed32rvt_c/SDFFASRX1_RVT
+   saed32rvt_c/SDFFASRX2_RVT
+   saed32rvt_c/SDFFASX1_RVT
+   saed32rvt_c/SDFFASX2_RVT
+   saed32rvt_c/SDFFNARX1_RVT
+   saed32rvt_c/SDFFNARX2_RVT
+   saed32rvt_c/SDFFNASRX1_RVT
+   saed32rvt_c/SDFFNASRX2_RVT
+   saed32rvt_c/SDFFNASX1_RVT
+   saed32rvt_c/SDFFNASX2_RVT
+   saed32rvt_c/SDFFNX1_RVT
+   saed32rvt_c/SDFFNX2_RVT
+   saed32rvt_c/SDFFSSRX1_RVT
+   saed32rvt_c/SDFFSSRX2_RVT
+   saed32rvt_c/SDFFX1_RVT
+   saed32rvt_c/SDFFX2_RVT
+
+Information: '0p78v' is identified as primary corner for initial clock tree building. (CTS-103)
+Number of Site types in the design = 1
+Setting up Chip Core
+Chip Core shape: (50000 300800) (425440 651920)
+Chip Core shape: (50000 50000) (560720 300800)
+Outside Core shape: (425440 300800) (560720 651920)
+Number of VARs = 1
+Number of unique PDs = 1
+Number of Power Domains = 1
+Number of Voltage Areas = 1
+Number of supply Nets = 2
+Number of used supplies = 0
+Blocked VAs: 
+CTS NDR rule list:
+   Design Base; Net Type: all;      Rule: cts_w2_s2_vlg; Min Layer: M3; Max Layer: M4
+
+Clock cell spacing rule list:
+   No clock cell spacing rule is found.
+DBG: ccdInfra::ccdInfra
+Drc Mode Option: auto
+Information: Legalizer's PDC rule check is enabled
+Information: Legalizer's advanced rule check is NOT enabled
+DBG: ccdInfra::initAppOptions
+DBG: ccdInfra::initCtsFixedBalancePins
+CCD initialization runtime: cpu 0.052460, elapsed 0.012370, speed up 4.240906.
+
+CCD-Info: App options set by user
+   ccd.hold_control_effort = high
+   route_opt.flow.enable_ccd = true
+   route_opt.flow.enable_clock_power_recovery = auto
+   route_opt.flow.enable_power = true
+CCD: using 16 threads
+CTSSC route status detected: clock (VR 0, GR 0, DR 433), data (VR 0, GR 0, DR 5068); stage = auto, isPostRoute = TRUE
+Total power = 8.167255, Leakage = 5.138175, Internal = 2.245390, Switching = 0.783691
+
+CCD: Initial QOR:
+---------------------------------------------------------------------------------------------
+ Design (setup) WNS = -0.010910, TNS = -0.010910, NVP = 1
+ Design (hold) WNHS = nan, TNHS = 0.000000, NHVP = 0
+
+    Scenario func_0p78v  WNS = -0.010910, TNS = -0.010910, NVP = 1
+    Scenario func_0p78v
+       Path Group N_CLK  WNS = -0.010910, TNS = -0.010910, NVP = 1
+       Path Group P_CLK  WNS = 0.007452, TNS = 0.000000, NVP = 0
+       Path Group INPUTS  WNS = 0.145941, TNS = 0.000000, NVP = 0
+       Path Group OUTPUTS  WNS = 0.202566, TNS = 0.000000, NVP = 0
+    Scenario func_0p85v
+    Scenario func_1p05v
+    Scenario func_0p78v_bc
+    Scenario func_0p85v_bc
+    Scenario func_1p05v_bc
+---------------------------------------------------------------------------------------------
+CCD-QoR: Timing: WNS = -0.011, TNS = -0.011, NVP = 1, UNWEIGHTED_TNS = -0.011, WNHS = nan, TNHS = 0.000, NHVP = 0, UNWEIGHTED_TNHS = nan, R2R(wns=nan, tns=-0.010910, nvp=1)
+CCD-QoR: Area: Clock Repeater Area (count) = 14.49 (4), Clock std Cell Area (count) = 3826.26 (5), Flop Area (count) = 645.27 (94), Latch Area (count) = 0.00 (0)
+CCD-QoR: Power: Total power = 8.159702, Leakage = 5.130656, Internal = 2.245390, Switching = 0.783691
+
+CCD: Before drc optimization
+
+Information: There is no DRC violation or all DRC violations are not fixable.
+
+    Optimization Summary 		
+
+-------------------------------------------------
+
+	# Drivers Attempted               =          0
+	# Skipped during isValid and estimate          =          0
+	# Failed subgraph evaluation           =          0
+	# Failed main graph committ          =          0
+	# Successful main graph commit      =          0
+	# NumCTCells changed               =          0
+
+
+	# Total CPU time                  = 00h:00m:00s
+	# Total elapsed time              = 00h:00m:00s
+	# Flow total speed up             =     0.9982
+
+-------------------------------------------------
+
+
+CCD: After drc optimization:
+---------------------------------------------------------------------------------------------
+ Design (setup) WNS = -0.010910, TNS = -0.010910, NVP = 1
+ Design (hold) WNHS = nan, TNHS = 0.000000, NHVP = 0
+
+    Scenario func_0p78v  WNS = -0.010910, TNS = -0.010910, NVP = 1
+    Scenario func_0p78v
+       Path Group N_CLK  WNS = -0.010910, TNS = -0.010910, NVP = 1
+       Path Group P_CLK  WNS = 0.007452, TNS = 0.000000, NVP = 0
+       Path Group INPUTS  WNS = 0.145941, TNS = 0.000000, NVP = 0
+       Path Group OUTPUTS  WNS = 0.202566, TNS = 0.000000, NVP = 0
+    Scenario func_0p85v
+    Scenario func_1p05v
+    Scenario func_0p78v_bc
+    Scenario func_0p85v_bc
+    Scenario func_1p05v_bc
+---------------------------------------------------------------------------------------------
+CCD-QoR: Timing: WNS = -0.011, TNS = -0.011, NVP = 1, UNWEIGHTED_TNS = -0.011, WNHS = nan, TNHS = 0.000, NHVP = 0, UNWEIGHTED_TNHS = nan, R2R(wns=nan, tns=-0.010910, nvp=1)
+CCD-QoR: Area: Clock Repeater Area (count) = 14.49 (4), Clock std Cell Area (count) = 3826.26 (5), Flop Area (count) = 645.27 (94), Latch Area (count) = 0.00 (0)
+CCD-QoR: Power: Total power = 8.159702, Leakage = 5.130656, Internal = 2.245390, Switching = 0.783691
+
+Information: There is no DRC violation or all DRC violations are not fixable.
+Commit #1 not accepted, out of 1
+
+    Optimization Summary 		
+
+-------------------------------------------------
+
+	# Drivers Attempted               =          2
+	# Skipped during isValid and estimate          =          0
+	# Failed subgraph evaluation           =          1
+	# Failed main graph committ          =          1
+	# Successful main graph commit      =          0
+	# Subgraph evaluation success rate in percent =     0.5000
+	# Sg2Main acceptance ratio in percent      =     0.0000
+	# NumCTCells changed               =          0
+
+
+	# Total CPU time                  = 00h:00m:00s
+	# Total elapsed time              = 00h:00m:00s
+	# Flow total speed up             =     3.0070
+	# Commit CPU time                 = 00h:00m:00s
+	# Commit elapsed time             = 00h:00m:00s
+	# Commit speed up                 =    10.8457
+	# Generator CPU time              = 00h:00m:00s
+	# Generator elapsed time          = 00h:00m:00s
+	# Generator speed up              =     1.6151
+	# Sg CPU time                     = 00h:00m:00s
+	# Sg elapsed time                 = 00h:00m:00s
+	# Sg speed up                     =     2.5282
+	# The rest of flow speed up       =     2.1784
+
+-------------------------------------------------
+
+
+CCD: After CG based optimization:
+---------------------------------------------------------------------------------------------
+ Design (setup) WNS = -0.010910, TNS = -0.010910, NVP = 1
+ Design (hold) WNHS = nan, TNHS = 0.000000, NHVP = 0
+
+    Scenario func_0p78v  WNS = -0.010910, TNS = -0.010910, NVP = 1
+    Scenario func_0p78v
+       Path Group N_CLK  WNS = -0.010910, TNS = -0.010910, NVP = 1
+       Path Group P_CLK  WNS = 0.007452, TNS = 0.000000, NVP = 0
+       Path Group INPUTS  WNS = 0.145941, TNS = 0.000000, NVP = 0
+       Path Group OUTPUTS  WNS = 0.202566, TNS = 0.000000, NVP = 0
+    Scenario func_0p85v
+    Scenario func_1p05v
+    Scenario func_0p78v_bc
+    Scenario func_0p85v_bc
+    Scenario func_1p05v_bc
+---------------------------------------------------------------------------------------------
+CCD-QoR: Timing: WNS = -0.011, TNS = -0.011, NVP = 1, UNWEIGHTED_TNS = -0.011, WNHS = nan, TNHS = 0.000, NHVP = 0, UNWEIGHTED_TNHS = nan, R2R(wns=nan, tns=-0.010910, nvp=1)
+CCD-QoR: Area: Clock Repeater Area (count) = 14.49 (4), Clock std Cell Area (count) = 3826.26 (5), Flop Area (count) = 645.27 (94), Latch Area (count) = 0.00 (0)
+CCD-QoR: Power: Total power = 8.159702, Leakage = 5.130656, Internal = 2.245390, Switching = 0.783691
+
+    Optimization Summary 		
+
+-------------------------------------------------
+
+	# Drivers Attempted               =          1
+	# Skipped during isValid and estimate          =          0
+	# Failed subgraph evaluation           =          0
+	# Failed main graph committ          =          0
+	# Successful main graph commit      =          1
+	# Subgraph evaluation success rate in percent =     1.0000
+	# Sg2Main acceptance ratio in percent      =     1.0000
+	# NumCTCells changed               =          1
+
+	# Number of cells sized                =          0
+	# Number of cells added                =          1
+	# Number of cells removed                =          0
+	# Accepted      buffering moves =        1
+
+	# Total CPU time                  = 00h:00m:00s
+	# Total elapsed time              = 00h:00m:00s
+	# Flow total speed up             =     1.7252
+	# Commit CPU time                 = 00h:00m:00s
+	# Commit elapsed time             = 00h:00m:00s
+	# Commit speed up                 =    10.7227
+	# Sg CPU time                     = 00h:00m:00s
+	# Sg elapsed time                 = 00h:00m:00s
+	# Sg speed up                     =     1.5967
+	# The rest of flow speed up       =     1.3346
+
+-------------------------------------------------
+
+
+CCD: After WNS optimization (wns opto):
+---------------------------------------------------------------------------------------------
+ Design (setup) WNS = 0.001703, TNS = 0.000000, NVP = 0
+ Design (hold) WNHS = nan, TNHS = 0.000000, NHVP = 0
+
+    Scenario func_0p78v  WNS = 0.001703, TNS = 0.000000, NVP = 0
+    Scenario func_0p78v
+       Path Group N_CLK  WNS = 0.001703, TNS = 0.000000, NVP = 0
+       Path Group P_CLK  WNS = 0.007586, TNS = 0.000000, NVP = 0
+       Path Group INPUTS  WNS = 0.145878, TNS = 0.000000, NVP = 0
+       Path Group OUTPUTS  WNS = 0.202566, TNS = 0.000000, NVP = 0
+    Scenario func_0p85v
+    Scenario func_1p05v
+    Scenario func_0p78v_bc
+    Scenario func_0p85v_bc
+    Scenario func_1p05v_bc
+---------------------------------------------------------------------------------------------
+CCD-QoR: Timing: WNS = 0.002, TNS = 0.000, NVP = 0, UNWEIGHTED_TNS = 0.000, WNHS = nan, TNHS = 0.000, NHVP = 0, UNWEIGHTED_TNHS = nan, R2R(wns=nan, tns=0.000000, nvp=0)
+CCD-QoR: Area: Clock Repeater Area (count) = 16.52 (5), Clock std Cell Area (count) = 3828.29 (6), Flop Area (count) = 645.27 (94), Latch Area (count) = 0.00 (0)
+CCD-QoR: Power: Total power = 8.214222, Leakage = 5.187204, Internal = 2.241362, Switching = 0.785691
+ CCD flow runtime: cpu 2.652506, elapsed 0.453228, speed up 5.852476.
+Mark clock trees...
+Marking clock synthesized attributes
+
+
+Summary of messages during CTS:
+===============================================================
+  Tag   Count  Type           Description
+---------------------------------------------------------------
+ No error or warning message.
+INFO: cellmap features:  adv-rules=(N), pdc=(Y), clock-rules=(Y)
+
+Route-opt optimization Phase 6 Iter  1          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter  2          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter  3          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter  4          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter  5          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter  6          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter  7          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter  8          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter  9          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter 10          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter 11          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter 12          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter 13          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Route-opt optimization Phase 6 Iter 14          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+
+
+Route-opt optimization Phase 8 Iter  1          0.00        0.00      0.00         0       1702.51  1577947008.00         551              0.01      2561
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: time.si_enable_analysis is on, it could increase the runtime and memory usage. 
+Information: CTS will work on the following scenarios. (CTS-101)
+   func_0p78v	(Mode: func; Corner: 0p78v)
+   func_0p78v_bc	(Mode: func; Corner: 0p78v_bc)
+   func_0p85v	(Mode: func; Corner: 0p85v)
+   func_0p85v_bc	(Mode: func; Corner: 0p85v_bc)
+   func_1p05v	(Mode: func; Corner: 1p05v)
+   func_1p05v_bc	(Mode: func; Corner: 1p05v_bc)
+Information: CTS will work on all clocks in active scenarios, including 1 master clocks and 2 generated clocks. (CTS-107)
+Output units used in this log:
+   Time        : 1.00ns
+   Resistance  : 1.00MOhm
+   Capacitance : 1.00fF
+   Power       : 1.00pW
+   Length      : 1.00um
+Information: Clock derating is enabled
+
+CTS related app options set by user:
+   cts.common.max_fanout = 40
+   cts.compile.enable_global_route = true
+   cts.compile.enable_local_skew = true
+   cts.compile.remove_existing_clock_trees = true
+   cts.optimize.enable_local_skew = true
+   time.enable_ccs_rcv_cap = true
+
+Buffer/Inverter reference list for clock tree synthesis:
+   saed32lvt_c/NBUFFX16_LVT
+   saed32lvt_c/NBUFFX2_LVT
+   saed32lvt_c/NBUFFX32_LVT
+   saed32lvt_c/NBUFFX4_LVT
+   saed32lvt_c/NBUFFX8_LVT
+   saed32rvt_c/NBUFFX16_RVT
+   saed32rvt_c/NBUFFX2_RVT
+   saed32rvt_c/NBUFFX32_RVT
+   saed32rvt_c/NBUFFX4_RVT
+   saed32rvt_c/NBUFFX8_RVT
+   saed32lvt_c/AOBUFX1_LVT
+   saed32lvt_c/AOBUFX2_LVT
+   saed32lvt_c/AOBUFX4_LVT
+   saed32hvt_v125c/INVX1_HVT
+   saed32lvt_c/INVX0_LVT
+   saed32lvt_c/INVX16_LVT
+   saed32lvt_c/INVX1_LVT
+   saed32lvt_c/INVX2_LVT
+   saed32lvt_c/INVX32_LVT
+   saed32lvt_c/INVX4_LVT
+   saed32lvt_c/INVX8_LVT
+   saed32rvt_c/INVX0_RVT
+   saed32rvt_c/INVX16_RVT
+   saed32rvt_c/INVX1_RVT
+   saed32rvt_c/INVX2_RVT
+   saed32rvt_c/INVX32_RVT
+   saed32rvt_c/INVX4_RVT
+   saed32rvt_c/INVX8_RVT
+   saed32hvt_v125c/AOINVX1_HVT
+   saed32hvt_v125c/AOINVX2_HVT
+   saed32hvt_v125c/AOINVX4_HVT
+   saed32lvt_c/AOINVX1_LVT
+   saed32lvt_c/AOINVX2_LVT
+   saed32lvt_c/AOINVX4_LVT
+   saed32rvt_c/AOINVX1_RVT
+   saed32rvt_c/AOINVX2_RVT
+   saed32rvt_c/AOINVX4_RVT
+
+ICG reference list:
+   saed32hvt_v125c/CGLNPRX2_HVT
+   saed32hvt_v125c/CGLNPRX8_HVT
+   saed32lvt_c/CGLNPRX2_LVT
+   saed32lvt_c/CGLNPRX8_LVT
+   saed32rvt_c/CGLNPRX2_RVT
+   saed32rvt_c/CGLNPRX8_RVT
+   saed32hvt_v125c/CGLNPSX16_HVT
+   saed32hvt_v125c/CGLNPSX2_HVT
+   saed32hvt_v125c/CGLNPSX4_HVT
+   saed32hvt_v125c/CGLNPSX8_HVT
+   saed32lvt_c/CGLNPSX16_LVT
+   saed32lvt_c/CGLNPSX2_LVT
+   saed32lvt_c/CGLNPSX4_LVT
+   saed32lvt_c/CGLNPSX8_LVT
+   saed32rvt_c/CGLNPSX16_RVT
+   saed32rvt_c/CGLNPSX2_RVT
+   saed32rvt_c/CGLNPSX4_RVT
+   saed32rvt_c/CGLNPSX8_RVT
+   saed32hvt_v125c/CGLPPRX2_HVT
+   saed32hvt_v125c/CGLPPRX8_HVT
+   saed32lvt_c/CGLPPRX2_LVT
+   saed32lvt_c/CGLPPRX8_LVT
+   saed32rvt_c/CGLPPRX2_RVT
+   saed32rvt_c/CGLPPRX8_RVT
+   saed32hvt_v125c/CGLPPSX16_HVT
+   saed32hvt_v125c/CGLPPSX2_HVT
+   saed32hvt_v125c/CGLPPSX4_HVT
+   saed32hvt_v125c/CGLPPSX8_HVT
+   saed32lvt_c/CGLPPSX16_LVT
+   saed32lvt_c/CGLPPSX2_LVT
+   saed32lvt_c/CGLPPSX4_LVT
+   saed32lvt_c/CGLPPSX8_LVT
+   saed32rvt_c/CGLPPSX16_RVT
+   saed32rvt_c/CGLPPSX2_RVT
+   saed32rvt_c/CGLPPSX4_RVT
+   saed32rvt_c/CGLPPSX8_RVT
+
+
+register reference list:
+   saed32hvt_v125c/AODFFARX1_HVT
+   saed32hvt_v125c/AODFFARX2_HVT
+   saed32lvt_c/AODFFARX1_LVT
+   saed32lvt_c/AODFFARX2_LVT
+   saed32rvt_c/AODFFARX1_RVT
+   saed32rvt_c/AODFFARX2_RVT
+   saed32hvt_v125c/AODFFNARX1_HVT
+   saed32hvt_v125c/AODFFNARX2_HVT
+   saed32lvt_c/AODFFNARX1_LVT
+   saed32lvt_c/AODFFNARX2_LVT
+   saed32rvt_c/AODFFNARX1_RVT
+   saed32rvt_c/AODFFNARX2_RVT
+   saed32hvt_v125c/DFFARX1_HVT
+   saed32hvt_v125c/DFFARX2_HVT
+   saed32lvt_c/DFFARX1_LVT
+   saed32lvt_c/DFFARX2_LVT
+   saed32rvt_c/DFFARX1_RVT
+   saed32rvt_c/DFFARX2_RVT
+   saed32hvt_v125c/DFFASRX1_HVT
+   saed32hvt_v125c/DFFASRX2_HVT
+   saed32lvt_c/DFFASRX1_LVT
+   saed32lvt_c/DFFASRX2_LVT
+   saed32rvt_c/DFFASRX1_RVT
+   saed32rvt_c/DFFASRX2_RVT
+   saed32hvt_v125c/DFFASX1_HVT
+   saed32hvt_v125c/DFFASX2_HVT
+   saed32lvt_c/DFFASX1_LVT
+   saed32lvt_c/DFFASX2_LVT
+   saed32rvt_c/DFFASX1_RVT
+   saed32rvt_c/DFFASX2_RVT
+   saed32hvt_v125c/DFFNARX1_HVT
+   saed32hvt_v125c/DFFNARX2_HVT
+   saed32lvt_c/DFFNARX1_LVT
+   saed32lvt_c/DFFNARX2_LVT
+   saed32rvt_c/DFFNARX1_RVT
+   saed32rvt_c/DFFNARX2_RVT
+   saed32hvt_v125c/DFFNASRNX1_HVT
+   saed32hvt_v125c/DFFNASRNX2_HVT
+   saed32lvt_c/DFFNASRNX1_LVT
+   saed32lvt_c/DFFNASRNX2_LVT
+   saed32rvt_c/DFFNASRNX1_RVT
+   saed32rvt_c/DFFNASRNX2_RVT
+   saed32hvt_v125c/DFFNASRQX1_HVT
+   saed32hvt_v125c/DFFNASRQX2_HVT
+   saed32lvt_c/DFFNASRQX1_LVT
+   saed32lvt_c/DFFNASRQX2_LVT
+   saed32rvt_c/DFFNASRQX1_RVT
+   saed32rvt_c/DFFNASRQX2_RVT
+   saed32hvt_v125c/DFFNASRX1_HVT
+   saed32hvt_v125c/DFFNASRX2_HVT
+   saed32lvt_c/DFFNASRX1_LVT
+   saed32lvt_c/DFFNASRX2_LVT
+   saed32rvt_c/DFFNASRX1_RVT
+   saed32rvt_c/DFFNASRX2_RVT
+   saed32hvt_v125c/DFFNASX1_HVT
+   saed32hvt_v125c/DFFNASX2_HVT
+   saed32lvt_c/DFFNASX1_LVT
+   saed32lvt_c/DFFNASX2_LVT
+   saed32rvt_c/DFFNASX1_RVT
+   saed32rvt_c/DFFNASX2_RVT
+   saed32hvt_v125c/DFFNX1_HVT
+   saed32hvt_v125c/DFFNX2_HVT
+   saed32lvt_c/DFFNX1_LVT
+   saed32lvt_c/DFFNX2_LVT
+   saed32rvt_c/DFFNX1_RVT
+   saed32rvt_c/DFFNX2_RVT
+   saed32hvt_v125c/DFFSSRX1_HVT
+   saed32hvt_v125c/DFFSSRX2_HVT
+   saed32lvt_c/DFFSSRX1_LVT
+   saed32lvt_c/DFFSSRX2_LVT
+   saed32rvt_c/DFFSSRX1_RVT
+   saed32rvt_c/DFFSSRX2_RVT
+   saed32hvt_v125c/DFFX1_HVT
+   saed32hvt_v125c/DFFX2_HVT
+   saed32lvt_c/DFFX1_LVT
+   saed32lvt_c/DFFX2_LVT
+   saed32rvt_c/DFFX1_RVT
+   saed32rvt_c/DFFX2_RVT
+   saed32hvt_v125c/RDFFARX1_HVT
+   saed32hvt_v125c/RDFFARX2_HVT
+   saed32lvt_c/RDFFARX1_LVT
+   saed32lvt_c/RDFFARX2_LVT
+   saed32rvt_c/RDFFARX1_RVT
+   saed32rvt_c/RDFFARX2_RVT
+   saed32hvt_v125c/RDFFNARX1_HVT
+   saed32hvt_v125c/RDFFNARX2_HVT
+   saed32lvt_c/RDFFNARX1_LVT
+   saed32lvt_c/RDFFNARX2_LVT
+   saed32rvt_c/RDFFNARX1_RVT
+   saed32rvt_c/RDFFNARX2_RVT
+   saed32hvt_v125c/RDFFNSRARX1_HVT
+   saed32hvt_v125c/RDFFNSRARX2_HVT
+   saed32lvt_c/RDFFNSRARX1_LVT
+   saed32lvt_c/RDFFNSRARX2_LVT
+   saed32rvt_c/RDFFNSRARX1_RVT
+   saed32rvt_c/RDFFNSRARX2_RVT
+   saed32hvt_v125c/RDFFNSRASRNX1_HVT
+   saed32hvt_v125c/RDFFNSRASRNX2_HVT
+   saed32lvt_c/RDFFNSRASRNX1_LVT
+   saed32lvt_c/RDFFNSRASRNX2_LVT
+   saed32rvt_c/RDFFNSRASRNX1_RVT
+   saed32rvt_c/RDFFNSRASRNX2_RVT
+   saed32hvt_v125c/RDFFNSRASRQX1_HVT
+   saed32hvt_v125c/RDFFNSRASRQX2_HVT
+   saed32lvt_c/RDFFNSRASRQX1_LVT
+   saed32lvt_c/RDFFNSRASRQX2_LVT
+   saed32rvt_c/RDFFNSRASRQX1_RVT
+   saed32rvt_c/RDFFNSRASRQX2_RVT
+   saed32hvt_v125c/RDFFNSRASRX1_HVT
+   saed32hvt_v125c/RDFFNSRASRX2_HVT
+   saed32lvt_c/RDFFNSRASRX1_LVT
+   saed32lvt_c/RDFFNSRASRX2_LVT
+   saed32rvt_c/RDFFNSRASRX1_RVT
+   saed32rvt_c/RDFFNSRASRX2_RVT
+   saed32hvt_v125c/RDFFNSRASX1_HVT
+   saed32hvt_v125c/RDFFNSRASX2_HVT
+   saed32lvt_c/RDFFNSRASX1_LVT
+   saed32lvt_c/RDFFNSRASX2_LVT
+   saed32rvt_c/RDFFNSRASX1_RVT
+   saed32rvt_c/RDFFNSRASX2_RVT
+   saed32hvt_v125c/RDFFNSRX1_HVT
+   saed32hvt_v125c/RDFFNSRX2_HVT
+   saed32lvt_c/RDFFNSRX1_LVT
+   saed32lvt_c/RDFFNSRX2_LVT
+   saed32rvt_c/RDFFNSRX1_RVT
+   saed32rvt_c/RDFFNSRX2_RVT
+   saed32hvt_v125c/RDFFNX1_HVT
+   saed32hvt_v125c/RDFFNX2_HVT
+   saed32lvt_c/RDFFNX1_LVT
+   saed32lvt_c/RDFFNX2_LVT
+   saed32rvt_c/RDFFNX1_RVT
+   saed32rvt_c/RDFFNX2_RVT
+   saed32hvt_v125c/RDFFSRARX1_HVT
+   saed32hvt_v125c/RDFFSRARX2_HVT
+   saed32lvt_c/RDFFSRARX1_LVT
+   saed32lvt_c/RDFFSRARX2_LVT
+   saed32rvt_c/RDFFSRARX1_RVT
+   saed32rvt_c/RDFFSRARX2_RVT
+   saed32hvt_v125c/RDFFSRASRX1_HVT
+   saed32hvt_v125c/RDFFSRASRX2_HVT
+   saed32lvt_c/RDFFSRASRX1_LVT
+   saed32lvt_c/RDFFSRASRX2_LVT
+   saed32rvt_c/RDFFSRASRX1_RVT
+   saed32rvt_c/RDFFSRASRX2_RVT
+   saed32hvt_v125c/RDFFSRASX1_HVT
+   saed32hvt_v125c/RDFFSRASX2_HVT
+   saed32lvt_c/RDFFSRASX1_LVT
+   saed32lvt_c/RDFFSRASX2_LVT
+   saed32rvt_c/RDFFSRASX1_RVT
+   saed32rvt_c/RDFFSRASX2_RVT
+   saed32hvt_v125c/RDFFSRSSRX1_HVT
+   saed32lvt_c/RDFFSRSSRX1_LVT
+   saed32rvt_c/RDFFSRSSRX1_RVT
+   saed32hvt_v125c/RDFFSRX1_HVT
+   saed32hvt_v125c/RDFFSRX2_HVT
+   saed32lvt_c/RDFFSRX1_LVT
+   saed32lvt_c/RDFFSRX2_LVT
+   saed32rvt_c/RDFFSRX1_RVT
+   saed32rvt_c/RDFFSRX2_RVT
+   saed32hvt_v125c/RDFFX1_HVT
+   saed32hvt_v125c/RDFFX2_HVT
+   saed32lvt_c/RDFFX1_LVT
+   saed32lvt_c/RDFFX2_LVT
+   saed32rvt_c/RDFFX1_RVT
+   saed32rvt_c/RDFFX2_RVT
+   saed32hvt_v125c/RSDFFARX1_HVT
+   saed32hvt_v125c/RSDFFARX2_HVT
+   saed32lvt_c/RSDFFARX1_LVT
+   saed32lvt_c/RSDFFARX2_LVT
+   saed32rvt_c/RSDFFARX1_RVT
+   saed32rvt_c/RSDFFARX2_RVT
+   saed32hvt_v125c/RSDFFNARX1_HVT
+   saed32hvt_v125c/RSDFFNARX2_HVT
+   saed32lvt_c/RSDFFNARX1_LVT
+   saed32lvt_c/RSDFFNARX2_LVT
+   saed32rvt_c/RSDFFNARX1_RVT
+   saed32rvt_c/RSDFFNARX2_RVT
+   saed32hvt_v125c/RSDFFNSRARX1_HVT
+   saed32hvt_v125c/RSDFFNSRARX2_HVT
+   saed32lvt_c/RSDFFNSRARX1_LVT
+   saed32lvt_c/RSDFFNSRARX2_LVT
+   saed32rvt_c/RSDFFNSRARX1_RVT
+   saed32rvt_c/RSDFFNSRARX2_RVT
+   saed32hvt_v125c/RSDFFNSRASRNX1_HVT
+   saed32hvt_v125c/RSDFFNSRASRNX2_HVT
+   saed32hvt_v125c/RSDFFNSRASRQX1_HVT
+   saed32hvt_v125c/RSDFFNSRASRQX2_HVT
+   saed32hvt_v125c/RSDFFNSRASRX1_HVT
+   saed32hvt_v125c/RSDFFNSRASRX2_HVT
+   saed32hvt_v125c/RSDFFNSRASX1_HVT
+   saed32hvt_v125c/RSDFFNSRASX2_HVT
+   saed32hvt_v125c/RSDFFNSRX1_HVT
+   saed32hvt_v125c/RSDFFNSRX2_HVT
+   saed32lvt_c/RSDFFNSRX1_LVT
+   saed32lvt_c/RSDFFNSRX2_LVT
+   saed32rvt_c/RSDFFNSRX1_RVT
+   saed32rvt_c/RSDFFNSRX2_RVT
+   saed32hvt_v125c/RSDFFNX1_HVT
+   saed32hvt_v125c/RSDFFNX2_HVT
+   saed32lvt_c/RSDFFNX1_LVT
+   saed32lvt_c/RSDFFNX2_LVT
+   saed32rvt_c/RSDFFNX1_RVT
+   saed32rvt_c/RSDFFNX2_RVT
+   saed32hvt_v125c/RSDFFSRARX1_HVT
+   saed32hvt_v125c/RSDFFSRARX2_HVT
+   saed32lvt_c/RSDFFSRARX1_LVT
+   saed32lvt_c/RSDFFSRARX2_LVT
+   saed32rvt_c/RSDFFSRARX1_RVT
+   saed32rvt_c/RSDFFSRARX2_RVT
+   saed32hvt_v125c/RSDFFSRASRX1_HVT
+   saed32hvt_v125c/RSDFFSRASRX2_HVT
+   saed32hvt_v125c/RSDFFSRASX1_HVT
+   saed32hvt_v125c/RSDFFSRASX2_HVT
+   saed32hvt_v125c/RSDFFSRSSRX1_HVT
+   saed32hvt_v125c/RSDFFSRSSRX2_HVT
+   saed32hvt_v125c/RSDFFSRX1_HVT
+   saed32hvt_v125c/RSDFFSRX2_HVT
+   saed32lvt_c/RSDFFSRX1_LVT
+   saed32lvt_c/RSDFFSRX2_LVT
+   saed32rvt_c/RSDFFSRX1_RVT
+   saed32rvt_c/RSDFFSRX2_RVT
+   saed32hvt_v125c/RSDFFX1_HVT
+   saed32hvt_v125c/RSDFFX2_HVT
+   saed32lvt_c/RSDFFX1_LVT
+   saed32lvt_c/RSDFFX2_LVT
+   saed32rvt_c/RSDFFX1_RVT
+   saed32rvt_c/RSDFFX2_RVT
+   saed32hvt_v125c/SDFFARX1_HVT
+   saed32hvt_v125c/SDFFARX2_HVT
+   saed32lvt_c/SDFFARX1_LVT
+   saed32lvt_c/SDFFARX2_LVT
+   saed32hvt_v125c/SDFFASRSX1_HVT
+   saed32hvt_v125c/SDFFASRSX2_HVT
+   saed32lvt_c/SDFFASRSX1_LVT
+   saed32lvt_c/SDFFASRSX2_LVT
+   saed32hvt_v125c/SDFFASRX1_HVT
+   saed32hvt_v125c/SDFFASRX2_HVT
+   saed32lvt_c/SDFFASRX1_LVT
+   saed32lvt_c/SDFFASRX2_LVT
+   saed32hvt_v125c/SDFFASX1_HVT
+   saed32hvt_v125c/SDFFASX2_HVT
+   saed32lvt_c/SDFFASX1_LVT
+   saed32lvt_c/SDFFASX2_LVT
+   saed32hvt_v125c/SDFFNARX1_HVT
+   saed32hvt_v125c/SDFFNARX2_HVT
+   saed32lvt_c/SDFFNARX1_LVT
+   saed32lvt_c/SDFFNARX2_LVT
+   saed32hvt_v125c/SDFFNASRX1_HVT
+   saed32hvt_v125c/SDFFNASRX2_HVT
+   saed32lvt_c/SDFFNASRX1_LVT
+   saed32lvt_c/SDFFNASRX2_LVT
+   saed32hvt_v125c/SDFFNASX1_HVT
+   saed32hvt_v125c/SDFFNASX2_HVT
+   saed32lvt_c/SDFFNASX1_LVT
+   saed32lvt_c/SDFFNASX2_LVT
+   saed32hvt_v125c/SDFFNX1_HVT
+   saed32hvt_v125c/SDFFNX2_HVT
+   saed32lvt_c/SDFFNX1_LVT
+   saed32lvt_c/SDFFNX2_LVT
+   saed32hvt_v125c/SDFFSSRX1_HVT
+   saed32hvt_v125c/SDFFSSRX2_HVT
+   saed32lvt_c/SDFFSSRX1_LVT
+   saed32lvt_c/SDFFSSRX2_LVT
+   saed32hvt_v125c/SDFFX1_HVT
+   saed32hvt_v125c/SDFFX2_HVT
+   saed32lvt_c/SDFFX1_LVT
+   saed32lvt_c/SDFFX2_LVT
+   saed32lvt_c/RSDFFNSRASRNX1_LVT
+   saed32lvt_c/RSDFFNSRASRNX2_LVT
+   saed32rvt_c/RSDFFNSRASRNX1_RVT
+   saed32rvt_c/RSDFFNSRASRNX2_RVT
+   saed32lvt_c/RSDFFNSRASRQX1_LVT
+   saed32lvt_c/RSDFFNSRASRQX2_LVT
+   saed32rvt_c/RSDFFNSRASRQX1_RVT
+   saed32rvt_c/RSDFFNSRASRQX2_RVT
+   saed32lvt_c/RSDFFNSRASRX1_LVT
+   saed32lvt_c/RSDFFNSRASRX2_LVT
+   saed32rvt_c/RSDFFNSRASRX1_RVT
+   saed32rvt_c/RSDFFNSRASRX2_RVT
+   saed32lvt_c/RSDFFNSRASX1_LVT
+   saed32lvt_c/RSDFFNSRASX2_LVT
+   saed32rvt_c/RSDFFNSRASX1_RVT
+   saed32rvt_c/RSDFFNSRASX2_RVT
+   saed32lvt_c/RSDFFSRASRX1_LVT
+   saed32lvt_c/RSDFFSRASRX2_LVT
+   saed32rvt_c/RSDFFSRASRX1_RVT
+   saed32rvt_c/RSDFFSRASRX2_RVT
+   saed32lvt_c/RSDFFSRASX1_LVT
+   saed32lvt_c/RSDFFSRASX2_LVT
+   saed32rvt_c/RSDFFSRASX1_RVT
+   saed32rvt_c/RSDFFSRASX2_RVT
+   saed32lvt_c/RSDFFSRSSRX1_LVT
+   saed32lvt_c/RSDFFSRSSRX2_LVT
+   saed32rvt_c/RSDFFSRSSRX1_RVT
+   saed32rvt_c/RSDFFSRSSRX2_RVT
+   saed32rvt_c/SDFFARX1_RVT
+   saed32rvt_c/SDFFARX2_RVT
+   saed32rvt_c/SDFFASRSX1_RVT
+   saed32rvt_c/SDFFASRSX2_RVT
+   saed32rvt_c/SDFFASRX1_RVT
+   saed32rvt_c/SDFFASRX2_RVT
+   saed32rvt_c/SDFFASX1_RVT
+   saed32rvt_c/SDFFASX2_RVT
+   saed32rvt_c/SDFFNARX1_RVT
+   saed32rvt_c/SDFFNARX2_RVT
+   saed32rvt_c/SDFFNASRX1_RVT
+   saed32rvt_c/SDFFNASRX2_RVT
+   saed32rvt_c/SDFFNASX1_RVT
+   saed32rvt_c/SDFFNASX2_RVT
+   saed32rvt_c/SDFFNX1_RVT
+   saed32rvt_c/SDFFNX2_RVT
+   saed32rvt_c/SDFFSSRX1_RVT
+   saed32rvt_c/SDFFSSRX2_RVT
+   saed32rvt_c/SDFFX1_RVT
+   saed32rvt_c/SDFFX2_RVT
+
+Information: '0p78v' is identified as primary corner for initial clock tree building. (CTS-103)
+Number of Site types in the design = 1
+Setting up Chip Core
+Chip Core shape: (50000 300800) (425440 651920)
+Chip Core shape: (50000 50000) (560720 300800)
+Outside Core shape: (425440 300800) (560720 651920)
+Number of VARs = 1
+Number of unique PDs = 1
+Number of Power Domains = 1
+Number of Voltage Areas = 1
+Number of supply Nets = 2
+Number of used supplies = 0
+Blocked VAs: 
+CTS NDR rule list:
+   Design Base; Net Type: all;      Rule: cts_w2_s2_vlg; Min Layer: M3; Max Layer: M4
+
+Clock cell spacing rule list:
+   No clock cell spacing rule is found.
+DBG: ccdInfra::ccdInfra
+Drc Mode Option: auto
+Information: Legalizer's PDC rule check is enabled
+Information: Legalizer's advanced rule check is NOT enabled
+DBG: ccdInfra::initAppOptions
+DBG: ccdInfra::initCtsFixedBalancePins
+CCD initialization runtime: cpu 0.021067, elapsed 0.009927, speed up 2.122192.
+
+CCD-Info: App options set by user
+   route_opt.flow.enable_ccd = true
+   route_opt.flow.enable_clock_power_recovery = auto
+   route_opt.flow.enable_power = true
+CCD: using 16 threads
+CTSSC route status detected: clock (VR 1, GR 0, DR 433), data (VR 0, GR 0, DR 5068); stage = auto, isPostRoute = TRUE
+Total power = 8.221775, Leakage = 5.194723, Internal = 2.241362, Switching = 0.785691
+
+CCD: Initial QOR:
+---------------------------------------------------------------------------------------------
+ Design (setup) WNS = 0.001703, TNS = 0.000000, NVP = 0
+ Design (hold) WNHS = nan, TNHS = 0.000000, NHVP = 0
+
+    Scenario func_0p78v  WNS = 0.001703, TNS = 0.000000, NVP = 0
+    Scenario func_0p78v
+       Path Group N_CLK  WNS = 0.001703, TNS = 0.000000, NVP = 0
+       Path Group P_CLK  WNS = 0.007586, TNS = 0.000000, NVP = 0
+       Path Group INPUTS  WNS = 0.145878, TNS = 0.000000, NVP = 0
+       Path Group OUTPUTS  WNS = 0.202566, TNS = 0.000000, NVP = 0
+    Scenario func_0p85v
+    Scenario func_1p05v
+    Scenario func_0p78v_bc
+    Scenario func_0p85v_bc
+    Scenario func_1p05v_bc
+---------------------------------------------------------------------------------------------
+CCD-QoR: Timing: WNS = 0.002, TNS = 0.000, NVP = 0, UNWEIGHTED_TNS = 0.000, WNHS = nan, TNHS = 0.000, NHVP = 0, UNWEIGHTED_TNHS = nan, R2R(wns=nan, tns=0.000000, nvp=0)
+CCD-QoR: Area: Clock Repeater Area (count) = 16.52 (5), Clock std Cell Area (count) = 3828.29 (6), Flop Area (count) = 645.27 (94), Latch Area (count) = 0.00 (0)
+CCD-QoR: Power: Total power = 8.214222, Leakage = 5.187204, Internal = 2.241362, Switching = 0.785691
+1,1|
+    Optimization Summary 		
+
+-------------------------------------------------
+
+	# Drivers Attempted               =          1
+	# Skipped during isValid and estimate          =          0
+	# Failed subgraph evaluation           =          0
+	# Failed main graph committ          =          0
+	# Successful main graph commit      =          1
+	# Subgraph evaluation success rate in percent =     1.0000
+	# Sg2Main acceptance ratio in percent      =     1.0000
+	# NumCTCells changed               =          0
+
+	# Number of cells sized                =          1
+	# Number of cells added                =          0
+	# Number of cells removed                =          0
+	# Accepted         sizing moves =        1
+
+	# Total CPU time                  = 00h:00m:00s
+	# Total elapsed time              = 00h:00m:00s
+	# Flow total speed up             =     7.6498
+	# Commit CPU time                 = 00h:00m:00s
+	# Commit elapsed time             = 00h:00m:00s
+	# Commit speed up                 =    10.2486
+	# Generator CPU time              = 00h:00m:00s
+	# Generator elapsed time          = 00h:00m:00s
+	# Generator speed up              =     8.9155
+	# Filter CPU time                 = 00h:00m:00s
+	# Filter elapsed time             = 00h:00m:00s
+	# Filter speed up                 =     6.4066
+	# Sg CPU time                     = 00h:00m:00s
+	# Sg elapsed time                 = 00h:00m:00s
+	# Sg speed up                     =     4.0078
+	# The rest of flow speed up       =     7.4696
+
+-------------------------------------------------
+
+
+CCD: After power optimization:
+---------------------------------------------------------------------------------------------
+ Design (setup) WNS = 0.001680, TNS = 0.000000, NVP = 0
+ Design (hold) WNHS = nan, TNHS = 0.000000, NHVP = 0
+
+    Scenario func_0p78v  WNS = 0.001680, TNS = 0.000000, NVP = 0
+    Scenario func_0p78v
+       Path Group N_CLK  WNS = 0.001680, TNS = 0.000000, NVP = 0
+       Path Group P_CLK  WNS = 0.004342, TNS = 0.000000, NVP = 0
+       Path Group INPUTS  WNS = 0.145855, TNS = 0.000000, NVP = 0
+       Path Group OUTPUTS  WNS = 0.202566, TNS = 0.000000, NVP = 0
+    Scenario func_0p85v
+    Scenario func_1p05v
+    Scenario func_0p78v_bc
+    Scenario func_0p85v_bc
+    Scenario func_1p05v_bc
+---------------------------------------------------------------------------------------------
+CCD-QoR: Timing: WNS = 0.002, TNS = 0.000, NVP = 0, UNWEIGHTED_TNS = 0.000, WNHS = nan, TNHS = 0.000, NHVP = 0, UNWEIGHTED_TNHS = nan, R2R(wns=nan, tns=0.000000, nvp=0)
+CCD-QoR: Area: Clock Repeater Area (count) = 16.52 (5), Clock std Cell Area (count) = 3828.29 (6), Flop Area (count) = 645.27 (94), Latch Area (count) = 0.00 (0)
+CCD-QoR: Power: Total power = 8.180679, Leakage = 5.137523, Internal = 2.257504, Switching = 0.785686
+ CCD flow runtime: cpu 2.766589, elapsed 0.355118, speed up 7.790619.
+Mark clock trees...
+Marking clock synthesized attributes
+
+
+Summary of messages during CTS:
+===============================================================
+  Tag   Count  Type           Description
+---------------------------------------------------------------
+ No error or warning message.
+INFO: cellmap features:  adv-rules=(N), pdc=(Y), clock-rules=(Y)
+
+Route-opt optimization Phase 9 Iter  1          0.00        0.00      0.00         0       1702.51  1563710976.00         551              0.01      2561
+INFO: New Levelizer turned on
+
+
+INFO: New Levelizer turned on
+Route-opt optimization Phase 11 Iter  1         0.00        0.00      0.00         0       1703.02  1563977088.00         551              0.01      2561
+Route-opt optimization Phase 11 Iter  2         0.00        0.00      0.00         0       1703.02  1563977088.00         551              0.01      2561
+Route-opt optimization Phase 11 Iter  3         0.00        0.00      0.00         0       1703.02  1563977088.00         551              0.01      2561
+
+Route-opt optimization summary            SETUP-COST    R2R-COST HOLD-COST LDRC-COST          AREA     LEAKAGE     INSTCNT            ELAPSE       MEM
+Route-opt optimization Phase 12 Iter  1         0.00        0.00      0.00         0       1705.05  1564070400.00         552              0.01      2561
+Route-opt optimization Phase 12 Iter  2         0.00        0.00      0.00         0       1705.05  1564070400.00         552              0.01      2561
+
+
+Route-opt optimization complete                 0.00        0.00      0.00         0       1705.05  1564070400.00         552              0.01      2561
+
+Route-opt route preserve complete         CPU:   104 s (  0.03 hr )  ELAPSE:    24 s (  0.01 hr )  MEM-PEAK:  2561 MB
+INFO: Sending timing info to router
+Generating Timing information  
+Design  Scenario func_0p78v (Mode func Corner 0p78v)
+Generating Timing information  ... Done
+Information: The net parasitics of block cisc are cleared. (TIM-123)
+[End of Generating Timing Information] Elapsed real time: 0:00:00 
+[End of Generating Timing Information] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Information: The netlist change observers are enabled for incremental extraction. (TIM-127)
+nplDplc2Placer::setParam(effort,1)
+nplDplc2Placer::setParam(debug,0)
+nplDplc2Placer::setParam(site_check,2)
+nplDplc2Placer::setParam(app_firm_wgt,0)
+START_CMD: legalize_placement  CPU:    118 s ( 0.03 hr) ELAPSE:     24 s ( 0.01 hr) MEM-PEAK:  2561 Mb Fri May  1 19:07:11 2026
+PDC app_options settings =========
+	place.legalize.enable_prerouted_net_check: 1
+	place.legalize.num_tracks_for_access_check: 1
+	place.legalize.use_eol_spacing_for_access_check: 0
+	place.legalize.allow_touch_track_for_access_check: 1
+	place.legalize.reduce_conservatism_in_eol_check: 0
+	place.legalize.preroute_shape_merge_distance: 0.0
+	place.legalize.enable_non_preferred_direction_span_check: 0
+
+Warning: No tracks defined on metal layer PO. Pin access checking disabled for this layer. (PDC-007)
+Layer M1: cached 0 shapes out of 1219 total shapes.
+Layer M2: cached 5 shapes out of 2790 total shapes.
+Cached 349 vias out of 4581 total vias.
+
+Legalizing Top Level Design cisc ... 
+Information: Initializing classic cellmap without advanced rules enabled and without PDC enabled
+Information: The following app options are used in cellmap
+        place.legalize.enable_color_aware_placement : false
+        place.legalize.use_nll_query_cm : false
+        place.legalize.enable_advanced_legalizer : false
+        place.legalize.enable_prerouted_net_check : true
+        place.legalize.enable_advanced_prerouted_net_check : false
+        place.legalize.always_continue : true
+        place.legalize.limit_legality_checks : false
+        place.common.pnet_aware_density : 1.0000
+        place.common.pnet_aware_min_width : 0.0000
+        place.common.pnet_aware_layers : {}
+        place.common.use_placement_model : false
+        place.common.enable_advanced_placement_model : true
+        cts.placement.cell_spacing_rule_style : maximum
+Total 0.0125 seconds to build cellmap data
+Information: Creating classic rule checker.
+=====> Processed 119 ref cells (19 fillers) from library
+
+Bounds/Regions In This Design:
+        Area    Num Cells  Exclusive Name
+ (square um)
+     474.995            0        Yes DEFAULT
+     2599.13          624        Yes DEFAULT_VA
+
+Starting legalizer.
+Warning: Exclusive bound 'DEFAULT' has no cells.
+Optimizing Exclusive Bound 'DEFAULT_VA' (2/2)
+    Done Exclusive Bound 'DEFAULT_VA' (2/2) (0 sec)
+Legalization complete (0 total sec)
+
+****************************************
+  Report : Placement Attempts
+  Site   : unit
+****************************************
+
+number of cells:                    624
+number of references:               119
+number of site rows:                 36
+number of locations attempted:    12486
+number of locations failed:        2536  (20.3%)
+
+Legality of references at locations:
+75 references had failures.
+
+Worst 10 references by total failures:
+ CELLS       UNFLIPPED                       FLIPPED                REFERENCE NAME
+         ATTEMPTS  FAILURES            ATTEMPTS  FAILURES           
+    48        685       168 ( 24.5%)        178        78 ( 43.8%)  DFFX1_RVT
+    28        419       119 ( 28.4%)        200        77 ( 38.5%)  DFFARX1_RVT
+    48        771        83 ( 10.8%)        408        70 ( 17.2%)  AO22X1_RVT
+    20        276        72 ( 26.1%)        220        70 ( 31.8%)  MUX21X1_RVT
+    29        426        60 ( 14.1%)        316        55 ( 17.4%)  NAND2X0_RVT
+    15        211        49 ( 23.2%)        139        53 ( 38.1%)  MUX21X1_HVT
+    19        320        54 ( 16.9%)        208        47 ( 22.6%)  NAND3X0_RVT
+     9         98        46 ( 46.9%)         66        50 ( 75.8%)  AND2X1_HVT
+     9        146        34 ( 23.3%)        122        32 ( 26.2%)  OR2X1_RVT
+    18        276        35 ( 12.7%)        116        28 ( 24.1%)  NBUFFX2_HVT
+
+Worst 10 references by failure rate:
+ CELLS       UNFLIPPED                       FLIPPED                REFERENCE NAME
+         ATTEMPTS  FAILURES            ATTEMPTS  FAILURES           
+     1         10         9 ( 90.0%)         10         9 ( 90.0%)  OAI221X1_RVT
+     1          8         6 ( 75.0%)          8         6 ( 75.0%)  DFFARX2_HVT
+     2         42        26 ( 61.9%)         42        26 ( 61.9%)  OR2X2_RVT
+     9         98        46 ( 46.9%)         66        50 ( 75.8%)  AND2X1_HVT
+     2         40        21 ( 52.5%)         32        20 ( 62.5%)  NOR3X1_HVT
+     2         46        24 ( 52.2%)         40        24 ( 60.0%)  MUX41X1_HVT
+     1         71        31 ( 43.7%)         27        22 ( 81.5%)  NAND2X1_LVT
+     1          2         2 (100.0%)          2         0 (  0.0%)  XOR2X2_RVT
+     1         23        11 ( 47.8%)         23        12 ( 52.2%)  HADDX1_HVT
+     6         88        38 ( 43.2%)         48        20 ( 41.7%)  DFFARX1_HVT
+
+Legality of references in rows:
+0 references had row failures.
+
+****************************************
+  Report : Cell Displacements
+****************************************
+
+number of cells aggregated:         547 (6644 total sites)
+avg row height over cells:        1.672 um
+rms cell displacement:            0.151 um ( 0.09 row height)
+rms weighted cell displacement:   0.151 um ( 0.09 row height)
+max cell displacement:            1.672 um ( 1.00 row height)
+avg cell displacement:            0.020 um ( 0.01 row height)
+avg weighted cell displacement:   0.020 um ( 0.01 row height)
+number of cells moved:               21
+number of large displacements:        0
+large displacement threshold:     3.000 row height
+
+Displacements of worst 10 cells:
+Cell: U363 (NAND2X1_LVT)
+  Input location: (27.192,20.048)
+  Legal location: (27.192,21.72)
+  Displacement:   1.672 um ( 1.00 row height)
+Cell: SPARE_5_1 (INVX4_HVT)
+  Input location: (25.672,58.504)
+  Legal location: (27.192,58.504)
+  Displacement:   1.520 um ( 0.91 row height)
+Cell: U477 (AO21X1_RVT)
+  Input location: (30.232,58.504)
+  Legal location: (31.6,58.504)
+  Displacement:   1.368 um ( 0.82 row height)
+Cell: U646 (NAND3X0_LVT)
+  Input location: (35.856,20.048)
+  Legal location: (37.224,20.048)
+  Displacement:   1.368 um ( 0.82 row height)
+Cell: optlc_2294 (TIEL_HVT)
+  Input location: (29.472,58.504)
+  Legal location: (30.84,58.504)
+  Displacement:   1.368 um ( 0.82 row height)
+Cell: optlc_2300 (TIEL_HVT)
+  Input location: (27.04,58.504)
+  Legal location: (28.408,58.504)
+  Displacement:   1.368 um ( 0.82 row height)
+Cell: SPARE_9_1 (NAND3X1_HVT)
+  Input location: (27.8,58.504)
+  Legal location: (29.168,58.504)
+  Displacement:   1.368 um ( 0.82 row height)
+Cell: ctmTdsLR_1_2192 (MUX41X1_HVT)
+  Input location: (32.056,58.504)
+  Legal location: (33.12,58.504)
+  Displacement:   1.064 um ( 0.64 row height)
+Cell: U322 (INVX0_HVT)
+  Input location: (28.712,20.048)
+  Legal location: (27.8,20.048)
+  Displacement:   0.912 um ( 0.55 row height)
+Cell: SPARE_1_3 (INVX2_HVT)
+  Input location: (24.76,58.504)
+  Legal location: (25.368,58.504)
+  Displacement:   0.608 um ( 0.36 row height)
+
+END_CMD: legalize_placement    CPU:    118 s ( 0.03 hr) ELAPSE:     24 s ( 0.01 hr) MEM-PEAK:  2561 Mb Fri May  1 19:07:11 2026
+Legalization succeeded.
+Total Legalizer CPU: 0.093
+Total Legalizer Wall Time: 0.093
+----------------------------------------------------------------
+
+Route-opt legalization complete           CPU:   104 s (  0.03 hr )  ELAPSE:    24 s (  0.01 hr )  MEM-PEAK:  2561 MB
+INFO: Router Max Iterations set to : 20 
+Cell Min-Routing-Layer = M1
+Cell Max-Routing-Layer = M4
+Found antenna rule mode 4, diode mode 2:
+	layer M1:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M2:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M3:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M4:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M5:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M6:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M7:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M8:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M9:  max ratio 1000, diode ratio {0.06 0 8000 50000} 
+	layer MRDL:  max ratio 1000, diode ratio {0 0 1 0 0} 
+	layer CO: , diode ratio {0 0 1 0 0} 
+	layer VIA1:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA2:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA3:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA4:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA5:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA6:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA7:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA8:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIARDL:  max ratio 20, diode ratio {0 0 1 0 0} 
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+[ECO: DbIn With Extraction] Elapsed real time: 0:00:00 
+[ECO: DbIn With Extraction] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: DbIn With Extraction] Stage (MB): Used   23  Alloctr   24  Proc    2 
+[ECO: DbIn With Extraction] Total (MB): Used   26  Alloctr   29  Proc 13061 
+[ECO: Analysis] Elapsed real time: 0:00:00 
+[ECO: Analysis] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: Analysis] Stage (MB): Used   23  Alloctr   24  Proc    2 
+[ECO: Analysis] Total (MB): Used   26  Alloctr   29  Proc 13061 
+Num of eco nets = 538
+Num of open eco nets = 30
+[ECO: Init] Elapsed real time: 0:00:00 
+[ECO: Init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: Init] Stage (MB): Used   23  Alloctr   24  Proc    2 
+[ECO: Init] Total (MB): Used   26  Alloctr   29  Proc 13061 
+Start Global Route ... 
+[Init] Elapsed real time: 0:00:00 
+[Init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Init] Total (MB): Used   30  Alloctr   34  Proc 13061 
+Info: route.global.delay_based_route_rejection is 16.
+Printing options for 'route.common.*'
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.threshold_noise_ratio                            :	 0.25                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.global.*'
+global.crosstalk_driven                                 :	 false               
+global.timing_driven                                    :	 true                
+global.timing_driven_effort_level                       :	 high                
+
+Begin global routing.
+Loading timing information to the router from design
+Timing information loaded to the router.
+[End of Loading Timing] Elapsed real time: 0:00:00 
+[End of Loading Timing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Constructing data structure ...
+Design statistics:
+Design Bounding Box (0.00um,0.00um,61.07um,70.19um)
+Number of routing layers = 10
+layer M1, dir Hor, min width = 0.05um, min space = 0.05um pitch = 0.152um
+layer M2, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.152um
+layer M3, dir Hor, min width = 0.056um, min space = 0.056um pitch = 0.304um
+layer M4, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.304um
+layer M5, dir Hor, min width = 0.056um, min space = 0.056um pitch = 0.608um
+layer M6, dir Ver, min width = 0.056um, min space = 0.056um pitch = 0.608um
+layer M7, dir Hor, min width = 0.056um, min space = 0.056um pitch = 1.216um
+layer M8, dir Ver, min width = 0.056um, min space = 0.056um pitch = 1.216um
+layer M9, dir Hor, min width = 0.16um, min space = 0.16um pitch = 2.432um
+layer MRDL, dir Ver, min width = 2um, min space = 2um pitch = 4.864um
+Current Stage stats:
+[End of Build Tech Data] Elapsed real time: 0:00:00 
+[End of Build Tech Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Tech Data] Stage (MB): Used    1  Alloctr    1  Proc    0 
+[End of Build Tech Data] Total (MB): Used   36  Alloctr   39  Proc 13061 
+Net statistics:
+Total number of nets     = 538
+Number of nets to route  = 30
+Number of nets with min-layer-mode soft = 6
+Number of nets with min-layer-mode soft-cost-medium = 6
+30 nets are partially connected,
+ of which 29 are detail routed and 3 are global routed.
+508 nets are fully connected,
+ of which 506 are detail routed and 0 are global routed.
+6 nets have non-default rule cts_w2_s2_vlg
+	 6 non-user-specified nets, 6 non-user-specified clock nets, 0 user-specified nets
+Net length statistics: 
+Net Count(Ignore Fully Rted) 30, Total Half Perimeter Wire Length (HPWL) 528 microns
+HPWL   0 ~   50 microns: Net Count       29	Total HPWL          455 microns
+HPWL  50 ~  100 microns: Net Count        1	Total HPWL           73 microns
+HPWL 100 ~  200 microns: Net Count        0	Total HPWL            0 microns
+HPWL 200 ~  300 microns: Net Count        0	Total HPWL            0 microns
+HPWL 300 ~  400 microns: Net Count        0	Total HPWL            0 microns
+HPWL 400 ~  500 microns: Net Count        0	Total HPWL            0 microns
+HPWL 500 ~  600 microns: Net Count        0	Total HPWL            0 microns
+HPWL 600 ~  700 microns: Net Count        0	Total HPWL            0 microns
+HPWL 700 ~  800 microns: Net Count        0	Total HPWL            0 microns
+HPWL 800 ~  900 microns: Net Count        0	Total HPWL            0 microns
+HPWL 900 ~ 1000 microns: Net Count        0	Total HPWL            0 microns
+HPWL     > 1000 microns: Net Count        0	Total HPWL            0 microns
+Current Stage stats:
+[End of Build All Nets] Elapsed real time: 0:00:00 
+[End of Build All Nets] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build All Nets] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Build All Nets] Total (MB): Used   36  Alloctr   39  Proc 13061 
+Number of partitions: 1 (1 x 1)
+Size of partitions: 36 gCells x 42 gCells
+Average gCell capacity  3.95	 on layer (1)	 M1
+Average gCell capacity  7.73	 on layer (2)	 M2
+Average gCell capacity  2.72	 on layer (3)	 M3
+Average gCell capacity  2.81	 on layer (4)	 M4
+Average gCell capacity  2.45	 on layer (5)	 M5
+Average gCell capacity  0.00	 on layer (6)	 M6
+Average gCell capacity  0.00	 on layer (7)	 M7
+Average gCell capacity  0.00	 on layer (8)	 M8
+Average gCell capacity  0.00	 on layer (9)	 M9
+Average gCell capacity  0.00	 on layer (10)	 MRDL
+Average number of tracks per gCell 11.02	 on layer (1)	 M1
+Average number of tracks per gCell 11.17	 on layer (2)	 M2
+Average number of tracks per gCell 5.52	 on layer (3)	 M3
+Average number of tracks per gCell 5.61	 on layer (4)	 M4
+Average number of tracks per gCell 2.79	 on layer (5)	 M5
+Average number of tracks per gCell 2.83	 on layer (6)	 M6
+Average number of tracks per gCell 1.43	 on layer (7)	 M7
+Average number of tracks per gCell 1.44	 on layer (8)	 M8
+Average number of tracks per gCell 0.74	 on layer (9)	 M9
+Average number of tracks per gCell 0.36	 on layer (10)	 MRDL
+Number of gCells = 15120
+Current Stage stats:
+[End of Build Congestion Map] Elapsed real time: 0:00:00 
+[End of Build Congestion Map] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Congestion Map] Stage (MB): Used    1  Alloctr    1  Proc    0 
+[End of Build Congestion Map] Total (MB): Used   37  Alloctr   41  Proc 13061 
+Number of partitions: 1 (1 x 1)
+Size of partitions: 36 gCells x 42 gCells
+Current Stage stats:
+[End of Add Nets Demand] Elapsed real time: 0:00:00 
+[End of Add Nets Demand] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Add Nets Demand] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Add Nets Demand] Total (MB): Used   37  Alloctr   41  Proc 13061 
+Number of user frozen nets = 0
+Timing criticality report: total 99 (18.40)% critical nets.
+   Number of criticality 1 nets = 49 (9.11)%
+   Number of criticality 2 nets = 41 (7.62)%
+   Number of criticality 3 nets = 5 (0.93)%
+   Number of criticality 4 nets = 2 (0.37)%
+   Number of criticality 5 nets = 1 (0.19)%
+   Number of criticality 6 nets = 1 (0.19)%
+Information: RC layer preference is turned on for this design. (ZRT-613)
+Total stats:
+[End of Build Data] Elapsed real time: 0:00:00 
+[End of Build Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Data] Stage (MB): Used    3  Alloctr    3  Proc    0 
+[End of Build Data] Total (MB): Used   37  Alloctr   41  Proc 13061 
+Number of partitions: 1 (1 x 1)
+Size of partitions: 36 gCells x 42 gCells
+Current Stage stats:
+[End of Blocked Pin Detection] Elapsed real time: 0:00:00 
+[End of Blocked Pin Detection] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Blocked Pin Detection] Stage (MB): Used  176  Alloctr  176  Proc    0 
+[End of Blocked Pin Detection] Total (MB): Used  213  Alloctr  217  Proc 13061 
+Information: Using 16 threads for routing. (ZRT-444)
+Information: Multiple gcell levels ON
+Information: Buffer distance is estimated to be ~862.0000um (515 gCells)
+
+Start GR phase 0
+Number of partitions: 1 (1 x 1)
+Size of partitions: 36 gCells x 42 gCells
+[rtAllBotParts] Elapsed real time: 0:00:00 
+[rtAllBotParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[rtTop] Elapsed real time: 0:00:00 
+[rtTop] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Initial Routing] Elapsed real time: 0:00:00 
+[End of Initial Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Initial Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Initial Routing] Total (MB): Used  213  Alloctr  217  Proc 13061 
+Initial. Routing result:
+Initial. Both Dirs: Dmd-Cap  =    11 Max = 3 GRCs =     7 (0.23%)
+Initial. H routing: Dmd-Cap  =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. V routing: Dmd-Cap  =    11 Max = 3 (GRCs =  2) GRCs =     7 (0.46%)
+Initial. Both Dirs: Overflow =   176 Max = 5 GRCs =   138 (4.56%)
+Initial. H routing: Overflow =   132 Max = 3 (GRCs =  1) GRCs =   118 (7.80%)
+Initial. V routing: Overflow =    44 Max = 5 (GRCs =  1) GRCs =    20 (1.32%)
+Initial. M1         Overflow =     3 Max = 1 (GRCs =  3) GRCs =     3 (0.20%)
+Initial. M2         Overflow =    43 Max = 5 (GRCs =  1) GRCs =    19 (1.26%)
+Initial. M3         Overflow =   129 Max = 3 (GRCs =  1) GRCs =   115 (7.61%)
+Initial. M4         Overflow =     1 Max = 1 (GRCs =  1) GRCs =     1 (0.07%)
+Initial. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. MRDL       Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+
+Density distribution:
+Layer    0.0  0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.9  1.0  1.1  1.2  > 1.2 
+M1       89.3 5.82 0.40 1.72 0.33 1.12 0.66 0.07 0.13 0.00 0.20 0.00 0.00 0.20
+M2       39.6 7.28 8.27 9.72 6.61 11.4 8.20 2.71 3.11 0.13 1.65 0.20 0.26 0.79
+M3       40.6 0.99 0.79 5.29 0.00 7.74 9.99 1.98 4.10 0.00 20.9 0.13 0.73 6.75
+M4       74.9 5.75 2.84 10.1 0.00 4.43 1.32 0.00 0.00 0.00 0.53 0.00 0.00 0.07
+M5       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M6       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M7       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M8       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M9       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+MRDL     100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Total    73.8 3.34 2.07 4.52 1.17 4.17 3.40 0.80 1.24 0.02 3.92 0.06 0.17 1.31
+
+
+Initial. Total Wire Length = 34.43
+Initial. Layer M1 wire length = 1.53
+Initial. Layer M2 wire length = 22.93
+Initial. Layer M3 wire length = 9.98
+Initial. Layer M4 wire length = 0.00
+Initial. Layer M5 wire length = 0.00
+Initial. Layer M6 wire length = 0.00
+Initial. Layer M7 wire length = 0.00
+Initial. Layer M8 wire length = 0.00
+Initial. Layer M9 wire length = 0.00
+Initial. Layer MRDL wire length = 0.00
+Initial. Total Number of Contacts = 43
+Initial. Via VIA12SQ_C count = 29
+Initial. Via VIA23SQ_C count = 14
+Initial. Via VIA34SQ_C count = 0
+Initial. Via VIA45SQ_C count = 0
+Initial. Via VIA56SQ_C count = 0
+Initial. Via VIA67SQ_C count = 0
+Initial. Via VIA78SQ_C count = 0
+Initial. Via VIA89_C count = 0
+Initial. Via VIA9RDL count = 0
+Initial. completed.
+
+Start GR phase 1
+Fri May  1 19:07:11 2026
+Number of partitions: 1 (1 x 1)
+Size of partitions: 36 gCells x 42 gCells
+[rtAllParts] Elapsed real time: 0:00:00 
+[rtAllParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Phase1 Routing] Elapsed real time: 0:00:00 
+[End of Phase1 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase1 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase1 Routing] Total (MB): Used  213  Alloctr  217  Proc 13061 
+phase1. Routing result:
+phase1. Both Dirs: Dmd-Cap  =    11 Max = 3 GRCs =     7 (0.23%)
+phase1. H routing: Dmd-Cap  =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. V routing: Dmd-Cap  =    11 Max = 3 (GRCs =  2) GRCs =     7 (0.46%)
+phase1. Both Dirs: Overflow =   175 Max = 5 GRCs =   137 (4.53%)
+phase1. H routing: Overflow =   131 Max = 3 (GRCs =  1) GRCs =   117 (7.74%)
+phase1. V routing: Overflow =    44 Max = 5 (GRCs =  1) GRCs =    20 (1.32%)
+phase1. M1         Overflow =     3 Max = 1 (GRCs =  3) GRCs =     3 (0.20%)
+phase1. M2         Overflow =    43 Max = 5 (GRCs =  1) GRCs =    19 (1.26%)
+phase1. M3         Overflow =   128 Max = 3 (GRCs =  1) GRCs =   114 (7.54%)
+phase1. M4         Overflow =     1 Max = 1 (GRCs =  1) GRCs =     1 (0.07%)
+phase1. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. MRDL       Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+
+Density distribution:
+Layer    0.0  0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.9  1.0  1.1  1.2  > 1.2 
+M1       89.3 5.82 0.40 1.72 0.33 1.12 0.66 0.07 0.13 0.00 0.20 0.00 0.00 0.20
+M2       39.6 7.28 8.20 9.79 6.48 11.5 8.13 2.78 3.17 0.13 1.65 0.20 0.26 0.79
+M3       40.6 0.99 0.79 5.29 0.00 7.74 9.99 2.12 4.10 0.00 20.8 0.13 0.73 6.68
+M4       74.9 5.75 2.84 10.1 0.00 4.43 1.32 0.00 0.00 0.00 0.53 0.00 0.00 0.07
+M5       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M6       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M7       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M8       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M9       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+MRDL     100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Total    73.8 3.34 2.06 4.53 1.15 4.18 3.39 0.84 1.25 0.02 3.91 0.06 0.17 1.30
+
+
+phase1. Total Wire Length = 38.43
+phase1. Layer M1 wire length = 1.53
+phase1. Layer M2 wire length = 31.23
+phase1. Layer M3 wire length = 5.67
+phase1. Layer M4 wire length = 0.00
+phase1. Layer M5 wire length = 0.00
+phase1. Layer M6 wire length = 0.00
+phase1. Layer M7 wire length = 0.00
+phase1. Layer M8 wire length = 0.00
+phase1. Layer M9 wire length = 0.00
+phase1. Layer MRDL wire length = 0.00
+phase1. Total Number of Contacts = 42
+phase1. Via VIA12SQ_C count = 29
+phase1. Via VIA23SQ_C count = 13
+phase1. Via VIA34SQ_C count = 0
+phase1. Via VIA45SQ_C count = 0
+phase1. Via VIA56SQ_C count = 0
+phase1. Via VIA67SQ_C count = 0
+phase1. Via VIA78SQ_C count = 0
+phase1. Via VIA89_C count = 0
+phase1. Via VIA9RDL count = 0
+phase1. completed.
+
+Start GR phase 2
+Fri May  1 19:07:11 2026
+Number of partitions: 1 (1 x 1)
+Size of partitions: 36 gCells x 42 gCells
+[rtAllParts] Elapsed real time: 0:00:00 
+[rtAllParts] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Current Stage stats:
+[End of Phase2 Routing] Elapsed real time: 0:00:00 
+[End of Phase2 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase2 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase2 Routing] Total (MB): Used  213  Alloctr  217  Proc 13061 
+phase2. Routing result:
+phase2. Both Dirs: Dmd-Cap  =    11 Max = 3 GRCs =     7 (0.23%)
+phase2. H routing: Dmd-Cap  =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. V routing: Dmd-Cap  =    11 Max = 3 (GRCs =  2) GRCs =     7 (0.46%)
+phase2. Both Dirs: Overflow =   175 Max = 5 GRCs =   137 (4.53%)
+phase2. H routing: Overflow =   131 Max = 3 (GRCs =  1) GRCs =   117 (7.74%)
+phase2. V routing: Overflow =    44 Max = 5 (GRCs =  1) GRCs =    20 (1.32%)
+phase2. M1         Overflow =     3 Max = 1 (GRCs =  3) GRCs =     3 (0.20%)
+phase2. M2         Overflow =    43 Max = 5 (GRCs =  1) GRCs =    19 (1.26%)
+phase2. M3         Overflow =   128 Max = 3 (GRCs =  1) GRCs =   114 (7.54%)
+phase2. M4         Overflow =     1 Max = 1 (GRCs =  1) GRCs =     1 (0.07%)
+phase2. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. MRDL       Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+
+Density distribution:
+Layer    0.0  0.1  0.2  0.3  0.4  0.5  0.6  0.7  0.8  0.9  1.0  1.1  1.2  > 1.2 
+M1       89.3 5.82 0.40 1.72 0.33 1.12 0.66 0.07 0.13 0.00 0.20 0.00 0.00 0.20
+M2       39.6 7.28 8.20 9.79 6.48 11.5 8.13 2.78 3.17 0.13 1.65 0.20 0.26 0.79
+M3       40.6 0.99 0.79 5.29 0.00 7.74 9.99 2.12 4.10 0.00 20.8 0.13 0.73 6.68
+M4       74.9 5.75 2.84 10.1 0.00 4.43 1.32 0.00 0.00 0.00 0.53 0.00 0.00 0.07
+M5       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M6       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M7       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M8       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+M9       100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+MRDL     100. 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+Total    73.8 3.34 2.06 4.53 1.15 4.18 3.39 0.84 1.25 0.02 3.91 0.06 0.17 1.30
+
+
+phase2. Total Wire Length = 38.43
+phase2. Layer M1 wire length = 1.53
+phase2. Layer M2 wire length = 31.23
+phase2. Layer M3 wire length = 5.67
+phase2. Layer M4 wire length = 0.00
+phase2. Layer M5 wire length = 0.00
+phase2. Layer M6 wire length = 0.00
+phase2. Layer M7 wire length = 0.00
+phase2. Layer M8 wire length = 0.00
+phase2. Layer M9 wire length = 0.00
+phase2. Layer MRDL wire length = 0.00
+phase2. Total Number of Contacts = 42
+phase2. Via VIA12SQ_C count = 29
+phase2. Via VIA23SQ_C count = 13
+phase2. Via VIA34SQ_C count = 0
+phase2. Via VIA45SQ_C count = 0
+phase2. Via VIA56SQ_C count = 0
+phase2. Via VIA67SQ_C count = 0
+phase2. Via VIA78SQ_C count = 0
+phase2. Via VIA89_C count = 0
+phase2. Via VIA9RDL count = 0
+phase2. completed.
+[End of Whole Chip Routing] Elapsed real time: 0:00:00 
+[End of Whole Chip Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Whole Chip Routing] Stage (MB): Used  179  Alloctr  179  Proc    0 
+[End of Whole Chip Routing] Total (MB): Used  213  Alloctr  217  Proc 13061 
+
+Congestion utilization per direction:
+Average vertical track utilization   = 26.21 %
+Peak    vertical track utilization   = 150.00 %
+Average horizontal track utilization = 20.00 %
+Peak    horizontal track utilization = 100.00 %
+
+[End of Global Routing] Elapsed real time: 0:00:00 
+[End of Global Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Global Routing] Stage (MB): Used  178  Alloctr  179  Proc    0 
+[End of Global Routing] Total (MB): Used  213  Alloctr  216  Proc 13061 
+Updating congestion ...
+Updating congestion ...
+[End of dbOut] Elapsed real time: 0:00:00 
+[End of dbOut] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of dbOut] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of dbOut] Total (MB): Used   63  Alloctr   66  Proc 13061 
+[ECO: GR] Elapsed real time: 0:00:00 
+[ECO: GR] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[ECO: GR] Stage (MB): Used   36  Alloctr   36  Proc    0 
+[ECO: GR] Total (MB): Used   63  Alloctr   66  Proc 13061 
+
+Start track assignment
+
+Printing options for 'route.common.*'
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.threshold_noise_ratio                            :	 0.25                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.track.*'
+track.crosstalk_driven                                  :	 true                
+track.timing_driven                                     :	 true                
+
+Information: Using 16 threads for routing. (ZRT-444)
+Information: RC layer preference is turned on for this design. (ZRT-613)
+
+[Track Assign: TA init] Elapsed real time: 0:00:00 
+[Track Assign: TA init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Track Assign: TA init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: TA init] Total (MB): Used   27  Alloctr   30  Proc 13061 
+
+Start initial assignment
+
+Assign Horizontal partitions, iteration 0
+Routed partition 1/42       
+Routed partition 2/42       
+Routed partition 3/42       
+Routed partition 4/42       
+Routed partition 5/42       
+Routed partition 6/42       
+Routed partition 7/42       
+Routed partition 8/42       
+Routed partition 9/42       
+Routed partition 10/42      
+Routed partition 11/42      
+Routed partition 12/42      
+Routed partition 13/42      
+Routed partition 14/42      
+Routed partition 15/42      
+Routed partition 16/42      
+Routed partition 17/42      
+Routed partition 18/42      
+Routed partition 19/42      
+Routed partition 20/42      
+Routed partition 21/42      
+Routed partition 22/42      
+Routed partition 23/42      
+Routed partition 24/42      
+Routed partition 25/42      
+Routed partition 26/42      
+Routed partition 27/42      
+Routed partition 28/42      
+Routed partition 29/42      
+Routed partition 30/42      
+Routed partition 31/42      
+Routed partition 32/42      
+Routed partition 33/42      
+Routed partition 34/42      
+Routed partition 35/42      
+Routed partition 36/42      
+Routed partition 37/42      
+Routed partition 38/42      
+Routed partition 39/42      
+Routed partition 40/42      
+Routed partition 41/42      
+Routed partition 42/42      
+
+Assign Vertical partitions, iteration 0
+Routed partition 1/36       
+Routed partition 2/36       
+Routed partition 3/36       
+Routed partition 4/36       
+Routed partition 5/36       
+Routed partition 6/36       
+Routed partition 7/36       
+Routed partition 8/36       
+Routed partition 9/36       
+Routed partition 10/36      
+Routed partition 11/36      
+Routed partition 12/36      
+Routed partition 13/36      
+Routed partition 14/36      
+Routed partition 15/36      
+Routed partition 16/36      
+Routed partition 17/36      
+Routed partition 18/36      
+Routed partition 19/36      
+Routed partition 20/36      
+Routed partition 21/36      
+Routed partition 22/36      
+Routed partition 23/36      
+Routed partition 24/36      
+Routed partition 25/36      
+Routed partition 26/36      
+Routed partition 27/36      
+Routed partition 28/36      
+Routed partition 29/36      
+Routed partition 30/36      
+Routed partition 31/36      
+Routed partition 32/36      
+Routed partition 33/36      
+Routed partition 34/36      
+Routed partition 35/36      
+Routed partition 36/36      
+
+Number of wires with overlap after iteration 0 = 113 of 156
+
+
+[Track Assign: Iteration 0] Elapsed real time: 0:00:00 
+[Track Assign: Iteration 0] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[Track Assign: Iteration 0] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: Iteration 0] Total (MB): Used   27  Alloctr   30  Proc 13061 
+
+Reroute to fix overlaps (iter = 1)
+
+Assign Horizontal partitions, iteration 1
+Routed partition 1/42       
+Routed partition 2/42       
+Routed partition 3/42       
+Routed partition 4/42       
+Routed partition 5/42       
+Routed partition 6/42       
+Routed partition 7/42       
+Routed partition 8/42       
+Routed partition 9/42       
+Routed partition 10/42      
+Routed partition 11/42      
+Routed partition 12/42      
+Routed partition 13/42      
+Routed partition 14/42      
+Routed partition 15/42      
+Routed partition 16/42      
+Routed partition 17/42      
+Routed partition 18/42      
+Routed partition 19/42      
+Routed partition 20/42      
+Routed partition 21/42      
+Routed partition 22/42      
+Routed partition 23/42      
+Routed partition 24/42      
+Routed partition 25/42      
+Routed partition 26/42      
+Routed partition 27/42      
+Routed partition 28/42      
+Routed partition 29/42      
+Routed partition 30/42      
+Routed partition 31/42      
+Routed partition 32/42      
+Routed partition 33/42      
+Routed partition 34/42      
+Routed partition 35/42      
+Routed partition 36/42      
+Routed partition 37/42      
+Routed partition 38/42      
+Routed partition 39/42      
+Routed partition 40/42      
+Routed partition 41/42      
+Routed partition 42/42      
+
+Assign Vertical partitions, iteration 1
+Routed partition 1/36       
+Routed partition 2/36       
+Routed partition 3/36       
+Routed partition 4/36       
+Routed partition 5/36       
+Routed partition 6/36       
+Routed partition 7/36       
+Routed partition 8/36       
+Routed partition 9/36       
+Routed partition 10/36      
+Routed partition 11/36      
+Routed partition 12/36      
+Routed partition 13/36      
+Routed partition 14/36      
+Routed partition 15/36      
+Routed partition 16/36      
+Routed partition 17/36      
+Routed partition 18/36      
+Routed partition 19/36      
+Routed partition 20/36      
+Routed partition 21/36      
+Routed partition 22/36      
+Routed partition 23/36      
+Routed partition 24/36      
+Routed partition 25/36      
+Routed partition 26/36      
+Routed partition 27/36      
+Routed partition 28/36      
+Routed partition 29/36      
+Routed partition 30/36      
+Routed partition 31/36      
+Routed partition 32/36      
+Routed partition 33/36      
+Routed partition 34/36      
+Routed partition 35/36      
+Routed partition 36/36      
+
+[Track Assign: Iteration 1] Elapsed real time: 0:00:00 
+[Track Assign: Iteration 1] Elapsed cpu  time: sys=0:00:00 usr=0:00:02 total=0:00:02
+[Track Assign: Iteration 1] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: Iteration 1] Total (MB): Used   27  Alloctr   30  Proc 13061 
+
+Number of wires with overlap after iteration 1 = 86 of 139
+
+
+Wire length and via report:
+---------------------------
+Number of M1 wires: 41 		  : 0
+Number of M2 wires: 70 		 VIA12SQ_C: 46
+Number of M3 wires: 28 		 VIA23SQ_C: 34
+Number of M4 wires: 0 		 VIA34SQ_C: 0
+Number of M5 wires: 0 		 VIA45SQ_C: 0
+Number of M6 wires: 0 		 VIA56SQ_C: 0
+Number of M7 wires: 0 		 VIA67SQ_C: 0
+Number of M8 wires: 0 		 VIA78SQ_C: 0
+Number of M9 wires: 0 		 VIA89_C: 0
+Number of MRDL wires: 0 		 VIA9RDL: 0
+Total number of wires: 139 		 vias: 80
+
+Total M1 wire length: 10.0
+Total M2 wire length: 50.0
+Total M3 wire length: 14.9
+Total M4 wire length: 0.0
+Total M5 wire length: 0.0
+Total M6 wire length: 0.0
+Total M7 wire length: 0.0
+Total M8 wire length: 0.0
+Total M9 wire length: 0.0
+Total MRDL wire length: 0.0
+Total wire length: 74.9
+
+Longest M1 wire length: 1.5
+Longest M2 wire length: 7.6
+Longest M3 wire length: 1.6
+Longest M4 wire length: 0.0
+Longest M5 wire length: 0.0
+Longest M6 wire length: 0.0
+Longest M7 wire length: 0.0
+Longest M8 wire length: 0.0
+Longest M9 wire length: 0.0
+Longest MRDL wire length: 0.0
+
+Info: numNewViaInsted = 0 
+
+[Track Assign: Done] Elapsed real time: 0:00:00 
+[Track Assign: Done] Elapsed cpu  time: sys=0:00:00 usr=0:00:02 total=0:00:02
+[Track Assign: Done] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: Done] Total (MB): Used   26  Alloctr   30  Proc 13061 
+[ECO: CDR] Elapsed real time: 0:00:00 
+[ECO: CDR] Elapsed cpu  time: sys=0:00:00 usr=0:00:02 total=0:00:02
+[ECO: CDR] Stage (MB): Used   23  Alloctr   25  Proc    2 
+[ECO: CDR] Total (MB): Used   26  Alloctr   30  Proc 13061 
+Printing options for 'route.common.*'
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.threshold_noise_ratio                            :	 0.25                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :	 true                
+detail.antenna_fixing_preference                        :	 hop_layers          
+detail.eco_max_number_of_iterations                     :	 20                  
+detail.eco_route_use_soft_spacing_for_timing_optimization:	 false               
+detail.force_max_number_iterations                      :	 true                
+detail.hop_layers_to_fix_antenna                        :	 true                
+detail.optimize_wire_via_effort_level                   :	 high                
+detail.timing_driven                                    :	 true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+Information: RC layer preference is turned on for this design. (ZRT-613)
+Total number of nets = 538, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Information: Using 16 threads for routing. (ZRT-444)
+*****Start reporting antenna related parameters*****
+  Antenna/diode mode:
+    Antenna mode 4; diode mode 2
+      Metal lay (M1)0; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA1)1; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M2)1; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA2)2; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M3)2; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA3)3; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M4)3; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA4)4; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M5)4; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA5)5; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M6)5; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA6)6; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M7)6; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA7)7; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M8)7; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA8)8; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M9)8; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 8000.000 50000.000 0.000)
+      Cut lay (VIARDL)9; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.000 0.000 1.000 0.000 0.000)
+      Metal lay (MRDL)9; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.000 0.000 1.000 0.000 0.000)
+  Top lay antenna ratio fix threshold == -1
+  Antenna max pin count threshold == -1
+  Check PG net == false
+  MergeGate == true
+  Break antenna to port mode == float
+  Break antenna to macro pin mode == normal
+*****End reporting antenna related parameters*****
+Warning: Skipping antenna analysis for net clk. The pin clk on cell cisc does not have enough gate area information. (ZRT-311)
+Warning: Skipping antenna analysis for net reset. The pin reset on cell cisc does not have enough gate area information. (ZRT-311)
+Skipping antenna analysis for 2 nets as they don't have enough gate area info.
+Region based early termination has 20 candidate regions.
+Start DR iteration 0: uniform partition
+Routed	3/20 Partitions, Violations =	0
+Routed	4/20 Partitions, Violations =	1
+Routed	5/20 Partitions, Violations =	1
+Routed	6/20 Partitions, Violations =	3
+Routed	7/20 Partitions, Violations =	3
+Routed	8/20 Partitions, Violations =	3
+Routed	9/20 Partitions, Violations =	3
+Routed	10/20 Partitions, Violations =	1
+Routed	11/20 Partitions, Violations =	1
+Routed	12/20 Partitions, Violations =	1
+Routed	13/20 Partitions, Violations =	11
+Routed	14/20 Partitions, Violations =	11
+Routed	15/20 Partitions, Violations =	8
+Routed	16/20 Partitions, Violations =	8
+Routed	17/20 Partitions, Violations =	8
+Routed	18/20 Partitions, Violations =	8
+Routed	19/20 Partitions, Violations =	8
+Routed	20/20 Partitions, Violations =	8
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	8
+	@@@@ Total number of instance ports with antenna violations =	0
+
+	Diff net spacing : 3
+	Diff net var rule spacing : 3
+	Same net spacing : 1
+	Short : 1
+
+[Iter 0] Elapsed real time: 0:00:00 
+[Iter 0] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[Iter 0] Stage (MB): Used   76  Alloctr   76  Proc   34 
+[Iter 0] Total (MB): Used  103  Alloctr  107  Proc 13096 
+
+End DR iteration 0 with 20 parts
+
+Start DR iteration 1: non-uniform partition
+Routed	1/3 Partitions, Violations =	7
+Routed	2/3 Partitions, Violations =	10
+Routed	3/3 Partitions, Violations =	0
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+	@@@@ Total number of instance ports with antenna violations =	0
+
+
+[Iter 1] Elapsed real time: 0:00:00 
+[Iter 1] Elapsed cpu  time: sys=0:00:01 usr=0:00:02 total=0:00:03
+[Iter 1] Stage (MB): Used   76  Alloctr   76  Proc   34 
+[Iter 1] Total (MB): Used  103  Alloctr  107  Proc 13096 
+
+End DR iteration 1 with 3 parts
+
+	@@@@ Total nets not meeting constraints =	0
+
+Finish DR since reached 0 DRC
+
+
+DR finished with 0 violations
+
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+
+
+Total Wire Length =                    8776 micron
+Total Number of Contacts =             3875
+Total Number of Wires =                4981
+Total Number of PtConns =              342
+Total Number of Routed Wires =       4981
+Total Routed Wire Length =           8758 micron
+Total Number of Routed Contacts =       3875
+	Layer                 M1 :        817 micron
+	Layer                 M2 :       4163 micron
+	Layer                 M3 :       3028 micron
+	Layer                 M4 :        768 micron
+	Layer                 M5 :          0 micron
+	Layer                 M6 :          0 micron
+	Layer                 M7 :          0 micron
+	Layer                 M8 :          0 micron
+	Layer                 M9 :          0 micron
+	Layer               MRDL :          0 micron
+	Via            VIA34SQ_C :         20
+	Via           VIA34BAR_C :        168
+	Via      VIA34BAR_C(rot) :          5
+	Via            VIA34LG_C :         76
+	Via        VIA34SQ_C_2x1 :         16
+	Via   VIA34SQ_C(rot)_1x2 :          1
+	Via          VIA34SQ_2x1 :          2
+	Via     VIA34SQ(rot)_1x2 :          2
+	Via        VIA34SQ_C_4x1 :          1
+	Via       VIA23SQ_C(rot) :         98
+	Via           VIA23BAR_C :        221
+	Via      VIA23BAR_C(rot) :       1162
+	Via       VIA23LG_C(rot) :         50
+	Via        VIA23SQ_C_2x1 :          2
+	Via   VIA23SQ_C(rot)_1x2 :         61
+	Via   VIA23SQ_C(rot)_2x1 :          3
+	Via        VIA23SQ_C_1x2 :          1
+	Via          VIA23SQ_2x1 :          1
+	Via     VIA23SQ(rot)_1x2 :          3
+	Via            VIA12SQ_C :        107
+	Via       VIA12SQ_C(rot) :          2
+	Via           VIA12BAR_C :       1063
+	Via      VIA12BAR_C(rot) :         75
+	Via       VIA12LG_C(rot) :          6
+	Via             VIA12BAR :          6
+	Via        VIA12BAR(rot) :         32
+	Via        VIA12SQ_C_2x1 :        519
+	Via   VIA12SQ_C(rot)_1x2 :          2
+	Via        VIA12SQ_C_1x2 :          2
+	Via          VIA12SQ_2x1 :        150
+	Via     VIA12SQ(rot)_1x2 :         17
+	Via          VIA12SQ_1x2 :          1
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate = 90.74% (3516 / 3875 vias)
+ 
+    Layer VIA1       = 94.20% (1867   / 1982    vias)
+        Weight 2     = 59.33% (1176    vias)
+        Weight 1     = 34.86% (691     vias)
+        Un-optimized =  5.50% (109     vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 90.76% (1454   / 1602    vias)
+        Weight 2     = 86.33% (1383    vias)
+        Weight 1     =  4.43% (71      vias)
+        Un-optimized =  6.12% (98      vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 67.01% (195    / 291     vias)
+        Weight 2     = 59.45% (173     vias)
+        Weight 1     =  7.56% (22      vias)
+        Un-optimized =  6.87% (20      vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+  Total double via conversion rate    = 20.23% (784 / 3875 vias)
+ 
+    Layer VIA1       = 34.86% (691    / 1982    vias)
+    Layer VIA2       =  4.43% (71     / 1602    vias)
+    Layer VIA3       =  7.56% (22     / 291     vias)
+ 
+  The optimized via conversion rate based on total routed via count = 90.74% (3516 / 3875 vias)
+ 
+    Layer VIA1       = 94.20% (1867   / 1982    vias)
+        Weight 2     = 59.33% (1176    vias)
+        Weight 1     = 34.86% (691     vias)
+        Un-optimized =  5.50% (109     vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 90.76% (1454   / 1602    vias)
+        Weight 2     = 86.33% (1383    vias)
+        Weight 1     =  4.43% (71      vias)
+        Un-optimized =  6.12% (98      vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 67.01% (195    / 291     vias)
+        Weight 2     = 59.45% (173     vias)
+        Weight 1     =  7.56% (22      vias)
+        Un-optimized =  6.87% (20      vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+
+Printing options for 'route.common.*'
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.threshold_noise_ratio                            :	 0.25                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :	 true                
+detail.antenna_fixing_preference                        :	 hop_layers          
+detail.eco_max_number_of_iterations                     :	 20                  
+detail.eco_route_use_soft_spacing_for_timing_optimization:	 false               
+detail.force_max_number_iterations                      :	 true                
+detail.hop_layers_to_fix_antenna                        :	 true                
+detail.optimize_wire_via_effort_level                   :	 high                
+detail.timing_driven                                    :	 true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+Information: RC layer preference is turned on for this design. (ZRT-613)
+[Dr init] Elapsed real time: 0:00:00 
+[Dr init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Dr init] Stage (MB): Used   19  Alloctr   19  Proc    0 
+[Dr init] Total (MB): Used   46  Alloctr   50  Proc 13096 
+
+Redundant via optimization will attempt to replace the following vias: 
+
+   VIA12SQ_C    -> VIA12BAR_C    VIA12BAR_C(r)
+
+   VIA12SQ_C    -> VIA12SQ_C_2x1    VIA12SQ_C_2x1(r) VIA12SQ_C_1x2    VIA12SQ_C_1x2(r)
+
+   VIA12SQ_C(r) -> VIA12BAR_C    VIA12BAR_C(r)
+
+   VIA12SQ_C(r) -> VIA12SQ_C_2x1    VIA12SQ_C_2x1(r) VIA12SQ_C_1x2    VIA12SQ_C_1x2(r)
+
+     VIA12SQ    ->   VIA12BAR      VIA12BAR(r)
+
+     VIA12SQ    -> VIA12SQ_2x1    VIA12SQ_2x1(r) VIA12SQ_1x2    VIA12SQ_1x2(r)
+
+     VIA12SQ(r) ->   VIA12BAR      VIA12BAR(r)
+
+     VIA12SQ(r) -> VIA12SQ_2x1    VIA12SQ_2x1(r) VIA12SQ_1x2    VIA12SQ_1x2(r)
+
+   VIA23SQ_C    -> VIA23BAR_C(r) VIA23BAR_C   
+
+   VIA23SQ_C    -> VIA23SQ_C_1x2(r) VIA23SQ_C_1x2    VIA23SQ_C_2x1(r) VIA23SQ_C_2x1   
+
+   VIA23SQ_C(r) -> VIA23BAR_C(r) VIA23BAR_C   
+
+   VIA23SQ_C(r) -> VIA23SQ_C_1x2(r) VIA23SQ_C_1x2    VIA23SQ_C_2x1(r) VIA23SQ_C_2x1   
+
+     VIA23SQ    ->   VIA23BAR      VIA23BAR(r)
+
+     VIA23SQ    -> VIA23SQ_1x2(r) VIA23SQ_1x2    VIA23SQ_2x1(r) VIA23SQ_2x1   
+
+     VIA23SQ(r) ->   VIA23BAR      VIA23BAR(r)
+
+     VIA23SQ(r) -> VIA23SQ_1x2(r) VIA23SQ_1x2    VIA23SQ_2x1(r) VIA23SQ_2x1   
+
+   VIA34SQ_C    -> VIA34BAR_C    VIA34BAR_C(r)
+
+   VIA34SQ_C    -> VIA34SQ_C_2x1    VIA34SQ_C_2x1(r) VIA34SQ_C_1x2    VIA34SQ_C_1x2(r)
+
+   VIA34SQ_C(r) -> VIA34BAR_C    VIA34BAR_C(r)
+
+   VIA34SQ_C(r) -> VIA34SQ_C_2x1    VIA34SQ_C_2x1(r) VIA34SQ_C_1x2    VIA34SQ_C_1x2(r)
+
+     VIA34SQ    ->   VIA34BAR      VIA34BAR(r)
+
+     VIA34SQ    -> VIA34SQ_2x1    VIA34SQ_2x1(r) VIA34SQ_1x2    VIA34SQ_1x2(r)
+
+     VIA34SQ(r) ->   VIA34BAR      VIA34BAR(r)
+
+     VIA34SQ(r) -> VIA34SQ_2x1    VIA34SQ_2x1(r) VIA34SQ_1x2    VIA34SQ_1x2(r)
+
+   VIA45SQ_C    -> VIA45BAR_C(r) VIA45BAR_C   
+
+   VIA45SQ_C    -> VIA45SQ_C_1x2(r) VIA45SQ_C_1x2    VIA45SQ_C_2x1(r) VIA45SQ_C_2x1   
+
+   VIA45SQ_C(r) -> VIA45BAR_C(r) VIA45BAR_C   
+
+   VIA45SQ_C(r) -> VIA45SQ_C_1x2(r) VIA45SQ_C_1x2    VIA45SQ_C_2x1(r) VIA45SQ_C_2x1   
+
+     VIA45SQ    ->   VIA45BAR      VIA45BAR(r)
+
+     VIA45SQ    -> VIA45SQ_1x2(r) VIA45SQ_1x2    VIA45SQ_2x1(r) VIA45SQ_2x1   
+
+     VIA45SQ(r) ->   VIA45BAR      VIA45BAR(r)
+
+     VIA45SQ(r) -> VIA45SQ_1x2(r) VIA45SQ_1x2    VIA45SQ_2x1(r) VIA45SQ_2x1   
+
+   VIA56SQ_C    -> VIA56BAR_C    VIA56BAR_C(r)
+
+   VIA56SQ_C    -> VIA56SQ_C_2x1    VIA56SQ_C_2x1(r) VIA56SQ_C_1x2    VIA56SQ_C_1x2(r)
+
+   VIA56SQ_C(r) -> VIA56BAR_C    VIA56BAR_C(r)
+
+   VIA56SQ_C(r) -> VIA56SQ_C_2x1    VIA56SQ_C_2x1(r) VIA56SQ_C_1x2    VIA56SQ_C_1x2(r)
+
+     VIA56SQ    ->   VIA56BAR      VIA56BAR(r)
+
+     VIA56SQ    -> VIA56SQ_2x1    VIA56SQ_2x1(r) VIA56SQ_1x2    VIA56SQ_1x2(r)
+
+     VIA56SQ(r) ->   VIA56BAR      VIA56BAR(r)
+
+     VIA56SQ(r) -> VIA56SQ_2x1    VIA56SQ_2x1(r) VIA56SQ_1x2    VIA56SQ_1x2(r)
+
+
+
+	There were 0 out of 1871 pins with no spots.
+
+[Technology Processing] Elapsed real time: 0:00:00 
+[Technology Processing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Technology Processing] Stage (MB): Used   27  Alloctr   27  Proc    0 
+[Technology Processing] Total (MB): Used   54  Alloctr   57  Proc 13096 
+
+Begin Redundant via insertion ...
+
+Routed	1/2 Partitions, Violations =	2
+Routed	2/2 Partitions, Violations =	2
+
+RedundantVia finished with 2 violations
+
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	2
+	Less than NDR width : 1
+	Same net spacing : 1
+
+
+Total Wire Length =                    8774 micron
+Total Number of Contacts =             3875
+Total Number of Wires =                4985
+Total Number of PtConns =              364
+Total Number of Routed Wires =       4985
+Total Routed Wire Length =           8757 micron
+Total Number of Routed Contacts =       3875
+	Layer                 M1 :        817 micron
+	Layer                 M2 :       4162 micron
+	Layer                 M3 :       3027 micron
+	Layer                 M4 :        768 micron
+	Layer                 M5 :          0 micron
+	Layer                 M6 :          0 micron
+	Layer                 M7 :          0 micron
+	Layer                 M8 :          0 micron
+	Layer                 M9 :          0 micron
+	Layer               MRDL :          0 micron
+	Via           VIA34BAR_C :        186
+	Via      VIA34BAR_C(rot) :          5
+	Via            VIA34LG_C :         76
+	Via        VIA34SQ_C_2x1 :         18
+	Via   VIA34SQ_C(rot)_1x2 :          1
+	Via          VIA34SQ_2x1 :          2
+	Via     VIA34SQ(rot)_1x2 :          2
+	Via        VIA34SQ_C_4x1 :          1
+	Via       VIA23SQ_C(rot) :          1
+	Via           VIA23BAR_C :        233
+	Via      VIA23BAR_C(rot) :       1241
+	Via       VIA23LG_C(rot) :         50
+	Via        VIA23SQ_C_2x1 :          2
+	Via   VIA23SQ_C(rot)_1x2 :         67
+	Via   VIA23SQ_C(rot)_2x1 :          3
+	Via        VIA23SQ_C_1x2 :          1
+	Via          VIA23SQ_2x1 :          1
+	Via     VIA23SQ(rot)_1x2 :          3
+	Via            VIA12SQ_C :         11
+	Via       VIA12SQ_C(rot) :          1
+	Via           VIA12BAR_C :       1143
+	Via      VIA12BAR_C(rot) :         91
+	Via       VIA12LG_C(rot) :          6
+	Via             VIA12BAR :          6
+	Via        VIA12BAR(rot) :         32
+	Via        VIA12SQ_C_2x1 :        520
+	Via   VIA12SQ_C(rot)_1x2 :          2
+	Via        VIA12SQ_C_1x2 :          2
+	Via          VIA12SQ_2x1 :        150
+	Via     VIA12SQ(rot)_1x2 :         17
+	Via          VIA12SQ_1x2 :          1
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate = 96.26% (3730 / 3875 vias)
+ 
+    Layer VIA1       = 99.09% (1964   / 1982    vias)
+        Weight 2     = 64.18% (1272    vias)
+        Weight 1     = 34.91% (692     vias)
+        Un-optimized =  0.61% (12      vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 96.82% (1551   / 1602    vias)
+        Weight 2     = 92.01% (1474    vias)
+        Weight 1     =  4.81% (77      vias)
+        Un-optimized =  0.06% (1       vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 73.88% (215    / 291     vias)
+        Weight 2     = 65.64% (191     vias)
+        Weight 1     =  8.25% (24      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+  Total double via conversion rate    = 20.46% (793 / 3875 vias)
+ 
+    Layer VIA1       = 34.91% (692    / 1982    vias)
+    Layer VIA2       =  4.81% (77     / 1602    vias)
+    Layer VIA3       =  8.25% (24     / 291     vias)
+ 
+  The optimized via conversion rate based on total routed via count = 96.26% (3730 / 3875 vias)
+ 
+    Layer VIA1       = 99.09% (1964   / 1982    vias)
+        Weight 2     = 64.18% (1272    vias)
+        Weight 1     = 34.91% (692     vias)
+        Un-optimized =  0.61% (12      vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 96.82% (1551   / 1602    vias)
+        Weight 2     = 92.01% (1474    vias)
+        Weight 1     =  4.81% (77      vias)
+        Un-optimized =  0.06% (1       vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 73.88% (215    / 291     vias)
+        Weight 2     = 65.64% (191     vias)
+        Weight 1     =  8.25% (24      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+
+[RedundantVia] Elapsed real time: 0:00:00 
+[RedundantVia] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[RedundantVia] Stage (MB): Used   84  Alloctr   84  Proc    0 
+[RedundantVia] Total (MB): Used  111  Alloctr  114  Proc 13096 
+
+Begin DRC fixing ...
+
+[Dr init] Elapsed real time: 0:00:01 
+[Dr init] Elapsed cpu  time: sys=0:00:01 usr=0:00:03 total=0:00:05
+[Dr init] Stage (MB): Used   84  Alloctr   84  Proc   34 
+[Dr init] Total (MB): Used  111  Alloctr  114  Proc 13096 
+Total number of nets = 538, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Information: Using 16 threads for routing. (ZRT-444)
+*****Start reporting antenna related parameters*****
+  Antenna/diode mode:
+    Antenna mode 4; diode mode 2
+      Metal lay (M1)0; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA1)1; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M2)1; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA2)2; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M3)2; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA3)3; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M4)3; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA4)4; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M5)4; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA5)5; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M6)5; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA6)6; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M7)6; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA7)7; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M8)7; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA8)8; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M9)8; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 8000.000 50000.000 0.000)
+      Cut lay (VIARDL)9; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.000 0.000 1.000 0.000 0.000)
+      Metal lay (MRDL)9; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.000 0.000 1.000 0.000 0.000)
+  Top lay antenna ratio fix threshold == -1
+  Antenna max pin count threshold == -1
+  Check PG net == false
+  MergeGate == true
+  Break antenna to port mode == float
+  Break antenna to macro pin mode == normal
+*****End reporting antenna related parameters*****
+Warning: Skipping antenna analysis for net clk. The pin clk on cell cisc does not have enough gate area information. (ZRT-311)
+Warning: Skipping antenna analysis for net reset. The pin reset on cell cisc does not have enough gate area information. (ZRT-311)
+Skipping antenna analysis for 2 nets as they don't have enough gate area info.
+Region based early termination has 20 candidate regions.
+Start DR iteration 1: non-uniform partition
+Routed	1/1 Partitions, Violations =	0
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+	@@@@ Total number of instance ports with antenna violations =	0
+
+
+[Iter 1] Elapsed real time: 0:00:01 
+[Iter 1] Elapsed cpu  time: sys=0:00:02 usr=0:00:04 total=0:00:06
+[Iter 1] Stage (MB): Used  140  Alloctr  141  Proc   35 
+[Iter 1] Total (MB): Used  167  Alloctr  171  Proc 13096 
+
+End DR iteration 1 with 1 parts
+
+	@@@@ Total nets not meeting constraints =	0
+
+Finish DR since reached 0 DRC
+
+[DR] Elapsed real time: 0:00:01 
+[DR] Elapsed cpu  time: sys=0:00:02 usr=0:00:04 total=0:00:06
+[DR] Stage (MB): Used   64  Alloctr   64  Proc   35 
+[DR] Total (MB): Used   91  Alloctr   94  Proc 13096 
+
+Nets that have been changed:
+Net 1 = ccd_setup_0
+Net 2 = clk
+Net 3 = mem_data2[7]
+Net 4 = sig_n_clk
+Net 5 = n237
+Net 6 = n250
+Net 7 = n252
+Net 8 = n265
+Net 9 = gre_net_84
+Net 10 = ropt_net_86
+Net 11 = n288
+Net 12 = n311
+Net 13 = n331
+Net 14 = n341
+Net 15 = n342
+Net 16 = n348
+Net 17 = n349
+Net 18 = n357
+Net 19 = n375
+Net 20 = n376
+Net 21 = n385
+Net 22 = n389
+Net 23 = n394
+Net 24 = n398
+Net 25 = n401
+Net 26 = n415
+Net 27 = n416
+Net 28 = n433
+Net 29 = n462
+Net 30 = ZCTSNET_0
+Net 31 = n471
+Net 32 = n472
+Net 33 = n473
+Net 34 = n491
+Net 35 = n494
+Net 36 = n497
+Net 37 = n498
+Net 38 = n500
+Net 39 = n513
+Net 40 = n514
+Net 41 = n519
+Net 42 = n520
+Net 43 = n524
+Net 44 = n527
+Net 45 = n529
+Net 46 = n534
+Net 47 = n536
+Net 48 = n544
+Net 49 = n545
+Net 50 = n546
+Net 51 = n553
+Net 52 = n573
+Net 53 = n577
+Net 54 = n578
+Net 55 = n590
+Net 56 = ZCTSNET_1
+Net 57 = n604
+Net 58 = n613
+Net 59 = n617
+Net 60 = ZCTSNET_2
+Net 61 = n633
+Net 62 = n634
+Net 63 = n643
+Net 64 = n663
+Net 65 = n665
+Net 66 = n674
+Net 67 = n678
+Net 68 = n679
+Net 69 = n707
+Net 70 = mem1/xn[5]
+Net 71 = mem1/xn[2]
+Net 72 = mem1/n[4]
+Net 73 = mem1/n[3]
+Net 74 = top_mc1/sig_mdr_out[7]
+Net 75 = top_mc1/sig_mdr_out[6]
+Net 76 = top_mc1/sig_mdr_out[5]
+Net 77 = top_mc1/sig_ir_out[7]
+Net 78 = top_mc1/sig_pc_out[3]
+Net 79 = top_mc1/sig_acc_out[5]
+Net 80 = top_mc1/sig_acc_out[4]
+Net 81 = top_mc1/sig_acc_out[3]
+Net 82 = top_mc1/sig_acc_out[2]
+Net 83 = optlc_net_69
+Net 84 = tmp_net39
+Net 85 = tmp_net44
+Net 86 = tmp_net56
+Net 87 = optlc_net_73
+Net 88 = optlc_net_75
+Net 89 = optlc_net_77
+Net 90 = optlc_net_78
+Total number of changed nets = 90 (out of 538)
+
+[DR: Done] Elapsed real time: 0:00:01 
+[DR: Done] Elapsed cpu  time: sys=0:00:02 usr=0:00:04 total=0:00:06
+[DR: Done] Stage (MB): Used    7  Alloctr    7  Proc   35 
+[DR: Done] Total (MB): Used   34  Alloctr   38  Proc 13096 
+[ECO: DR] Elapsed real time: 0:00:02 
+[ECO: DR] Elapsed cpu  time: sys=0:00:02 usr=0:00:07 total=0:00:09
+[ECO: DR] Stage (MB): Used   31  Alloctr   32  Proc   37 
+[ECO: DR] Total (MB): Used   34  Alloctr   38  Proc 13096 
+
+ECO Route finished with 0 open nets, of which 0 are frozen
+
+ECO Route finished with 0 violations and 0 instance ports antenna violations
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+
+
+
+Total Wire Length =                    8773 micron
+Total Number of Contacts =             3875
+Total Number of Wires =                4983
+Total Number of PtConns =              364
+Total Number of Routed Wires =       4983
+Total Routed Wire Length =           8756 micron
+Total Number of Routed Contacts =       3875
+	Layer                 M1 :        817 micron
+	Layer                 M2 :       4162 micron
+	Layer                 M3 :       3027 micron
+	Layer                 M4 :        768 micron
+	Layer                 M5 :          0 micron
+	Layer                 M6 :          0 micron
+	Layer                 M7 :          0 micron
+	Layer                 M8 :          0 micron
+	Layer                 M9 :          0 micron
+	Layer               MRDL :          0 micron
+	Via           VIA34BAR_C :        186
+	Via      VIA34BAR_C(rot) :          5
+	Via            VIA34LG_C :         76
+	Via        VIA34SQ_C_2x1 :         18
+	Via   VIA34SQ_C(rot)_1x2 :          1
+	Via          VIA34SQ_2x1 :          2
+	Via     VIA34SQ(rot)_1x2 :          2
+	Via        VIA34SQ_C_4x1 :          1
+	Via       VIA23SQ_C(rot) :          1
+	Via           VIA23BAR_C :        233
+	Via      VIA23BAR_C(rot) :       1241
+	Via       VIA23LG_C(rot) :         50
+	Via        VIA23SQ_C_2x1 :          2
+	Via   VIA23SQ_C(rot)_1x2 :         67
+	Via   VIA23SQ_C(rot)_2x1 :          3
+	Via        VIA23SQ_C_1x2 :          1
+	Via          VIA23SQ_2x1 :          1
+	Via     VIA23SQ(rot)_1x2 :          3
+	Via            VIA12SQ_C :         11
+	Via       VIA12SQ_C(rot) :          1
+	Via           VIA12BAR_C :       1143
+	Via      VIA12BAR_C(rot) :         91
+	Via       VIA12LG_C(rot) :          6
+	Via             VIA12BAR :          6
+	Via        VIA12BAR(rot) :         32
+	Via        VIA12SQ_C_2x1 :        520
+	Via   VIA12SQ_C(rot)_1x2 :          2
+	Via        VIA12SQ_C_1x2 :          2
+	Via          VIA12SQ_2x1 :        150
+	Via     VIA12SQ(rot)_1x2 :         17
+	Via          VIA12SQ_1x2 :          1
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate = 96.26% (3730 / 3875 vias)
+ 
+    Layer VIA1       = 99.09% (1964   / 1982    vias)
+        Weight 2     = 64.18% (1272    vias)
+        Weight 1     = 34.91% (692     vias)
+        Un-optimized =  0.61% (12      vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 96.82% (1551   / 1602    vias)
+        Weight 2     = 92.01% (1474    vias)
+        Weight 1     =  4.81% (77      vias)
+        Un-optimized =  0.06% (1       vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 73.88% (215    / 291     vias)
+        Weight 2     = 65.64% (191     vias)
+        Weight 1     =  8.25% (24      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+  Total double via conversion rate    = 20.46% (793 / 3875 vias)
+ 
+    Layer VIA1       = 34.91% (692    / 1982    vias)
+    Layer VIA2       =  4.81% (77     / 1602    vias)
+    Layer VIA3       =  8.25% (24     / 291     vias)
+ 
+  The optimized via conversion rate based on total routed via count = 96.26% (3730 / 3875 vias)
+ 
+    Layer VIA1       = 99.09% (1964   / 1982    vias)
+        Weight 2     = 64.18% (1272    vias)
+        Weight 1     = 34.91% (692     vias)
+        Un-optimized =  0.61% (12      vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 96.82% (1551   / 1602    vias)
+        Weight 2     = 92.01% (1474    vias)
+        Weight 1     =  4.81% (77      vias)
+        Un-optimized =  0.06% (1       vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 73.88% (215    / 291     vias)
+        Weight 2     = 65.64% (191     vias)
+        Weight 1     =  8.25% (24      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+
+Total number of nets = 538
+0 open nets, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = 0
+Information: Routes in non-preferred voltage areas = 0 (ZRT-559)
+
+Total Wire Length =                    8773 micron
+Total Number of Contacts =             3875
+Total Number of Wires =                4983
+Total Number of PtConns =              364
+Total Number of Routed Wires =       4983
+Total Routed Wire Length =           8756 micron
+Total Number of Routed Contacts =       3875
+	Layer                 M1 :        817 micron
+	Layer                 M2 :       4162 micron
+	Layer                 M3 :       3027 micron
+	Layer                 M4 :        768 micron
+	Layer                 M5 :          0 micron
+	Layer                 M6 :          0 micron
+	Layer                 M7 :          0 micron
+	Layer                 M8 :          0 micron
+	Layer                 M9 :          0 micron
+	Layer               MRDL :          0 micron
+	Via           VIA34BAR_C :        186
+	Via      VIA34BAR_C(rot) :          5
+	Via            VIA34LG_C :         76
+	Via        VIA34SQ_C_2x1 :         18
+	Via   VIA34SQ_C(rot)_1x2 :          1
+	Via          VIA34SQ_2x1 :          2
+	Via     VIA34SQ(rot)_1x2 :          2
+	Via        VIA34SQ_C_4x1 :          1
+	Via       VIA23SQ_C(rot) :          1
+	Via           VIA23BAR_C :        233
+	Via      VIA23BAR_C(rot) :       1241
+	Via       VIA23LG_C(rot) :         50
+	Via        VIA23SQ_C_2x1 :          2
+	Via   VIA23SQ_C(rot)_1x2 :         67
+	Via   VIA23SQ_C(rot)_2x1 :          3
+	Via        VIA23SQ_C_1x2 :          1
+	Via          VIA23SQ_2x1 :          1
+	Via     VIA23SQ(rot)_1x2 :          3
+	Via            VIA12SQ_C :         11
+	Via       VIA12SQ_C(rot) :          1
+	Via           VIA12BAR_C :       1143
+	Via      VIA12BAR_C(rot) :         91
+	Via       VIA12LG_C(rot) :          6
+	Via             VIA12BAR :          6
+	Via        VIA12BAR(rot) :         32
+	Via        VIA12SQ_C_2x1 :        520
+	Via   VIA12SQ_C(rot)_1x2 :          2
+	Via        VIA12SQ_C_1x2 :          2
+	Via          VIA12SQ_2x1 :        150
+	Via     VIA12SQ(rot)_1x2 :         17
+	Via          VIA12SQ_1x2 :          1
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate = 96.26% (3730 / 3875 vias)
+ 
+    Layer VIA1       = 99.09% (1964   / 1982    vias)
+        Weight 2     = 64.18% (1272    vias)
+        Weight 1     = 34.91% (692     vias)
+        Un-optimized =  0.61% (12      vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 96.82% (1551   / 1602    vias)
+        Weight 2     = 92.01% (1474    vias)
+        Weight 1     =  4.81% (77      vias)
+        Un-optimized =  0.06% (1       vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 73.88% (215    / 291     vias)
+        Weight 2     = 65.64% (191     vias)
+        Weight 1     =  8.25% (24      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+  Total double via conversion rate    = 20.46% (793 / 3875 vias)
+ 
+    Layer VIA1       = 34.91% (692    / 1982    vias)
+    Layer VIA2       =  4.81% (77     / 1602    vias)
+    Layer VIA3       =  8.25% (24     / 291     vias)
+ 
+  The optimized via conversion rate based on total routed via count = 96.26% (3730 / 3875 vias)
+ 
+    Layer VIA1       = 99.09% (1964   / 1982    vias)
+        Weight 2     = 64.18% (1272    vias)
+        Weight 1     = 34.91% (692     vias)
+        Un-optimized =  0.61% (12      vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 96.82% (1551   / 1602    vias)
+        Weight 2     = 92.01% (1474    vias)
+        Weight 1     =  4.81% (77      vias)
+        Un-optimized =  0.06% (1       vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 73.88% (215    / 291     vias)
+        Weight 2     = 65.64% (191     vias)
+        Weight 1     =  8.25% (24      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+Topology ECO not run, no qualifying violations or in frozen nets.
+Updating the database ...
+...updated 90 nets with eco mode
+[ECO: End] Elapsed real time: 0:00:02 
+[ECO: End] Elapsed cpu  time: sys=0:00:02 usr=0:00:07 total=0:00:09
+[ECO: End] Stage (MB): Used   -2  Alloctr   -2  Proc   37 
+[ECO: End] Total (MB): Used    0  Alloctr    2  Proc 13096 
+Information: The stitching and editing of coupling caps is turned ON for design 'cisc.nlib:cisc/route_auto.design'. (TIM-125)
+Information: Design cisc has 538 nets, 0 global routed, 536 detail routed. (NEX-024)
+Information: Serialized np data
+INFO: timer data saved to /tmp/cisc_4040764_603963776.timdat
+
+Route-opt ECO routing complete            CPU:   111 s (  0.03 hr )  ELAPSE:    26 s (  0.01 hr )  MEM-PEAK:  2596 MB
+Co-efficient Ratio Summary:
+4.193421606600  6.578038176234  2.479639280771  7.744187840401  0.485050000353  3.179565833784  5.567214754587  2.894454387461  6.565921217863  9.017937605874  465.222631293398  6.343019871084  7.812341408527
+4.420834113838  1.811560493290  9.922502601828  6.462395306413  8.237022122693  8.718402961931  4.242940666909  6.875278996466  1.318072329441  4.657879422478  818.344732322191  1.351195856887  7.341465942700
+1.484438814395  4.500644406254  2.060531690167  4.588422296212  2.011679507759  6.784739677862  2.430567170402  3.879771500032  8.450958970596  1.115123714701  332.151443920513  5.512228713759  1.398213118372
+5.190997333443  6.408244586760  9.731622717389  4.385364966981  9.999761759148  7.347087763210  6.393266767907  8.063326983131  4.288630187880  5.817928423007  389.118563462700  3.732739490428  9.478079039281
+7.363161399516  4.405441003191  6.611012748176  8.965545807466  5.306356248788  0.882078268572  5.367847591334  1.826354090279  2.637726098236  5.283406261425  432.884466276652  9.199257411776  4.950568656796
+6.215027571609  5.626119814437  1.036181473303  1.071581775365  7.767486041822  1.079584562469  7.562041727387  1.193921160867  3.380650488682  3.459472458902  555.474923039499  4.489881191656  0.686069924445
+2.200010405169  1.909534590768  9.219704170951  2.091590006744  3.546609230842  6.814269005588  3.460719326522  4.824446379456  7.350487070545  1.168271601288  928.428037985109  9.395797234795  6.178572826838
+9.467726376521  1.699695327074  5.299466562623  0.909794097955  5.807261369931  1.313977635100  7.217096252547  5.159474176900  6.493222093711  0.170310435135  968.203366069582  6.730953593496  9.383247535021
+6.216918317961  2.142422527731  1.156782104082  3.519141628035  6.161286693802  2.019569284260  3.132585844502  4.802551363135  9.359521353540  7.563451201280  569.031451612653  0.005390255139  6.031308418338
+7.246508164485  5.773718848483  7.311254829368  0.105503386714  9.412422542123  0.531661090076  2.727011233081  0.717845256074  7.110998585147  4.364042327646  815.065336924216  9.387871702151  9.899927400508
+2.026250754685  0.301791961421  4.116962781303  3.414183355375  1.556509437909  8.936029136702  6.425459020209  2.084649978471  4.951177467457  7.340473171274  877.718689392074  0.044503442255  7.138096452498
+4.361330991019  8.619745279820  6.103190282792  4.529562340725  9.547726936300  8.696336740310  3.784709364151  5.702741133615  6.476694424697  6.650523956592  254.035729696473  8.238014315420  3.245361204193
+4.216051556578  0.381737302479  6.392872777744  1.875404010485  0.500003533179  5.658337845567  2.147545872894  4.543874616565  9.212178639017  9.375058743104  726.207973986343  9.509921102024  3.964030474420
+8.341123831811  5.604907969922  5.026083246462  3.950064138237  0.221226938718  4.029619314242  9.406669096875  2.789964661318  0.723294414657  8.793224787635  947.218261911351  0.369779132553  4.109472201484
+4.388138404500  6.444037502060  5.316976634588  4.229962122011  6.795077596784  7.396778622430  5.671704023879  7.715000328450  9.589705961115  1.237147012873  014.324245135512  1.698348856500  2.681138925190
+Information: The stitching and editing of coupling caps is turned ON for design 'cisc.nlib:cisc/route_auto.design'. (TIM-125)
+Information: Design cisc has 538 nets, 0 global routed, 536 detail routed. (NEX-024)
+Information: The RC mode used is DR for design 'cisc'. (NEX-022)
+---extraction options---
+Corner: 0p78v
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_ccap_scale               : 1
+ late_rde_cap_scale            : 1
+ late_rde_res_scale            : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_ccap_scale              : 1
+ early_rde_cap_scale           : 1
+ early_rde_res_scale           : 1
+Corner: 0p78v_bc
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_ccap_scale               : 1
+ late_rde_cap_scale            : 1
+ late_rde_res_scale            : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_ccap_scale              : 1
+ early_rde_cap_scale           : 1
+ early_rde_res_scale           : 1
+Corner: 0p85v
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_ccap_scale               : 1
+ late_rde_cap_scale            : 1
+ late_rde_res_scale            : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_ccap_scale              : 1
+ early_rde_cap_scale           : 1
+ early_rde_res_scale           : 1
+Corner: 0p85v_bc
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_ccap_scale               : 1
+ late_rde_cap_scale            : 1
+ late_rde_res_scale            : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_ccap_scale              : 1
+ early_rde_cap_scale           : 1
+ early_rde_res_scale           : 1
+Corner: 1p05v
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_ccap_scale               : 1
+ late_rde_cap_scale            : 1
+ late_rde_res_scale            : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_ccap_scale              : 1
+ early_rde_cap_scale           : 1
+ early_rde_res_scale           : 1
+Corner: 1p05v_bc
+ late_cap_scale                : 1
+ late_res_scale                : 1
+ late_ccap_scale               : 1
+ late_rde_cap_scale            : 1
+ late_rde_res_scale            : 1
+ early_cap_scale               : 1
+ early_res_scale               : 1
+ early_ccap_scale              : 1
+ early_rde_cap_scale           : 1
+ early_rde_res_scale           : 1
+Global options:
+ late_ccap_threshold       : 3 fF
+ late_ccap_ratio           : 0.03
+ reference_direction       : use_from_tluplus
+ real_metalfill_extraction : none
+ virtual_shield_extraction : true
+---app options---
+ host.max_cores                   : 16
+ extract.connect_open           : true
+ extract.incremental_extraction : true
+ extract.enable_coupling_cap    : true
+Extracting design: cisc 
+Information: coupling capacitance is created explicitly. (NEX-029)
+Information: 536 nets are successfully extracted. (NEX-028)
+Warning: Advanced receiver model has not been enabled for detailed routed design. (TIM-204)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 536, routed nets = 536, across physical hierarchy nets = 0, parasitics cached nets = 536, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+Information: Freeing timing information from routing. (ZRT-574)
+
+Route-opt final QoR
+___________________
+Scenario Mapping Table
+1: func_0p78v
+2: func_0p78v_bc
+3: func_0p85v
+4: func_0p85v_bc
+5: func_1p05v
+6: func_1p05v_bc
+
+Pathgroup Mapping Table
+1: **default**
+2: **async_default**
+3: **clock_gating_default**
+4: **in2reg_default**
+5: **reg2out_default**
+6: **in2out_default**
+7: CLK
+8: P_CLK
+9: N_CLK
+10: COMBO
+11: INPUTS
+12: OUTPUTS
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+PATHGROUP QOR 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS    NSV      WHV        THV    NHV
+    1   1   0.0000     0.0000      0        -          -      -
+    1   2   0.0000     0.0000      0        -          -      -
+    1   3   0.0000     0.0000      0        -          -      -
+    1   4   0.0000     0.0000      0        -          -      -
+    1   5   0.0000     0.0000      0        -          -      -
+    1   6   0.0000     0.0000      0        -          -      -
+    1   7   0.0000     0.0000      0        -          -      -
+    1   8   0.0000     0.0000      0        -          -      -
+    1   9   0.0009     0.0015      2        -          -      -
+    1  10   0.0000     0.0000      0        -          -      -
+    1  11   0.0000     0.0000      0        -          -      -
+    1  12   0.0000     0.0000      0        -          -      -
+    2   1        -          -      -   0.0000     0.0000      0
+    2   2        -          -      -   0.0000     0.0000      0
+    2   3        -          -      -   0.0000     0.0000      0
+    2   4        -          -      -   0.0000     0.0000      0
+    2   5        -          -      -   0.0000     0.0000      0
+    2   6        -          -      -   0.0000     0.0000      0
+    2   7        -          -      -   0.0000     0.0000      0
+    2   8        -          -      -   0.0000     0.0000      0
+    2   9        -          -      -   0.0000     0.0000      0
+    2  10        -          -      -   0.0000     0.0000      0
+    2  11        -          -      -   0.0000     0.0000      0
+    2  12        -          -      -   0.0000     0.0000      0
+    3   1   0.0000     0.0000      0        -          -      -
+    3   2   0.0000     0.0000      0        -          -      -
+    3   3   0.0000     0.0000      0        -          -      -
+    3   4   0.0000     0.0000      0        -          -      -
+    3   5   0.0000     0.0000      0        -          -      -
+    3   6   0.0000     0.0000      0        -          -      -
+    3   7   0.0000     0.0000      0        -          -      -
+    3   8   0.0000     0.0000      0        -          -      -
+    3   9   0.0000     0.0000      0        -          -      -
+    3  10   0.0000     0.0000      0        -          -      -
+    3  11   0.0000     0.0000      0        -          -      -
+    3  12   0.0000     0.0000      0        -          -      -
+    4   1        -          -      -   0.0000     0.0000      0
+    4   2        -          -      -   0.0000     0.0000      0
+    4   3        -          -      -   0.0000     0.0000      0
+    4   4        -          -      -   0.0000     0.0000      0
+    4   5        -          -      -   0.0000     0.0000      0
+    4   6        -          -      -   0.0000     0.0000      0
+    4   7        -          -      -   0.0000     0.0000      0
+    4   8        -          -      -   0.0000     0.0000      0
+    4   9        -          -      -   0.0000     0.0000      0
+    4  10        -          -      -   0.0000     0.0000      0
+    4  11        -          -      -   0.0000     0.0000      0
+    4  12        -          -      -   0.0000     0.0000      0
+    5   1   0.0000     0.0000      0        -          -      -
+    5   2   0.0000     0.0000      0        -          -      -
+    5   3   0.0000     0.0000      0        -          -      -
+    5   4   0.0000     0.0000      0        -          -      -
+    5   5   0.0000     0.0000      0        -          -      -
+    5   6   0.0000     0.0000      0        -          -      -
+    5   7   0.0000     0.0000      0        -          -      -
+    5   8   0.0000     0.0000      0        -          -      -
+    5   9   0.0000     0.0000      0        -          -      -
+    5  10   0.0000     0.0000      0        -          -      -
+    5  11   0.0000     0.0000      0        -          -      -
+    5  12   0.0000     0.0000      0        -          -      -
+    6   1        -          -      -   0.0000     0.0000      0
+    6   2        -          -      -   0.0000     0.0000      0
+    6   3        -          -      -   0.0000     0.0000      0
+    6   4        -          -      -   0.0000     0.0000      0
+    6   5        -          -      -   0.0000     0.0000      0
+    6   6        -          -      -   0.0000     0.0000      0
+    6   7        -          -      -   0.0000     0.0000      0
+    6   8        -          -      -   0.0000     0.0000      0
+    6   9        -          -      -   0.0000     0.0000      0
+    6  10        -          -      -   0.0000     0.0000      0
+    6  11        -          -      -   0.0000     0.0000      0
+    6  12        -          -      -   0.0000     0.0000      0
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SCENARIO QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage
+    1   *   0.0009     0.0015   0.0015      2        -          -      -        0     0.0000        0  412907936
+    2   *        -          -        -      -   0.0000     0.0000      0        -          -        -  412907936
+    3   *   0.0000     0.0000   0.0000      0        -          -      -        0     0.0000        0  596116800
+    4   *        -          -        -      -   0.0000     0.0000      0        -          -        -  596116800
+    5   *   0.0000     0.0000   0.0000      0        -          -      -        0     0.0000        0 1564070400
+    6   *        -          -        -      -   0.0000     0.0000      0        -          -        - 1564070400
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DESIGN QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage         Area    InstCnt
+    *   *   0.0009     0.0015   0.0015      2   0.0000     0.0000      0        0     0.0000        0 1564070400      1705.05        552
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Route-opt final QoR Summary         WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV  MaxCapV    Leakage         Area    InstCnt
+Route-opt final QoR Summary      0.0009     0.0015   0.0015      2   0.0000     0.0000      0        0        0 1564070400      1705.05        552
+
+Route-opt command complete                CPU:   112 s (  0.03 hr )  ELAPSE:    26 s (  0.01 hr )  MEM-PEAK:  2596 MB
+Route-opt command statistics  CPU=25 sec (0.01 hr) ELAPSED=5 sec (0.00 hr) MEM-PEAK=2.535 GB
+Information: Ending 'route_opt' (FLW-8001)
+Information: Time: 2026-05-01 19:07:13 / Session: 0.01 hr / Command: 0.00 hr / Memory: 2597 MB (FLW-8100)
+1

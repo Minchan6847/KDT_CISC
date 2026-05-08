@@ -1,0 +1,9 @@
+START_CMD: check_pg_missing_vias CPU:    170 s ( 0.05 hr) ELAPSE:     33 s ( 0.01 hr) MEM-PEAK:  4295 Mb Fri May  1 19:07:19 2026
+Check net VDD vias...
+Number of missing vias: 0
+Checking net VDD vias took 0 seconds.
+Check net VSS vias...
+Number of missing vias: 0
+Checking net VSS vias took 0 seconds.
+Overall runtime: 0 seconds.
+END_CMD: check_pg_missing_vias CPU:    170 s ( 0.05 hr) ELAPSE:     33 s ( 0.01 hr) MEM-PEAK:  4295 Mb Fri May  1 19:07:19 2026

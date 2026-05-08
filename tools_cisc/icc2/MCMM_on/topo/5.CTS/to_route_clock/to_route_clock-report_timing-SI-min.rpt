@@ -1,0 +1,642 @@
+START_CMD: report_timing       CPU:     81 s ( 0.02 hr) ELAPSE:     18 s ( 0.00 hr) MEM-PEAK:  2597 Mb Fri May  1 19:06:24 2026
+SI analysis is not enabled, so delta delays are unavailable.
+Warning: Scenario func_0p78v is not configured for hold analysis: skipping. (UIC-058)
+Warning: Scenario func_0p85v is not configured for hold analysis: skipping. (UIC-058)
+Warning: Scenario func_1p05v is not configured for hold analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -report_by group
+        -input_pins
+        -nets
+        -transition_time
+        -capacitance
+        -crosstalk_delta
+        -attributes
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:24 2026
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: top_mc1/pc_logic1/pc_out_reg[3] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[3] (rising edge-triggered flip-flop clocked by P_CLK)
+  Mode: func
+  Corner: 0p78v_bc
+  Scenario: func_0p78v_bc
+  Path Group: P_CLK
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.161330      0.161330
+
+  top_mc1/pc_logic1/pc_out_reg[3]/CLK (DFFARX1_LVT)                      0.029030                  0.000000      0.161330 r    s, n
+  top_mc1/pc_logic1/pc_out_reg[3]/Q (DFFARX1_LVT)                        0.054703                  0.131626      0.292956 f    s, n
+  top_mc1/sig_pc_out[3] (net)                       5      6.062871
+  ctmTdsLR_2_590/A3 (AO222X1_RVT)                                        0.054703                  0.000038      0.292994 f
+  ctmTdsLR_2_590/Y (AO222X1_RVT)                                         0.031300                  0.095673      0.388667 f
+  n237 (net)                                        1      0.749371
+  top_mc1/pc_logic1/pc_out_reg[3]/D (DFFARX1_LVT)                        0.031300                  0.000000      0.388667 f    s, n
+  data arrival time                                                                                              0.388667
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.166108      0.166108
+  clock reconvergence pessimism                                                                   -0.004683      0.161425
+  top_mc1/pc_logic1/pc_out_reg[3]/CLK (DFFARX1_LVT)                      0.031300                  0.000000      0.161425 r    s, n
+  clock uncertainty                                                                                0.020000      0.181425
+  library hold time                                                                               -0.011690      0.169735
+  data required time                                                                                             0.169743
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.169743
+  data arrival time                                                                                             -0.388667
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.218924
+
+
+
+  Startpoint: mem1/tmp_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/tmp_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 0p78v_bc
+  Scenario: func_0p78v_bc
+  Path Group: N_CLK
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.178255      0.878255
+
+  mem1/tmp_reg[4]/CLK (DFFX1_RVT)                                        0.035000                  0.000000      0.878255 r    s, n
+  mem1/tmp_reg[4]/Q (DFFX1_RVT)                                          0.038605                  0.167961      1.046216 f    s, n
+  mem1/tmp[4] (net)                                 2      1.876776
+  U410/A4 (AO22X1_LVT)                                                   0.038605                  0.000000      1.046216 f
+  U410/Y (AO22X1_LVT)                                                    0.020256                  0.040073      1.086290 f
+  n199 (net)                                        1      0.774409
+  mem1/tmp_reg[4]/D (DFFX1_RVT)                                          0.020256                  0.000000      1.086290 f    s, n
+  data arrival time                                                                                              1.086290
+
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.185523      0.885523
+  clock reconvergence pessimism                                                                   -0.007192      0.878331
+  mem1/tmp_reg[4]/CLK (DFFX1_RVT)                                        0.038891                  0.000000      0.878331 r    s, n
+  clock uncertainty                                                                                0.020000      0.898331
+  library hold time                                                                               -0.008491      0.889841
+  data required time                                                                                             0.889849
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.889849
+  data arrival time                                                                                             -1.086290
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.196441
+
+
+
+  Startpoint: reset (input port clocked by P_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[2] (removal check against rising-edge clock clocked by P_CLK)
+  Mode: func
+  Corner: 0p78v_bc
+  Scenario: func_0p78v_bc
+  Path Group: INPUTS
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.147199      0.147199
+  input external delay                                                                             0.020000      0.167199 f
+  reset (in)                                                             0.000000                  0.000000      0.167199 f
+  reset (net)                                       1      1.205271
+  BUFT_RR_2/A (NBUFFX2_HVT)                                              0.000019                  0.000019      0.167218 f
+  BUFT_RR_2/Y (NBUFFX2_HVT)                                              0.090694                  0.095291      0.262509 f
+  aps_rename_1_ (net)                               2      5.311286
+  U285/A (INVX8_HVT)                                                     0.090694                  0.000057      0.262567 f
+  U285/Y (INVX8_HVT)                                                     0.088882                  0.093212      0.355779 r
+  n571 (net)                                       29     40.891495
+  top_mc1/ir1/ir_out_reg[2]/RSTB (DFFARX1_RVT)                           0.089073                  0.000000      0.355779 r    s, n
+  data arrival time                                                                                              0.355779
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.165956      0.165956
+  clock reconvergence pessimism                                                                   -0.002356      0.163599
+  top_mc1/ir1/ir_out_reg[2]/CLK (DFFARX1_RVT)                            0.031300                  0.000000      0.163599 r    s, n
+  clock uncertainty                                                                                0.020000      0.183599
+  library hold time                                                                                0.163726      0.347325
+  data required time                                                                                             0.347333
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.347333
+  data arrival time                                                                                             -0.355779
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.008445
+
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2] (output port clocked by P_CLK)
+  Mode: func
+  Corner: 0p78v_bc
+  Scenario: func_0p78v_bc
+  Path Group: OUTPUTS
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.111872      0.111872
+
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)                          0.032139                  0.000000      0.111872 r    s, n
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)                           0.050449                  0.123978      0.235850 f    s, n
+  n702 (net)                                        1      1.556118
+  U305/A1 (NOR2X4_RVT)                                                   0.050449                  0.000019      0.235869 f
+  U305/Y (NOR2X4_RVT)                                                    0.063477                  0.140038      0.375906 r
+  mem_data_out[2] (net)                             8     15.399609
+  mem_data1[2] (out)                                                     0.063477                  0.001640      0.377547 r
+  data arrival time                                                                                              0.377547
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.149556      0.149556
+  clock reconvergence pessimism                                                                   -0.002356      0.147199
+  clock uncertainty                                                                                0.020000      0.167199
+  output external delay                                                                            0.020000      0.187199
+  data required time                                                                                             0.187207
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.187207
+  data arrival time                                                                                             -0.377547
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.190339
+
+
+
+  Startpoint: top_mc1/pc_logic1/pc_out_reg[3] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[3] (rising edge-triggered flip-flop clocked by P_CLK)
+  Mode: func
+  Corner: 0p85v_bc
+  Scenario: func_0p85v_bc
+  Path Group: P_CLK
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.152430      0.152430
+
+  top_mc1/pc_logic1/pc_out_reg[3]/CLK (DFFARX1_LVT)                      0.025463                  0.000000      0.152430 r    s, n
+  top_mc1/pc_logic1/pc_out_reg[3]/Q (DFFARX1_LVT)                        0.051041                  0.117798      0.270228 f    s, n
+  top_mc1/sig_pc_out[3] (net)                       5      6.087912
+  ctmTdsLR_2_590/A3 (AO222X1_RVT)                                        0.051041                  0.000038      0.270266 f
+  ctmTdsLR_2_590/Y (AO222X1_RVT)                                         0.026035                  0.077991      0.348258 f
+  n237 (net)                                        1      0.758965
+  top_mc1/pc_logic1/pc_out_reg[3]/D (DFFARX1_LVT)                        0.026035                  0.000000      0.348258 f    s, n
+  data arrival time                                                                                              0.348258
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.156490      0.156490
+  clock reconvergence pessimism                                                                   -0.003945      0.152545
+  top_mc1/pc_logic1/pc_out_reg[3]/CLK (DFFARX1_LVT)                      0.027161                  0.000000      0.152545 r    s, n
+  clock uncertainty                                                                                0.020000      0.172545
+  library hold time                                                                               -0.007285      0.165260
+  data required time                                                                                             0.165268
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.165268
+  data arrival time                                                                                             -0.348258
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.182990
+
+
+
+  Startpoint: mem1/tmp_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/tmp_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 0p85v_bc
+  Scenario: func_0p85v_bc
+  Path Group: N_CLK
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.166929      0.866929
+
+  mem1/tmp_reg[4]/CLK (DFFX1_RVT)                                        0.030079                  0.000000      0.866929 r    s, n
+  mem1/tmp_reg[4]/Q (DFFX1_RVT)                                          0.033569                  0.140247      1.007177 f    s, n
+  mem1/tmp[4] (net)                                 2      1.882051
+  U410/A4 (AO22X1_LVT)                                                   0.033569                  0.000000      1.007177 f
+  U410/Y (AO22X1_LVT)                                                    0.018272                  0.034828      1.042005 f
+  n199 (net)                                        1      0.785436
+  mem1/tmp_reg[4]/D (DFFX1_RVT)                                          0.018272                  0.000000      1.042005 f    s, n
+  data arrival time                                                                                              1.042005
+
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.172950      0.872950
+  clock reconvergence pessimism                                                                   -0.005926      0.867025
+  mem1/tmp_reg[4]/CLK (DFFX1_RVT)                                        0.033245                  0.000000      0.867025 r    s, n
+  clock uncertainty                                                                                0.020000      0.887025
+  library hold time                                                                               -0.005022      0.882003
+  data required time                                                                                             0.882011
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.882011
+  data arrival time                                                                                             -1.042005
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.159994
+
+
+
+  Startpoint: reset (input port clocked by P_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[2] (removal check against rising-edge clock clocked by P_CLK)
+  Mode: func
+  Corner: 0p85v_bc
+  Scenario: func_0p85v_bc
+  Path Group: INPUTS
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.152165      0.152165
+  input external delay                                                                             0.020000      0.172165 f
+  reset (in)                                                             0.000000                  0.000000      0.172165 f
+  reset (net)                                       1      1.214640
+  BUFT_RR_2/A (NBUFFX2_HVT)                                              0.000019                  0.000019      0.172184 f
+  BUFT_RR_2/Y (NBUFFX2_HVT)                                              0.067406                  0.072422      0.244606 f
+  aps_rename_1_ (net)                               2      5.344742
+  U285/A (INVX8_HVT)                                                     0.067406                  0.000057      0.244663 f
+  U285/Y (INVX8_HVT)                                                     0.067711                  0.069447      0.314110 r
+  n571 (net)                                       29     41.082863
+  top_mc1/ir1/ir_out_reg[2]/RSTB (DFFARX1_RVT)                           0.067520                  0.000000      0.314110 r    s, n
+  data arrival time                                                                                              0.314110
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.156318      0.156318
+  clock reconvergence pessimism                                                                   -0.001943      0.154376
+  top_mc1/ir1/ir_out_reg[2]/CLK (DFFARX1_RVT)                            0.027161                  0.000000      0.154376 r    s, n
+  clock uncertainty                                                                                0.020000      0.174376
+  library hold time                                                                                0.132146      0.306522
+  data required time                                                                                             0.306530
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.306530
+  data arrival time                                                                                             -0.314110
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.007580
+
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2] (output port clocked by P_CLK)
+  Mode: func
+  Corner: 0p85v_bc
+  Scenario: func_0p85v_bc
+  Path Group: OUTPUTS
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.109839      0.109839
+
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)                          0.027046                  0.000000      0.109839 r    s, n
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)                           0.042171                  0.103111      0.212950 f    s, n
+  n702 (net)                                        1      1.567422
+  U305/A1 (NOR2X4_RVT)                                                   0.042171                  0.000019      0.212970 f
+  U305/Y (NOR2X4_RVT)                                                    0.053196                  0.114422      0.327391 r
+  mem_data_out[2] (net)                             8     15.398800
+  mem_data1[2] (out)                                                     0.053196                  0.001640      0.329032 r
+  data arrival time                                                                                              0.329032
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.154107      0.154107
+  clock reconvergence pessimism                                                                   -0.001943      0.152165
+  clock uncertainty                                                                                0.020000      0.172165
+  output external delay                                                                            0.020000      0.192165
+  data required time                                                                                             0.192173
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.192173
+  data arrival time                                                                                             -0.329032
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.136859
+
+
+
+  Startpoint: top_mc1/ir1/ir_out_reg[3] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[3] (rising edge-triggered flip-flop clocked by P_CLK)
+  Mode: func
+  Corner: 1p05v_bc
+  Scenario: func_1p05v_bc
+  Path Group: P_CLK
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.137954      0.137954
+
+  top_mc1/ir1/ir_out_reg[3]/CLK (DFFARX1_RVT)                            0.019760                  0.000000      0.137954 r    s, n
+  top_mc1/ir1/ir_out_reg[3]/Q (DFFARX1_RVT)                              0.028439                  0.106392      0.244346 f    s, n
+  top_mc1/sig_ir_out[3] (net)                       2      2.125855
+  ctmTdsLR_2_590/A6 (AO222X1_RVT)                                        0.028439                  0.000019      0.244365 f
+  ctmTdsLR_2_590/Y (AO222X1_RVT)                                         0.018406                  0.036144      0.280509 f
+  n237 (net)                                        1      0.782194
+  top_mc1/pc_logic1/pc_out_reg[3]/D (DFFARX1_LVT)                        0.018406                  0.000000      0.280509 f    s, n
+  data arrival time                                                                                              0.280509
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.140771      0.140771
+  clock reconvergence pessimism                                                                   -0.002455      0.138316
+  top_mc1/pc_logic1/pc_out_reg[3]/CLK (DFFARX1_LVT)                      0.020866                  0.000000      0.138316 r    s, n
+  clock uncertainty                                                                                0.020000      0.158316
+  library hold time                                                                               -0.003539      0.154778
+  data required time                                                                                             0.154786
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.154786
+  data arrival time                                                                                             -0.280509
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.125723
+
+
+
+  Startpoint: mem1/tmp_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/tmp_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 1p05v_bc
+  Scenario: func_1p05v_bc
+  Path Group: N_CLK
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.148716      0.848716
+
+  mem1/tmp_reg[4]/CLK (DFFX1_RVT)                                        0.022373                  0.000000      0.848716 r    s, n
+  mem1/tmp_reg[4]/Q (DFFX1_RVT)                                          0.025864                  0.097408      0.946125 f    s, n
+  mem1/tmp[4] (net)                                 2      1.894094
+  U410/A4 (AO22X1_LVT)                                                   0.025864                  0.000000      0.946125 f
+  U410/Y (AO22X1_LVT)                                                    0.015297                  0.025883      0.972007 f
+  n199 (net)                                        1      0.815061
+  mem1/tmp_reg[4]/D (DFFX1_RVT)                                          0.015297                  0.000000      0.972007 f    s, n
+  data arrival time                                                                                              0.972007
+
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.152597      0.852597
+  clock reconvergence pessimism                                                                   -0.003804      0.848793
+  mem1/tmp_reg[4]/CLK (DFFX1_RVT)                                        0.024395                  0.000000      0.848793 r    s, n
+  clock uncertainty                                                                                0.020000      0.868793
+  library hold time                                                                               -0.001617      0.867175
+  data required time                                                                                             0.867184
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.867184
+  data arrival time                                                                                             -0.972007
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.104824
+
+
+
+  Startpoint: reset (input port clocked by P_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[2] (removal check against rising-edge clock clocked by P_CLK)
+  Mode: func
+  Corner: 1p05v_bc
+  Scenario: func_1p05v_bc
+  Path Group: INPUTS
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.150534      0.150534
+  input external delay                                                                             0.020000      0.170534 f
+  reset (in)                                                             0.000000                  0.000000      0.170534 f
+  reset (net)                                       1      1.244054
+  BUFT_RR_2/A (NBUFFX2_HVT)                                              0.000019                  0.000019      0.170553 f
+  BUFT_RR_2/Y (NBUFFX2_HVT)                                              0.040264                  0.043926      0.214479 f
+  aps_rename_1_ (net)                               2      5.512089
+  U285/A (INVX8_HVT)                                                     0.040264                  0.000076      0.214556 f
+  U285/Y (INVX8_HVT)                                                     0.042725                  0.038662      0.253218 r
+  n571 (net)                                       29     41.208496
+  top_mc1/ir1/ir_out_reg[2]/RSTB (DFFARX1_RVT)                           0.042629                  0.000000      0.253218 r    s, n
+  data arrival time                                                                                              0.253218
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.140619      0.140619
+  clock reconvergence pessimism                                                                   -0.001215      0.139404
+  top_mc1/ir1/ir_out_reg[2]/CLK (DFFARX1_RVT)                            0.020866                  0.000000      0.139404 r    s, n
+  clock uncertainty                                                                                0.020000      0.159404
+  library hold time                                                                                0.087145      0.246548
+  data required time                                                                                             0.246556
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.246556
+  data arrival time                                                                                             -0.253218
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.006661
+
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[3] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[3] (output port clocked by P_CLK)
+  Mode: func
+  Corner: 1p05v_bc
+  Scenario: func_1p05v_bc
+  Path Group: OUTPUTS
+  Path Type: min
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.106521      0.106521
+
+  top_mc1/acc1/acc_out_reg[3]/CLK (DFFARX1_RVT)                          0.018806                  0.000000      0.106521 r    s, n
+  top_mc1/acc1/acc_out_reg[3]/QN (DFFARX1_RVT)                           0.032291                  0.073795      0.180316 f    s, n
+  n708 (net)                                        1      1.954121
+  U658/A1 (OR2X2_RVT)                                                    0.032291                  0.000038      0.180354 f
+  U658/Y (OR2X2_RVT)                                                     0.028973                  0.049858      0.230212 f
+  n603 (net)                                        3      5.891505
+  U315/A (INVX4_HVT)                                                     0.028973                  0.000191      0.230403 f
+  U315/Y (INVX4_HVT)                                                     0.024242                  0.023594      0.253997 r
+  mem_data_out[3] (net)                             4      8.905310
+  mem_data1[3] (out)                                                     0.024242                  0.000324      0.254321 r
+  data arrival time                                                                                              0.254321
+
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.151749      0.151749
+  clock reconvergence pessimism                                                                   -0.001215      0.150534
+  clock uncertainty                                                                                0.020000      0.170534
+  output external delay                                                                            0.020000      0.190534
+  data required time                                                                                             0.190542
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.190542
+  data arrival time                                                                                             -0.254321
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.063779
+
+
+END_CMD: report_timing         CPU:     81 s ( 0.02 hr) ELAPSE:     18 s ( 0.00 hr) MEM-PEAK:  2597 Mb Fri May  1 19:06:24 2026
+1

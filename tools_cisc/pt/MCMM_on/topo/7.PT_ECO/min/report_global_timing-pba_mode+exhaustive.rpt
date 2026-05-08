@@ -1,0 +1,13 @@
+****************************************
+Report : global_timing
+	-format { narrow }
+	-pba_mode exhaustive
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:09:03 2026
+****************************************
+
+No setup violations found.
+
+No hold violations found.
+1

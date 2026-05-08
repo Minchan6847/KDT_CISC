@@ -1,0 +1,41 @@
+ 
+****************************************
+Report : saif
+        -missing
+        -hier
+        -rtl_saif
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:03:25 2026
+****************************************
+
+  
+
+--------------------------------------------------------------------------------
+              User              Default           Propagated
+Object type   Annotated (%)     Activity (%)      Activity (%)       Total
+--------------------------------------------------------------------------------
+  
+ Ports        36(100.00%)       0(0.00%)          0(0.00%)           36
+ Seq Cells    89(94.68%)        0(0.00%)          5(5.32%)           94
+ Tri Cells    0(0.00%)          0(0.00%)          0(0.00%)           0
+--------------------------------------------------------------------------------
+
+ List of Non-annotated ports :
+
+   0 ports
+
+ List of Non-annotated sequential cells :
+
+   top_mc1/state1/state_out_reg[1]_rep1 
+   R_3 
+   R_2 
+   R_1 
+   R_0 
+
+ List of Non-annotated three-state cells :
+
+   0 three-state cells
+
+--------------------------------------------------------------------------------
+1

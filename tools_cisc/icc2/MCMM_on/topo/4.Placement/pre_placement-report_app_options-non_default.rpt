@@ -1,0 +1,29 @@
+****************************************
+Report : app_option
+           -non_default
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:45 2026
+****************************************
+Name                                           Type       Value      User-value   User-default System-default Scope      Status     Source
+---------------------------------------------- ---------- ---------- ------------ ------------ -------------- ---------- ---------- ------------------------------------------------------------------------------------------------
+opt.common.enable_rde                          string     true       true         --           auto           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/4.Placement.tcl:182
+opt.dft.optimize_scan_chain                    bool       false      false        --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/4.Placement.tcl:220
+opt.tie_cell.max_fanout                        integer    8          8            --           999            block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/4.Placement.tcl:113
+place.coarse.channel_detect_mode               bool       false      false        --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:91
+place.coarse.enhanced_low_power_effort         enum       medium     medium       --           low            block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/4.Placement.tcl:142
+place.coarse.icg_auto_bound                    bool       true       true         --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:87
+place_opt.flow.do_spg                          bool       true       true         --           false          block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/4.Placement.tcl:189
+plan.mtcmos.treat_voltage_area_as_blockage     bool       false      false        --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:93
+power.default_toggle_rate_reference_clock      enum       fastest    fastest      --           related        block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:77
+power.enable_activity_persistency              enum       on         on           --           lazy           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/2.Design_Library.tcl:251
+power.propagation_effort                       enum       high       high         --           medium         block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/Tcl/2.Design_Library.tcl:260
+shell.common.enable_line_editing               bool       false      false        false        true           global     normal     --
+shell.common.report_default_significant_digits integer    6          6            6            2              global     normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/.synopsys_icc2.setup:40
+time.clock_gating_propagate_enable             bool       false      false        --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:61
+time.edge_specific_source_latency              bool       false      false        --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:59
+time.enable_non_sequential_checks              bool       false      false        --           true           block      normal     /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/wscript_ICC2/design.tcl:69
+---------------------------------------------- ---------- ---------- ------------ ------------ -------------- ---------- ---------- ------------------------------------------------------------------------------------------------
+
+There are additional internal differences with no available TBC source.
+1

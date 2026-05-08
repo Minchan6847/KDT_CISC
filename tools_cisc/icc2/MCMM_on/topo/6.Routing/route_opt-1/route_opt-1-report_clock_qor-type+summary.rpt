@@ -1,0 +1,137 @@
+START_CMD: report_clock_qor    CPU:     93 s ( 0.03 hr) ELAPSE:     20 s ( 0.01 hr) MEM-PEAK:  2561 Mb Fri May  1 19:07:07 2026
+ Info: Initializing timer in CLOCK_SYN_REPORT_MODE
+Information: The value of option cts.compile.enable_cell_relocation has been overridden to "leaf_only" to support latency-driven placement. (CTS-973)
+Warning: time.si_enable_analysis is on, it could increase the runtime and memory usage. 
+****************************************
+Report : clock qor
+        -type summary
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:07:07 2026
+****************************************
+
+Attributes
+===========
+M Master Clock
+G Generated Clock
+& Internal Generated Clock
+U User Defined Skew Group
+D Default Skew Group
+* Generated Clock Balanced Separately
+
+============================================
+==== Summary Reporting for Corner 0p78v ====
+============================================
+
+============================================================ Summary Table for Corner 0p78v ============================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_0p78v
+CLK                                     M,D        94      3        4  14.486208 14.486208 0.120003  0.107322         0         0  446.213013
+ N_CLK                                    G        57      2        2  6.353600  6.353600  0.084820  0.022068         0         0  231.725998
+ P_CLK                                    G        37      2        1  6.099456  6.099456  0.051193  0.051193         0         0  86.487000
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                         94      3        4  14.486208 14.486208 0.120003  0.107322         0         0  446.213013
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+Warning: The scenario func_0p78v_bc has max transition DRC fixing disabled using the set_scenario_status command.  High DRC count may be expected.
+Warning: The scenario func_0p78v_bc has max capacitance DRC fixing disabled using the set_scenario_status command.  High DRC count may be expected.
+===============================================
+==== Summary Reporting for Corner 0p78v_bc ====
+===============================================
+
+========================================================== Summary Table for Corner 0p78v_bc ===========================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_0p78v_bc
+CLK                                     M,D        94      3        4  14.486208 14.486208 0.116534  0.104347         0         0  446.213013
+ N_CLK                                    G        57      2        2  6.353600  6.353600  0.082817  0.021439         0         0  231.725998
+ P_CLK                                    G        37      2        1  6.099456  6.099456  0.050659  0.050659         0         0  86.487000
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                         94      3        4  14.486208 14.486208 0.116534  0.104347         0         0  446.213013
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+============================================
+==== Summary Reporting for Corner 0p85v ====
+============================================
+
+============================================================ Summary Table for Corner 0p85v ============================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_0p85v
+CLK                                     M,D        94      3        4  14.486208 14.486208 0.100526  0.090035         0         0  446.213013
+ N_CLK                                    G        57      2        2  6.353600  6.353600  0.071182  0.017242         0         0  231.725998
+ P_CLK                                    G        37      2        1  6.099456  6.099456  0.044098  0.044098         0         0  86.487000
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                         94      3        4  14.486208 14.486208 0.100526  0.090035         0         0  446.213013
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+Warning: The scenario func_0p85v_bc has max transition DRC fixing disabled using the set_scenario_status command.  High DRC count may be expected.
+Warning: The scenario func_0p85v_bc has max capacitance DRC fixing disabled using the set_scenario_status command.  High DRC count may be expected.
+===============================================
+==== Summary Reporting for Corner 0p85v_bc ====
+===============================================
+
+========================================================== Summary Table for Corner 0p85v_bc ===========================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_0p85v_bc
+CLK                                     M,D        94      3        4  14.486208 14.486208 0.097614  0.087544         0         0  446.213013
+ N_CLK                                    G        57      2        2  6.353600  6.353600  0.069504  0.016708         0         0  231.725998
+ P_CLK                                    G        37      2        1  6.099456  6.099456  0.043602  0.043602         0         0  86.487000
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                         94      3        4  14.486208 14.486208 0.097614  0.087544         0         0  446.213013
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+============================================
+==== Summary Reporting for Corner 1p05v ====
+============================================
+
+============================================================ Summary Table for Corner 1p05v ============================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_1p05v
+CLK                                     M,D        94      3        4  14.486208 14.486208 0.069975  0.063110         0         0  446.213013
+ N_CLK                                    G        57      2        2  6.353600  6.353600  0.049953  0.010319         0         0  231.725998
+ P_CLK                                    G        37      2        1  6.099456  6.099456  0.032654  0.032654         0         0  86.487000
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                         94      3        4  14.486208 14.486208 0.069975  0.063110         0         0  446.213013
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+Warning: The scenario func_1p05v_bc has max transition DRC fixing disabled using the set_scenario_status command.  High DRC count may be expected.
+Warning: The scenario func_1p05v_bc has max capacitance DRC fixing disabled using the set_scenario_status command.  High DRC count may be expected.
+===============================================
+==== Summary Reporting for Corner 1p05v_bc ====
+===============================================
+
+========================================================== Summary Table for Corner 1p05v_bc ===========================================================
+Clock /                               Attrs     Sinks Levels    Clock     Clock     Clock       Max    Global  Trans DRC  Cap DRC      Wire
+Skew Group                                                   Repeater  Repeater   Stdcell   Latency      Skew     Count     Count    Length
+                                                                Count      Area      Area
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+### Mode: func, Scenario: func_1p05v_bc
+CLK                                     M,D        94      3        4  14.486208 14.486208 0.067936  0.061358         0         0  446.213013
+ N_CLK                                    G        57      2        2  6.353600  6.353600  0.048828  0.010014         0         0  231.725998
+ P_CLK                                    G        37      2        1  6.099456  6.099456  0.032291  0.032291         0         0  86.487000
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+All Clocks                                         94      3        4  14.486208 14.486208 0.067936  0.061358         0         0  446.213013
+
+
+Warning: Please use -largest / -smallest / -all switches with -show_verbose_paths / -show_paths to report the clock paths. (CTS-956)
+END_CMD: report_clock_qor      CPU:     93 s ( 0.03 hr) ELAPSE:     21 s ( 0.01 hr) MEM-PEAK:  2561 Mb Fri May  1 19:07:07 2026
+1

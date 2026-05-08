@@ -1,0 +1,9 @@
+START_CMD: report_clock_routing_rule CPU:     15 s ( 0.00 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:   983 Mb Fri May  1 19:06:12 2026
+****************************************
+ Report : clock routing rules
+ Design : cisc
+ Date   : Fri May  1 19:06:12 2026
+****************************************
+   Design Base; Net Type: all;      Rule: cts_w2_s2_vlg; Min Layer: M3; Max Layer: M4
+
+END_CMD: report_clock_routing_rule CPU:     15 s ( 0.00 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:   983 Mb Fri May  1 19:06:12 2026

@@ -1,0 +1,1113 @@
+Warning: duplicate option '-transition_time' overrides previous value. (CMD-018)
+****************************************
+Report : timing
+	-path_type full_clock_expanded
+	-delay_type min
+	-input_pins
+	-nets
+	-slack_lesser_than 10.000000
+	-max_paths 20
+	-transition_time
+	-capacitance
+	-crosstalk_delta
+	-pba_mode exhaustive
+	-sort_by slack
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_out[2]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000420 & 0.105889 r
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)     0.033479          0.074764 & 0.180653 f
+  n702 (net)                   1 2.144419 
+  U305/A1 (NOR2X4_RVT)                    -0.006857
+                                                   0.033479 -0.005006
+                                                                     -0.004982 &
+                                                                                0.175671 f
+  U305/Y (NOR2X4_RVT)                              0.039292          0.078462   0.254133 r
+  mem_data_out[2] (net)        8 16.707066 
+  mem_data_out[2] (out)                   0.000000 0.039292 0.000000 0.000092   0.254226 r
+  data arrival time                                                             0.254226
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.254226
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.064744
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000420 & 0.105889 r
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)     0.033479          0.074764 & 0.180653 f
+  n702 (net)                   1 2.144419 
+  U305/A1 (NOR2X4_RVT)                    -0.006857
+                                                   0.033479 -0.005006
+                                                                     -0.004982 &
+                                                                                0.175671 f
+  U305/Y (NOR2X4_RVT)                              0.039292          0.078462   0.254133 r
+  mem_data_out[2] (net)        8 16.707066 
+  mem_data1[2] (out)                      0.000000 0.039292 0.000000 0.000092   0.254226 r
+  data arrival time                                                             0.254226
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.254226
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.064744
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[1]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_out[1]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[1]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000440 & 0.105909 r
+  top_mc1/acc1/acc_out_reg[1]/QN (DFFARX1_RVT)     0.039360          0.080140 & 0.186049 f
+  n706 (net)                   2 3.083579 
+  U303/A1 (NOR2X4_RVT)                    -0.006558
+                                                   0.039360 -0.006094
+                                                                     -0.006067 &
+                                                                                0.179982 f
+  U303/Y (NOR2X4_RVT)                              0.039354          0.079527   0.259509 r
+  mem_data_out[1] (net)        7 16.724024 
+  mem_data_out[1] (out)                   0.000000 0.039354 0.000000 0.000108   0.259617 r
+  data arrival time                                                             0.259617
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.259617
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.070135
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[1]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[1]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[1]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000440 & 0.105909 r
+  top_mc1/acc1/acc_out_reg[1]/QN (DFFARX1_RVT)     0.039360          0.080140 & 0.186049 f
+  n706 (net)                   2 3.083579 
+  U303/A1 (NOR2X4_RVT)                    -0.006558
+                                                   0.039360 -0.006094
+                                                                     -0.006067 &
+                                                                                0.179982 f
+  U303/Y (NOR2X4_RVT)                              0.039354          0.079527   0.259509 r
+  mem_data_out[1] (net)        7 16.724024 
+  mem_data1[1] (out)                      0.000000 0.039354 0.000000 0.000108   0.259617 r
+  data arrival time                                                             0.259617
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.259617
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.070135
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_out[3]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[3]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000415 & 0.105883 r
+  top_mc1/acc1/acc_out_reg[3]/QN (DFFARX1_RVT)     0.033083          0.074404 & 0.180287 f
+  n708 (net)                   1 2.081865 
+  U658/A1 (OR2X2_RVT)                     0.000000 0.033083 0.000000 0.000031 & 0.180318 f
+  U658/Y (OR2X2_RVT)                               0.033080          0.053251 & 0.233569 f
+  n603 (net)                   3 7.289577 
+  U315/A (INVX4_HVT)                      0.000000 0.033080 0.000000 0.000094 & 0.233662 f
+  U315/Y (INVX4_HVT)                               0.027283          0.026339   0.260001 r
+  mem_data_out[3] (net)        4 10.176723 
+  mem_data_out[3] (out)                   0.000000 0.027283 0.000000 0.000064   0.260065 r
+  data arrival time                                                             0.260065
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.260065
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.070583
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[3]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  top_mc1/acc1/acc_out_reg[3]/CLK (DFFARX1_RVT)
+                                          0.000000 0.018200 0.000000 0.000415 & 0.105883 r
+  top_mc1/acc1/acc_out_reg[3]/QN (DFFARX1_RVT)     0.033083          0.074404 & 0.180287 f
+  n708 (net)                   1 2.081865 
+  U658/A1 (OR2X2_RVT)                     0.000000 0.033083 0.000000 0.000031 & 0.180318 f
+  U658/Y (OR2X2_RVT)                               0.033080          0.053251 & 0.233569 f
+  n603 (net)                   3 7.289577 
+  U315/A (INVX4_HVT)                      0.000000 0.033080 0.000000 0.000094 & 0.233662 f
+  U315/Y (INVX4_HVT)                               0.027283          0.026339   0.260001 r
+  mem_data_out[3] (net)        4 10.176723 
+  mem_data1[3] (out)                      0.000000 0.027283 0.000000 0.000064   0.260065 r
+  data arrival time                                                             0.260065
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.260065
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.070583
+
+
+  Startpoint: mem1/mem_data2_reg[3]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[3]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.029233          0.035790 & 0.853115 r
+  ZCTSNET_1 (net)             36 31.775532 
+  mem1/mem_data2_reg[3]/CLK (DFFARX1_RVT) 0.000000 0.029311 0.000000 0.000595 & 0.853710 r
+  mem1/mem_data2_reg[3]/Q (DFFARX1_RVT)            0.021210          0.101375 & 0.955085 f
+  n699 (net)                   1 0.767762 
+  U333/A (NBUFFX4_HVT)                    0.000000 0.021210 0.000000 0.000002 & 0.955087 f
+  U333/Y (NBUFFX4_HVT)                             0.032594          0.046145 & 1.001232 f
+  mem_data2[3] (net)           5 11.174074 
+  mem_data2[3] (out)                      0.000000 0.032596 0.000000 0.000179 & 1.001411 f
+  data arrival time                                                             1.001411
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.001411
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.080286
+
+
+  Startpoint: mem1/mem_data2_reg[0]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[0]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.029233          0.035790 & 0.853115 r
+  ZCTSNET_1 (net)             36 31.775532 
+  mem1/mem_data2_reg[0]/CLK (DFFARX1_RVT) 0.000000 0.029308 0.000000 0.000562 & 0.853677 r
+  mem1/mem_data2_reg[0]/Q (DFFARX1_RVT)            0.022471          0.102806 & 0.956483 f
+  n701 (net)                   1 1.005496 
+  U332/A (NBUFFX4_HVT)                    -0.001158
+                                                   0.022471 -0.000202
+                                                                     -0.000199 &
+                                                                                0.956284 f
+  U332/Y (NBUFFX4_HVT)                             0.032920          0.046807 & 1.003091 f
+  mem_data2[0] (net)           5 11.322451 
+  mem_data2[0] (out)                      0.000000 0.032922 0.000000 0.000191 & 1.003282 f
+  data arrival time                                                             1.003282
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.003282
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.082157
+
+
+  Startpoint: mem1/mem_data2_reg[2]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[2]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.029233          0.035790 & 0.853115 r
+  ZCTSNET_1 (net)             36 31.775532 
+  mem1/mem_data2_reg[2]/CLK (DFFARX1_RVT) 0.000000 0.029274 0.000000 0.000274 & 0.853390 r
+  mem1/mem_data2_reg[2]/Q (DFFARX1_RVT)            0.021436          0.101623 & 0.955013 f
+  n585 (net)                   1 0.810421 
+  U513/A (NBUFFX4_HVT)                    0.000000 0.021436 0.000000 0.000002 & 0.955015 f
+  U513/Y (NBUFFX4_HVT)                             0.036221          0.048839 & 1.003854 f
+  mem_data2[2] (net)           5 13.148410 
+  mem_data2[2] (out)                      0.000000 0.036225 0.000000 0.000283 & 1.004137 f
+  data arrival time                                                             1.004137
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.004137
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.083012
+
+
+  Startpoint: mem1/mem_data2_reg[6]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[6]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/mem_data2_reg[6]/CLK (DFFARX1_LVT) 0.000000 0.037103 0.000000 0.000102 & 0.862675 r
+  mem1/mem_data2_reg[6]/Q (DFFARX1_LVT)            0.035857          0.090727 & 0.953401 r
+  n696 (net)                   4 5.233081 
+  U734/A (NBUFFX2_HVT)                    0.000000 0.035857 0.000000 0.000062 & 0.953463 r
+  U734/Y (NBUFFX2_HVT)                             0.036443          0.063280 & 1.016744 r
+  mem_data2[6] (net)           2 6.881853 
+  mem_data2[6] (out)                      0.000000 0.036445 0.000000 0.000144 & 1.016888 r
+  data arrival time                                                             1.016888
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.016888
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.095762
+
+
+  Startpoint: mem1/n_reg[5]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/n_reg[5]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/n_reg[5]/CLK (DFFX1_RVT)           0.000000 0.037156 0.000000 0.000245 & 0.862817 r
+  mem1/n_reg[5]/Q (DFFX1_RVT)                      0.020052          0.094930 & 0.957748 f
+  mem1/n[5] (net)              1 0.837501 
+  U398/A4 (AO22X1_RVT)                    0.000000 0.020052 0.000000 0.000003 & 0.957751 f
+  U398/Y (AO22X1_RVT)                              0.015622          0.030902 & 0.988653 f
+  n222 (net)                   1 0.679973 
+  mem1/n_reg[5]/D (DFFX1_RVT)             0.000000 0.015622 0.000000 0.000002 & 0.988655 f
+  data arrival time                                                             0.988655
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/n_reg[5]/CLK (DFFX1_RVT)           0.000000 0.041702 0.000000 0.000291 & 0.868059 r
+  clock reconvergence pessimism                                      -0.001855  0.866204
+  clock uncertainty                                                  0.020000   0.886204
+  library hold time                                                  0.000987   0.887191
+  data required time                                                            0.887191
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.887191
+  data arrival time                                                             -0.988655
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.101464
+
+Information: Recalculated 23 paths and returned 20 paths.The maximum number of paths recalculated at an endpoint was 1.
+
+  Startpoint: mem1/one_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/one_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/one_reg[7]/CLK (DFFX1_RVT)         0.000000 0.037185 0.000000 0.000373 & 0.862945 r
+  mem1/one_reg[7]/Q (DFFX1_RVT)                    0.025309          0.100078 & 0.963024 f
+  mem1/one[7] (net)            2 1.798424 
+  U430/A4 (AO22X1_RVT)                    0.000000 0.025309 0.000000 0.000010 & 0.963033 f
+  U430/Y (AO22X1_RVT)                              0.016229          0.032518 & 0.995551 f
+  n204 (net)                   1 0.682981 
+  mem1/one_reg[7]/D (DFFX1_RVT)           0.000000 0.016229 0.000000 0.000002 & 0.995553 f
+  data arrival time                                                             0.995553
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/one_reg[7]/CLK (DFFX1_RVT)         0.000000 0.041731 0.000000 0.000443 & 0.868211 r
+  clock reconvergence pessimism                                      -0.001855  0.866356
+  clock uncertainty                                                  0.020000   0.886356
+  library hold time                                                  0.000694   0.887049
+  data required time                                                            0.887049
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.887049
+  data arrival time                                                             -0.995553
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.108503
+
+
+  Startpoint: mem1/one_reg[6]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/one_reg[6]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/one_reg[6]/CLK (DFFX1_RVT)         0.000000 0.037107 0.000000 0.000452 & 0.863025 r
+  mem1/one_reg[6]/Q (DFFX1_RVT)                    0.023202          0.098048 & 0.961072 f
+  mem1/one[6] (net)            2 1.413511 
+  U390/A4 (AO22X1_RVT)                    0.000000 0.023202 0.000000 0.000005 & 0.961077 f
+  U390/Y (AO22X1_RVT)                              0.017934          0.033855 & 0.994932 f
+  n205 (net)                   1 1.042137 
+  mem1/one_reg[6]/D (DFFX1_RVT)           0.000000 0.017934 0.000000 0.000006 & 0.994938 f
+  data arrival time                                                             0.994938
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/one_reg[6]/CLK (DFFX1_RVT)         0.000000 0.041641 0.000000 0.000537 & 0.868305 r
+  clock reconvergence pessimism                                      -0.001855  0.866450
+  clock uncertainty                                                  0.020000   0.886450
+  library hold time                                                  -0.000148  0.886302
+  data required time                                                            0.886302
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.886302
+  data arrival time                                                             -0.994938
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.108636
+
+
+  Startpoint: mem1/mem_data2_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data2[7]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.029233          0.035790 & 0.853115 r
+  ZCTSNET_1 (net)             36 31.775532 
+  ccd_setup_inst_2446/A (NBUFFX2_RVT)     0.000000 0.029270 0.000000 0.000240 & 0.853356 r
+  ccd_setup_inst_2446/Y (NBUFFX2_RVT)              0.016290          0.029292 & 0.882648 r
+  ccd_setup_0 (net)            1 0.922041 
+  mem1/mem_data2_reg[7]/CLK (DFFARX1_RVT) -0.000104
+                                                   0.016290 -0.000016
+                                                                     -0.000014 &
+                                                                                0.882634 r
+  mem1/mem_data2_reg[7]/Q (DFFARX1_RVT)            0.021878          0.099014 & 0.981648 f
+  n584 (net)                   1 0.900025 
+  U635/A (NBUFFX4_HVT)                    0.000000 0.021878 0.000000 0.000003 & 0.981651 f
+  U635/Y (NBUFFX4_HVT)                             0.034933          0.048063 & 1.029714 f
+  mem_data2[7] (net)           5 12.442837 
+  mem_data2[7] (out)                      0.000000 0.034937 0.000000 0.000267 & 1.029981 f
+  data arrival time                                                             1.029981
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.029981
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.108856
+
+
+  Startpoint: mem1/one_reg[1]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/one_reg[1]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/one_reg[1]/CLK (DFFX1_RVT)         0.000000 0.037107 0.000000 0.000450 & 0.863023 r
+  mem1/one_reg[1]/Q (DFFX1_RVT)                    0.024239          0.099041 & 0.962064 f
+  mem1/one[1] (net)            2 1.602918 
+  U402/A4 (AO22X1_RVT)                    0.000000 0.024239 0.000000 0.000007 & 0.962071 f
+  U402/Y (AO22X1_RVT)                              0.017522          0.033665 & 0.995737 f
+  n210 (net)                   1 0.947024 
+  mem1/one_reg[1]/D (DFFX1_RVT)           0.000000 0.017522 0.000000 0.000005 & 0.995742 f
+  data arrival time                                                             0.995742
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/one_reg[1]/CLK (DFFX1_RVT)         0.000000 0.041641 0.000000 0.000535 & 0.868303 r
+  clock reconvergence pessimism                                      -0.001855  0.866448
+  clock uncertainty                                                  0.020000   0.886448
+  library hold time                                                  0.000053   0.886501
+  data required time                                                            0.886501
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.886501
+  data arrival time                                                             -0.995742
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109240
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[7]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_out[7]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  ZCTSBUF_770_1372/A (NBUFFX16_LVT)       0.000000 0.018197 0.000000 0.000273 & 0.105741 r
+  ZCTSBUF_770_1372/Y (NBUFFX16_LVT)                0.019673          0.030554 & 0.136295 r
+  ZCTSNET_2 (net)             24 21.212706 
+  top_mc1/acc1/acc_out_reg[7]/CLK (DFFARX1_RVT)
+                                          0.000000 0.019689 0.000000 0.000487 & 0.136782 r
+  top_mc1/acc1/acc_out_reg[7]/QN (DFFARX1_RVT)     0.042007          0.082921 & 0.219703 f
+  n705 (net)                   1 3.510328 
+  U308/A1 (NOR2X4_RVT)                    0.000000 0.042007 0.000000 0.000089 & 0.219792 f
+  U308/Y (NOR2X4_RVT)                              0.038034          0.078862   0.298654 r
+  mem_data1[7] (net)           8 15.571523 
+  mem_data_out[7] (out)                   0.000000 0.038034 0.000000 0.000070   0.298724 r
+  data arrival time                                                             0.298724
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.298724
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109242
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[7]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[7]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.018183          0.005468 & 0.105468 r
+  clk (net)                   15 17.921988 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.105468 r
+  sig_p_clk (net) 
+  ZCTSBUF_770_1372/A (NBUFFX16_LVT)       0.000000 0.018197 0.000000 0.000273 & 0.105741 r
+  ZCTSBUF_770_1372/Y (NBUFFX16_LVT)                0.019673          0.030554 & 0.136295 r
+  ZCTSNET_2 (net)             24 21.212706 
+  top_mc1/acc1/acc_out_reg[7]/CLK (DFFARX1_RVT)
+                                          0.000000 0.019689 0.000000 0.000487 & 0.136782 r
+  top_mc1/acc1/acc_out_reg[7]/QN (DFFARX1_RVT)     0.042007          0.082921 & 0.219703 f
+  n705 (net)                   1 3.510328 
+  U308/A1 (NOR2X4_RVT)                    0.000000 0.042007 0.000000 0.000089 & 0.219792 f
+  U308/Y (NOR2X4_RVT)                              0.038034          0.078862   0.298654 r
+  mem_data1[7] (net)           8 15.571523 
+  mem_data1[7] (out)                      0.000000 0.038034 0.000000 0.000070   0.298724 r
+  data arrival time                                                             0.298724
+
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.019345          0.006461 & 0.106461 r
+  clk (net)                   15 21.543812 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.106461 r
+  sig_p_clk (net) 
+  clock network delay (ideal)                                        0.044013   0.150474
+  clock reconvergence pessimism                                      -0.000993  0.149482
+  clock uncertainty                                                  0.020000   0.169482
+  output external delay                                              0.020000   0.189482
+  data required time                                                            0.189482
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.189482
+  data arrival time                                                             -0.298724
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109242
+
+
+  Startpoint: mem1/mem_data2_reg[6]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem_data_in[6]
+               (output port clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: OUTPUTS
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/mem_data2_reg[6]/CLK (DFFARX1_LVT) 0.000000 0.037103 0.000000 0.000102 & 0.862675 r
+  mem1/mem_data2_reg[6]/Q (DFFARX1_LVT)            0.035857          0.090727 & 0.953401 r
+  n696 (net)                   4 5.233081 
+  U330/A2 (AND2X1_HVT)                    0.000000 0.035857 0.000000 0.000062 & 0.953463 r
+  U330/Y (AND2X1_HVT)                              0.041594          0.076951 & 1.030414 r
+  mem_data_in[6] (net)         1 4.405227 
+  mem_data_in[6] (out)                    0.000000 0.041595 0.000000 0.000087 & 1.030501 r
+  data arrival time                                                             1.030501
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  clock network delay (ideal)                                        0.063869   0.882981
+  clock reconvergence pessimism                                      -0.001855  0.881125
+  clock uncertainty                                                  0.020000   0.901125
+  output external delay                                              0.020000   0.921125
+  data required time                                                            0.921125
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.921125
+  data arrival time                                                             -1.030501
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109375
+
+
+  Startpoint: mem1/tmp_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/tmp_reg[7]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/tmp_reg[7]/CLK (DFFX1_RVT)         0.000000 0.037125 0.000000 0.000294 & 0.862867 r
+  mem1/tmp_reg[7]/Q (DFFX1_RVT)                    0.027080          0.101664 & 0.964531 f
+  mem1/tmp[7] (net)            2 2.115698 
+  U428/A4 (AO22X1_RVT)                    0.000000 0.027080 0.000000 0.000015 & 0.964545 f
+  U428/Y (AO22X1_RVT)                              0.015830          0.032421 & 0.996967 f
+  n196 (net)                   1 0.569349 
+  mem1/tmp_reg[7]/D (DFFX1_RVT)           0.000000 0.015830 0.000000 0.000001 & 0.996968 f
+  data arrival time                                                             0.996968
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/tmp_reg[7]/CLK (DFFX1_RVT)         0.000000 0.041666 0.000000 0.000353 & 0.868121 r
+  clock reconvergence pessimism                                      -0.001855  0.866266
+  clock uncertainty                                                  0.020000   0.886266
+  library hold time                                                  0.000882   0.887148
+  data required time                                                            0.887148
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.887148
+  data arrival time                                                             -0.996968
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.109820
+
+
+  Startpoint: mem1/n_reg[2]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: mem1/n_reg[2]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk_gen1/n_clk
+  Path Group: N_CLK
+  Path Type: min  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.015855          0.006197 & 0.806197 f
+  clk (net)                   15 17.850937 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.015866 0.000000 0.000155 & 0.806352 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.013054          0.010905 & 0.817256 r
+  clk_gen1/n_clk (net)         2 5.464908 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.817256 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.013055 0.000000 0.000069 & 0.817325 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.037099          0.045248 & 0.862573 r
+  ZCTSNET_0 (net)             21 19.916466 
+  mem1/n_reg[2]/CLK (DFFX1_RVT)           0.000000 0.037152 0.000000 0.000294 & 0.862867 r
+  mem1/n_reg[2]/Q (DFFX1_RVT)                      0.026106          0.100837 & 0.963704 f
+  mem1/n[2] (net)              2 1.943928 
+  U381/A4 (AO22X1_RVT)                    0.000000 0.026106 0.000000 0.000010 & 0.963713 f
+  U381/Y (AO22X1_RVT)                              0.016619          0.033077 & 0.996791 f
+  n225 (net)                   1 0.739718 
+  mem1/n_reg[2]/D (DFFX1_RVT)             0.000000 0.016619 0.000000 0.000002 & 0.996793 f
+  data arrival time                                                             0.996793
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.017317          0.007308 & 0.807308 f
+  clk (net)                   15 21.437487 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.017332 0.000000 0.000188 & 0.807495 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.014111          0.011616 & 0.819112 r
+  clk_gen1/n_clk (net)         2 6.008121 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.819112 r
+  sig_n_clk (net) 
+  ZCTSBUF_2070_1369/A (NBUFFX4_RVT)       0.000000 0.014112 0.000000 0.000078 & 0.819189 r
+  ZCTSBUF_2070_1369/Y (NBUFFX4_RVT)                0.041631          0.048579 & 0.867768 r
+  ZCTSNET_0 (net)             21 23.450176 
+  mem1/n_reg[2]/CLK (DFFX1_RVT)           0.000000 0.041697 0.000000 0.000296 & 0.868064 r
+  clock reconvergence pessimism                                      -0.001855  0.866209
+  clock uncertainty                                                  0.020000   0.886209
+  library hold time                                                  0.000500   0.886708
+  data required time                                                            0.886708
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.886708
+  data arrival time                                                             -0.996793
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.110084
+
+
+1

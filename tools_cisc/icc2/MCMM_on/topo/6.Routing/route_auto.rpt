@@ -1,0 +1,973 @@
+START_CMD: route_auto          CPU:     21 s ( 0.01 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  2012 Mb Fri May  1 19:06:53 2026
+Information: Starting 'route_auto' (FLW-8000)
+Information: Time: 2026-05-01 19:06:53 / Session: 0.00 hr / Command: 0.00 hr / Memory: 2012 MB (FLW-8100)
+Generating Timing information  
+Information: The stitching and editing of coupling caps is turned ON for design 'cisc.nlib:cisc/clock_opt.design'. (TIM-125)
+Information: Design cisc has 538 nets, 534 global routed, 2 detail routed. (NEX-024)
+Information: build GR coup map successfully (NEX-012)
+Information: The RC mode used is GR for design 'cisc'. (NEX-022)
+Information: Delta delay estimation has been turned on. (TIM-214)
+Information: Update timing completed net estimation for all the timing graph nets (TIM-111)
+Information: Net estimation statistics: timing graph nets = 536, routed nets = 536, across physical hierarchy nets = 0, parasitics cached nets = 536, delay annotated nets = 0, parasitics annotated nets = 0, multi-voltage nets = 0. (TIM-112)
+************************************************************
+Timer Settings:
+Delay Calculation Style:                   auto
+Signal Integrity Analysis:                 enabled
+Timing Window Analysis:                    enabled
+Advanced Waveform Propagation:             full_design
+Variation Type:                            fixed_derate
+Clock Reconvergence Pessimism Removal:     enabled
+Advanced Receiver Model:                   disabled
+ML Acceleration:                           off
+************************************************************
+Design  Scenario func_0p78v (Mode func Corner 0p78v)
+Generating Timing information  ... Done
+Information: The net parasitics of block cisc are cleared. (TIM-123)
+[End of Generating Timing Information] Elapsed real time: 0:00:00 
+[End of Generating Timing Information] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+Cell Min-Routing-Layer = M1
+Cell Max-Routing-Layer = M4
+Found antenna rule mode 4, diode mode 2:
+	layer M1:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M2:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M3:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M4:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M5:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M6:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M7:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M8:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M9:  max ratio 1000, diode ratio {0.06 0 8000 50000} 
+	layer MRDL:  max ratio 1000, diode ratio {0 0 1 0 0} 
+	layer CO: , diode ratio {0 0 1 0 0} 
+	layer VIA1:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA2:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA3:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA4:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA5:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA6:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA7:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA8:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIARDL:  max ratio 20, diode ratio {0 0 1 0 0} 
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+Information: Skipping global routing as it has already been run in the global_route_opt stage of clock_opt. (ZRT-607)
+
+Start track assignment
+
+Printing options for 'route.common.*'
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.threshold_noise_ratio                            :	 0.25                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.track.*'
+track.crosstalk_driven                                  :	 true                
+track.timing_driven                                     :	 true                
+
+Loading timing information to the router from design
+Timing information loaded to the router.
+Information: Using 16 threads for routing. (ZRT-444)
+Information: RC layer preference is turned on for this design. (ZRT-613)
+
+[Track Assign: TA init] Elapsed real time: 0:00:00 
+[Track Assign: TA init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Track Assign: TA init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: TA init] Total (MB): Used   26  Alloctr   27  Proc 10287 
+
+Start initial assignment
+
+Assign Horizontal partitions, iteration 0
+Routed partition 1/42       
+Routed partition 2/42       
+Routed partition 3/42       
+Routed partition 4/42       
+Routed partition 5/42       
+Routed partition 6/42       
+Routed partition 7/42       
+Routed partition 8/42       
+Routed partition 9/42       
+Routed partition 10/42      
+Routed partition 11/42      
+Routed partition 12/42      
+Routed partition 13/42      
+Routed partition 14/42      
+Routed partition 15/42      
+Routed partition 16/42      
+Routed partition 17/42      
+Routed partition 18/42      
+Routed partition 19/42      
+Routed partition 20/42      
+Routed partition 21/42      
+Routed partition 22/42      
+Routed partition 23/42      
+Routed partition 24/42      
+Routed partition 25/42      
+Routed partition 26/42      
+Routed partition 27/42      
+Routed partition 28/42      
+Routed partition 29/42      
+Routed partition 30/42      
+Routed partition 31/42      
+Routed partition 32/42      
+Routed partition 33/42      
+Routed partition 34/42      
+Routed partition 35/42      
+Routed partition 36/42      
+Routed partition 37/42      
+Routed partition 38/42      
+Routed partition 39/42      
+Routed partition 40/42      
+Routed partition 41/42      
+Routed partition 42/42      
+
+Assign Vertical partitions, iteration 0
+Routed partition 1/36       
+Routed partition 2/36       
+Routed partition 3/36       
+Routed partition 4/36       
+Routed partition 5/36       
+Routed partition 6/36       
+Routed partition 7/36       
+Routed partition 8/36       
+Routed partition 9/36       
+Routed partition 10/36      
+Routed partition 11/36      
+Routed partition 12/36      
+Routed partition 13/36      
+Routed partition 14/36      
+Routed partition 15/36      
+Routed partition 16/36      
+Routed partition 17/36      
+Routed partition 18/36      
+Routed partition 19/36      
+Routed partition 20/36      
+Routed partition 21/36      
+Routed partition 22/36      
+Routed partition 23/36      
+Routed partition 24/36      
+Routed partition 25/36      
+Routed partition 26/36      
+Routed partition 27/36      
+Routed partition 28/36      
+Routed partition 29/36      
+Routed partition 30/36      
+Routed partition 31/36      
+Routed partition 32/36      
+Routed partition 33/36      
+Routed partition 34/36      
+Routed partition 35/36      
+Routed partition 36/36      
+
+Number of wires with overlap after iteration 0 = 4267 of 5328
+
+
+[Track Assign: Iteration 0] Elapsed real time: 0:00:00 
+[Track Assign: Iteration 0] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[Track Assign: Iteration 0] Stage (MB): Used    1  Alloctr    2  Proc    0 
+[Track Assign: Iteration 0] Total (MB): Used   26  Alloctr   29  Proc 10287 
+
+Reroute to fix overlaps (iter = 1)
+
+Assign Horizontal partitions, iteration 1
+Routed partition 1/42       
+Routed partition 2/42       
+Routed partition 3/42       
+Routed partition 4/42       
+Routed partition 5/42       
+Routed partition 6/42       
+Routed partition 7/42       
+Routed partition 8/42       
+Routed partition 9/42       
+Routed partition 10/42      
+Routed partition 11/42      
+Routed partition 12/42      
+Routed partition 13/42      
+Routed partition 14/42      
+Routed partition 15/42      
+Routed partition 16/42      
+Routed partition 17/42      
+Routed partition 18/42      
+Routed partition 19/42      
+Routed partition 20/42      
+Routed partition 21/42      
+Routed partition 22/42      
+Routed partition 23/42      
+Routed partition 24/42      
+Routed partition 25/42      
+Routed partition 26/42      
+Routed partition 27/42      
+Routed partition 28/42      
+Routed partition 29/42      
+Routed partition 30/42      
+Routed partition 31/42      
+Routed partition 32/42      
+Routed partition 33/42      
+Routed partition 34/42      
+Routed partition 35/42      
+Routed partition 36/42      
+Routed partition 37/42      
+Routed partition 38/42      
+Routed partition 39/42      
+Routed partition 40/42      
+Routed partition 41/42      
+Routed partition 42/42      
+
+Assign Vertical partitions, iteration 1
+Routed partition 1/36       
+Routed partition 2/36       
+Routed partition 3/36       
+Routed partition 4/36       
+Routed partition 5/36       
+Routed partition 6/36       
+Routed partition 7/36       
+Routed partition 8/36       
+Routed partition 9/36       
+Routed partition 10/36      
+Routed partition 11/36      
+Routed partition 12/36      
+Routed partition 13/36      
+Routed partition 14/36      
+Routed partition 15/36      
+Routed partition 16/36      
+Routed partition 17/36      
+Routed partition 18/36      
+Routed partition 19/36      
+Routed partition 20/36      
+Routed partition 21/36      
+Routed partition 22/36      
+Routed partition 23/36      
+Routed partition 24/36      
+Routed partition 25/36      
+Routed partition 26/36      
+Routed partition 27/36      
+Routed partition 28/36      
+Routed partition 29/36      
+Routed partition 30/36      
+Routed partition 31/36      
+Routed partition 32/36      
+Routed partition 33/36      
+Routed partition 34/36      
+Routed partition 35/36      
+Routed partition 36/36      
+
+[Track Assign: Iteration 1] Elapsed real time: 0:00:00 
+[Track Assign: Iteration 1] Elapsed cpu  time: sys=0:00:00 usr=0:00:03 total=0:00:03
+[Track Assign: Iteration 1] Stage (MB): Used    1  Alloctr    2  Proc    0 
+[Track Assign: Iteration 1] Total (MB): Used   27  Alloctr   29  Proc 10287 
+
+Number of wires with overlap after iteration 1 = 3434 of 4500
+
+
+Wire length and via report:
+---------------------------
+Number of M1 wires: 703 		  : 0
+Number of M2 wires: 2355 		 VIA12SQ_C: 1919
+Number of M3 wires: 1298 		 VIA23SQ_C: 1889
+Number of M4 wires: 144 		 VIA34SQ_C: 241
+Number of M5 wires: 0 		 VIA45SQ_C: 0
+Number of M6 wires: 0 		 VIA56SQ_C: 0
+Number of M7 wires: 0 		 VIA67SQ_C: 0
+Number of M8 wires: 0 		 VIA78SQ_C: 0
+Number of M9 wires: 0 		 VIA89_C: 0
+Number of MRDL wires: 0 		 VIA9RDL: 0
+Total number of wires: 4500 		 vias: 4049
+
+Total M1 wire length: 750.8
+Total M2 wire length: 4109.6
+Total M3 wire length: 3012.9
+Total M4 wire length: 642.2
+Total M5 wire length: 0.0
+Total M6 wire length: 0.0
+Total M7 wire length: 0.0
+Total M8 wire length: 0.0
+Total M9 wire length: 0.0
+Total MRDL wire length: 0.0
+Total wire length: 8515.5
+
+Longest M1 wire length: 32.1
+Longest M2 wire length: 24.3
+Longest M3 wire length: 21.3
+Longest M4 wire length: 20.4
+Longest M5 wire length: 0.0
+Longest M6 wire length: 0.0
+Longest M7 wire length: 0.0
+Longest M8 wire length: 0.0
+Longest M9 wire length: 0.0
+Longest MRDL wire length: 0.0
+
+Info: numNewViaInsted = 0 
+
+[Track Assign: Done] Elapsed real time: 0:00:00 
+[Track Assign: Done] Elapsed cpu  time: sys=0:00:00 usr=0:00:03 total=0:00:03
+[Track Assign: Done] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Track Assign: Done] Total (MB): Used   25  Alloctr   27  Proc 10287 
+Printing options for 'route.common.*'
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.threshold_noise_ratio                            :	 0.25                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :	 true                
+detail.antenna_fixing_preference                        :	 hop_layers          
+detail.force_max_number_iterations                      :	 false               
+detail.hop_layers_to_fix_antenna                        :	 true                
+detail.optimize_wire_via_effort_level                   :	 high                
+detail.timing_driven                                    :	 true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+Information: RC layer preference is turned on for this design. (ZRT-613)
+[Dr init] Elapsed real time: 0:00:00 
+[Dr init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Dr init] Stage (MB): Used   19  Alloctr   19  Proc    0 
+[Dr init] Total (MB): Used   45  Alloctr   47  Proc 10287 
+Total number of nets = 538, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Information: Using 16 threads for routing. (ZRT-444)
+*****Start reporting antenna related parameters*****
+  Antenna/diode mode:
+    Antenna mode 4; diode mode 2
+      Metal lay (M1)0; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA1)1; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M2)1; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA2)2; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M3)2; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA3)3; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M4)3; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA4)4; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M5)4; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA5)5; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M6)5; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA6)6; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M7)6; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA7)7; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M8)7; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA8)8; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M9)8; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 8000.000 50000.000 0.000)
+      Cut lay (VIARDL)9; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.000 0.000 1.000 0.000 0.000)
+      Metal lay (MRDL)9; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.000 0.000 1.000 0.000 0.000)
+  Top lay antenna ratio fix threshold == -1
+  Antenna max pin count threshold == -1
+  Check PG net == false
+  MergeGate == true
+  Break antenna to port mode == float
+  Break antenna to macro pin mode == normal
+*****End reporting antenna related parameters*****
+Warning: Skipping antenna analysis for net clk. The pin clk on cell cisc does not have enough gate area information. (ZRT-311)
+Warning: Skipping antenna analysis for net reset. The pin reset on cell cisc does not have enough gate area information. (ZRT-311)
+Skipping antenna analysis for 2 nets as they don't have enough gate area info.
+Region based early termination has 20 candidate regions.
+Start DR iteration 0: uniform partition
+Routed	3/20 Partitions, Violations =	0
+Routed	4/20 Partitions, Violations =	4
+Routed	5/20 Partitions, Violations =	4
+Routed	6/20 Partitions, Violations =	16
+Routed	7/20 Partitions, Violations =	31
+Routed	8/20 Partitions, Violations =	36
+Routed	9/20 Partitions, Violations =	36
+Routed	10/20 Partitions, Violations =	38
+Routed	11/20 Partitions, Violations =	34
+Routed	12/20 Partitions, Violations =	55
+Routed	13/20 Partitions, Violations =	68
+Routed	14/20 Partitions, Violations =	68
+Routed	15/20 Partitions, Violations =	69
+Routed	16/20 Partitions, Violations =	70
+Routed	17/20 Partitions, Violations =	57
+Routed	18/20 Partitions, Violations =	53
+Routed	19/20 Partitions, Violations =	49
+Routed	20/20 Partitions, Violations =	51
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	51
+	@@@@ Total number of instance ports with antenna violations =	0
+
+	Diff net spacing : 33
+	Diff net var rule spacing : 8
+	Less than minimum area : 3
+	Less than minimum enclosed area : 1
+	Same net spacing : 1
+	Short : 5
+
+[Iter 0] Elapsed real time: 0:00:01 
+[Iter 0] Elapsed cpu  time: sys=0:00:00 usr=0:00:02 total=0:00:02
+[Iter 0] Stage (MB): Used   76  Alloctr   77  Proc   98 
+[Iter 0] Total (MB): Used  102  Alloctr  104  Proc 10386 
+
+End DR iteration 0 with 20 parts
+
+Start DR iteration 1: non-uniform partition
+Routed	1/9 Partitions, Violations =	48
+Routed	2/9 Partitions, Violations =	33
+Routed	3/9 Partitions, Violations =	43
+Routed	4/9 Partitions, Violations =	40
+Routed	5/9 Partitions, Violations =	35
+Routed	6/9 Partitions, Violations =	36
+Routed	7/9 Partitions, Violations =	35
+Routed	8/9 Partitions, Violations =	22
+Routed	9/9 Partitions, Violations =	17
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	17
+	@@@@ Total number of instance ports with antenna violations =	0
+
+	Diff net var rule spacing : 17
+
+[Iter 1] Elapsed real time: 0:00:01 
+[Iter 1] Elapsed cpu  time: sys=0:00:01 usr=0:00:03 total=0:00:04
+[Iter 1] Stage (MB): Used   76  Alloctr   77  Proc   98 
+[Iter 1] Total (MB): Used  102  Alloctr  104  Proc 10386 
+
+End DR iteration 1 with 9 parts
+
+Start DR iteration 2: non-uniform partition
+Routed	1/2 Partitions, Violations =	15
+Routed	2/2 Partitions, Violations =	2
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	2
+	@@@@ Total number of instance ports with antenna violations =	0
+
+	Diff net var rule spacing : 2
+
+[Iter 2] Elapsed real time: 0:00:02 
+[Iter 2] Elapsed cpu  time: sys=0:00:01 usr=0:00:04 total=0:00:05
+[Iter 2] Stage (MB): Used   76  Alloctr   77  Proc   98 
+[Iter 2] Total (MB): Used  102  Alloctr  104  Proc 10386 
+
+End DR iteration 2 with 2 parts
+
+Start DR iteration 3: non-uniform partition
+Routed	1/1 Partitions, Violations =	0
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+	@@@@ Total number of instance ports with antenna violations =	0
+
+
+[Iter 3] Elapsed real time: 0:00:02 
+[Iter 3] Elapsed cpu  time: sys=0:00:01 usr=0:00:05 total=0:00:07
+[Iter 3] Stage (MB): Used   76  Alloctr   77  Proc   98 
+[Iter 3] Total (MB): Used  102  Alloctr  104  Proc 10386 
+
+End DR iteration 3 with 1 parts
+
+	@@@@ Total nets not meeting constraints =	0
+
+Finish DR since reached 0 DRC
+
+[DR] Elapsed real time: 0:00:02 
+[DR] Elapsed cpu  time: sys=0:00:01 usr=0:00:05 total=0:00:07
+[DR] Stage (MB): Used    0  Alloctr    0  Proc   98 
+[DR] Total (MB): Used   25  Alloctr   27  Proc 10386 
+
+DR finished with 0 violations
+
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+
+
+Total Wire Length =                    8796 micron
+Total Number of Contacts =             3919
+Total Number of Wires =                4876
+Total Number of PtConns =              162
+Total Number of Routed Wires =       4876
+Total Routed Wire Length =           8778 micron
+Total Number of Routed Contacts =       3919
+	Layer                 M1 :        818 micron
+	Layer                 M2 :       4183 micron
+	Layer                 M3 :       3040 micron
+	Layer                 M4 :        755 micron
+	Layer                 M5 :          0 micron
+	Layer                 M6 :          0 micron
+	Layer                 M7 :          0 micron
+	Layer                 M8 :          0 micron
+	Layer                 M9 :          0 micron
+	Layer               MRDL :          0 micron
+	Via            VIA34SQ_C :        212
+	Via       VIA34SQ_C(rot) :          2
+	Via            VIA34LG_C :         79
+	Via          VIA34SQ_2x1 :          3
+	Via     VIA34SQ(rot)_1x2 :          2
+	Via          VIA34SQ_4x1 :          1
+	Via            VIA23SQ_C :         22
+	Via       VIA23SQ_C(rot) :       1553
+	Via      VIA23BAR_C(rot) :          1
+	Via       VIA23LG_C(rot) :         47
+	Via   VIA23SQ_C(rot)_1x2 :         12
+	Via          VIA23SQ_2x1 :          2
+	Via     VIA23SQ(rot)_1x2 :          3
+	Via            VIA12SQ_C :        830
+	Via       VIA12SQ_C(rot) :         15
+	Via           VIA12BAR_C :        397
+	Via      VIA12BAR_C(rot) :         15
+	Via       VIA12LG_C(rot) :          5
+	Via             VIA12BAR :          6
+	Via        VIA12BAR(rot) :         27
+	Via        VIA12SQ_C_2x1 :        513
+	Via          VIA12SQ_2x1 :        155
+	Via     VIA12SQ(rot)_1x2 :         17
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate = 29.45% (1154 / 3919 vias)
+ 
+    Layer VIA1       = 57.07% (1130   / 1980    vias)
+        Weight 2     = 22.47% (445     vias)
+        Weight 1     = 34.60% (685     vias)
+        Un-optimized = 42.68% (845     vias)
+        Un-mapped    =  0.25% (5       vias)
+    Layer VIA2       =  1.10% (18     / 1640    vias)
+        Weight 2     =  0.06% (1       vias)
+        Weight 1     =  1.04% (17      vias)
+        Un-optimized = 96.04% (1575    vias)
+        Un-mapped    =  2.87% (47      vias)
+    Layer VIA3       =  2.01% (6      / 299     vias)
+        Weight 1     =  2.01% (6       vias)
+        Un-optimized = 71.57% (214     vias)
+        Un-mapped    = 26.42% (79      vias)
+ 
+  Total double via conversion rate    = 18.07% (708 / 3919 vias)
+ 
+    Layer VIA1       = 34.60% (685    / 1980    vias)
+    Layer VIA2       =  1.04% (17     / 1640    vias)
+    Layer VIA3       =  2.01% (6      / 299     vias)
+ 
+  The optimized via conversion rate based on total routed via count = 29.45% (1154 / 3919 vias)
+ 
+    Layer VIA1       = 57.07% (1130   / 1980    vias)
+        Weight 2     = 22.47% (445     vias)
+        Weight 1     = 34.60% (685     vias)
+        Un-optimized = 42.68% (845     vias)
+        Un-mapped    =  0.25% (5       vias)
+    Layer VIA2       =  1.10% (18     / 1640    vias)
+        Weight 2     =  0.06% (1       vias)
+        Weight 1     =  1.04% (17      vias)
+        Un-optimized = 96.04% (1575    vias)
+        Un-mapped    =  2.87% (47      vias)
+    Layer VIA3       =  2.01% (6      / 299     vias)
+        Weight 1     =  2.01% (6       vias)
+        Un-optimized = 71.57% (214     vias)
+        Un-mapped    = 26.42% (79      vias)
+ 
+
+Printing options for 'route.common.*'
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.threshold_noise_ratio                            :	 0.25                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :	 true                
+detail.antenna_fixing_preference                        :	 hop_layers          
+detail.force_max_number_iterations                      :	 false               
+detail.hop_layers_to_fix_antenna                        :	 true                
+detail.optimize_wire_via_effort_level                   :	 high                
+detail.timing_driven                                    :	 true                
+
+Printing options for 'route.auto_via_ladder.*'
+
+Information: RC layer preference is turned on for this design. (ZRT-613)
+[Dr init] Elapsed real time: 0:00:00 
+[Dr init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Dr init] Stage (MB): Used   19  Alloctr   19  Proc    0 
+[Dr init] Total (MB): Used   45  Alloctr   47  Proc 10386 
+
+Redundant via optimization will attempt to replace the following vias: 
+
+   VIA12SQ_C    -> VIA12BAR_C    VIA12BAR_C(r)
+
+   VIA12SQ_C    -> VIA12SQ_C_2x1    VIA12SQ_C_2x1(r) VIA12SQ_C_1x2    VIA12SQ_C_1x2(r)
+
+   VIA12SQ_C(r) -> VIA12BAR_C    VIA12BAR_C(r)
+
+   VIA12SQ_C(r) -> VIA12SQ_C_2x1    VIA12SQ_C_2x1(r) VIA12SQ_C_1x2    VIA12SQ_C_1x2(r)
+
+     VIA12SQ    ->   VIA12BAR      VIA12BAR(r)
+
+     VIA12SQ    -> VIA12SQ_2x1    VIA12SQ_2x1(r) VIA12SQ_1x2    VIA12SQ_1x2(r)
+
+     VIA12SQ(r) ->   VIA12BAR      VIA12BAR(r)
+
+     VIA12SQ(r) -> VIA12SQ_2x1    VIA12SQ_2x1(r) VIA12SQ_1x2    VIA12SQ_1x2(r)
+
+   VIA23SQ_C    -> VIA23BAR_C(r) VIA23BAR_C   
+
+   VIA23SQ_C    -> VIA23SQ_C_1x2(r) VIA23SQ_C_1x2    VIA23SQ_C_2x1(r) VIA23SQ_C_2x1   
+
+   VIA23SQ_C(r) -> VIA23BAR_C(r) VIA23BAR_C   
+
+   VIA23SQ_C(r) -> VIA23SQ_C_1x2(r) VIA23SQ_C_1x2    VIA23SQ_C_2x1(r) VIA23SQ_C_2x1   
+
+     VIA23SQ    ->   VIA23BAR      VIA23BAR(r)
+
+     VIA23SQ    -> VIA23SQ_1x2(r) VIA23SQ_1x2    VIA23SQ_2x1(r) VIA23SQ_2x1   
+
+     VIA23SQ(r) ->   VIA23BAR      VIA23BAR(r)
+
+     VIA23SQ(r) -> VIA23SQ_1x2(r) VIA23SQ_1x2    VIA23SQ_2x1(r) VIA23SQ_2x1   
+
+   VIA34SQ_C    -> VIA34BAR_C    VIA34BAR_C(r)
+
+   VIA34SQ_C    -> VIA34SQ_C_2x1    VIA34SQ_C_2x1(r) VIA34SQ_C_1x2    VIA34SQ_C_1x2(r)
+
+   VIA34SQ_C(r) -> VIA34BAR_C    VIA34BAR_C(r)
+
+   VIA34SQ_C(r) -> VIA34SQ_C_2x1    VIA34SQ_C_2x1(r) VIA34SQ_C_1x2    VIA34SQ_C_1x2(r)
+
+     VIA34SQ    ->   VIA34BAR      VIA34BAR(r)
+
+     VIA34SQ    -> VIA34SQ_2x1    VIA34SQ_2x1(r) VIA34SQ_1x2    VIA34SQ_1x2(r)
+
+     VIA34SQ(r) ->   VIA34BAR      VIA34BAR(r)
+
+     VIA34SQ(r) -> VIA34SQ_2x1    VIA34SQ_2x1(r) VIA34SQ_1x2    VIA34SQ_1x2(r)
+
+   VIA45SQ_C    -> VIA45BAR_C(r) VIA45BAR_C   
+
+   VIA45SQ_C    -> VIA45SQ_C_1x2(r) VIA45SQ_C_1x2    VIA45SQ_C_2x1(r) VIA45SQ_C_2x1   
+
+   VIA45SQ_C(r) -> VIA45BAR_C(r) VIA45BAR_C   
+
+   VIA45SQ_C(r) -> VIA45SQ_C_1x2(r) VIA45SQ_C_1x2    VIA45SQ_C_2x1(r) VIA45SQ_C_2x1   
+
+     VIA45SQ    ->   VIA45BAR      VIA45BAR(r)
+
+     VIA45SQ    -> VIA45SQ_1x2(r) VIA45SQ_1x2    VIA45SQ_2x1(r) VIA45SQ_2x1   
+
+     VIA45SQ(r) ->   VIA45BAR      VIA45BAR(r)
+
+     VIA45SQ(r) -> VIA45SQ_1x2(r) VIA45SQ_1x2    VIA45SQ_2x1(r) VIA45SQ_2x1   
+
+   VIA56SQ_C    -> VIA56BAR_C    VIA56BAR_C(r)
+
+   VIA56SQ_C    -> VIA56SQ_C_2x1    VIA56SQ_C_2x1(r) VIA56SQ_C_1x2    VIA56SQ_C_1x2(r)
+
+   VIA56SQ_C(r) -> VIA56BAR_C    VIA56BAR_C(r)
+
+   VIA56SQ_C(r) -> VIA56SQ_C_2x1    VIA56SQ_C_2x1(r) VIA56SQ_C_1x2    VIA56SQ_C_1x2(r)
+
+     VIA56SQ    ->   VIA56BAR      VIA56BAR(r)
+
+     VIA56SQ    -> VIA56SQ_2x1    VIA56SQ_2x1(r) VIA56SQ_1x2    VIA56SQ_1x2(r)
+
+     VIA56SQ(r) ->   VIA56BAR      VIA56BAR(r)
+
+     VIA56SQ(r) -> VIA56SQ_2x1    VIA56SQ_2x1(r) VIA56SQ_1x2    VIA56SQ_1x2(r)
+
+
+
+	There were 0 out of 1871 pins with no spots.
+
+[Technology Processing] Elapsed real time: 0:00:00 
+[Technology Processing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Technology Processing] Stage (MB): Used   24  Alloctr   24  Proc    0 
+[Technology Processing] Total (MB): Used   50  Alloctr   52  Proc 10386 
+
+Begin Redundant via insertion ...
+
+Routed	1/2 Partitions, Violations =	3
+Routed	2/2 Partitions, Violations =	3
+
+RedundantVia finished with 3 violations
+
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	3
+	Same net spacing : 3
+
+
+Total Wire Length =                    8769 micron
+Total Number of Contacts =             3919
+Total Number of Wires =                4926
+Total Number of PtConns =              369
+Total Number of Routed Wires =       4926
+Total Routed Wire Length =           8752 micron
+Total Number of Routed Contacts =       3919
+	Layer                 M1 :        811 micron
+	Layer                 M2 :       4166 micron
+	Layer                 M3 :       3037 micron
+	Layer                 M4 :        755 micron
+	Layer                 M5 :          0 micron
+	Layer                 M6 :          0 micron
+	Layer                 M7 :          0 micron
+	Layer                 M8 :          0 micron
+	Layer                 M9 :          0 micron
+	Layer               MRDL :          0 micron
+	Via           VIA34BAR_C :        187
+	Via      VIA34BAR_C(rot) :          6
+	Via            VIA34LG_C :         79
+	Via        VIA34SQ_C_2x1 :         20
+	Via   VIA34SQ_C(rot)_1x2 :          1
+	Via          VIA34SQ_2x1 :          3
+	Via     VIA34SQ(rot)_1x2 :          2
+	Via          VIA34SQ_4x1 :          1
+	Via           VIA23BAR_C :        250
+	Via      VIA23BAR_C(rot) :       1265
+	Via       VIA23LG_C(rot) :         47
+	Via        VIA23SQ_C_2x1 :          2
+	Via   VIA23SQ_C(rot)_1x2 :         66
+	Via   VIA23SQ_C(rot)_2x1 :          4
+	Via        VIA23SQ_C_1x2 :          1
+	Via          VIA23SQ_2x1 :          2
+	Via     VIA23SQ(rot)_1x2 :          3
+	Via            VIA12SQ_C :         10
+	Via       VIA12SQ_C(rot) :          1
+	Via           VIA12BAR_C :       1158
+	Via      VIA12BAR_C(rot) :         81
+	Via       VIA12LG_C(rot) :          5
+	Via             VIA12BAR :          6
+	Via        VIA12BAR(rot) :         27
+	Via        VIA12SQ_C_2x1 :        516
+	Via   VIA12SQ_C(rot)_1x2 :          3
+	Via        VIA12SQ_C_1x2 :          1
+	Via          VIA12SQ_2x1 :        155
+	Via     VIA12SQ(rot)_1x2 :         17
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate = 96.38% (3777 / 3919 vias)
+ 
+    Layer VIA1       = 99.19% (1964   / 1980    vias)
+        Weight 2     = 64.24% (1272    vias)
+        Weight 1     = 34.95% (692     vias)
+        Un-optimized =  0.56% (11      vias)
+        Un-mapped    =  0.25% (5       vias)
+    Layer VIA2       = 97.13% (1593   / 1640    vias)
+        Weight 2     = 92.38% (1515    vias)
+        Weight 1     =  4.76% (78      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    =  2.87% (47      vias)
+    Layer VIA3       = 73.58% (220    / 299     vias)
+        Weight 2     = 64.55% (193     vias)
+        Weight 1     =  9.03% (27      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.42% (79      vias)
+ 
+  Total double via conversion rate    = 20.34% (797 / 3919 vias)
+ 
+    Layer VIA1       = 34.95% (692    / 1980    vias)
+    Layer VIA2       =  4.76% (78     / 1640    vias)
+    Layer VIA3       =  9.03% (27     / 299     vias)
+ 
+  The optimized via conversion rate based on total routed via count = 96.38% (3777 / 3919 vias)
+ 
+    Layer VIA1       = 99.19% (1964   / 1980    vias)
+        Weight 2     = 64.24% (1272    vias)
+        Weight 1     = 34.95% (692     vias)
+        Un-optimized =  0.56% (11      vias)
+        Un-mapped    =  0.25% (5       vias)
+    Layer VIA2       = 97.13% (1593   / 1640    vias)
+        Weight 2     = 92.38% (1515    vias)
+        Weight 1     =  4.76% (78      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    =  2.87% (47      vias)
+    Layer VIA3       = 73.58% (220    / 299     vias)
+        Weight 2     = 64.55% (193     vias)
+        Weight 1     =  9.03% (27      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.42% (79      vias)
+ 
+
+[RedundantVia] Elapsed real time: 0:00:00 
+[RedundantVia] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[RedundantVia] Stage (MB): Used   81  Alloctr   81  Proc    0 
+[RedundantVia] Total (MB): Used  107  Alloctr  109  Proc 10386 
+
+Begin DRC fixing ...
+
+[Dr init] Elapsed real time: 0:00:03 
+[Dr init] Elapsed cpu  time: sys=0:00:02 usr=0:00:06 total=0:00:09
+[Dr init] Stage (MB): Used   81  Alloctr   82  Proc   98 
+[Dr init] Total (MB): Used  107  Alloctr  109  Proc 10386 
+Total number of nets = 538, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Information: Using 16 threads for routing. (ZRT-444)
+*****Start reporting antenna related parameters*****
+  Antenna/diode mode:
+    Antenna mode 4; diode mode 2
+      Metal lay (M1)0; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA1)1; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M2)1; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA2)2; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M3)2; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA3)3; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M4)3; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA4)4; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M5)4; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA5)5; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M6)5; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA6)6; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M7)6; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA7)7; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M8)7; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 400.000 40000.000 0.000)
+      Cut lay (VIA8)8; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 200.000 1000.000 0.000)
+      Metal lay (M9)8; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.060 0.000 8000.000 50000.000 0.000)
+      Cut lay (VIARDL)9; maxRatio 20.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.000 0.000 1.000 0.000 0.000)
+      Metal lay (MRDL)9; maxRatio 1000.000 maxPRatio 2147483648.000 maxNRatio 2147483648.000; vector (0.000 0.000 1.000 0.000 0.000)
+  Top lay antenna ratio fix threshold == -1
+  Antenna max pin count threshold == -1
+  Check PG net == false
+  MergeGate == true
+  Break antenna to port mode == float
+  Break antenna to macro pin mode == normal
+*****End reporting antenna related parameters*****
+Warning: Skipping antenna analysis for net clk. The pin clk on cell cisc does not have enough gate area information. (ZRT-311)
+Warning: Skipping antenna analysis for net reset. The pin reset on cell cisc does not have enough gate area information. (ZRT-311)
+Skipping antenna analysis for 2 nets as they don't have enough gate area info.
+Region based early termination has 20 candidate regions.
+Start DR iteration 1: non-uniform partition
+Routed	1/3 Partitions, Violations =	2
+Routed	2/3 Partitions, Violations =	1
+Routed	3/3 Partitions, Violations =	0
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+	@@@@ Total number of instance ports with antenna violations =	0
+
+
+[Iter 1] Elapsed real time: 0:00:03 
+[Iter 1] Elapsed cpu  time: sys=0:00:02 usr=0:00:07 total=0:00:10
+[Iter 1] Stage (MB): Used  138  Alloctr  139  Proc  116 
+[Iter 1] Total (MB): Used  164  Alloctr  166  Proc 10404 
+
+End DR iteration 1 with 3 parts
+
+	@@@@ Total nets not meeting constraints =	0
+
+Finish DR since reached 0 DRC
+
+[DR] Elapsed real time: 0:00:03 
+[DR] Elapsed cpu  time: sys=0:00:02 usr=0:00:07 total=0:00:10
+[DR] Stage (MB): Used   62  Alloctr   62  Proc  116 
+[DR] Total (MB): Used   87  Alloctr   90  Proc 10404 
+[DR: Done] Elapsed real time: 0:00:03 
+[DR: Done] Elapsed cpu  time: sys=0:00:02 usr=0:00:07 total=0:00:10
+[DR: Done] Stage (MB): Used    5  Alloctr    5  Proc  116 
+[DR: Done] Total (MB): Used   30  Alloctr   33  Proc 10404 
+
+DR finished with 0 open nets, of which 0 are frozen
+
+DR finished with 0 violations and 0 instance ports antenna violations
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+
+
+
+Total Wire Length =                    8769 micron
+Total Number of Contacts =             3919
+Total Number of Wires =                4927
+Total Number of PtConns =              369
+Total Number of Routed Wires =       4927
+Total Routed Wire Length =           8752 micron
+Total Number of Routed Contacts =       3919
+	Layer                 M1 :        811 micron
+	Layer                 M2 :       4166 micron
+	Layer                 M3 :       3037 micron
+	Layer                 M4 :        755 micron
+	Layer                 M5 :          0 micron
+	Layer                 M6 :          0 micron
+	Layer                 M7 :          0 micron
+	Layer                 M8 :          0 micron
+	Layer                 M9 :          0 micron
+	Layer               MRDL :          0 micron
+	Via           VIA34BAR_C :        187
+	Via      VIA34BAR_C(rot) :          6
+	Via            VIA34LG_C :         79
+	Via        VIA34SQ_C_2x1 :         20
+	Via   VIA34SQ_C(rot)_1x2 :          1
+	Via          VIA34SQ_2x1 :          3
+	Via     VIA34SQ(rot)_1x2 :          2
+	Via          VIA34SQ_4x1 :          1
+	Via           VIA23BAR_C :        250
+	Via      VIA23BAR_C(rot) :       1265
+	Via       VIA23LG_C(rot) :         47
+	Via        VIA23SQ_C_2x1 :          2
+	Via   VIA23SQ_C(rot)_1x2 :         66
+	Via   VIA23SQ_C(rot)_2x1 :          4
+	Via        VIA23SQ_C_1x2 :          1
+	Via          VIA23SQ_2x1 :          2
+	Via     VIA23SQ(rot)_1x2 :          3
+	Via            VIA12SQ_C :         10
+	Via       VIA12SQ_C(rot) :          1
+	Via           VIA12BAR_C :       1158
+	Via      VIA12BAR_C(rot) :         81
+	Via       VIA12LG_C(rot) :          5
+	Via             VIA12BAR :          6
+	Via        VIA12BAR(rot) :         27
+	Via        VIA12SQ_C_2x1 :        516
+	Via   VIA12SQ_C(rot)_1x2 :          3
+	Via        VIA12SQ_C_1x2 :          1
+	Via          VIA12SQ_2x1 :        155
+	Via     VIA12SQ(rot)_1x2 :         17
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate = 96.38% (3777 / 3919 vias)
+ 
+    Layer VIA1       = 99.19% (1964   / 1980    vias)
+        Weight 2     = 64.24% (1272    vias)
+        Weight 1     = 34.95% (692     vias)
+        Un-optimized =  0.56% (11      vias)
+        Un-mapped    =  0.25% (5       vias)
+    Layer VIA2       = 97.13% (1593   / 1640    vias)
+        Weight 2     = 92.38% (1515    vias)
+        Weight 1     =  4.76% (78      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    =  2.87% (47      vias)
+    Layer VIA3       = 73.58% (220    / 299     vias)
+        Weight 2     = 64.55% (193     vias)
+        Weight 1     =  9.03% (27      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.42% (79      vias)
+ 
+  Total double via conversion rate    = 20.34% (797 / 3919 vias)
+ 
+    Layer VIA1       = 34.95% (692    / 1980    vias)
+    Layer VIA2       =  4.76% (78     / 1640    vias)
+    Layer VIA3       =  9.03% (27     / 299     vias)
+ 
+  The optimized via conversion rate based on total routed via count = 96.38% (3777 / 3919 vias)
+ 
+    Layer VIA1       = 99.19% (1964   / 1980    vias)
+        Weight 2     = 64.24% (1272    vias)
+        Weight 1     = 34.95% (692     vias)
+        Un-optimized =  0.56% (11      vias)
+        Un-mapped    =  0.25% (5       vias)
+    Layer VIA2       = 97.13% (1593   / 1640    vias)
+        Weight 2     = 92.38% (1515    vias)
+        Weight 1     =  4.76% (78      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    =  2.87% (47      vias)
+    Layer VIA3       = 73.58% (220    / 299     vias)
+        Weight 2     = 64.55% (193     vias)
+        Weight 1     =  9.03% (27      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.42% (79      vias)
+ 
+
+Total number of nets = 538
+0 open nets, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = 0
+Information: Routes in non-preferred voltage areas = 0 (ZRT-559)
+
+Topology ECO not run, no qualifying violations or in frozen nets.
+Updating the database ...
+Information: Extraction observers are detached as design net change threshold is reached.
+Information: Ending 'route_auto' (FLW-8001)
+Information: Time: 2026-05-01 19:06:57 / Session: 0.00 hr / Command: 0.00 hr / Memory: 2129 MB (FLW-8100)
+END_CMD: route_auto            CPU:     36 s ( 0.01 hr) ELAPSE:     10 s ( 0.00 hr) MEM-PEAK:  2129 Mb Fri May  1 19:06:57 2026

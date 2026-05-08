@@ -1,0 +1,840 @@
+START_CMD: report_timing       CPU:     16 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:  1085 Mb Fri May  1 19:06:53 2026
+SI analysis is not enabled, so delta delays are unavailable.
+Warning: Scenario func_0p78v_bc is not configured for setup analysis: skipping. (UIC-058)
+Warning: Scenario func_0p85v_bc is not configured for setup analysis: skipping. (UIC-058)
+Warning: Scenario func_1p05v_bc is not configured for setup analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by group
+        -input_pins
+        -nets
+        -transition_time
+        -capacitance
+        -crosstalk_delta
+        -attributes
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:53 2026
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: mem1/mem_data2_reg[1] (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[1] (rising edge-triggered flip-flop clocked by P_CLK)
+  Mode: func
+  Corner: 0p78v
+  Scenario: func_0p78v
+  Path Group: P_CLK
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.201504      0.901504
+
+  mem1/mem_data2_reg[1]/CLK (DFFARX1_RVT)                                0.063782                  0.000000      0.901504 r    s, n
+  mem1/mem_data2_reg[1]/Q (DFFARX1_RVT)                                  0.058937                  0.213413      1.114917 r    s, n
+  n700 (net)                                        2      3.491115
+  ZBUF_61_inst_1964/A (NBUFFX4_HVT)                                      0.058937                  0.000019      1.114936 r
+  ZBUF_61_inst_1964/Y (NBUFFX4_HVT)                                      0.053577                  0.099487      1.214424 r
+  mem_data2[1] (net)                                4      8.556774
+  U539/A1 (MUX21X1_HVT)                                                  0.053577                  0.000401      1.214824 r
+  U539/Y (MUX21X1_HVT)                                                   0.101681                  0.235939      1.450763 r
+  n263 (net)                                        1      0.858289
+  top_mc1/ir1/ir_out_reg[1]/D (DFFARX1_RVT)                              0.101681                  0.000000      1.450763 r    s, n
+  data arrival time                                                                                              1.450763
+
+  clock P_CLK (rise edge)                                                                          1.400000      1.400000
+  clock network delay (propagated)                                                                 0.161140      1.561140
+  clock reconvergence pessimism                                                                    0.002333      1.563473
+  top_mc1/ir1/ir_out_reg[1]/CLK (DFFARX1_RVT)                            0.029221                  0.000000      1.563473 r    s, n
+  clock uncertainty                                                                               -0.030000      1.533473
+  library setup time                                                                              -0.078338      1.455135
+  data required time                                                                                             1.455129
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             1.455129
+  data arrival time                                                                                             -1.450763
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.004366
+
+
+
+  Startpoint: top_mc1/state1/state_out_reg[0] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem1/xn1_reg[3] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 0p78v
+  Scenario: func_0p78v
+  Path Group: N_CLK
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.165666      0.165666
+
+  top_mc1/state1/state_out_reg[0]/CLK (DFFARX1_LVT)                      0.031490                  0.000000      0.165666 r    s, n
+  top_mc1/state1/state_out_reg[0]/Q (DFFARX1_LVT)                        0.039806                  0.119610      0.285276 r    s, n
+  top_mc1/sig_state_out[0] (net)                    4      3.299742
+  U713/A1 (OR2X2_LVT)                                                    0.039806                  0.000019      0.285295 r
+  U713/Y (OR2X2_LVT)                                                     0.038509                  0.058193      0.343488 r
+  n277 (net)                                        5      7.156375
+  U335/S0 (MUX21X2_LVT)                                                  0.038509                  0.000057      0.343546 r
+  U335/Y (MUX21X2_LVT)                                                   0.038948                  0.068340      0.411886 f
+  n388 (net)                                        1      3.685101
+  U441/A2 (AND3X4_LVT)                                                   0.038948                  0.000095      0.411981 f
+  U441/Y (AND3X4_LVT)                                                    0.049248                  0.081253      0.493234 f
+  n472 (net)                                       10      9.051870
+  ctmTdsLR_1_2201/A1 (AND3X4_LVT)                                        0.049248                  0.000114      0.493349 f
+  ctmTdsLR_1_2201/Y (AND3X4_LVT)                                         0.052414                  0.085220      0.578569 f
+  n544 (net)                                       11     11.183105
+  U385/A1 (NAND2X0_LVT)                                                  0.052414                  0.000381      0.578951 f
+  U385/Y (NAND2X0_LVT)                                                   0.039368                  0.041924      0.620874 r
+  n292 (net)                                        1      0.847379
+  U386/A1 (AND2X4_RVT)                                                   0.039368                  0.000000      0.620874 r
+  U386/Y (AND2X4_RVT)                                                    0.059528                  0.096321      0.717195 r
+  n310 (net)                                        8      9.718873
+  U419/A3 (AO22X1_RVT)                                                   0.059528                  0.000324      0.717519 r
+  U419/Y (AO22X1_RVT)                                                    0.043869                  0.077171      0.794691 r
+  n232 (net)                                        1      1.417404
+  mem1/xn1_reg[3]/D (DFFX1_RVT)                                          0.043869                  0.000019      0.794710 r    s, n
+  data arrival time                                                                                              0.794710
+
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.177720      0.877720
+  clock reconvergence pessimism                                                                    0.002333      0.880053
+  mem1/xn1_reg[3]/CLK (DFFX1_RVT)                                        0.033703                  0.000000      0.880053 r    s, n
+  clock uncertainty                                                                               -0.030000      0.850053
+  library setup time                                                                              -0.054569      0.795484
+  data required time                                                                                             0.795478
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.795478
+  data arrival time                                                                                             -0.794710
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.000768
+
+
+
+  Startpoint: reset (input port clocked by N_CLK)
+  Endpoint: mem1/one_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 0p78v
+  Scenario: func_0p78v
+  Path Group: INPUTS
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.164881      0.864881
+  input external delay                                                                             0.310000      1.174881 r
+  reset (in)                                                             0.000000                  0.000000      1.174881 r
+  reset (net)                                       1      1.563030
+  BUFT_RR_2/A (NBUFFX2_HVT)                                              0.000038                  0.000019      1.174901 r
+  BUFT_RR_2/Y (NBUFFX2_HVT)                                              0.087261                  0.111961      1.286862 r
+  aps_rename_1_ (net)                               2      7.179237
+  U285/A (INVX8_HVT)                                                     0.087261                  0.000076      1.286938 r
+  U285/Y (INVX8_HVT)                                                     0.152893                  0.137196      1.424134 f
+  n571 (net)                                       29     45.225895
+  ctmTdsLR_2_2224/A2 (NAND2X0_RVT)                                       0.152378                  0.003147      1.427281 f
+  ctmTdsLR_2_2224/Y (NAND2X0_RVT)                                        0.100651                  0.113125      1.540406 r
+  tmp_net36 (net)                                   1      1.383329
+  ctmTdsLR_1_2223/A (INVX1_RVT)                                          0.100651                  0.000019      1.540425 r
+  ctmTdsLR_1_2223/Y (INVX1_RVT)                                          0.055733                  0.031910      1.572335 f
+  n654 (net)                                        2      1.571232
+  U431/A2 (NAND2X0_RVT)                                                  0.055733                  0.000000      1.572335 f
+  U431/Y (NAND2X0_RVT)                                                   0.059700                  0.065670      1.638005 r
+  n606 (net)                                        1      1.120709
+  U344/A3 (OA22X1_RVT)                                                   0.059700                  0.000019      1.638024 r
+  U344/Y (OA22X1_RVT)                                                    0.048561                  0.089512      1.727536 r
+  n286 (net)                                        2      1.873881
+  U336/A2 (OR2X1_RVT)                                                    0.048561                  0.000000      1.727536 r
+  U336/Y (OR2X1_RVT)                                                     0.049801                  0.071430      1.798966 r
+  n600 (net)                                        3      2.655971
+  ctmTdsLR_2_2261/A2 (NAND2X0_RVT)                                       0.049801                  0.000019      1.798985 r
+  ctmTdsLR_2_2261/Y (NAND2X0_RVT)                                        0.047932                  0.044193      1.843178 f
+  tmp_net59 (net)                                   1      0.926214
+  ctmTdsLR_1_2260/A (INVX0_LVT)                                          0.047932                  0.000000      1.843178 f
+  ctmTdsLR_1_2260/Y (INVX0_LVT)                                          0.108967                  0.088425      1.931603 r
+  n588 (net)                                        7     10.066699
+  U411/A3 (AO22X1_RVT)                                                   0.108967                  0.000610      1.932213 r
+  U411/Y (AO22X1_RVT)                                                    0.051994                  0.092926      2.025139 r
+  n207 (net)                                        1      2.302522
+  mem1/one_reg[4]/D (DFFX1_RVT)                                          0.051994                  0.000038      2.025177 r    s, n
+  data arrival time                                                                                              2.025177
+
+  clock N_CLK (rise edge)                                                                          2.100000      2.100000
+  clock network delay (propagated)                                                                 0.192158      2.292158
+  clock reconvergence pessimism                                                                    0.003719      2.295877
+  mem1/one_reg[4]/CLK (DFFX1_RVT)                                        0.055485                  0.000000      2.295877 r    s, n
+  clock uncertainty                                                                               -0.030000      2.265877
+  library setup time                                                                              -0.055283      2.210594
+  data required time                                                                                             2.210586
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             2.210586
+  data arrival time                                                                                             -2.025177
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.185408
+
+
+
+  Startpoint: top_mc1/state1/state_out_reg[0] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_in[6] (output port clocked by P_CLK)
+  Mode: func
+  Corner: 0p78v
+  Scenario: func_0p78v
+  Path Group: OUTPUTS
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.165666      0.165666
+
+  top_mc1/state1/state_out_reg[0]/CLK (DFFARX1_LVT)                      0.031490                  0.000000      0.165666 r    s, n
+  top_mc1/state1/state_out_reg[0]/Q (DFFARX1_LVT)                        0.038548                  0.119514      0.285181 f    s, n
+  top_mc1/sig_state_out[0] (net)                    4      3.279136
+  U713/A1 (OR2X2_LVT)                                                    0.038548                  0.000019      0.285200 f
+  U713/Y (OR2X2_LVT)                                                     0.037498                  0.058575      0.343774 f
+  n277 (net)                                        5      7.079962
+  U291/A2 (OR2X1_LVT)                                                    0.037498                  0.000038      0.343813 f
+  U291/Y (OR2X1_LVT)                                                     0.025368                  0.040340      0.384153 f
+  n275 (net)                                        2      1.862174
+  U317/A2 (OR2X1_RVT)                                                    0.025368                  0.000019      0.384172 f
+  U317/Y (OR2X1_RVT)                                                     0.033970                  0.060120      0.444292 f
+  n322 (net)                                        2      2.005101
+  U321/A2 (AND2X4_LVT)                                                   0.033970                  0.000019      0.444311 f
+  U321/Y (AND2X4_LVT)                                                    0.046425                  0.068016      0.512327 f
+  n524 (net)                                        5     10.024356
+  U323/A (INVX4_RVT)                                                     0.046425                  0.000210      0.512537 f
+  U323/Y (INVX4_RVT)                                                     0.059071                  0.055866      0.568403 r
+  n578 (net)                                       20     18.949579
+  U330/A1 (AND2X1_HVT)                                                   0.059071                  0.000229      0.568632 r
+  U330/Y (AND2X1_HVT)                                                    0.102615                  0.183086      0.751718 r
+  mem_data_in[6] (net)                              1      4.678219
+  mem_data_in[6] (out)                                                   0.102615                  0.000153      0.751871 r
+  data arrival time                                                                                              0.751871
+
+  clock P_CLK (rise edge)                                                                          1.400000      1.400000
+  clock network delay (propagated)                                                                 0.111682      1.511682
+  clock reconvergence pessimism                                                                    0.002333      1.514015
+  clock uncertainty                                                                               -0.030000      1.484015
+  output external delay                                                                           -0.510000      0.974015
+  data required time                                                                                             0.974007
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.974007
+  data arrival time                                                                                             -0.751871
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.222136
+
+
+
+  Startpoint: mem1/mem_data2_reg[7] (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[7] (rising edge-triggered flip-flop clocked by P_CLK)
+  Mode: func
+  Corner: 0p85v
+  Scenario: func_0p85v
+  Path Group: P_CLK
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.171117      0.871117
+
+  mem1/mem_data2_reg[7]/CLK (DFFARX1_RVT)                                0.032234                  0.000000      0.871117 r    s, n
+  mem1/mem_data2_reg[7]/Q (DFFARX1_RVT)                                  0.031624                  0.151978      1.023094 r    s, n
+  n584 (net)                                        1      0.956356
+  U635/A (NBUFFX4_HVT)                                                   0.031624                  0.000000      1.023094 r
+  U635/Y (NBUFFX4_HVT)                                                   0.053520                  0.080147      1.103241 r
+  mem_data2[7] (net)                                5     14.139280
+  U657/A1 (MUX21X1_HVT)                                                  0.053520                  0.001011      1.104252 r
+  U657/Y (MUX21X1_HVT)                                                   0.082340                  0.186844      1.291096 r
+  n265 (net)                                        1      2.167047
+  top_mc1/ir1/ir_out_reg[7]/D (DFFARX1_LVT)                              0.082340                  0.000038      1.291134 r    s, n
+  data arrival time                                                                                              1.291134
+
+  clock P_CLK (rise edge)                                                                          1.400000      1.400000
+  clock network delay (propagated)                                                                 0.109676      1.509676
+  clock reconvergence pessimism                                                                    0.001950      1.511626
+  top_mc1/ir1/ir_out_reg[7]/CLK (DFFARX1_LVT)                            0.026875                  0.000000      1.511626 r    s, n
+  clock uncertainty                                                                               -0.030000      1.481626
+  library setup time                                                                              -0.032296      1.449330
+  data required time                                                                                             1.449325
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             1.449325
+  data arrival time                                                                                             -1.291134
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.158190
+
+
+
+  Startpoint: top_mc1/state1/state_out_reg[0] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem1/mem_data2_reg[7] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 0p85v
+  Scenario: func_0p85v
+  Path Group: N_CLK
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.156067      0.156067
+
+  top_mc1/state1/state_out_reg[0]/CLK (DFFARX1_LVT)                      0.027351                  0.000000      0.156067 r    s, n
+  top_mc1/state1/state_out_reg[0]/Q (DFFARX1_LVT)                        0.035534                  0.105686      0.261754 r    s, n
+  top_mc1/sig_state_out[0] (net)                    4      3.308159
+  U516/A1 (NOR2X0_LVT)                                                   0.035534                  0.000019      0.261773 r
+  U516/Y (NOR2X0_LVT)                                                    0.030479                  0.057850      0.319623 f
+  n614 (net)                                        4      3.566884
+  U684/A3 (AO22X1_LVT)                                                   0.030479                  0.000038      0.319661 f
+  U684/Y (AO22X1_LVT)                                                    0.031719                  0.041466      0.361127 f
+  n621 (net)                                        3      2.828981
+  U720/A1 (AND2X1_LVT)                                                   0.031719                  0.000000      0.361127 f
+  U720/Y (AND2X1_LVT)                                                    0.028915                  0.043716      0.404843 f
+  n435 (net)                                        4      3.036585
+  U355/A2 (AND2X1_RVT)                                                   0.028915                  0.000038      0.404881 f
+  U355/Y (AND2X1_RVT)                                                    0.046310                  0.069504      0.474385 f
+  n468 (net)                                        4      4.249142
+  U356/A2 (AND2X1_LVT)                                                   0.046310                  0.000076      0.474461 f
+  U356/Y (AND2X1_LVT)                                                    0.070286                  0.078926      0.553387 f
+  n540 (net)                                        7     10.042650
+  U668/A1 (NAND3X0_LVT)                                                  0.070286                  0.000267      0.553654 f
+  U668/Y (NAND3X0_LVT)                                                   0.052872                  0.047951      0.601605 r
+  n541 (net)                                        1      2.078647
+  ctmTdsLR_2_2246/A1 (NAND3X0_RVT)                                       0.052872                  0.000038      0.601643 r
+  ctmTdsLR_2_2246/Y (NAND3X0_RVT)                                        0.058308                  0.044193      0.645836 f
+  tmp_net50 (net)                                   1      0.875396
+  ctmTdsLR_1_2245/A (INVX0_LVT)                                          0.058308                  0.000000      0.645836 f
+  ctmTdsLR_1_2245/Y (INVX0_LVT)                                          0.036945                  0.030518      0.676354 r
+  n675 (net)                                        1      1.400664
+  U723/A1 (NAND4X0_LVT)                                                  0.036945                  0.000019      0.676373 r
+  U723/Y (NAND4X0_LVT)                                                   0.049801                  0.028954      0.705327 f
+  n180 (net)                                        1      0.832978
+  mem1/mem_data2_reg[7]/D (DFFARX1_RVT)                                  0.049801                  0.000000      0.705327 f    s, n
+  data arrival time                                                                                              0.705327
+
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.165653      0.865653
+  clock reconvergence pessimism                                                                    0.001950      0.867603
+  mem1/mem_data2_reg[7]/CLK (DFFARX1_RVT)                                0.029354                  0.000000      0.867603 r    s, n
+  clock uncertainty                                                                               -0.030000      0.837603
+  library setup time                                                                              -0.046132      0.791471
+  data required time                                                                                             0.791465
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.791465
+  data arrival time                                                                                             -0.705327
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.086138
+
+
+
+  Startpoint: reset (input port clocked by N_CLK)
+  Endpoint: mem1/one_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 0p85v
+  Scenario: func_0p85v
+  Path Group: INPUTS
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.154458      0.854458
+  input external delay                                                                             0.310000      1.164458 r
+  reset (in)                                                             0.000000                  0.000000      1.164458 r
+  reset (net)                                       1      1.588135
+  BUFT_RR_2/A (NBUFFX2_HVT)                                              0.000038                  0.000019      1.164477 r
+  BUFT_RR_2/Y (NBUFFX2_HVT)                                              0.063934                  0.083599      1.248076 r
+  aps_rename_1_ (net)                               2      7.226864
+  U285/A (INVX8_HVT)                                                     0.063934                  0.000095      1.248171 r
+  U285/Y (INVX8_HVT)                                                     0.115032                  0.101547      1.349718 f
+  n571 (net)                                       29     45.492138
+  ctmTdsLR_2_2224/A2 (NAND2X0_RVT)                                       0.114937                  0.002899      1.352618 f
+  ctmTdsLR_2_2224/Y (NAND2X0_RVT)                                        0.078659                  0.084953      1.437571 r
+  tmp_net36 (net)                                   1      1.392167
+  ctmTdsLR_1_2223/A (INVX1_RVT)                                          0.078659                  0.000019      1.437590 r
+  ctmTdsLR_1_2223/Y (INVX1_RVT)                                          0.045128                  0.026112      1.463701 f
+  n654 (net)                                        2      1.572810
+  U546/A1 (NAND2X0_RVT)                                                  0.045128                  0.000000      1.463701 f
+  U546/Y (NAND2X0_RVT)                                                   0.041618                  0.046310      1.510012 r
+  n591 (net)                                        1      0.906208
+  ctmTdsLR_2_2240/A3 (OA22X1_RVT)                                        0.041618                  0.000000      1.510012 r
+  ctmTdsLR_2_2240/Y (OA22X1_RVT)                                         0.038166                  0.070419      1.580431 r
+  tmp_net47 (net)                                   1      1.633507
+  ctmTdsLR_1_2239/A (INVX2_RVT)                                          0.038166                  0.000000      1.580431 r
+  ctmTdsLR_1_2239/Y (INVX2_RVT)                                          0.038071                  0.031891      1.612322 f
+  n613 (net)                                        6      5.815753
+  U295/A1 (NAND2X0_LVT)                                                  0.038071                  0.000000      1.612322 f
+  U295/Y (NAND2X0_LVT)                                                   0.039921                  0.040035      1.652357 r
+  n598 (net)                                        2      1.605466
+  ctmTdsLR_2_2261/A1 (NAND2X0_RVT)                                       0.039921                  0.000000      1.652357 r
+  ctmTdsLR_2_2261/Y (NAND2X0_RVT)                                        0.042114                  0.034275      1.686632 f
+  tmp_net59 (net)                                   1      0.934035
+  ctmTdsLR_1_2260/A (INVX0_LVT)                                          0.042114                  0.000000      1.686632 f
+  ctmTdsLR_1_2260/Y (INVX0_LVT)                                          0.093632                  0.075836      1.762469 r
+  n588 (net)                                        7     10.054064
+  U411/A3 (AO22X1_RVT)                                                   0.093632                  0.000610      1.763079 r
+  U411/Y (AO22X1_RVT)                                                    0.043678                  0.076084      1.839163 r
+  n207 (net)                                        1      2.302923
+  mem1/one_reg[4]/D (DFFX1_RVT)                                          0.043678                  0.000038      1.839201 r    s, n
+  data arrival time                                                                                              1.839201
+
+  clock N_CLK (rise edge)                                                                          2.100000      2.100000
+  clock network delay (propagated)                                                                 0.178813      2.278813
+  clock reconvergence pessimism                                                                    0.003061      2.281874
+  mem1/one_reg[4]/CLK (DFFX1_RVT)                                        0.047226                  0.000000      2.281874 r    s, n
+  clock uncertainty                                                                               -0.030000      2.251874
+  library setup time                                                                              -0.043902      2.207972
+  data required time                                                                                             2.207963
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             2.207963
+  data arrival time                                                                                             -1.839201
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.368762
+
+
+
+  Startpoint: top_mc1/state1/state_out_reg[0] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_in[6] (output port clocked by P_CLK)
+  Mode: func
+  Corner: 0p85v
+  Scenario: func_0p85v
+  Path Group: OUTPUTS
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.156067      0.156067
+
+  top_mc1/state1/state_out_reg[0]/CLK (DFFARX1_LVT)                      0.027351                  0.000000      0.156067 r    s, n
+  top_mc1/state1/state_out_reg[0]/Q (DFFARX1_LVT)                        0.035534                  0.106411      0.262478 f    s, n
+  top_mc1/sig_state_out[0] (net)                    4      3.282173
+  U713/A1 (OR2X2_LVT)                                                    0.035534                  0.000019      0.262498 f
+  U713/Y (OR2X2_LVT)                                                     0.034294                  0.051117      0.313614 f
+  n277 (net)                                        5      7.088613
+  U291/A2 (OR2X1_LVT)                                                    0.034294                  0.000038      0.313653 f
+  U291/Y (OR2X1_LVT)                                                     0.023212                  0.035419      0.349072 f
+  n275 (net)                                        2      1.863263
+  U317/A2 (OR2X1_RVT)                                                    0.023212                  0.000019      0.349091 f
+  U317/Y (OR2X1_RVT)                                                     0.029125                  0.049572      0.398663 f
+  n322 (net)                                        2      2.012803
+  U321/A2 (AND2X4_LVT)                                                   0.029125                  0.000019      0.398682 f
+  U321/Y (AND2X4_LVT)                                                    0.041084                  0.059357      0.458039 f
+  n524 (net)                                        5     10.046121
+  U323/A (INVX4_RVT)                                                     0.041084                  0.000210      0.458249 f
+  U323/Y (INVX4_RVT)                                                     0.049648                  0.046272      0.504521 r
+  n578 (net)                                       20     19.165033
+  U330/A1 (AND2X1_HVT)                                                   0.049648                  0.000229      0.504750 r
+  U330/Y (AND2X1_HVT)                                                    0.074940                  0.132313      0.637063 r
+  mem_data_in[6] (net)                              1      4.678219
+  mem_data_in[6] (out)                                                   0.074940                  0.000153      0.637215 r
+  data arrival time                                                                                              0.637215
+
+  clock P_CLK (rise edge)                                                                          1.400000      1.400000
+  clock network delay (propagated)                                                                 0.109676      1.509676
+  clock reconvergence pessimism                                                                    0.001950      1.511626
+  clock uncertainty                                                                               -0.030000      1.481626
+  output external delay                                                                           -0.510000      0.971626
+  data required time                                                                                             0.971618
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.971618
+  data arrival time                                                                                             -0.637215
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.334402
+
+
+
+  Startpoint: mem1/mem_data2_reg[7] (rising edge-triggered flip-flop clocked by N_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[7] (rising edge-triggered flip-flop clocked by P_CLK)
+  Mode: func
+  Corner: 1p05v
+  Scenario: func_1p05v
+  Path Group: P_CLK
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.151448      0.851448
+
+  mem1/mem_data2_reg[7]/CLK (DFFARX1_RVT)                                0.024261                  0.000000      0.851448 r    s, n
+  mem1/mem_data2_reg[7]/Q (DFFARX1_RVT)                                  0.022526                  0.101738      0.953186 r    s, n
+  n584 (net)                                        1      0.957976
+  U635/A (NBUFFX4_HVT)                                                   0.022526                  0.000000      0.953186 r
+  U635/Y (NBUFFX4_HVT)                                                   0.034294                  0.051212      1.004398 r
+  mem_data2[7] (net)                                5     14.211535
+  U657/A1 (MUX21X1_HVT)                                                  0.034294                  0.001011      1.005409 r
+  U657/Y (MUX21X1_HVT)                                                   0.045490                  0.097218      1.102626 r
+  n265 (net)                                        1      2.165570
+  top_mc1/ir1/ir_out_reg[7]/D (DFFARX1_LVT)                              0.045490                  0.000038      1.102665 r    s, n
+  data arrival time                                                                                              1.102665
+
+  clock P_CLK (rise edge)                                                                          1.400000      1.400000
+  clock network delay (propagated)                                                                 0.106408      1.506408
+  clock reconvergence pessimism                                                                    0.001235      1.507643
+  top_mc1/ir1/ir_out_reg[7]/CLK (DFFARX1_LVT)                            0.018692                  0.000000      1.507643 r    s, n
+  clock uncertainty                                                                               -0.030000      1.477643
+  library setup time                                                                              -0.024330      1.453314
+  data required time                                                                                             1.453308
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             1.453308
+  data arrival time                                                                                             -1.102665
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.350643
+
+
+
+  Startpoint: top_mc1/state1/state_out_reg[0] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem1/mem_data2_reg[2] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 1p05v
+  Scenario: func_1p05v
+  Path Group: N_CLK
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.140374      0.140374
+
+  top_mc1/state1/state_out_reg[0]/CLK (DFFARX1_LVT)                      0.020981                  0.000000      0.140374 r    s, n
+  top_mc1/state1/state_out_reg[0]/Q (DFFARX1_LVT)                        0.028706                  0.082436      0.222809 r    s, n
+  top_mc1/sig_state_out[0] (net)                    4      3.308039
+  U713/A1 (OR2X2_LVT)                                                    0.028706                  0.000019      0.222828 r
+  U713/Y (OR2X2_LVT)                                                     0.027828                  0.041752      0.264580 r
+  n277 (net)                                        5      7.165688
+  U337/S0 (MUX21X2_LVT)                                                  0.027828                  0.000076      0.264656 r
+  U337/Y (MUX21X2_LVT)                                                   0.034580                  0.048237      0.312893 r
+  n385 (net)                                        5      6.442931
+  U351/A (INVX2_RVT)                                                     0.034580                  0.000095      0.312989 r
+  U351/Y (INVX2_RVT)                                                     0.029678                  0.021992      0.334980 f
+  n288 (net)                                        4      4.886958
+  U352/A2 (AND2X1_LVT)                                                   0.029678                  0.000134      0.335114 f
+  U352/Y (AND2X1_LVT)                                                    0.032291                  0.041676      0.376789 f
+  n343 (net)                                        5      4.407697
+  U486/A1 (NAND4X1_LVT)                                                  0.032291                  0.000000      0.376789 f
+  U486/Y (NAND4X1_LVT)                                                   0.022030                  0.056019      0.432808 r
+  n486 (net)                                        2      2.452492
+  U634/A2 (AND2X1_RVT)                                                   0.022030                  0.000019      0.432827 r
+  U634/Y (AND2X1_RVT)                                                    0.023727                  0.036106      0.468933 r
+  n537 (net)                                        2      2.137863
+  U638/A1 (AO21X1_LVT)                                                   0.023727                  0.000019      0.468953 r
+  U638/Y (AO21X1_LVT)                                                    0.022621                  0.037022      0.505974 r
+  n496 (net)                                        1      1.098639
+  U643/A1 (NAND4X0_LVT)                                                  0.022621                  0.000000      0.505974 r
+  U643/Y (NAND4X0_LVT)                                                   0.044384                  0.025024      0.530999 f
+  n504 (net)                                        1      0.935948
+  ctmTdsLR_3_2271/A (INVX0_LVT)                                          0.044384                  0.000000      0.530999 f
+  ctmTdsLR_3_2271/Y (INVX0_LVT)                                          0.024204                  0.014458      0.545456 r
+  tmp_net66 (net)                                   1      0.532598
+  ctmTdsLR_1_2269/A2 (NAND2X0_LVT)                                       0.024204                  0.000000      0.545456 r
+  ctmTdsLR_1_2269/Y (NAND2X0_LVT)                                        0.036469                  0.020599      0.566056 f
+  n185 (net)                                        1      1.443642
+  mem1/mem_data2_reg[2]/D (DFFARX1_RVT)                                  0.036469                  0.000019      0.566075 f    s, n
+  data arrival time                                                                                              0.566075
+
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.147917      0.847917
+  clock reconvergence pessimism                                                                    0.001235      0.849152
+  mem1/mem_data2_reg[2]/CLK (DFFARX1_RVT)                                0.022469                  0.000000      0.849152 r    s, n
+  clock uncertainty                                                                               -0.030000      0.819152
+  library setup time                                                                              -0.026966      0.792186
+  data required time                                                                                             0.792180
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.792180
+  data arrival time                                                                                             -0.566075
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.226106
+
+
+
+  Startpoint: reset (input port clocked by N_CLK)
+  Endpoint: mem1/one_reg[4] (rising edge-triggered flip-flop clocked by N_CLK)
+  Mode: func
+  Corner: 1p05v
+  Scenario: func_1p05v
+  Path Group: INPUTS
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock N_CLK (rise edge)                                                                          0.700000      0.700000
+  clock network delay (propagated)                                                                 0.137669      0.837668
+  input external delay                                                                             0.310000      1.147668 r
+  reset (in)                                                             0.000000                  0.000000      1.147668 r
+  reset (net)                                       1      1.600482
+  BUFT_RR_2/A (NBUFFX2_HVT)                                              0.000038                  0.000019      1.147688 r
+  BUFT_RR_2/Y (NBUFFX2_HVT)                                              0.036736                  0.048733      1.196420 r
+  aps_rename_1_ (net)                               2      7.279268
+  U285/A (INVX8_HVT)                                                     0.036736                  0.000095      1.196516 r
+  U285/Y (INVX8_HVT)                                                     0.070152                  0.058479      1.254995 f
+  n571 (net)                                       29     45.740452
+  ctmTdsLR_2_2224/A2 (NAND2X0_RVT)                                       0.070267                  0.002975      1.257970 f
+  ctmTdsLR_2_2224/Y (NAND2X0_RVT)                                        0.049610                  0.049019      1.306989 r
+  tmp_net36 (net)                                   1      1.394078
+  ctmTdsLR_1_2223/A (INVX1_RVT)                                          0.049610                  0.000019      1.307008 r
+  ctmTdsLR_1_2223/Y (INVX1_RVT)                                          0.030556                  0.018024      1.325033 f
+  n654 (net)                                        2      1.580821
+  U546/A1 (NAND2X0_RVT)                                                  0.030556                  0.000000      1.325033 f
+  U546/Y (NAND2X0_RVT)                                                   0.028515                  0.029087      1.354120 r
+  n591 (net)                                        1      0.910371
+  ctmTdsLR_2_2240/A3 (OA22X1_RVT)                                        0.028515                  0.000000      1.354120 r
+  ctmTdsLR_2_2240/Y (OA22X1_RVT)                                         0.027142                  0.049000      1.403120 r
+  tmp_net47 (net)                                   1      1.631075
+  ctmTdsLR_1_2239/A (INVX2_RVT)                                          0.027142                  0.000000      1.403120 r
+  ctmTdsLR_1_2239/Y (INVX2_RVT)                                          0.029602                  0.023270      1.426389 f
+  n613 (net)                                        6      5.848411
+  U295/A1 (NAND2X0_LVT)                                                  0.029602                  0.000000      1.426389 f
+  U295/Y (NAND2X0_LVT)                                                   0.030804                  0.028839      1.455228 r
+  n598 (net)                                        2      1.606093
+  ctmTdsLR_2_2261/A1 (NAND2X0_RVT)                                       0.030804                  0.000000      1.455228 r
+  ctmTdsLR_2_2261/Y (NAND2X0_RVT)                                        0.033379                  0.025330      1.480558 f
+  tmp_net59 (net)                                   1      0.940525
+  ctmTdsLR_1_2260/A (INVX0_LVT)                                          0.033379                  0.000000      1.480558 f
+  ctmTdsLR_1_2260/Y (INVX0_LVT)                                          0.069351                  0.055256      1.535814 r
+  n588 (net)                                        7     10.076542
+  U411/A3 (AO22X1_RVT)                                                   0.069351                  0.000610      1.536424 r
+  U411/Y (AO22X1_RVT)                                                    0.031319                  0.051899      1.588323 r
+  n207 (net)                                        1      2.303937
+  mem1/one_reg[4]/D (DFFX1_RVT)                                          0.031319                  0.000038      1.588361 r    s, n
+  data arrival time                                                                                              1.588361
+
+  clock N_CLK (rise edge)                                                                          2.100000      2.100000
+  clock network delay (propagated)                                                                 0.157358      2.257358
+  clock reconvergence pessimism                                                                    0.002005      2.259363
+  mem1/one_reg[4]/CLK (DFFX1_RVT)                                        0.034428                  0.000000      2.259363 r    s, n
+  clock uncertainty                                                                               -0.030000      2.229363
+  library setup time                                                                              -0.027246      2.202117
+  data required time                                                                                             2.202109
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             2.202109
+  data arrival time                                                                                             -1.588361
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.613747
+
+
+
+  Startpoint: top_mc1/state1/state_out_reg[0] (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data_in[6] (output port clocked by P_CLK)
+  Mode: func
+  Corner: 1p05v
+  Scenario: func_1p05v
+  Path Group: OUTPUTS
+  Path Type: max
+
+
+Attributes
+    b - black-box (unknown)
+    s - size_only
+    d - dont_touch
+    u - dont_use
+    g - generic
+    h - hierarchical
+    i - ideal
+    n - noncombinational
+    E - extracted timing model
+    Q - Quick timing model
+
+
+  Point                                          Fanout      Cap          Trans        Delta         Incr          Path         Attributes
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                                                                          0.000000      0.000000
+  clock network delay (propagated)                                                                 0.140374      0.140374
+
+  top_mc1/state1/state_out_reg[0]/CLK (DFFARX1_LVT)                      0.020981                  0.000000      0.140374 r    s, n
+  top_mc1/state1/state_out_reg[0]/Q (DFFARX1_LVT)                        0.028706                  0.082436      0.222809 r    s, n
+  top_mc1/sig_state_out[0] (net)                    4      3.308039
+  U713/A1 (OR2X2_LVT)                                                    0.028706                  0.000019      0.222828 r
+  U713/Y (OR2X2_LVT)                                                     0.027828                  0.041752      0.264580 r
+  n277 (net)                                        5      7.165688
+  U291/A2 (OR2X1_LVT)                                                    0.027828                  0.000038      0.264618 r
+  U291/Y (OR2X1_LVT)                                                     0.019569                  0.029011      0.293629 r
+  n275 (net)                                        2      1.867544
+  U317/A2 (OR2X1_RVT)                                                    0.019569                  0.000019      0.293648 r
+  U317/Y (OR2X1_RVT)                                                     0.023155                  0.036316      0.329964 r
+  n322 (net)                                        2      2.033902
+  U321/A2 (AND2X4_LVT)                                                   0.023155                  0.000019      0.329983 r
+  U321/Y (AND2X4_LVT)                                                    0.032253                  0.042419      0.372403 r
+  n524 (net)                                        5     10.171554
+  U323/A (INVX4_RVT)                                                     0.032253                  0.000229      0.372631 r
+  U323/Y (INVX4_RVT)                                                     0.041065                  0.032482      0.405114 f
+  n578 (net)                                       20     19.174580
+  U330/A1 (AND2X1_HVT)                                                   0.041065                  0.000229      0.405342 f
+  U330/Y (AND2X1_HVT)                                                    0.060444                  0.076866      0.482209 f
+  mem_data_in[6] (net)                              1      4.678219
+  mem_data_in[6] (out)                                                   0.060444                  0.000153      0.482361 f
+  data arrival time                                                                                              0.482361
+
+  clock P_CLK (rise edge)                                                                          1.400000      1.400000
+  clock network delay (propagated)                                                                 0.106408      1.506408
+  clock reconvergence pessimism                                                                    0.001235      1.507643
+  clock uncertainty                                                                               -0.030000      1.477643
+  output external delay                                                                           -0.510000      0.967643
+  data required time                                                                                             0.967635
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  data required time                                                                                             0.967635
+  data arrival time                                                                                             -0.482361
+  ----------------------------------------------------------------------------------------------------------------------------------------------
+  slack (MET)                                                                                                    0.485274
+
+
+END_CMD: report_timing         CPU:     16 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:  1085 Mb Fri May  1 19:06:53 2026
+1

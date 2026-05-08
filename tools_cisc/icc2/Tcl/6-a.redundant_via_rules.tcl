@@ -1,0 +1,24 @@
+add_via_mapping -from {VIA12SQ_C 1x1} -to {VIA12BAR_C 1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA12SQ   1x1} -to {VIA12BAR   1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA12SQ_C 1x1} -to {VIA12SQ_C  1x2} -transform rotate -weight 1
+add_via_mapping -from {VIA12SQ   1x1} -to {VIA12SQ    1x2} -transform rotate -weight 1
+
+add_via_mapping -from {VIA23SQ_C 1x1} -to {VIA23BAR_C 1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA23SQ   1x1} -to {VIA23BAR   1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA23SQ_C 1x1} -to {VIA23SQ_C  1x2} -transform rotate -weight 1
+add_via_mapping -from {VIA23SQ   1x1} -to {VIA23SQ    1x2} -transform rotate -weight 1
+
+add_via_mapping -from {VIA34SQ_C 1x1} -to {VIA34BAR_C 1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA34SQ   1x1} -to {VIA34BAR   1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA34SQ_C 1x1} -to {VIA34SQ_C  1x2} -transform rotate -weight 1
+add_via_mapping -from {VIA34SQ   1x1} -to {VIA34SQ    1x2} -transform rotate -weight 1
+
+add_via_mapping -from {VIA45SQ_C 1x1} -to {VIA45BAR_C 1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA45SQ   1x1} -to {VIA45BAR   1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA45SQ_C 1x1} -to {VIA45SQ_C  1x2} -transform rotate -weight 1
+add_via_mapping -from {VIA45SQ   1x1} -to {VIA45SQ    1x2} -transform rotate -weight 1
+
+add_via_mapping -from {VIA56SQ_C 1x1} -to {VIA56BAR_C 1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA56SQ   1x1} -to {VIA56BAR   1x1} -transform rotate -weight 2
+add_via_mapping -from {VIA56SQ_C 1x1} -to {VIA56SQ_C  1x2} -transform rotate -weight 1
+add_via_mapping -from {VIA56SQ   1x1} -to {VIA56SQ    1x2} -transform rotate -weight 1

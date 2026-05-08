@@ -1,0 +1,400 @@
+****************************************
+Report : lib_cell
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:12 2026
+****************************************
+
+name                        area valid_purposes              dont_touch
+-------------------- ----------- --------------------------- ----------
+NBUFFX16_LVT          6.09945600 power hold cts optimization false     
+NBUFFX2_LVT           2.03315200 power hold cts optimization false     
+NBUFFX32_LVT         10.67404800 power hold cts optimization false     
+NBUFFX4_LVT           2.54144000 power hold cts optimization false     
+NBUFFX8_LVT           3.81216000 power hold cts optimization false     
+NBUFFX16_RVT          6.09945600 power hold cts optimization false     
+NBUFFX2_RVT           2.03315200 power hold cts optimization false     
+NBUFFX32_RVT         10.67404800 power hold cts optimization false     
+NBUFFX4_RVT           2.54144000 power hold cts optimization false     
+NBUFFX8_RVT           3.81216000 power hold cts optimization false     
+INVX0_LVT             1.27072000 power hold cts optimization false     
+INVX16_LVT            5.08288000 power hold cts optimization false     
+INVX1_LVT             1.27072000 power hold cts optimization false     
+INVX2_LVT             1.52486400 power hold cts optimization false     
+INVX32_LVT            9.14918400 power hold cts optimization false     
+INVX4_LVT             2.03315200 power hold cts optimization false     
+INVX8_LVT             3.04972800 power hold cts optimization false     
+INVX0_RVT             1.27072000 power hold cts optimization false     
+INVX16_RVT            5.08288000 power hold cts optimization false     
+INVX1_RVT             1.27072000 power hold cts optimization false     
+INVX2_RVT             1.52486400 power hold cts optimization false     
+INVX32_RVT            9.14918400 power hold cts optimization false     
+INVX4_RVT             2.03315200 power hold cts optimization false     
+INVX8_RVT             3.04972800 power hold cts optimization false     
+CGLNPRX2_HVT          6.35360000 cts                         false     
+CGLNPRX8_HVT          7.87846400 cts                         false     
+CGLNPSX16_HVT        11.94476800 cts                         false     
+CGLNPSX2_HVT          6.35360000 cts                         false     
+CGLNPSX4_HVT          6.86188800 cts                         false     
+CGLNPSX8_HVT          7.87846400 cts                         false     
+CGLPPRX2_HVT          5.84531200 power hold cts optimization false     
+CGLPPRX8_HVT          7.37017600 power hold cts optimization false     
+CGLPPSX16_HVT        10.41990400 cts                         false     
+CGLPPSX2_HVT          6.86188800 cts                         false     
+CGLPPSX4_HVT          7.37017600 cts                         false     
+CGLPPSX8_HVT          8.38675200 cts                         false     
+CGLNPRX2_LVT          6.35360000 cts                         false     
+CGLNPRX8_LVT          7.87846400 cts                         false     
+CGLNPSX16_LVT        11.94476800 cts                         false     
+CGLNPSX2_LVT          6.35360000 cts                         false     
+CGLNPSX4_LVT          6.86188800 cts                         false     
+CGLNPSX8_LVT          7.87846400 cts                         false     
+CGLPPRX2_LVT          5.84531200 power hold cts optimization false     
+CGLPPRX8_LVT          7.37017600 power hold cts optimization false     
+CGLPPSX16_LVT        10.41990400 cts                         false     
+CGLPPSX2_LVT          6.86188800 cts                         false     
+CGLPPSX4_LVT          7.37017600 cts                         false     
+CGLPPSX8_LVT          8.38675200 cts                         false     
+CGLNPRX2_RVT          6.35360000 cts                         false     
+CGLNPRX8_RVT          7.87846400 cts                         false     
+CGLNPSX16_RVT        11.94476800 cts                         false     
+CGLNPSX2_RVT          6.35360000 cts                         false     
+CGLNPSX4_RVT          6.86188800 cts                         false     
+CGLNPSX8_RVT          7.87846400 cts                         false     
+CGLPPRX2_RVT          5.84531200 power hold cts optimization false     
+CGLPPRX8_RVT          7.37017600 power hold cts optimization false     
+CGLPPSX16_RVT        10.41990400 cts                         false     
+CGLPPSX2_RVT          6.86188800 cts                         false     
+CGLPPSX4_RVT          7.37017600 cts                         false     
+CGLPPSX8_RVT          8.38675200 cts                         false     
+AOBUFX1_LVT           7.62432000 cts                         false     
+AOBUFX2_LVT           8.13260800 cts                         false     
+AOBUFX4_LVT           8.13260800 cts                         false     
+AOINVX1_HVT           7.11603200 cts                         false     
+AOINVX2_HVT           8.13260800 cts                         false     
+AOINVX4_HVT           9.14918400 cts                         false     
+AOINVX1_LVT           7.62432000 cts                         false     
+AOINVX2_LVT           7.62432000 cts                         false     
+AOINVX4_LVT           8.64089600 cts                         false     
+AOINVX1_RVT           7.11603200 cts                         false     
+AOINVX2_RVT           7.62432000 cts                         false     
+AOINVX4_RVT           8.64089600 cts                         false     
+AODFFARX1_HVT        10.67404800 cts                         false     
+AODFFARX2_HVT        12.19891200 cts                         false     
+AODFFNARX1_HVT        8.64089600 cts                         false     
+AODFFNARX2_HVT        9.65747200 cts                         false     
+DFFARX1_HVT           7.11603200 power hold cts optimization false     
+DFFARX2_HVT           7.87846400 power hold cts optimization false     
+DFFASRX1_HVT          7.62432000 power hold cts optimization false     
+DFFASRX2_HVT          8.13260800 power hold cts optimization false     
+DFFASX1_HVT           7.11603200 power hold cts optimization false     
+DFFASX2_HVT           8.13260800 power hold cts optimization false     
+DFFNARX1_HVT          7.11603200 power hold cts optimization false     
+DFFNARX2_HVT          7.62432000 power hold cts optimization false     
+DFFNASRNX1_HVT        7.37017600 power hold cts optimization false     
+DFFNASRNX2_HVT        7.62432000 power hold cts optimization false     
+DFFNASRQX1_HVT        7.37017600 power hold cts optimization false     
+DFFNASRQX2_HVT        7.62432000 power hold cts optimization false     
+DFFNASRX1_HVT         7.62432000 power hold cts optimization false     
+DFFNASRX2_HVT         8.13260800 power hold cts optimization false     
+DFFNASX1_HVT          7.11603200 power hold cts optimization false     
+DFFNASX2_HVT          7.62432000 power hold cts optimization false     
+DFFNX1_HVT            6.60774400 power hold cts optimization false     
+DFFNX2_HVT            7.11603200 power hold cts optimization false     
+DFFSSRX1_HVT          7.37017600 power hold cts optimization false     
+DFFSSRX2_HVT          7.87846400 power hold cts optimization false     
+DFFX1_HVT             6.60774400 power hold cts optimization false     
+DFFX2_HVT             7.62432000 power hold cts optimization false     
+RDFFARX1_HVT         25.66854400 power hold cts optimization false     
+RDFFARX2_HVT         26.43097600 power hold cts optimization false     
+RDFFNARX1_HVT        25.66854400 power hold cts optimization false     
+RDFFNARX2_HVT        26.43097600 power hold cts optimization false     
+RDFFNSRARX1_HVT      20.83980800 power hold cts optimization false     
+RDFFNSRARX2_HVT      21.34809600 power hold cts optimization false     
+RDFFNSRASRNX1_HVT    20.58566400 power hold cts optimization false     
+RDFFNSRASRNX2_HVT    20.83980800 power hold cts optimization false     
+RDFFNSRASRQX1_HVT    21.09395200 power hold cts optimization false     
+RDFFNSRASRQX2_HVT    21.34809600 power hold cts optimization false     
+RDFFNSRASRX1_HVT     21.60224000 power hold cts optimization false     
+RDFFNSRASRX2_HVT     22.11052800 power hold cts optimization false     
+RDFFNSRASX1_HVT      20.58566400 power hold cts optimization false     
+RDFFNSRASX2_HVT      21.09395200 power hold cts optimization false     
+RDFFNSRX1_HVT        20.33152000 power hold cts optimization false     
+RDFFNSRX2_HVT        20.83980800 power hold cts optimization false     
+RDFFNX1_HVT          21.09395200 power hold cts optimization false     
+RDFFNX2_HVT          21.85638400 power hold cts optimization false     
+RDFFSRARX1_HVT       23.38124800 power hold cts optimization false     
+RDFFSRARX2_HVT       23.88953600 power hold cts optimization false     
+RDFFSRASRX1_HVT      24.14368000 power hold cts optimization false     
+RDFFSRASRX2_HVT      24.65196800 power hold cts optimization false     
+RDFFSRASX1_HVT       20.58566400 power hold cts optimization false     
+RDFFSRASX2_HVT       21.09395200 power hold cts optimization false     
+RDFFSRSSRX1_HVT      22.87296000 power hold cts optimization false     
+RDFFSRSSRX2_HVT      23.63539200 cts                         false     
+RDFFSRX1_HVT         22.87296000 power hold cts optimization false     
+RDFFSRX2_HVT         23.38124800 power hold cts optimization false     
+RDFFX1_HVT           21.09395200 power hold cts optimization false     
+RDFFX2_HVT           21.85638400 power hold cts optimization false     
+RSDFFARX1_HVT        29.98899200 power hold cts optimization false     
+RSDFFARX2_HVT        30.75142400 power hold cts optimization false     
+RSDFFNARX1_HVT       38.37574400 power hold cts optimization false     
+RSDFFNARX2_HVT       39.90060800 power hold cts optimization false     
+RSDFFNSRARX1_HVT     28.97241600 power hold cts optimization false     
+RSDFFNSRARX2_HVT     29.48070400 power hold cts optimization false     
+RSDFFNSRASRNX1_HVT   29.22656000 power hold cts optimization false     
+RSDFFNSRASRNX2_HVT   29.48070400 power hold cts optimization false     
+RSDFFNSRASRQX1_HVT   29.73484800 power hold cts optimization false     
+RSDFFNSRASRQX2_HVT   29.98899200 power hold cts optimization false     
+RSDFFNSRASRX1_HVT    30.24313600 power hold cts optimization false     
+RSDFFNSRASRX2_HVT    30.75142400 power hold cts optimization false     
+RSDFFNSRASX1_HVT     29.22656000 power hold cts optimization false     
+RSDFFNSRASX2_HVT     29.73484800 power hold cts optimization false     
+RSDFFNSRX1_HVT       27.95584000 power hold cts optimization false     
+RSDFFNSRX2_HVT       28.46412800 power hold cts optimization false     
+RSDFFNX1_HVT         29.48070400 power hold cts optimization false     
+RSDFFNX2_HVT         30.24313600 power hold cts optimization false     
+RSDFFSRARX1_HVT      25.16025600 power hold cts optimization false     
+RSDFFSRARX2_HVT      25.66854400 power hold cts optimization false     
+RSDFFSRASRX1_HVT     25.92268800 power hold cts optimization false     
+RSDFFSRASRX2_HVT     26.43097600 power hold cts optimization false     
+RSDFFSRASX1_HVT      29.22656000 power hold cts optimization false     
+RSDFFSRASX2_HVT      29.73484800 power hold cts optimization false     
+RSDFFSRSSRX1_HVT     24.90611200 power hold cts optimization false     
+RSDFFSRSSRX2_HVT     25.66854400 power hold cts optimization false     
+RSDFFSRX1_HVT        24.65196800 power hold cts optimization false     
+RSDFFSRX2_HVT        25.16025600 power hold cts optimization false     
+RSDFFX1_HVT          25.16025600 power hold cts optimization false     
+RSDFFX2_HVT          25.92268800 power hold cts optimization false     
+SDFFARX1_HVT          9.14918400 power hold cts optimization false     
+SDFFARX2_HVT          9.65747200 power hold cts optimization false     
+SDFFASRSX1_HVT       11.94476800 power hold cts optimization false     
+SDFFASRSX2_HVT       12.45305600 power hold cts optimization false     
+SDFFASRX1_HVT        14.48620800 power hold cts optimization false     
+SDFFASRX2_HVT        14.48620800 power hold cts optimization false     
+SDFFASX1_HVT         10.16576000 power hold cts optimization false     
+SDFFASX2_HVT         10.67404800 power hold cts optimization false     
+SDFFNARX1_HVT         9.14918400 power hold cts optimization false     
+SDFFNARX2_HVT         9.65747200 power hold cts optimization false     
+SDFFNASRX1_HVT       10.67404800 power hold cts optimization false     
+SDFFNASRX2_HVT       10.16576000 power hold cts optimization false     
+SDFFNASX1_HVT         9.40332800 power hold cts optimization false     
+SDFFNASX2_HVT         9.91161600 power hold cts optimization false     
+SDFFNX1_HVT          13.46963200 power hold cts optimization false     
+SDFFNX2_HVT          14.23206400 power hold cts optimization false     
+SDFFSSRX1_HVT        11.43648000 power hold cts optimization false     
+SDFFSSRX2_HVT         9.65747200 power hold cts optimization false     
+SDFFX1_HVT           11.43648000 power hold cts optimization false     
+SDFFX2_HVT           11.94476800 power hold cts optimization false     
+AODFFARX1_LVT         8.64089600 cts                         false     
+AODFFARX2_LVT         9.65747200 cts                         false     
+AODFFNARX1_LVT        8.64089600 cts                         false     
+AODFFNARX2_LVT        9.65747200 cts                         false     
+DFFARX1_LVT           7.11603200 power hold cts optimization false     
+DFFARX2_LVT           7.62432000 power hold cts optimization false     
+DFFASRX1_LVT          7.62432000 power hold cts optimization false     
+DFFASRX2_LVT          8.13260800 power hold cts optimization false     
+DFFASX1_LVT           7.11603200 power hold cts optimization false     
+DFFASX2_LVT           7.62432000 power hold cts optimization false     
+DFFNARX1_LVT          7.37017600 power hold cts optimization false     
+DFFNARX2_LVT          7.62432000 power hold cts optimization false     
+DFFNASRNX1_LVT        7.37017600 power hold cts optimization false     
+DFFNASRNX2_LVT        7.62432000 power hold cts optimization false     
+DFFNASRQX1_LVT        7.37017600 power hold cts optimization false     
+DFFNASRQX2_LVT        7.62432000 power hold cts optimization false     
+DFFNASRX1_LVT         7.62432000 power hold cts optimization false     
+DFFNASRX2_LVT         8.13260800 power hold cts optimization false     
+DFFNASX1_LVT          7.11603200 power hold cts optimization false     
+DFFNASX2_LVT          7.62432000 power hold cts optimization false     
+DFFNX1_LVT            6.60774400 power hold cts optimization false     
+DFFNX2_LVT            7.11603200 power hold cts optimization false     
+DFFSSRX1_LVT          7.37017600 power hold cts optimization false     
+DFFSSRX2_LVT          7.87846400 power hold cts optimization false     
+DFFX1_LVT             6.60774400 power hold cts optimization false     
+DFFX2_LVT             7.11603200 power hold cts optimization false     
+RDFFARX1_LVT         14.99449600 power hold cts optimization false     
+RDFFARX2_LVT         15.50278400 power hold cts optimization false     
+RDFFNARX1_LVT        14.99449600 power hold cts optimization false     
+RDFFNARX2_LVT        15.50278400 power hold cts optimization false     
+RDFFNSRARX1_LVT      13.72377600 power hold cts optimization false     
+RDFFNSRARX2_LVT      14.23206400 power hold cts optimization false     
+RDFFNSRASRNX1_LVT    13.97792000 power hold cts optimization false     
+RDFFNSRASRNX2_LVT    14.23206400 power hold cts optimization false     
+RDFFNSRASRQX1_LVT    13.97792000 power hold cts optimization false     
+RDFFNSRASRQX2_LVT    14.23206400 power hold cts optimization false     
+RDFFNSRASRX1_LVT     14.23206400 power hold cts optimization false     
+RDFFNSRASRX2_LVT     14.74035200 power hold cts optimization false     
+RDFFNSRASX1_LVT      14.23206400 power hold cts optimization false     
+RDFFNSRASX2_LVT      14.74035200 power hold cts optimization false     
+RDFFNSRX1_LVT        13.21548800 power hold cts optimization false     
+RDFFNSRX2_LVT        13.72377600 power hold cts optimization false     
+RDFFNX1_LVT          13.97792000 power hold cts optimization false     
+RDFFNX2_LVT          14.48620800 power hold cts optimization false     
+RDFFSRARX1_LVT       13.72377600 power hold cts optimization false     
+RDFFSRARX2_LVT       14.23206400 power hold cts optimization false     
+RDFFSRASRX1_LVT      14.23206400 power hold cts optimization false     
+RDFFSRASRX2_LVT      14.74035200 power hold cts optimization false     
+RDFFSRASX1_LVT       14.23206400 power hold cts optimization false     
+RDFFSRASX2_LVT       14.74035200 power hold cts optimization false     
+RDFFSRSSRX1_LVT      15.24864000 power hold cts optimization false     
+RDFFSRSSRX2_LVT      15.75692800 cts                         false     
+RDFFSRX1_LVT         13.21548800 power hold cts optimization false     
+RDFFSRX2_LVT         13.72377600 power hold cts optimization false     
+RDFFX1_LVT           13.97792000 power hold cts optimization false     
+RDFFX2_LVT           14.48620800 power hold cts optimization false     
+RSDFFARX1_LVT        18.04422400 power hold cts optimization false     
+RSDFFARX2_LVT        18.55251200 power hold cts optimization false     
+RSDFFNARX1_LVT       18.04422400 power hold cts optimization false     
+RSDFFNARX2_LVT       18.55251200 power hold cts optimization false     
+RSDFFNSRARX1_LVT     16.77350400 power hold cts optimization false     
+RSDFFNSRARX2_LVT     17.28179200 power hold cts optimization false     
+RSDFFNSRASRNX1_LVT   17.53593600 power hold cts optimization false     
+RSDFFNSRASRNX2_LVT   17.28179200 power hold cts optimization false     
+RSDFFNSRASRQX1_LVT   17.02764800 power hold cts optimization false     
+RSDFFNSRASRQX2_LVT   17.28179200 power hold cts optimization false     
+RSDFFNSRASRX1_LVT    17.28179200 power hold cts optimization false     
+RSDFFNSRASRX2_LVT    17.79008000 power hold cts optimization false     
+RSDFFNSRASX1_LVT     17.28179200 power hold cts optimization false     
+RSDFFNSRASX2_LVT     17.79008000 power hold cts optimization false     
+RSDFFNSRX1_LVT       16.26521600 power hold cts optimization false     
+RSDFFNSRX2_LVT       16.77350400 power hold cts optimization false     
+RSDFFNX1_LVT         17.02764800 power hold cts optimization false     
+RSDFFNX2_LVT         17.53593600 power hold cts optimization false     
+RSDFFSRARX1_LVT      16.77350400 power hold cts optimization false     
+RSDFFSRARX2_LVT      17.28179200 power hold cts optimization false     
+RSDFFSRASRX1_LVT     17.28179200 power hold cts optimization false     
+RSDFFSRASRX2_LVT     17.79008000 power hold cts optimization false     
+RSDFFSRASX1_LVT      17.28179200 power hold cts optimization false     
+RSDFFSRASX2_LVT      17.79008000 power hold cts optimization false     
+RSDFFSRSSRX1_LVT     16.51936000 power hold cts optimization false     
+RSDFFSRSSRX2_LVT     17.02764800 power hold cts optimization false     
+RSDFFSRX1_LVT        16.26521600 power hold cts optimization false     
+RSDFFSRX2_LVT        16.77350400 power hold cts optimization false     
+RSDFFX1_LVT          17.02764800 power hold cts optimization false     
+RSDFFX2_LVT          17.53593600 power hold cts optimization false     
+SDFFARX1_LVT          9.14918400 power hold cts optimization false     
+SDFFARX2_LVT          9.65747200 power hold cts optimization false     
+SDFFASRSX1_LVT       10.16576000 power hold cts optimization false     
+SDFFASRSX2_LVT       10.41990400 power hold cts optimization false     
+SDFFASRX1_LVT        10.16576000 power hold cts optimization false     
+SDFFASRX2_LVT        10.16576000 power hold cts optimization false     
+SDFFASX1_LVT          9.14918400 power hold cts optimization false     
+SDFFASX2_LVT          9.65747200 power hold cts optimization false     
+SDFFNARX1_LVT         9.14918400 power hold cts optimization false     
+SDFFNARX2_LVT         9.65747200 power hold cts optimization false     
+SDFFNASRX1_LVT        9.65747200 power hold cts optimization false     
+SDFFNASRX2_LVT       10.16576000 power hold cts optimization false     
+SDFFNASX1_LVT         9.14918400 power hold cts optimization false     
+SDFFNASX2_LVT         9.65747200 power hold cts optimization false     
+SDFFNX1_LVT           8.64089600 power hold cts optimization false     
+SDFFNX2_LVT           9.14918400 power hold cts optimization false     
+SDFFSSRX1_LVT         9.14918400 power hold cts optimization false     
+SDFFSSRX2_LVT         9.65747200 power hold cts optimization false     
+SDFFX1_LVT            8.64089600 power hold cts optimization false     
+SDFFX2_LVT            9.14918400 power hold cts optimization false     
+AODFFARX1_RVT         8.64089600 cts                         false     
+AODFFARX2_RVT         9.65747200 cts                         false     
+AODFFNARX1_RVT        8.64089600 cts                         false     
+AODFFNARX2_RVT        9.65747200 cts                         false     
+DFFARX1_RVT           7.11603200 power hold cts optimization false     
+DFFARX2_RVT           7.62432000 power hold cts optimization false     
+DFFASRX1_RVT          7.62432000 power hold cts optimization false     
+DFFASRX2_RVT          8.13260800 power hold cts optimization false     
+DFFASX1_RVT           7.11603200 power hold cts optimization false     
+DFFASX2_RVT           7.62432000 power hold cts optimization false     
+DFFNARX1_RVT          7.11603200 power hold cts optimization false     
+DFFNARX2_RVT          7.62432000 power hold cts optimization false     
+DFFNASRNX1_RVT        7.37017600 power hold cts optimization false     
+DFFNASRNX2_RVT        7.62432000 power hold cts optimization false     
+DFFNASRQX1_RVT        7.37017600 power hold cts optimization false     
+DFFNASRQX2_RVT        7.62432000 power hold cts optimization false     
+DFFNASRX1_RVT         7.62432000 power hold cts optimization false     
+DFFNASRX2_RVT         8.13260800 power hold cts optimization false     
+DFFNASX1_RVT          7.11603200 power hold cts optimization false     
+DFFNASX2_RVT          7.62432000 power hold cts optimization false     
+DFFNX1_RVT            6.60774400 power hold cts optimization false     
+DFFNX2_RVT            7.11603200 power hold cts optimization false     
+DFFSSRX1_RVT          7.11603200 power hold cts optimization false     
+DFFSSRX2_RVT          7.62432000 power hold cts optimization false     
+DFFX1_RVT             6.60774400 power hold cts optimization false     
+DFFX2_RVT             7.11603200 power hold cts optimization false     
+RDFFARX1_RVT         14.99449600 power hold cts optimization false     
+RDFFARX2_RVT         15.50278400 power hold cts optimization false     
+RDFFNARX1_RVT        14.99449600 power hold cts optimization false     
+RDFFNARX2_RVT        15.50278400 power hold cts optimization false     
+RDFFNSRARX1_RVT      13.72377600 power hold cts optimization false     
+RDFFNSRARX2_RVT      14.23206400 power hold cts optimization false     
+RDFFNSRASRNX1_RVT    13.97792000 power hold cts optimization false     
+RDFFNSRASRNX2_RVT    14.23206400 power hold cts optimization false     
+RDFFNSRASRQX1_RVT    13.97792000 power hold cts optimization false     
+RDFFNSRASRQX2_RVT    14.23206400 power hold cts optimization false     
+RDFFNSRASRX1_RVT     14.23206400 power hold cts optimization false     
+RDFFNSRASRX2_RVT     14.74035200 power hold cts optimization false     
+RDFFNSRASX1_RVT      14.23206400 power hold cts optimization false     
+RDFFNSRASX2_RVT      14.74035200 power hold cts optimization false     
+RDFFNSRX1_RVT        13.21548800 power hold cts optimization false     
+RDFFNSRX2_RVT        13.72377600 power hold cts optimization false     
+RDFFNX1_RVT          13.97792000 power hold cts optimization false     
+RDFFNX2_RVT          14.48620800 power hold cts optimization false     
+RDFFSRARX1_RVT       13.72377600 power hold cts optimization false     
+RDFFSRARX2_RVT       14.23206400 power hold cts optimization false     
+RDFFSRASRX1_RVT      14.23206400 power hold cts optimization false     
+RDFFSRASRX2_RVT      14.74035200 power hold cts optimization false     
+RDFFSRASX1_RVT       14.23206400 power hold cts optimization false     
+RDFFSRASX2_RVT       14.74035200 power hold cts optimization false     
+RDFFSRSSRX1_RVT      15.24864000 power hold cts optimization false     
+RDFFSRSSRX2_RVT      15.75692800 cts                         false     
+RDFFSRX1_RVT         13.21548800 power hold cts optimization false     
+RDFFSRX2_RVT         13.72377600 power hold cts optimization false     
+RDFFX1_RVT           13.97792000 power hold cts optimization false     
+RDFFX2_RVT           14.48620800 power hold cts optimization false     
+RSDFFARX1_RVT        18.04422400 power hold cts optimization false     
+RSDFFARX2_RVT        18.55251200 power hold cts optimization false     
+RSDFFNARX1_RVT       18.04422400 power hold cts optimization false     
+RSDFFNARX2_RVT       18.55251200 power hold cts optimization false     
+RSDFFNSRARX1_RVT     16.77350400 power hold cts optimization false     
+RSDFFNSRARX2_RVT     17.28179200 power hold cts optimization false     
+RSDFFNSRASRNX1_RVT   17.53593600 power hold cts optimization false     
+RSDFFNSRASRNX2_RVT   17.53593600 power hold cts optimization false     
+RSDFFNSRASRQX1_RVT   17.02764800 power hold cts optimization false     
+RSDFFNSRASRQX2_RVT   17.28179200 power hold cts optimization false     
+RSDFFNSRASRX1_RVT    17.28179200 power hold cts optimization false     
+RSDFFNSRASRX2_RVT    17.79008000 power hold cts optimization false     
+RSDFFNSRASX1_RVT     17.28179200 power hold cts optimization false     
+RSDFFNSRASX2_RVT     17.79008000 power hold cts optimization false     
+RSDFFNSRX1_RVT       16.26521600 power hold cts optimization false     
+RSDFFNSRX2_RVT       16.77350400 power hold cts optimization false     
+RSDFFNX1_RVT         17.02764800 power hold cts optimization false     
+RSDFFNX2_RVT         17.53593600 power hold cts optimization false     
+RSDFFSRARX1_RVT      16.77350400 power hold cts optimization false     
+RSDFFSRARX2_RVT      17.28179200 power hold cts optimization false     
+RSDFFSRASRX1_RVT     17.28179200 power hold cts optimization false     
+RSDFFSRASRX2_RVT     17.79008000 power hold cts optimization false     
+RSDFFSRASX1_RVT      17.28179200 power hold cts optimization false     
+RSDFFSRASX2_RVT      17.79008000 power hold cts optimization false     
+RSDFFSRSSRX1_RVT     16.51936000 power hold cts optimization false     
+RSDFFSRSSRX2_RVT     17.02764800 power hold cts optimization false     
+RSDFFSRX1_RVT        16.26521600 power hold cts optimization false     
+RSDFFSRX2_RVT        16.77350400 power hold cts optimization false     
+RSDFFX1_RVT          17.02764800 power hold cts optimization false     
+RSDFFX2_RVT          17.53593600 power hold cts optimization false     
+SDFFARX1_RVT          9.14918400 power hold cts optimization false     
+SDFFARX2_RVT          9.65747200 power hold cts optimization false     
+SDFFASRSX1_RVT       10.16576000 power hold cts optimization false     
+SDFFASRSX2_RVT       10.41990400 power hold cts optimization false     
+SDFFASRX1_RVT        10.16576000 power hold cts optimization false     
+SDFFASRX2_RVT        10.16576000 power hold cts optimization false     
+SDFFASX1_RVT          9.14918400 power hold cts optimization false     
+SDFFASX2_RVT          9.65747200 power hold cts optimization false     
+SDFFNARX1_RVT         9.14918400 power hold cts optimization false     
+SDFFNARX2_RVT         9.65747200 power hold cts optimization false     
+SDFFNASRX1_RVT        9.65747200 power hold cts optimization false     
+SDFFNASRX2_RVT       10.16576000 power hold cts optimization false     
+SDFFNASX1_RVT         9.14918400 power hold cts optimization false     
+SDFFNASX2_RVT         9.65747200 power hold cts optimization false     
+SDFFNX1_RVT           8.64089600 power hold cts optimization false     
+SDFFNX2_RVT           9.14918400 power hold cts optimization false     
+SDFFSSRX1_RVT         8.89504000 power hold cts optimization false     
+SDFFSSRX2_RVT         9.40332800 power hold cts optimization false     
+SDFFX1_RVT            8.64089600 power hold cts optimization false     
+SDFFX2_RVT            9.14918400 power hold cts optimization false     
+INVX1_HVT             1.27072000 power hold cts optimization false     
+1

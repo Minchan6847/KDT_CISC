@@ -1,0 +1,79 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : cisc
+Scenario(s): func_0p78v func_0p85v func_1p05v
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:03:08 2026
+****************************************
+
+
+   max_delay/setup ('N_CLK' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack             Scenario
+   -----------------------------------------------------------------
+   mem1/n_reg[4]/D          0.759094       0.766092 r     -0.006998 (VIOLATED) func_0p78v
+   mem1/mem_data2_reg[6]/D  0.753807       0.760699 r     -0.006892 (VIOLATED) func_0p78v
+   mem1/one_reg[0]/D        0.758053       0.764748 r     -0.006695 (VIOLATED) func_0p78v
+   mem1/mem_data2_reg[7]/D  0.744501       0.750873 r     -0.006372 (VIOLATED) func_0p78v
+   mem1/mem_data2_reg[2]/D  0.754900       0.761249 r     -0.006349 (VIOLATED) func_0p78v
+   mem1/n_reg[7]/D          0.759457       0.765268 r     -0.005811 (VIOLATED) func_0p78v
+   mem1/n_reg[5]/D          0.759271       0.764914 r     -0.005643 (VIOLATED) func_0p78v
+   mem1/n_reg[1]/D          0.759491       0.765005 r     -0.005514 (VIOLATED) func_0p78v
+   mem1/n_reg[6]/D          0.759486       0.764765 r     -0.005279 (VIOLATED) func_0p78v
+   mem1/n_reg[2]/D          0.759566       0.764256 r     -0.004691 (VIOLATED) func_0p78v
+   mem1/xn_reg[0]/D         0.771585       0.775602 f     -0.004017 (VIOLATED) func_0p78v
+   mem1/last_n_reg[3]/D     0.758261       0.761687 r     -0.003426 (VIOLATED) func_0p78v
+   mem1/tmp_reg[7]/D        0.780564       0.783985 f     -0.003422 (VIOLATED) func_0p78v
+   mem1/tmp_reg[3]/D        0.780599       0.783618 f     -0.003020 (VIOLATED) func_0p78v
+   mem1/tmp_reg[2]/D        0.780733       0.783523 f     -0.002790 (VIOLATED) func_0p78v
+   mem1/tmp_reg[0]/D        0.780766       0.783383 f     -0.002617 (VIOLATED) func_0p78v
+   mem1/tmp_reg[4]/D        0.780806       0.783285 f     -0.002478 (VIOLATED) func_0p78v
+   mem1/tmp_reg[6]/D        0.780825       0.783238 f     -0.002412 (VIOLATED) func_0p78v
+   mem1/tmp_reg[5]/D        0.780661       0.782889 f     -0.002228 (VIOLATED) func_0p78v
+   mem1/tmp_reg[1]/D        0.780983       0.782789 f     -0.001806 (VIOLATED) func_0p78v
+   mem1/xn_reg[1]/D         0.758969       0.759113 r     -0.000144 (VIOLATED) func_0p78v
+   mem1/xn_reg[2]/D         0.758978       0.759071 r     -0.000092 (VIOLATED) func_0p78v
+
+
+   max_capacitance
+
+                             Required        Actual
+   Net                      Capacitance    Capacitance       Slack             Scenario
+   -----------------------------------------------------------------
+   reset                    5.000000       10.844902      -5.844902 (VIOLATED) func_0p78v
+   mem1/temp                8.000000       8.299185       -0.299185 (VIOLATED) func_0p78v
+
+   -----------------------------------------------------------------
+   Total                      2               -6.144087   func_0p78v
+   reset                    5.000000       11.216576      -6.216576 (VIOLATED) func_0p85v
+   mem1/temp                8.000000       8.387073       -0.387073 (VIOLATED) func_0p85v
+
+   -----------------------------------------------------------------
+   Total                      2               -6.603648   func_0p85v
+   reset                    5.000000       10.261668      -5.261668 (VIOLATED) func_1p05v
+
+   -----------------------------------------------------------------
+   Total                      1               -5.261668   func_1p05v
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack             Scenario
+   -----------------------------------------------------------------
+   cisc                     0.000000       522088864.000000
+                                                          -522088864.000000
+                                                                    (VIOLATED) func_0p78v
+
+   cisc                     0.000000       522088864.000000
+                                                          -522088864.000000
+                                                                    (VIOLATED) func_0p85v
+
+   cisc                     0.000000       522088864.000000
+                                                          -522088864.000000
+                                                                    (VIOLATED) func_1p05v
+
+
+1

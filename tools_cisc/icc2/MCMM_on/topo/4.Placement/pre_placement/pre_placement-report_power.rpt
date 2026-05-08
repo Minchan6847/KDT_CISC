@@ -1,0 +1,315 @@
+****************************************
+Report : power
+        -significant_digits 6
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:43 2026
+****************************************
+Information: Activity propagation will be performed for scenario func_0p78v.
+Information: Activity propagation will be performed for scenario func_0p85v.
+Information: Activity propagation will be performed for scenario func_1p05v.
+Information: Doing activity propagation for mode 'func' and corner '0p78v' with effort level 'high'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_0p78v (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Turn on parallel simulation of generator nets.
+Information: Running switching activity propagation with 16 threads!
+
+ **** Information : No. of simulation cycles = 15 ****
+Information: Doing activity propagation for mode 'func' and corner '0p85v' with effort level 'high'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_0p85v (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Turn on parallel simulation of generator nets.
+Information: Running switching activity propagation with 16 threads!
+
+ **** Information : No. of simulation cycles = 15 ****
+Information: Doing activity propagation for mode 'func' and corner '1p05v' with effort level 'high'. (POW-024)
+Information: Timer-derived activity data is cached on scenario func_1p05v (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Turn on parallel simulation of generator nets.
+Information: Running switching activity propagation with 16 threads!
+
+ **** Information : No. of simulation cycles = 15 ****
+Information: Propagated activity on scenario func_0p78v_bc identical to that on func_0p78v (POW-006)
+Information: Propagated activity on scenario func_0p85v_bc identical to that on func_0p85v (POW-006)
+Information: Propagated activity on scenario func_1p05v_bc identical to that on func_1p05v (POW-006)
+Mode: func
+Corner: 0p78v
+Scenario: func_0p78v
+Voltage: 0.780000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+Warning: Power table extrapolation (extrapolation mode) for port Y on cell clk_gen1/U1 for parameter Cout. Lowest table value = 0.000100, highest table value = 0.008000, value = 0.072377 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell mem1/mem_data2_reg[7] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.059910 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port QN on cell mem1/mem_data2_reg[7] for parameter Cout. Lowest table value = 0.000100, highest table value = 0.008000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell mem1/mem_data2_reg[2] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.024910 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port QN on cell mem1/mem_data2_reg[2] for parameter Cout. Lowest table value = 0.000100, highest table value = 0.008000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell mem1/mem_data2_reg[6] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.030327 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port QN on cell mem1/mem_data2_reg[6] for parameter Cout. Lowest table value = 0.000100, highest table value = 0.008000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell top_mc1/mdr1/mdr_out_reg[0] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.100384 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port QN on cell top_mc1/mdr1/mdr_out_reg[0] for parameter Cout. Lowest table value = 0.000100, highest table value = 0.008000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell top_mc1/acc1/acc_out_reg[0] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.083008 (POW-046)
+Note - message 'POW-046' limit (10) exceeded. Remainder will be suppressed.
+Warning: Fall toggles on pin mem1/temp_reg/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Rise toggles on pin mem1/temp_reg/QN are impossible given input states; converted to fall toggles. (POW-069)
+
+  Cell Internal Power    = 3.214759e+08 pW ( 77.7%)
+  Net Switching Power    = 9.207558e+07 pW ( 22.3%)
+Total Dynamic Power      = 4.135514e+08 pW (100.0%)
+
+Cell Leakage Power       = 4.643521e+08 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         2.832660e+08           3.145276e+07           2.589807e+04           3.147446e+08    ( 35.9%)        i
+register             -1.813179e+07           6.711483e+06           1.806049e+08           1.691846e+08    ( 19.3%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         5.634168e+07           5.391133e+07           2.824671e+08           3.927201e+08    ( 44.7%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 3.214759e+08 pW        9.207558e+07 pW        4.643521e+08 pW        8.779035e+08 pW
+Mode: func
+Corner: 0p78v_bc
+Scenario: func_0p78v_bc
+Voltage: 0.780000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+Warning: Fall toggles on pin mem1/temp_reg/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Rise toggles on pin mem1/temp_reg/QN are impossible given input states; converted to fall toggles. (POW-069)
+
+  Cell Internal Power    = 3.208828e+08 pW ( 78.6%)
+  Net Switching Power    = 8.713983e+07 pW ( 21.4%)
+Total Dynamic Power      = 4.080226e+08 pW (100.0%)
+
+Cell Leakage Power       = 4.643521e+08 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         2.832591e+08           2.983118e+07           2.589807e+04           3.131162e+08    ( 35.9%)        i
+register             -1.869599e+07           6.314076e+06           1.806049e+08           1.682230e+08    ( 19.3%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         5.631965e+07           5.099458e+07           2.824671e+08           3.897813e+08    ( 44.7%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 3.208828e+08 pW        8.713983e+07 pW        4.643521e+08 pW        8.723747e+08 pW
+Mode: func
+Corner: 0p85v
+Scenario: func_0p85v
+Voltage: 0.850000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+Warning: Fall toggles on pin mem1/temp_reg/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Rise toggles on pin mem1/temp_reg/QN are impossible given input states; converted to fall toggles. (POW-069)
+
+  Cell Internal Power    = 4.041267e+08 pW ( 78.7%)
+  Net Switching Power    = 1.094752e+08 pW ( 21.3%)
+Total Dynamic Power      = 5.136020e+08 pW (100.0%)
+
+Cell Leakage Power       = 6.672306e+08 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         3.639514e+08           3.737451e+07           3.781931e+04           4.013638e+08    ( 34.0%)        i
+register             -2.867102e+07           8.003987e+06           2.641482e+08           2.434811e+08    ( 20.6%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         6.884633e+07           6.409675e+07           4.017904e+08           5.347335e+08    ( 45.3%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 4.041267e+08 pW        1.094752e+08 pW        6.672306e+08 pW        1.180833e+09 pW
+Mode: func
+Corner: 0p85v_bc
+Scenario: func_0p85v_bc
+Voltage: 0.850000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+Warning: Fall toggles on pin mem1/temp_reg/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Rise toggles on pin mem1/temp_reg/QN are impossible given input states; converted to fall toggles. (POW-069)
+
+  Cell Internal Power    = 4.033346e+08 pW ( 79.6%)
+  Net Switching Power    = 1.036191e+08 pW ( 20.4%)
+Total Dynamic Power      = 5.069536e+08 pW (100.0%)
+
+Cell Leakage Power       = 6.672306e+08 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.1%)         
+clock_network         3.639487e+08           3.544881e+07           3.781931e+04           3.994353e+08    ( 34.0%)        i
+register             -2.941365e+07           7.532051e+06           2.641482e+08           2.422666e+08    ( 20.6%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         6.879952e+07           6.063822e+07           4.017904e+08           5.312281e+08    ( 45.2%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 4.033346e+08 pW        1.036191e+08 pW        6.672306e+08 pW        1.174184e+09 pW
+Mode: func
+Corner: 1p05v
+Scenario: func_1p05v
+Voltage: 1.050000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+Warning: Fall toggles on pin mem1/temp_reg/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Rise toggles on pin mem1/temp_reg/QN are impossible given input states; converted to fall toggles. (POW-069)
+
+  Cell Internal Power    = 8.570911e+08 pW ( 83.7%)
+  Net Switching Power    = 1.672994e+08 pW ( 16.3%)
+Total Dynamic Power      = 1.024390e+09 pW (100.0%)
+
+Cell Leakage Power       = 1.723972e+09 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.0%)         
+clock_network         8.281915e+08           5.708307e+07           1.060441e+05           8.853806e+08    ( 32.2%)        i
+register             -8.639229e+07           1.226448e+07           7.221275e+08           6.479997e+08    ( 23.6%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         1.152919e+08           9.795186e+07           1.000485e+09           1.213728e+09    ( 44.2%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 8.570911e+08 pW        1.672994e+08 pW        1.723972e+09 pW        2.748363e+09 pW
+Mode: func
+Corner: 1p05v_bc
+Scenario: func_1p05v_bc
+Voltage: 1.050000
+Temperature: 125.000000
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.000000 (default)
+VSS (ground) probability 1.000000 (default)
+Note - message 'POW-069' limit (10) exceeded. Remainder will be suppressed.
+
+  Cell Internal Power    = 8.553287e+08 pW ( 84.4%)
+  Net Switching Power    = 1.583649e+08 pW ( 15.6%)
+Total Dynamic Power      = 1.013694e+09 pW (100.0%)
+
+Cell Leakage Power       = 1.723972e+09 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+memory                0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+black_box             0.000000e+00           0.000000e+00           1.254240e+06           1.254240e+06    (  0.0%)         
+clock_network         8.282312e+08           5.414456e+07           1.060441e+05           8.824818e+08    ( 32.2%)        i
+register             -8.804307e+07           1.154433e+07           7.221275e+08           6.456287e+08    ( 23.6%)         
+sequential            0.000000e+00           0.000000e+00           0.000000e+00           0.000000e+00    (  0.0%)         
+combinational         1.151405e+08           9.267604e+07           1.000485e+09           1.208301e+09    ( 44.1%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                 8.553287e+08 pW        1.583649e+08 pW        1.723972e+09 pW        2.737666e+09 pW
+1

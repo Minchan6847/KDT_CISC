@@ -1,0 +1,119 @@
+START_CMD: report_timing       CPU:    178 s ( 0.05 hr) ELAPSE:     39 s ( 0.01 hr) MEM-PEAK:  2597 Mb Fri May  1 19:06:45 2026
+Warning: Scenario func_0p78v is not configured for hold analysis: skipping. (UIC-058)
+Warning: Scenario func_0p85v is not configured for hold analysis: skipping. (UIC-058)
+Warning: Scenario func_1p05v is not configured for hold analysis: skipping. (UIC-058)
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 1
+        -report_by scenario
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:45 2026
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: reset (input port clocked by P_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[2] (removal check against rising-edge clock clocked by P_CLK)
+  Mode: func
+  Corner: 0p78v_bc
+  Scenario: func_0p78v_bc
+  Path Group: INPUTS
+  Path Type: min
+
+  Point                                              Incr          Path  
+  --------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.000000      0.000000
+  clock network delay (propagated)                 0.146563      0.146563
+  input external delay                             0.020000      0.166563 f
+  reset (in)                                       0.000000      0.166563 f
+  BUFT_RR_2/Y (NBUFFX2_HVT)                        0.092964      0.259527 f
+  U285/Y (INVX8_HVT)                               0.088234      0.347761 r
+  top_mc1/ir1/ir_out_reg[2]/RSTB (DFFARX1_RVT)     0.000134      0.347894 r
+  data arrival time                                              0.347894
+
+  clock P_CLK (rise edge)                          0.000000      0.000000
+  clock network delay (propagated)                 0.164876      0.164876
+  clock reconvergence pessimism                   -0.002333      0.162543
+  top_mc1/ir1/ir_out_reg[2]/CLK (DFFARX1_RVT)      0.000000      0.162543 r
+  clock uncertainty                                0.020000      0.182543
+  library hold time                                0.162448      0.344991
+  data required time                                             0.344999
+  --------------------------------------------------------------------------------
+  data required time                                             0.344999
+  data arrival time                                             -0.347894
+  --------------------------------------------------------------------------------
+  slack (MET)                                                    0.002895
+
+
+
+  Startpoint: reset (input port clocked by P_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[2] (removal check against rising-edge clock clocked by P_CLK)
+  Mode: func
+  Corner: 0p85v_bc
+  Scenario: func_0p85v_bc
+  Path Group: INPUTS
+  Path Type: min
+
+  Point                                              Incr          Path  
+  --------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.000000      0.000000
+  clock network delay (propagated)                 0.151621      0.151621
+  input external delay                             0.020000      0.171621 f
+  reset (in)                                       0.000000      0.171621 f
+  BUFT_RR_2/Y (NBUFFX2_HVT)                        0.070591      0.242212 f
+  U285/Y (INVX8_HVT)                               0.065784      0.307997 r
+  top_mc1/ir1/ir_out_reg[2]/RSTB (DFFARX1_RVT)     0.000210      0.308206 r
+  data arrival time                                              0.308206
+
+  clock P_CLK (rise edge)                          0.000000      0.000000
+  clock network delay (propagated)                 0.155439      0.155439
+  clock reconvergence pessimism                   -0.001950      0.153489
+  top_mc1/ir1/ir_out_reg[2]/CLK (DFFARX1_RVT)      0.000000      0.153489 r
+  clock uncertainty                                0.020000      0.173489
+  library hold time                                0.131186      0.304674
+  data required time                                             0.304683
+  --------------------------------------------------------------------------------
+  data required time                                             0.304683
+  data arrival time                                             -0.308206
+  --------------------------------------------------------------------------------
+  slack (MET)                                                    0.003524
+
+
+
+  Startpoint: reset (input port clocked by P_CLK)
+  Endpoint: top_mc1/ir1/ir_out_reg[2] (removal check against rising-edge clock clocked by P_CLK)
+  Mode: func
+  Corner: 1p05v_bc
+  Scenario: func_1p05v_bc
+  Path Group: INPUTS
+  Path Type: min
+
+  Point                                              Incr          Path  
+  --------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.000000      0.000000
+  clock network delay (propagated)                 0.150162      0.150162
+  input external delay                             0.020000      0.170162 f
+  reset (in)                                       0.000000      0.170162 f
+  BUFT_RR_2/Y (NBUFFX2_HVT)                        0.042782      0.212943 f
+  U285/Y (INVX8_HVT)                               0.036335      0.249278 r
+  top_mc1/ir1/ir_out_reg[2]/RSTB (DFFARX1_RVT)     0.000191      0.249469 r
+  data arrival time                                              0.249469
+
+  clock P_CLK (rise edge)                          0.000000      0.000000
+  clock network delay (propagated)                 0.140018      0.140018
+  clock reconvergence pessimism                   -0.001235      0.138783
+  top_mc1/ir1/ir_out_reg[2]/CLK (DFFARX1_RVT)      0.000000      0.138783 r
+  clock uncertainty                                0.020000      0.158783
+  library hold time                                0.086745      0.245528
+  data required time                                             0.245536
+  --------------------------------------------------------------------------------
+  data required time                                             0.245536
+  data arrival time                                             -0.249469
+  --------------------------------------------------------------------------------
+  slack (MET)                                                    0.003933
+
+
+END_CMD: report_timing         CPU:    178 s ( 0.05 hr) ELAPSE:     39 s ( 0.01 hr) MEM-PEAK:  2597 Mb Fri May  1 19:06:45 2026
+1

@@ -1,0 +1,81 @@
+Information: Starting physically aware fixing in open_site mode...
+Information: Starting DRC fix iteration 1 at [Fri May  1 19:08:12 2026]...
+Information: Analyzing scenarios...
+Information: Checked out license 'PrimeTime-ADV' (PT-019)
+Information: Checked out license 'PrimeTime-ADV' (PT-019)
+
+Available buffers:
+Lib_cell               Area
+--------------------------------------------------------
+NBUFFX16_HVT           6.10
+NBUFFX16_LVT           6.10
+NBUFFX16_RVT           6.10
+NBUFFX2_HVT            2.03
+NBUFFX2_LVT            2.03
+NBUFFX2_RVT            2.03
+NBUFFX32_HVT          10.67
+NBUFFX32_LVT          10.67
+NBUFFX32_RVT          10.67
+NBUFFX4_HVT            2.54
+NBUFFX4_LVT            2.54
+NBUFFX4_RVT            2.54
+NBUFFX8_HVT            3.81
+NBUFFX8_LVT            3.81
+NBUFFX8_RVT            3.81
+
+Information: 0 max capacitance violations located in all scenarios... (PTECO-024)
+
+Violation Totals:
+Scenario                                           Count
+--------------------------------------------------------
+max                                                    0
+min                                                    0
+--------------------------------------------------------
+Total                                                  0
+
+Information: No more fixes are available.
+Information: The DRC violation fixing process is complete.
+
+
+Unfixable violations:
+  A - There are available lib cells outside area limit
+  C - The violation is in clock network
+  D - Cell or net is located in high density area
+  E - Physical information is incomplete or unavailable
+  H - Logical and physical hierarchies are inconsistent
+  I - Buffer insertion with given lib cells cannot fix the violation
+  O - No open free site is available
+  P - Driver cell of the violation is a port
+  Q - Driver cell of the violation is a sequential cell
+  S - Cell sizing with alternative lib cells cannot fix the violation
+  T - Timing margin is too tight to fix the violation
+  V - Driver cell of the violation is dont_touched
+
+  Violation                                                     Reasons
+  ---------------------------------------------------------------------
+  None
+
+Remaining Violations:
+Scenario                               Total  Unfixable
+--------------------------------------------------------
+max                                        0          0
+min                                        0          0
+--------------------------------------------------------
+Total                                      0          0
+
+Inserted buffers:
+   Count Lib_cell               Area          Total_area
+--------------------------------------------------------
+         No buffer           
+--------------------------------------------------------
+       0 TOTAL                                      0.00
+
+Final ECO Summary:
+--------------------------------------------------------
+Total number of commands                               0
+Total area increased                                0.00
+
+Information: Elapsed time [                0 seconds ]
+Information: Completed at [ Fri May  1 19:08:12 2026 ]
+
+0

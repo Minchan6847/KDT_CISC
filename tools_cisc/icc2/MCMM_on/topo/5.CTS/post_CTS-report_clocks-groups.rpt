@@ -1,0 +1,11 @@
+****************************************
+Report : clock_group
+Module : cisc
+Mode   : func
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:45 2026
+****************************************
+Total logically exclusive groups: 0
+Total asynchronous groups: 0
+Total physically exclusive groups: 0
+1

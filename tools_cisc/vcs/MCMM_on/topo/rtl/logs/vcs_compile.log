@@ -1,0 +1,59 @@
+Command: vcs /home/user/Desktop/all_lab_student/rtl/cisc/cisc.v /home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v \
+-top cisc_tb -o simv -l logs/vcs_compile.log +define+CLK_PERIOD=1.4 +define+SIM_DESC=\"RTL_simulation\" \
++define+FSDB_FILE=\"rtl.fsdb\" +define+DUMP_SAIF -sverilog -kdb -debug_access+all \
+-full64
+                         Chronologic VCS (TM)
+     Version T-2022.06-SP2-10_Full64 -- Fri May  1 19:02:12 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '/home/user/Desktop/all_lab_student/rtl/cisc/cisc.v'
+Parsing design file '/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v'
+Top Level Modules:
+       cisc_tb
+TimeScale is 1 ns / 1 ps
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v, 17
+cisc_tb, "cisc U0( .reset (reset),  .clk (clk),  .mem_data_in (mem_data_in),  .mem_data_out (mem_data_out),  .mem_data1 (mem_data1),  .mem_data2 (mem_data2));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+Starting vcs inline pass...
+
+2 modules and 0 UDP read.
+recompiling module cisc
+recompiling module cisc_tb
+Both modules done.
+make[1]: Entering directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl/csrc' \
+
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir \
+-Wl,-rpath=/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib -L/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _3942493_archive_1.so \
+SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o \
+-lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_tls.o \
+-Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   \
+/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_save_restore_new.o /tools/synopsys/verdi/T-2022.06-SP2-10/share/PLI/VCS/LINUX64/pli.a \
+-ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+make[1]: Leaving directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl/csrc' \
+
+CPU time: .204 seconds to compile + .150 seconds to elab + .122 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)

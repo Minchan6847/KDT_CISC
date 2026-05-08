@@ -1,0 +1,51 @@
+START_CMD: check_design        CPU:     16 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:  1085 Mb Fri May  1 19:06:53 2026
+****************************************
+ Report : check_design 
+ Options: { pre_route_stage }
+ Design : cisc
+ Version: T-2022.03-SP5
+ Date   : Fri May  1 19:06:53 2026
+****************************************
+
+Running mega-check 'pre_route_stage': 
+    Running atomic-check 'design_mismatch'
+    Running atomic-check 'scan_chain'
+    Running atomic-check 'mv_design'
+    Running atomic-check 'timing'
+    Running atomic-check 'routability'
+    Running atomic-check 'hier_pre_route'
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  DFT-011      Info   1          The design has no scan chain defined in the scandef.
+  TCK-001      Warn   2          The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  ----------------------------------------------------------------------------------------------------
+  Total 3 EMS messages : 0 errors, 2 warnings, 1 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  PVT-032      Info   6          Corner %s: no PVT mismatches.
+  TIM-207      Warn   1          Libraries do not have CCS noise model for accurate waveform anal...
+  ZRT-022      Warn   1          Cannot find a default contact code for layer %s.
+  ZRT-619      Info   1          Via ladder engine would be activated for pattern must join conne...
+  ZRT-626      Warn   2          High fanout net %s can affect runtime for antenna fixing.
+  ZRT-703      Info   1          Option route.detail.force_end_on_preferred_grid will be ignored ...
+  ZRT-706      Info   1          When applicable layer based tapering will taper up to %.2f in di...
+  ZRT-707      Info   1          When applicable Min-max layer allow_pin_connection mode will all...
+  ZRT-718      Info   1          When applicable Min-max layer allow_pin_connection mode will all...
+  ZRT-729      Warn   630        Track at {%.3f %.3f} {%.3f %.3f} on layer %s is out of boundary.
+  ----------------------------------------------------------------------------------------------------
+  Total 645 non-EMS messages : 0 errors, 634 warnings, 11 info.
+  ----------------------------------------------------------------------------------------------------
+
+Warning: EMS database "check_design-pre_route_stage.ems" already exists, over-writing it. (EMS-040)
+
+Information: EMS database is saved to file 'MCMM_on/topo/6.Routing/check_design-pre_route_stage.ems'.
+Information: Non-EMS messages are saved into file 'MCMM_on/topo/6.Routing/check_design-pre_route_stage.log'.
+END_CMD: check_design          CPU:     21 s ( 0.01 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  2012 Mb Fri May  1 19:06:53 2026
+1

@@ -1,0 +1,87 @@
+Using libraries: cisc.nlib saed32_1p9m_tech saed32hvt_dlvl_tt0p_v saed32hvt_pg_tt_v125c saed32hvt_tt_v125c saed32hvt_pg_v125c saed32hvt_dlvl_v saed32hvt_ulvl_tt_v saed32hvt_v125c saed32hvt_tt0p_v125c saed32lvt_pg_c saed32lvt_c saed32lvt_dlvl_v saed32lvt_ulvl_v saed32rvt_pg_c saed32rvt_c saed32rvt_dlvl_v saed32rvt_ulvl_v sram2rw16x4_tt1p_v125c
+Visiting block cisc.nlib:cisc/floorplan.design
+Design 'cisc' was successfully linked.
+START_CMD: check_mv_design     CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   613 Mb Fri May  1 19:05:42 2026
+****************************************
+Report : check_mv_design
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:42 2026
+****************************************
+
+---------- Power domain rule ----------
+No errors or warnings.
+
+---------- Supply set rule ----------
+No errors or warnings.
+
+---------- Supply net rule ----------
+No errors or warnings.
+
+---------- Supply port rule ----------
+No errors or warnings.
+
+---------- Isolation strategy rule ----------
+No errors or warnings.
+
+---------- Level shifter strategy rule ----------
+No errors or warnings.
+
+---------- Retention strategy rule ----------
+No errors or warnings.
+
+---------- Power switch strategy rule ----------
+No errors or warnings.
+
+---------- Repeater rule ----------
+No errors or warnings.
+
+---------- Terminal boundary rule ----------
+No errors or warnings.
+
+---------- Isolation cell rule ----------
+No errors or warnings.
+
+---------- Level shifter cell rule ----------
+No errors or warnings.
+
+---------- Retention cell rule ----------
+No errors or warnings.
+
+---------- Switch cell rule ----------
+No errors or warnings.
+
+---------- PGMUX rule ----------
+No errors or warnings.
+
+---------- Diode cell rule ----------
+No errors or warnings.
+
+---------- Model rule ----------
+No errors or warnings.
+
+---------- Isolation rule ----------
+No errors or warnings.
+
+---------- Voltage shifting rule ----------
+No errors or warnings.
+
+---------- Tie-off connection rule ----------
+No errors or warnings.
+
+---------- Analog net rule ----------
+No errors or warnings.
+
+---------- Physical block pin rule ----------
+No errors or warnings.
+
+---------- PG pin rule ----------
+No errors or warnings.
+
+---------- Signal pin rule ----------
+No errors or warnings.
+
+---------- Summary ----------
+Information: Total 0 error(s) and 0 warning(s) from check_mv_design. (MV-082)
+END_CMD: check_mv_design       CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   613 Mb Fri May  1 19:05:42 2026
+1

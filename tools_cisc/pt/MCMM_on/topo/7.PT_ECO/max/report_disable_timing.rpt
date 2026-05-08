@@ -1,0 +1,461 @@
+****************************************
+Report : disable_timing
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:09:01 2026
+****************************************
+
+Flags :     c  case-analysis
+            C  Conditional arc
+            d  default conditional arc
+            f  false net-arc
+            l  loop breaking
+            L  db inherited loop breaking
+	    m  mode
+            p  propagated constant
+            u  user-defined
+            U  User-defined library arcs
+
+Cell or Port                From    To      Sense           Flag  Reason
+--------------------------------------------------------------------------------
+SPARE_11_0                  S0      Y       negative_unate  c     S0 = 0; Y = 0
+SPARE_11_1                  S0      Y       negative_unate  c     S0 = 0; Y = 0
+R_0                         CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+R_0                         CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+R_0                         RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+R_0                         RSTB    Q       clear_low       c     RSTB = 1
+R_0                         RSTB    QN      preset_low      c     RSTB = 1
+ctmTdsLR_2_2224             A2      Y       negative_unate  c     A2 = 1
+ctmTdsLR_2_2224             A2      Y       negative_unate  c     A2 = 1
+top_mc1/state1/state_out_reg[2]
+                            CLK     D       hold_clk_rise   p     SETB = 1, D = 0
+top_mc1/state1/state_out_reg[2]
+                            CLK     D       setup_clk_rise  p     SETB = 1, D = 0
+top_mc1/state1/state_out_reg[2]
+                            CLK     SETB    removal_rise_clk_rise
+                                                            c     SETB = 1, D = 0
+top_mc1/state1/state_out_reg[2]
+                            CLK     SETB    recovery_rise_clk_rise
+                                                            c     SETB = 1, D = 0
+top_mc1/state1/state_out_reg[2]
+                            SETB    SETB    clock_pulse_width_low
+                                                            c     SETB = 1
+top_mc1/state1/state_out_reg[2]
+                            SETB    Q       preset_low      c     SETB = 1
+top_mc1/state1/state_out_reg[2]
+                            SETB    QN      clear_low       c     SETB = 1
+R_1                         CLK     SETB    removal_rise_clk_rise
+                                                            c     SETB = 1
+R_1                         CLK     SETB    recovery_rise_clk_rise
+                                                            c     SETB = 1
+R_1                         SETB    SETB    clock_pulse_width_low
+                                                            c     SETB = 1
+R_1                         SETB    Q       preset_low      c     SETB = 1
+R_1                         SETB    QN      clear_low       c     SETB = 1
+mem1/temp_reg               CLK     D       hold_clk_rise   p     D = 1, RSTB = 1
+mem1/temp_reg               CLK     D       setup_clk_rise  p     D = 1, RSTB = 1
+mem1/temp_reg               CLK     RSTB    removal_rise_clk_rise
+                                                            c     D = 1, RSTB = 1
+mem1/temp_reg               CLK     RSTB    recovery_rise_clk_rise
+                                                            c     D = 1, RSTB = 1
+mem1/temp_reg               RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/temp_reg               RSTB    Q       clear_low       c     RSTB = 1
+mem1/temp_reg               RSTB    QN      preset_low      c     RSTB = 1
+U384                        A2      Y       positive_unate  c     A2 = 1
+U384                        A2      Y       positive_unate  c     A2 = 1
+U342                        A2      Y       positive_unate  c     A2 = 1
+U342                        A2      Y       positive_unate  c     A2 = 1
+ctmTdsLR_2_2257             A1      Y       negative_unate  c     A1 = 1
+ctmTdsLR_2_2257             A1      Y       negative_unate  c     A1 = 1
+top_mc1/mdr1/mdr_out_reg[0] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[0] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[0] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[0] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[0] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[3] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[1] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[1] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[2] RSTB    QN      preset_low      c     RSTB = 1
+ctmTdsLR_2_2240             A2      Y       positive_unate  c     A2 = 0
+ctmTdsLR_2_2240             A2      Y       positive_unate  c     A2 = 0
+top_mc1/state1/state_out_reg[1]_rep1
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]_rep1
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]_rep1
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]_rep1
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/state1/state_out_reg[1]_rep1
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/state1/state_out_reg[0]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/state1/state_out_reg[1]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[0]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[5]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[3]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[4]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[1]   RSTB    QN      preset_low      c     RSTB = 1
+U344                        A2      Y       positive_unate  c     A2 = 0
+U344                        A2      Y       positive_unate  c     A2 = 0
+top_mc1/mdr1/mdr_out_reg[5] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[5] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[5] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[5] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[5] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[7] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[6] RSTB    QN      preset_low      c     RSTB = 1
+U371                        A2      Y       positive_unate  c     A2 = 1
+U371                        A2      Y       positive_unate  c     A2 = 1
+U357                        A2      Y       positive_unate  c     A2 = 1
+U357                        A2      Y       positive_unate  c     A2 = 1
+top_mc1/ir1/ir_out_reg[7]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[7]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[7]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[7]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[7]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[2]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/ir1/ir_out_reg[6]   RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/mdr1/mdr_out_reg[4] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[0] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[2] RSTB    QN      preset_low      c     RSTB = 1
+U379                        A2      Y       positive_unate  c     A2 = 1
+U379                        A2      Y       positive_unate  c     A2 = 1
+top_mc1/acc1/acc_out_reg[3] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[3] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[3] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[3] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[3] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[4] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[3]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[4]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[0]
+                            RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[2]
+                            RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[6]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[6]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[6]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[6]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[6]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[0]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[0]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[0]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[0]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[0]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[5]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[5]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[5]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[5]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[5]       RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[5] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/pc_logic1/pc_out_reg[1]
+                            RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[7]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[7]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[7]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[7]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[7]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[1]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[1]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[1]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[1]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[1]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[3]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[3]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[3]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[3]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[3]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[4]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[4]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[4]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[4]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[4]       RSTB    QN      preset_low      c     RSTB = 1
+mem1/mem_data2_reg[2]       CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[2]       CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[2]       RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+mem1/mem_data2_reg[2]       RSTB    Q       clear_low       c     RSTB = 1
+mem1/mem_data2_reg[2]       RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[7] RSTB    QN      preset_low      c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] RSTB    Q       clear_low       c     RSTB = 1
+top_mc1/acc1/acc_out_reg[6] RSTB    QN      preset_low      c     RSTB = 1
+R_2                         CLK     SETB    removal_rise_clk_rise
+                                                            c     SETB = 1
+R_2                         CLK     SETB    recovery_rise_clk_rise
+                                                            c     SETB = 1
+R_2                         SETB    SETB    clock_pulse_width_low
+                                                            c     SETB = 1
+R_2                         SETB    Q       preset_low      c     SETB = 1
+R_2                         SETB    QN      clear_low       c     SETB = 1
+R_3                         CLK     RSTB    removal_rise_clk_rise
+                                                            c     RSTB = 1
+R_3                         CLK     RSTB    recovery_rise_clk_rise
+                                                            c     RSTB = 1
+R_3                         RSTB    RSTB    clock_pulse_width_low
+                                                            c     RSTB = 1
+R_3                         RSTB    Q       clear_low       c     RSTB = 1
+R_3                         RSTB    QN      preset_low      c     RSTB = 1
+
+1

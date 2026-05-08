@@ -1,0 +1,20 @@
+****************************************
+Report : Attribute
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:30 2026
+****************************************
+
+Design          Object          Type        Attribute Name        Value
+--------------------------------------------------------------------------------
+<None>          unit            string      full_name             unit
+<None>          unit            distance    height                1.6720
+<None>          unit            boolean     is_default            true
+<None>          unit            orientations
+                                            legal_orientations    R0 MY
+<None>          unit            string      name                  unit
+<None>          unit            string      object_class          site_def
+<None>          unit            string      symmetry              Y
+<None>          unit            collection  tech                  saed32
+<None>          unit            string      type                  core
+<None>          unit            distance    width                 0.1520
+1

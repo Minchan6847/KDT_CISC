@@ -1,0 +1,40 @@
+****************************************
+Report : qor
+	-summary
+	-pba_mode exhaustive
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:09:02 2026
+****************************************
+
+Information: Recalculated 0 paths and returned 0 paths.The maximum number of paths recalculated at an endpoint was 0.
+  Summary of timing violations
+  -----------------------------------------------------------------------------
+  No setup violations found
+Information: Recalculated 0 paths and returned 0 paths.The maximum number of paths recalculated at an endpoint was 0.
+  Hold  WNS: -1000000000.000000  TNS: -2000000000.000000  Number of Violating Paths:      2
+  -----------------------------------------------------------------------------
+
+  Cell Count
+  ---------------------------------------------
+  Hierarchical Cell Count:                    1
+  Hierarchical Port Count:                    3
+  Leaf Cell Count:                          552
+  ---------------------------------------------
+
+
+  Area
+  ---------------------------------------------
+  Net Interconnect area:             313.256775
+  Total cell area:                  1704.541870
+  Design Area:                      2017.798584
+  ---------------------------------------------
+
+
+  Design Rule Violations
+  ---------------------------------------------
+  Total No. of Pins in Design:             1991
+  Total DRC Cost:                      0.000000
+  ---------------------------------------------
+
+1

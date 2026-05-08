@@ -1,0 +1,480 @@
+****************************************
+ Report : check_design
+ Options: { pre_route_stage }
+ Design : cisc
+ Version: T-2022.03-SP5
+ Date   : Fri May  1 19:06:53 2026
+****************************************
+
+****************************************
+Report : Data Mismatches
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:06:53 2026
+****************************************
+No mismatches exist on the design.
+1
+START_CMD: check_scan_chain    CPU:     16 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:  1085 Mb Fri May  1 19:06:53 2026
+END_CMD: check_scan_chain      CPU:     16 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:  1085 Mb Fri May  1 19:06:53 2026
+START_CMD: check_mv_design     CPU:     16 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:  1085 Mb Fri May  1 19:06:53 2026
+END_CMD: check_mv_design       CPU:     16 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:  1085 Mb Fri May  1 19:06:53 2026
+1
+1
+START_CMD: check_routability   CPU:     16 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:  1085 Mb Fri May  1 19:06:53 2026
+
+=========================================================
+==     Check for global route app-option  ==
+=========================================================
+
+>>> The option values are suggested.
+
+Message ZRT-030 is limited to 10 by default. Use set_message_info to see more messages of this type.
+Message ZRT-539 is limited to 10 by default. Use set_message_info to see more messages of this type.
+Successfully added cut lay CO
+Successfully added cut lay VIA1
+Successfully added cut lay VIA2
+Successfully added cut lay VIA3
+Successfully added cut lay VIA4
+Successfully added cut lay VIA5
+Successfully added cut lay VIA6
+Successfully added cut lay VIA7
+Successfully added cut lay VIA8
+Successfully added cut lay VIARDL
+Cell Min-Routing-Layer = M1
+Cell Max-Routing-Layer = M4
+Found antenna rule mode 4, diode mode 2:
+	layer M1:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M2:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M3:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M4:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M5:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M6:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M7:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M8:  max ratio 1000, diode ratio {0.06 0 400 40000} 
+	layer M9:  max ratio 1000, diode ratio {0.06 0 8000 50000} 
+	layer MRDL:  max ratio 1000, diode ratio {0 0 1 0 0} 
+	layer CO: , diode ratio {0 0 1 0 0} 
+	layer VIA1:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA2:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA3:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA4:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA5:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA6:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA7:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIA8:  max ratio 20, diode ratio {0.06 0 200 1000} 
+	layer VIARDL:  max ratio 20, diode ratio {0 0 1 0 0} 
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+track auto-fill added 2 tracks on M1
+track auto-fill added 2 tracks on M2
+track auto-fill added 2 tracks on M3
+track auto-fill added 2 tracks on M4
+track auto-fill added 2 tracks on M5
+track auto-fill added 2 tracks on M6
+track auto-fill added 2 tracks on M7
+track auto-fill added 2 tracks on M8
+track auto-fill added 2 tracks on M9
+track auto-fill added 1 tracks on MRDL
+Found 0 pin access route guide groups.
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+auto selected default vias for NDR rule cts_w2_s2_vlg layer VIA4:
+  VIA45BAR
+  VIA45BAR_C
+  VIA45SQ_2x1
+  VIA45SQ_C_2x1
+  VIA45SQ_C-R
+  VIA45SQ_C
+auto selected default vias for NDR rule cts_w2_s2_vlg layer VIA5:
+  VIA56SQ_C
+  VIA56SQ_C-R
+auto selected default vias for NDR rule cts_w2_s2_vlg layer VIA6:
+  VIA67SQ_C
+  VIA67SQ_C-R
+auto selected default vias for NDR rule cts_w2_s2_vlg layer VIA7:
+  VIA78SQ_C
+  VIA78SQ_C-R
+auto selected default vias for NDR rule cts_w2_s2_vlg layer VIA8:
+  VIA89_C-R
+  VIA89_C
+  VIA89
+  VIA89-R
+auto selected default vias for NDR rule cts_w2_s2_vlg layer VIARDL:
+  VIA9RDL
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 3.55 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+Warning: Track at {0.000 35.096} {61.072 35.096} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 35.248} {61.072 35.248} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 35.400} {61.072 35.400} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 35.552} {61.072 35.552} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 35.704} {61.072 35.704} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 35.856} {61.072 35.856} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 36.008} {61.072 36.008} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 36.160} {61.072 36.160} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 36.312} {61.072 36.312} on layer M1 is out of boundary. (ZRT-729)
+Warning: Track at {0.000 36.464} {61.072 36.464} on layer M1 is out of boundary. (ZRT-729)
+Note - message 'ZRT-729' limit (10) exceeded. Remainder will be suppressed.
+Total number of nets = 538, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+[DBIn Done] Elapsed real time: 0:00:00 
+[DBIn Done] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DBIn Done] Stage (MB): Used   22  Alloctr   23  Proc   32 
+[DBIn Done] Total (MB): Used   25  Alloctr   27  Proc 9361 
+Warning: High fanout net VDD can affect runtime for antenna fixing. (ZRT-626)
+Warning: High fanout net VSS can affect runtime for antenna fixing. (ZRT-626)
+Printing options for 'route.common.*'
+common.advance_node_timing_driven_mode                  :	 false               
+common.allow_pg_as_shield                               :	 true                
+common.check_shield                                     :	 true                
+common.clock_net_max_layer_mode                         :	 unknown             
+common.clock_net_min_layer_mode                         :	 unknown             
+common.clock_topology                                   :	 normal              
+common.color_based_dpt_flow                             :	 false               
+common.comb_distance                                    :	 2                   
+common.concurrent_redundant_via_effort_level            :	 low                 
+common.concurrent_redundant_via_mode                    :	 off                 
+common.connect_floating_shapes                          :	 false               
+common.connect_within_pins_by_layer_name                :	                     
+common.create_nets_for_floating_pins_pattern_must_join_via_ladder:	 false               
+common.debug_read_patterned_metal_shapes                :	 true                
+common.eco_route_concurrent_redundant_via_effort_level  :	 low                 
+common.eco_route_concurrent_redundant_via_mode          :	 off                 
+common.eco_route_fix_existing_drc                       :	 true                
+common.enable_explicit_cut_metal_generation             :	 false               
+common.enable_multi_thread                              :	 true                
+common.extra_nonpreferred_direction_wire_cost_multiplier_by_layer_name:	                     
+common.extra_preferred_direction_wire_cost_multiplier_by_layer_name:	                     
+common.extra_via_cost_multiplier_by_layer_name          :	                     
+common.extra_via_off_grid_cost_multiplier_by_layer_name :	                     
+common.filter_redundant_via_mapping                     :	 true                
+common.focus_scenario                                   :	 none                
+common.forbid_new_metal_by_layer_name                   :	                     
+common.freeze_layer_by_layer_name                       :	                     
+common.freeze_via_to_frozen_layer_by_layer_name         :	                     
+common.global_max_layer_mode                            :	 soft                
+common.global_min_layer_mode                            :	 soft                
+common.high_resistance_flow                             :	 true                
+common.ignore_var_spacing_to_blockage                   :	 false               
+common.ignore_var_spacing_to_pg                         :	 false               
+common.ignore_var_spacing_to_shield                     :	 true                
+common.interactive_mode_clear_timing                    :	 true                
+common.mark_clock_nets_minor_change                     :	 true                
+common.min_edge_offset_for_macro_pin_connection_by_layer_name:	                     
+common.min_edge_offset_for_top_level_pin_connection_by_layer_name:	                     
+common.min_max_layer_distance_threshold                 :	 0                   
+common.min_shield_length_by_layer_name                  :	                     
+common.ndr_by_delta_voltage                             :	 false               
+common.net_max_layer_mode                               :	 hard                
+common.net_max_layer_mode_soft_cost                     :	 medium              
+common.net_min_layer_mode                               :	 soft                
+common.net_min_layer_mode_soft_cost                     :	 medium              
+common.number_of_secondary_pg_pin_connections           :	 0                   
+common.number_of_vias_over_global_max_layer             :	 1                   
+common.number_of_vias_over_net_max_layer                :	 1                   
+common.number_of_vias_under_global_min_layer            :	 1                   
+common.number_of_vias_under_net_min_layer               :	 1                   
+common.pg_shield_distance_threshold                     :	 0                   
+common.post_detail_route_fix_soft_violations            :	 false               
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.post_eco_route_fix_soft_violations               :	 false               
+common.post_group_route_fix_soft_violations             :	 false               
+common.post_incremental_detail_route_fix_soft_violations:	 false               
+common.rc_driven_setup_effort_level                     :	 medium              
+common.redundant_via_exclude_weight_group_by_layer_name :	                     
+common.redundant_via_include_weight_group_by_layer_name :	                     
+common.relax_soft_spacing_outside_min_max_layer         :	 true                
+common.reroute_clock_shapes                             :	 false               
+common.reroute_user_shapes                              :	 false               
+common.reshield_modified_nets                           :	 off                 
+common.rotate_default_vias                              :	 true                
+common.route_soft_rule_effort_level                     :	 medium              
+common.route_top_boundary_mode                          :	 stay_inside         
+common.routing_rule_effort_level                        :	                     
+common.separate_tie_off_from_secondary_pg               :	 false               
+common.shielding_nets                                   :	                     
+common.single_connection_to_pins                        :	 off                 
+common.soft_rule_weight_to_effort_level_map             :	 {low low} {medium medium} {high high}
+common.threshold_noise_ratio                            :	 0.25                
+common.tie_off_mode                                     :	 all                 
+common.track_auto_fill                                  :	 true                
+common.treat_all_cover_cells_as_lib_cells_for_routing   :	 false               
+common.treat_via_array_as_big_via                       :	 false               
+common.verbose_level                                    :	 1                   
+common.via_array_mode                                   :	 all                 
+common.via_ladder_top_layer_overrides_net_min_layer     :	 false               
+common.via_on_grid_by_layer_name                        :	                     
+common.virtual_flat                                     :	 false               
+common.wide_macro_pin_as_fat_wire                       :	 false               
+common.wire_on_grid_by_layer_name                       :	                     
+common.write_instance_via_color                         :	 false               
+
+Printing options for 'route.detail.*'
+detail.allow_default_rule_nets_via_ladder_lower_layer_connection:	 false               
+detail.allow_ndr_nets_via_ladder_lower_layer_connection :	 false               
+detail.antenna                                          :	 true                
+detail.antenna_fixing_preference                        :	 hop_layers          
+detail.antenna_on_iteration                             :	 1                   
+detail.antenna_verbose_level                            :	 1                   
+detail.check_antenna_for_open_nets                      :	 false               
+detail.check_antenna_on_diode_pins                      :	 false               
+detail.check_antenna_on_pg                              :	 false               
+detail.check_patchable_drc_from_fixed_shapes            :	 false               
+detail.check_pin_min_area_min_length                    :	 true                
+detail.check_port_min_area_min_length                   :	 true                
+detail.continue_after_large_design_rule_value_error     :	 false               
+detail.debug_check_cellmap_query_for_diodes             :	 false               
+detail.debug_determinism_level                          :	 0                   
+detail.default_diode_protection                         :	 0                   
+detail.default_gate_size                                :	 -1                  
+detail.default_nwell_size                               :	 -1                  
+detail.default_port_external_antenna_area               :	 0                   
+detail.default_port_external_gate_size                  :	 -1                  
+detail.default_port_external_nwell_size                 :	 -1                  
+detail.delete_redundant_diodes_during_routing           :	 false               
+detail.detail_route_special_design_rule_fixing_stage    :	 late_routing        
+detail.diagonal_min_width                               :	 true                
+detail.diode_insertion_mode                             :	 new_and_spare       
+detail.diode_libcell_names                              :	                     
+detail.diode_preference                                 :	 none                
+detail.drc_convergence_effort_level                     :	 medium              
+detail.eco_max_number_of_iterations                     :	 -1                  
+detail.eco_route_special_design_rule_fixing_stage       :	 late_routing        
+detail.eco_route_use_soft_spacing_for_timing_optimization:	 true                
+detail.elapsed_time_limit                               :	 -1                  
+detail.enable_fixing_selective_design_rule_violations_on_fixed_shapes:	 false               
+detail.enable_ndr_tapering_on_voltage_rule              :	 true                
+detail.enable_separate_pgate_ngate_antenna_ratio_check  :	 false               
+detail.force_max_number_iterations                      :	 false               
+detail.generate_extra_off_grid_pin_tracks               :	 false               
+detail.generate_off_grid_feed_through_tracks            :	 low                 
+detail.group_route_special_design_rule_fixing_stage     :	 late_routing        
+detail.hop_layers_to_fix_antenna                        :	 true                
+detail.ignore_drc                                       :	 {same_net_metal_space false} {same_net_enclosed_cut_space false} {all_same_net_drc_for_frozen_net false}
+detail.incremental_detail_route_special_design_rule_fixing_stage:	 late_routing        
+detail.insert_diodes_during_routing                     :	 false               
+detail.insert_redundant_vias_layer_order_low_to_high    :	 false               
+detail.macro_pin_antenna_mode                           :	 normal              
+detail.max_antenna_fixing_pin_count_threshold           :	 50                  
+detail.max_antenna_pin_count                            :	 -1                  
+detail.merge_gates_for_antenna                          :	 true                
+detail.ndr_layer_based_taper_distance_threshold         :	 -1                  
+detail.optimize_partition_size_for_drc                  :	 false               
+detail.optimize_tie_off_effort_level                    :	 low                 
+detail.optimize_wire_via_effort_level                   :	 high                
+detail.pin_taper_mode                                   :	 default_width       
+detail.port_antenna_mode                                :	 float               
+detail.post_process_special_design_rule_fixing_stage    :	 late_routing        
+detail.repair_shorts_over_macros_effort_level           :	 off                 
+detail.repair_shorts_over_macros_verbose                :	 false               
+detail.report_antenna_for_must_join_port_root           :	 false               
+detail.report_hier_antenna_for_must_join_port_root      :	 false               
+detail.report_ignore_drc                                :	                     
+detail.reuse_filler_locations_for_diodes                :	 true                
+detail.save_after_iterations                            :	                     
+detail.save_cell_prefix                                 :	 DR                  
+detail.shift_diode_locations_for_port_protection        :	 false               
+detail.skip_antenna_analysis_for_nets                   :	                     
+detail.skip_antenna_fixing_for_nets                     :	                     
+detail.timing_driven                                    :	 true                
+detail.top_layer_antenna_fix_threshold                  :	 -1                  
+detail.topology_eco_effort_level                        :	 medium              
+detail.use_default_width_for_min_area_min_len_stub      :	 false               
+detail.use_lower_hierarchy_for_port_diodes              :	 false               
+detail.use_wide_wire_effort_level                       :	 off                 
+detail.use_wide_wire_to_input_pin                       :	 false               
+detail.use_wide_wire_to_macro_pin                       :	 false               
+detail.use_wide_wire_to_output_pin                      :	 false               
+detail.use_wide_wire_to_pad_pin                         :	 same_as_macro_pin   
+detail.use_wide_wire_to_port                            :	 same_as_macro_pin   
+detail.user_defined_partition                           :	                     
+detail.var_spacing_to_same_net                          :	 false               
+detail.via_ladder_upper_layer_via_connection_mode       :	 above               
+
+Printing options for 'route.auto_via_ladder.*'
+auto_via_ladder.allow_patching                          :	 false               
+auto_via_ladder.allow_samenet_intersection              :	 false               
+auto_via_ladder.allow_via_array_as_single_cut           :	 false               
+auto_via_ladder.apply_app_options_to_insert_via_ladders_command:	 false               
+auto_via_ladder.auto_stagger                            :	 false               
+auto_via_ladder.auto_stagger_for_em_via_ladder_max_number_stagger_tracks_per_level:	 15                  
+auto_via_ladder.auto_stagger_max_number_stagger_tracks_per_level:	 9                   
+auto_via_ladder.bias_top_layer_to_samenet_connection    :	 false               
+auto_via_ladder.check_drcs_on_existing_via_ladders      :	 false               
+auto_via_ladder.clean                                   :	 false               
+auto_via_ladder.connect_within_metal                    :	 false               
+auto_via_ladder.connect_within_metal_for_em_via_ladder  :	 same_as_global      
+auto_via_ladder.connect_within_metal_for_via_ladder     :	 same_as_global      
+auto_via_ladder.connect_within_pin_mode                 :	 {all off} {via_ladder off} {pattern_must_join off}
+auto_via_ladder.default_width_ndr_promotable_on_nonreserved_tracks:	 true                
+auto_via_ladder.enable_em_to_performance_via_ladder_update:	 false               
+auto_via_ladder.generate_center_track_on_off_grid_pattern_must_join_pin_shapes:	 false               
+auto_via_ladder.generate_track_width_by_layer_name      :	                     
+auto_via_ladder.ignore_min_max_layer_constraints        :	 false               
+auto_via_ladder.ignore_rippable_shapes                  :	 false               
+auto_via_ladder.ignore_routing_shape_drcs               :	 false               
+auto_via_ladder.ndr_mode                                :	 full                
+auto_via_ladder.ndr_on_top_layer_only                   :	 false               
+auto_via_ladder.pattern_must_join_max_number_stagger_tracks:	                     
+auto_via_ladder.pattern_must_join_over_pin_layer        :	 1                   
+auto_via_ladder.pin_access_aware                        :	 true                
+auto_via_ladder.relax_line_end_via_enclosure_rule       :	 false               
+auto_via_ladder.relax_pin_layer_metal_spacing_rules     :	 false               
+auto_via_ladder.remove_routing_shapes_below_net_via_ladder_top_layer:	 false               
+auto_via_ladder.report_all_via_ladders                  :	 true                
+auto_via_ladder.shift_vias_on_transition_layers         :	 false               
+auto_via_ladder.strictly_honor_cut_table                :	 false               
+auto_via_ladder.top_layer_to_samenet_min_nonzero_distance:	 0                   
+auto_via_ladder.update_during_route                     :	 false               
+auto_via_ladder.update_on_route_group_nets_only         :	 false               
+auto_via_ladder.update_pattern_must_join_during_route   :	 true                
+auto_via_ladder.user_debug                              :	 false               
+auto_via_ladder.verbose                                 :	 false               
+
+
+============================================
+==  Check for design                      ==
+============================================
+
+>>> No net contains a large number of ports 
+
+>>> No port contains a large number of pins 
+
+
+>>>>>> Found 630 tracks are out of boundary
+
+================================
+==  Check for PG DPT on Track ==
+================================
+>>>>>> Number of PG rails cross even number of track: 0
+
+============================================
+==  Check for PG PreRoute setting         ==
+============================================
+ No number_of_secondary_pg_pin_connections setting and skip checking 
+ 
+============================================
+==  Check for overlap of standard cells   ==
+============================================
+
+>>>>>> No overlap of standard cells found
+
+============================================
+==     Check for min-grid violations      ==
+============================================
+
+  >>>> No Library min-grid violations found
+
+  >>>> No Design min-grid violations found
+
+>>>>>> No min-grid violations found
+
+
+============================================
+==    Check for out-of-boundary ports     ==
+============================================
+
+>>>>>> No out-of-boundary error found
+
+============================================
+==        Check for blocked ports         ==
+============================================
+
+>>>>>> No blocked ports found
+
+>>>>>> No blocked nets found
+
+============================================
+==     Check for shielding violations     ==
+============================================
+
+>>>>>> The following Non-PG net has a shape with shape_use shield_route
+
+>>> No non-PG net has a shape with shape_use shield_route.
+
+>>>>>> The following PG net has shape with shape_use detail_route and shape length is too long.
+
+>>> No PG net has shape with shape_use detail_route and shape length is too long.
+
+>>>>>> The following nets with shield non-default rule has no internal data representation in Zroute.
+
+>>> No nets with shield non-default rule has no internal data representation in Zroute.
+
+============================================
+==     Check for via cut blockage violation   ==
+============================================
+
+>>>>>> The following via cut blockages are wrongly treated as real vias.
+
+>>> No via cut blockage is wrongly treated as real via.
+
+============================================
+==     Check for custom via definition    ==
+============================================
+
+>>> No custom via definition has too many cuts
+
+============================================
+==          Check for via master          ==
+============================================
+
+>>> The total number of via master definition is 355
+
+===============================================
+==     Check non-default rule setting        ==
+===============================================
+
+>>> No NDR width is larger than signalRouteMaxWidth
+
+>>> No NDR shield width is larger than signalRouteMaxWidth
+
+======================================================
+==     Check redundant duplicated PG shapes         ==
+======================================================
+
+>>> No redundant duplicated PG shapes overlap with each other.
+
+===========================================================
+==     Check library cell has non-routing layer pins     ==
+===========================================================
+
+>>> No cell has non-routing layer pins to be connected.
+
+============================================
+==     Check over promoted nets           ==
+============================================
+
+>>> No over promoted nets.
+
+End of check_routability
+END_CMD: check_routability     CPU:     21 s ( 0.01 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  2012 Mb Fri May  1 19:06:53 2026
+START_CMD: check_hier_design   CPU:     21 s ( 0.01 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  2012 Mb Fri May  1 19:06:53 2026
+END_CMD: check_hier_design     CPU:     21 s ( 0.01 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  2012 Mb Fri May  1 19:06:53 2026
+1
+
+  *** EMS Message summary ***
+  ----------------------------------------------------------------------------------------------------
+  Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+  DFT-011      Info   1          The design has no scan chain defined in the scandef.
+  TCK-001      Warn   2          The reported endpoint '%endpoint' is unconstrained. Reason: '%re...
+  ----------------------------------------------------------------------------------------------------
+  Total 3 EMS messages : 0 errors, 2 warnings, 1 info.
+  ----------------------------------------------------------------------------------------------------
+
+  *** Non-EMS message summary *** 
+  ----------------------------------------------------------------------------------------------------
+   Rule         Type   Count      Message
+  ----------------------------------------------------------------------------------------------------
+       PVT-032   Info          6 Corner %s: no PVT mismatches.
+       TIM-207   Warn          1 Libraries do not have CCS noise model for accurate waveform anal...
+       ZRT-022   Warn          1 Cannot find a default contact code for layer %s.
+       ZRT-619   Info          1 Via ladder engine would be activated for pattern must join conne...
+       ZRT-626   Warn          2 High fanout net %s can affect runtime for antenna fixing.
+       ZRT-703   Info          1 Option route.detail.force_end_on_preferred_grid will be ignored ...
+       ZRT-706   Info          1 When applicable layer based tapering will taper up to %.2f in di...
+       ZRT-707   Info          1 When applicable Min-max layer allow_pin_connection mode will all...
+       ZRT-718   Info          1 When applicable Min-max layer allow_pin_connection mode will all...
+       ZRT-729   Warn        630 Track at {%.3f %.3f} {%.3f %.3f} on layer %s is out of boundary.
+  ----------------------------------------------------------------------------------------------------
+  Total 645 non-EMS messages : 0 errors, 634 warnings, 11 info.
+  ----------------------------------------------------------------------------------------------------

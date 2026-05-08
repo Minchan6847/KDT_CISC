@@ -1,0 +1,135 @@
+#dc_shell -topo -f Tcl/dc-topo.tcl | tee -i dc-topo.log
+
+#========================= SVF Start =========================#
+
+set_svf write/cisc-topo.svf
+
+#========================= Read =========================#
+
+#---------- RTL ----------#
+read_verilog cisc.v
+current_design cisc
+redirect -tee -file report-topo/precompile-link.rpt {link}
+redirect -tee -file report-topo/precompile-check_design.rpt {check_design}
+
+#---------- read actual floorplan of ICC II ----------#
+#create_net -power VDD
+#create_net -ground VSS
+#read_floorplan ../icc2/write/cisc.fp.dc/floorplan.tcl
+extract_physical_constraints floorplan.def
+
+#remove_terminal *
+
+#---------- Constraints ----------#
+redirect -tee -file report-topo/precompile-source-echo-verbose+cisc.con.rpt {source -echo -verbose cisc.con}
+redirect -tee -file report-topo/precompile-source-echo-verbose+cisc.pcon.rpt {source -echo -verbose cisc.pcon}
+write_script -output write/cisc-topo.wscr
+redirect -tee -file report-topo/precompile-check_timing.rpt {check_timing}
+
+#---------- report ----------#
+redirect -tee -file report-topo/precompile-report_physical_constraints.rpt {report_physical_constraints}
+redirect -tee -file report-topo/precompile-report_port-verbose.rpt {report_port -verbose}
+redirect -tee -file report-topo/precompile-report_clock-skew-attributes.rpt {report_clock -skew -attributes}
+redirect -tee -file report-topo/precompile-report_timing_requirements.rpt {report_timing_requirements}
+redirect -tee -file report-topo/precompile-report_auto_ungroup.rpt {report_auto_ungroup}
+redirect -tee -file report-topo/precompile-report_interclock_relation.rpt {report_interclock_relation}
+redirect -tee -file report-topo/precompile-report_ideal_network.rpt {report_ideal_network}
+
+redirect -tee -file report-topo/precompile-list_libs.rpt {list_libs}
+
+#========================= Compile Setting =========================#
+
+group_path -weight 1 -critical_range 0.00 -name INPUTS -from [all_inputs]
+group_path -weight 1 -critical_range 0.00 -name OUTPUTS -to [all_outputs]
+group_path -weight 1 -critical_range 0.00 -name COMBO -from [all_inputs] -to [all_outputs]
+group_path -weight 5 -critical_range 0.14 -name CLK
+group_path -weight 5 -critical_range 0.14 -name P_CLK
+group_path -weight 5 -critical_range 0.14 -name N_CLK
+
+redirect -tee -file report-topo/precompile-report_path_group.rpt {report_path_group}
+
+set_auto_disable_drc_nets -on_clock_network true
+
+#========================= save ddc(unmapped) =========================#
+
+write_file -hierarchy -format ddc -output unmapped/cisc-topo.ddc
+
+#========================= Compile =========================#
+#rc is alias of "report_constraint -all_violators"
+#rt is alias of "report_timing"
+
+#---------- multi-core optimization ----------#
+set_host_options -max_cores 16
+redirect -tee -file report-topo/precompile-report_host_options.rpt {report_host_options}
+
+#---------- compile 1 ----------#
+redirect -tee -file report-topo/compile_ultra-spg-retime-1.rpt {compile_ultra -spg -retime}
+
+redirect -tee -file report-topo/postcompile-rc-1.rpt {rc}
+redirect -tee -file report-topo/postcompile-rt-1.rpt {rt}
+redirect -tee -file report-topo/postcompile-rt-delay_type+min-1.rpt {rt -delay_type min}
+
+#---------- compile 2 ----------#
+#group_path -weight 2 -critical_range 0.14 -name OUTPUTS
+#group_path -weight 2 -critical_range 0.14 -name P_CLK
+#group_path -weight 2 -critical_range 0.14 -name N_CLK
+#redirect -tee -file report-topo/postcompile-report_path_group-2.rpt {report_path_group}
+
+#redirect -tee -file report-topo/compile_ultra-spg-retime-2.rpt {compile_ultra -spg -retime -incremental}
+
+#redirect -tee -file report-topo/postcompile-rc-2.rpt {rc}
+#redirect -tee -file report-topo/postcompile-rt-2.rpt {rt}
+#redirect -tee -file report-topo/postcompile-rt-delay_type+min-2.rpt {rt -delay_type min}
+
+#---------- compile 3 ----------#
+#group_path -weight 5 -critical_range 0.14 -name P_CLK
+#group_path -weight 5 -critical_range 0.14 -name N_CLK
+#redirect -tee -file report-topo/postcompile-report_path_group-3.rpt {report_path_group}
+
+#redirect -tee -file report-topo/compile_ultra-spg-retime-3.rpt {compile_ultra -spg -retime -incremental}
+
+#redirect -tee -file report-topo/postcompile-rc-3.rpt {rc}
+#redirect -tee -file report-topo/postcompile-rt-3.rpt {rt}
+#redirect -tee -file report-topo/postcompile-rt-delay_type+min-3.rpt {rt -delay_type min}
+
+#---------- compile area ----------#
+redirect -tee -file report-topo/postcompile-report_area-preOpto.rpt {report_area}
+redirect -tee -file report-topo/optimize_netlist-area.rpt {optimize_netlist -area}
+
+redirect -tee -file report-topo/postcompile-rc-area.rpt {rc}
+redirect -tee -file report-topo/postcompile-rt-area.rpt {rt}
+redirect -tee -file report-topo/postcompile-rt-delay_type+min-area.rpt {rt -delay_type min}
+
+#list_licenses
+#report_hierarchy -noleaf
+#get_cells -hierarchical R_*
+
+#========================= report =========================#
+
+redirect -tee -file report-topo/postcompile-check_design.rpt {check_design}
+redirect -tee -file report-topo/postcompile-report_resources.rpt {report_resources}
+redirect -tee -file report-topo/postcompile-report_qor.rpt {report_qor}
+redirect -tee -file report-topo/postcompile-report_area-postOpto.rpt {report_area}
+redirect -tee -file report-topo/postcompile-report_congestion.rpt {report_congestion}
+
+redirect -tee -file report-topo/postcompile-report_threshold_voltage_group.rpt {report_threshold_voltage_group}
+
+printvar register_replication_naming_style
+filter_collection [all_registers] "full_name =~ *_rep*"
+
+#========================= write =========================#
+
+write_file -hierarchy -format ddc -output mapped/cisc-topo.ddc
+write_file -hierarchy -format verilog -output mapped/cisc-topo.v
+write_sdc write/cisc-topo.sdc
+write_sdf write/cisc-topo.sdf
+write_icc2_files -output write/cisc_icc2-topo -force
+
+#========================= SVF Stop =========================#
+
+set_svf off
+
+#========================= Exit =========================#
+
+#exit
+

@@ -1,0 +1,44 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type min
+	-max_paths 1
+	-sort_by slack
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+  Startpoint: top_mc1/acc1/acc_out_reg[2]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem_data1[2]
+               (output port clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: OUTPUTS
+  Path Type: min
+
+  Point                                                   Incr       Path
+  ------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000
+  clock network delay (propagated)                    0.105889   0.105889
+  top_mc1/acc1/acc_out_reg[2]/CLK (DFFARX1_RVT)       0.000000   0.105889 r
+  top_mc1/acc1/acc_out_reg[2]/QN (DFFARX1_RVT)        0.074764 & 0.180653 f
+  U305/Y (NOR2X4_RVT)                                 0.073467 H 0.254120 r
+  mem_data1[2] (out)                                  0.000092   0.254212 r
+  data arrival time                                              0.254212
+
+  clock P_CLK (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.150474   0.150474
+  clock reconvergence pessimism                       -0.000993  0.149482
+  clock uncertainty                                   0.020000   0.169482
+  output external delay                               0.020000   0.189482
+  data required time                                             0.189482
+  ------------------------------------------------------------------------------
+  data required time                                             0.189482
+  data arrival time                                              -0.254212
+  ------------------------------------------------------------------------------
+  slack (MET)                                                    0.064731
+
+
+1

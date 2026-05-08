@@ -1,0 +1,15 @@
+<Database>
+Name/home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/4.Placement/check_design-pre_placement_stage.ems
+Creation TimeFri May  1 19:05:45 2026
+Modified TimeFri May  1 19:05:45 2026
+Design Namecisc
+Library Namecisc.nlib
+</Database>
+<RuleCount>
+DFT-0111
+</RuleCount>
+<UserDefinedRules>
+</UserDefinedRules>
+<Messages>
+DFT-011reason10
+</Messages>

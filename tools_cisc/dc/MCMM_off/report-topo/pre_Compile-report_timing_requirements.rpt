@@ -1,0 +1,91 @@
+ 
+****************************************
+Report : timing_requirements
+        -attributes
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Tue Apr 14 13:01:11 2026
+****************************************
+
+Description                            Setup               Hold
+--------------------------------------------------------------------------------
+TIMING EXCEPTION                       FALSE               FALSE
+	-from    P_CLK\
+	-through reset\
+	-to      N_CLK
+TIMING EXCEPTION                       FALSE               FALSE
+	-from    N_CLK\
+	-through reset\
+	-to      P_CLK
+TIMING EXCEPTION                       FALSE               FALSE
+	-from    P_CLK\
+	-through { mem_data1[0]\
+		   mem_data1[1]\
+		   mem_data1[2]\
+		   mem_data1[3]\
+		   mem_data1[4]\
+		   mem_data1[5]\
+		   mem_data1[6]\
+		   mem_data1[7]\
+		   mem_data2[0]\
+		   mem_data2[1]\
+		   mem_data2[2]\
+		   mem_data2[3]\
+		   mem_data2[4]\
+		   mem_data2[5]\
+		   mem_data2[6]\
+		   mem_data2[7]\
+		   mem_data_in[0]\
+		   mem_data_in[1]\
+		   mem_data_in[2]\
+		   mem_data_in[3]\
+		   mem_data_in[4]\
+		   mem_data_in[5]\
+		   mem_data_in[6]\
+		   mem_data_in[7]\
+		   mem_data_out[0]\
+		   mem_data_out[1]\
+		   mem_data_out[2]\
+		   mem_data_out[3]\
+		   mem_data_out[4]\
+		   mem_data_out[5]\
+		   mem_data_out[6]\
+		   mem_data_out[7] }\
+	-to      N_CLK
+TIMING EXCEPTION                       FALSE               FALSE
+	-from    N_CLK\
+	-through { mem_data1[0]\
+		   mem_data1[1]\
+		   mem_data1[2]\
+		   mem_data1[3]\
+		   mem_data1[4]\
+		   mem_data1[5]\
+		   mem_data1[6]\
+		   mem_data1[7]\
+		   mem_data2[0]\
+		   mem_data2[1]\
+		   mem_data2[2]\
+		   mem_data2[3]\
+		   mem_data2[4]\
+		   mem_data2[5]\
+		   mem_data2[6]\
+		   mem_data2[7]\
+		   mem_data_in[0]\
+		   mem_data_in[1]\
+		   mem_data_in[2]\
+		   mem_data_in[3]\
+		   mem_data_in[4]\
+		   mem_data_in[5]\
+		   mem_data_in[6]\
+		   mem_data_in[7]\
+		   mem_data_out[0]\
+		   mem_data_out[1]\
+		   mem_data_out[2]\
+		   mem_data_out[3]\
+		   mem_data_out[4]\
+		   mem_data_out[5]\
+		   mem_data_out[6]\
+		   mem_data_out[7] }\
+	-to      P_CLK
+
+1

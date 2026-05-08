@@ -1,0 +1,24 @@
+START_CMD: place_pins          CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   612 Mb Fri May  1 19:05:38 2026
+Information: Starting 'place_pins' (FLW-8000)
+Information: Time: 2026-05-01 19:05:38 / Session: 0.00 hr / Command: 0.00 hr / Memory: 613 MB (FLW-8100)
+Load DB...
+CPU Time for load db: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+
+Min routing layer: M1
+Max routing layer: M4
+
+Non default block pin constraint setting(s) of top block: cisc
+allowed_layers: M3 M4 
+
+CPU Time for Top Level Pre-Route Processing: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Number of block ports: 34
+Number of block pin locations assigned from router: 0
+CPU Time for Pin Preparation: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Number of PG ports on blocks: 0
+Number of pins created: 34
+CPU Time for Pin Creation: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Total Pin Placement CPU Time: 00:00:00.00u 00:00:00.00s 00:00:00.00e: 
+Information: Ending 'place_pins' (FLW-8001)
+Information: Time: 2026-05-01 19:05:38 / Session: 0.00 hr / Command: 0.00 hr / Memory: 614 MB (FLW-8100)
+END_CMD: place_pins            CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026
+1

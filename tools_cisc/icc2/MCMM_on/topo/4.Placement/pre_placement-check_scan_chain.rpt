@@ -1,0 +1,3 @@
+START_CMD: check_scan_chain    CPU:     14 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   991 Mb Fri May  1 19:05:45 2026
+Information: NO SCANCHAIN defined in SCANDEF. (DFT-011)
+END_CMD: check_scan_chain      CPU:     14 s ( 0.00 hr) ELAPSE:      6 s ( 0.00 hr) MEM-PEAK:   991 Mb Fri May  1 19:05:45 2026

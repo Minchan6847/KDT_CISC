@@ -1,0 +1,169 @@
+START_CMD: check_routes        CPU:     18 s ( 0.00 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  1535 Mb Fri May  1 19:08:25 2026
+Information: The command 'check_routes' cleared the undo history. (UNDO-016)
+Cell Min-Routing-Layer = M1
+Cell Max-Routing-Layer = M4
+Turn off antenna since no rule is specified
+Information: Option route.detail.force_end_on_preferred_grid will be ignored since none of the layers have preferred grid. (ZRT-703)
+Warning: Cannot find a default contact code for layer CO. (ZRT-022)
+Info: number of net_type_blockage: 0 
+Information: Via ladder engine would be activated for pattern must join connection in certain commands. Please refer to man-page for the command list. (ZRT-619)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.32 outside the layer range. (ZRT-707)
+Information: When applicable Min-max layer allow_pin_connection mode will allow paths of length 5.32 outside the layer range on clock nets. (ZRT-718)
+Information: When applicable layer based tapering will taper up to 0.00 in distance from the pin. (ZRT-706)
+
+
+Start checking for open nets ... 
+
+Total number of nets = 538, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+
+Check 538 nets, 0 have Errors
+
+[CHECK OPEN NETS] Elapsed real time: 0:00:00 
+[CHECK OPEN NETS] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[CHECK OPEN NETS] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[CHECK OPEN NETS] Total (MB): Used   23  Alloctr   25  Proc 10840 
+Printing options for 'route.common.*'
+common.post_detail_route_redundant_via_insertion        :	 medium              
+common.threshold_noise_ratio                            :	 0.25                
+common.verbose_level                                    :	 0                   
+
+Printing options for 'route.detail.*'
+detail.antenna                                          :	 true                
+detail.antenna_fixing_preference                        :	 hop_layers          
+detail.eco_max_number_of_iterations                     :	 20                  
+detail.eco_route_use_soft_spacing_for_timing_optimization:	 false               
+detail.force_max_number_iterations                      :	 true                
+detail.hop_layers_to_fix_antenna                        :	 true                
+detail.optimize_wire_via_effort_level                   :	 high                
+detail.timing_driven                                    :	 false               
+
+Printing options for 'route.auto_via_ladder.*'
+
+
+Begin full DRC check ...
+
+Information: Using 16 threads for routing. (ZRT-444)
+Checked	1/2 Partitions, Violations =	0
+Checked	2/2 Partitions, Violations =	0
+[DRC CHECK] Elapsed real time: 0:00:00 
+[DRC CHECK] Elapsed cpu  time: sys=0:00:01 usr=0:00:00 total=0:00:01
+[DRC CHECK] Stage (MB): Used    0  Alloctr    0  Proc  568 
+[DRC CHECK] Total (MB): Used  100  Alloctr  102  Proc 11408 
+Warning: No antenna rules defined, Skip antenna analysis. (ZRT-309)
+
+DRC-SUMMARY:
+	@@@@@@@ TOTAL VIOLATIONS =	0
+
+
+Total Wire Length =                    8773 micron
+Total Number of Contacts =             3875
+Total Number of Wires =                4984
+Total Number of PtConns =              365
+Total Number of Routed Wires =       4984
+Total Routed Wire Length =           8756 micron
+Total Number of Routed Contacts =       3875
+	Layer                 M1 :        817 micron
+	Layer                 M2 :       4162 micron
+	Layer                 M3 :       3027 micron
+	Layer                 M4 :        768 micron
+	Layer                 M5 :          0 micron
+	Layer                 M6 :          0 micron
+	Layer                 M7 :          0 micron
+	Layer                 M8 :          0 micron
+	Layer                 M9 :          0 micron
+	Layer               MRDL :          0 micron
+	Via           VIA34BAR_C :        186
+	Via      VIA34BAR_C(rot) :          5
+	Via            VIA34LG_C :         76
+	Via        VIA34SQ_C_2x1 :         18
+	Via   VIA34SQ_C(rot)_1x2 :          1
+	Via          VIA34SQ_2x1 :          2
+	Via     VIA34SQ(rot)_1x2 :          2
+	Via        VIA34SQ_C_4x1 :          1
+	Via       VIA23SQ_C(rot) :          1
+	Via           VIA23BAR_C :        233
+	Via      VIA23BAR_C(rot) :       1241
+	Via       VIA23LG_C(rot) :         50
+	Via        VIA23SQ_C_2x1 :          2
+	Via   VIA23SQ_C(rot)_1x2 :         67
+	Via   VIA23SQ_C(rot)_2x1 :          3
+	Via        VIA23SQ_C_1x2 :          1
+	Via          VIA23SQ_2x1 :          1
+	Via     VIA23SQ(rot)_1x2 :          3
+	Via            VIA12SQ_C :         11
+	Via       VIA12SQ_C(rot) :          1
+	Via           VIA12BAR_C :       1143
+	Via      VIA12BAR_C(rot) :         91
+	Via       VIA12LG_C(rot) :          6
+	Via             VIA12BAR :          6
+	Via        VIA12BAR(rot) :         32
+	Via        VIA12SQ_C_2x1 :        520
+	Via   VIA12SQ_C(rot)_1x2 :          2
+	Via        VIA12SQ_C_1x2 :          2
+	Via          VIA12SQ_2x1 :        150
+	Via     VIA12SQ(rot)_1x2 :         17
+	Via          VIA12SQ_1x2 :          1
+
+ 
+Redundant via conversion report:
+--------------------------------
+
+  Total optimized via conversion rate = 96.26% (3730 / 3875 vias)
+ 
+    Layer VIA1       = 99.09% (1964   / 1982    vias)
+        Weight 2     = 64.18% (1272    vias)
+        Weight 1     = 34.91% (692     vias)
+        Un-optimized =  0.61% (12      vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 96.82% (1551   / 1602    vias)
+        Weight 2     = 92.01% (1474    vias)
+        Weight 1     =  4.81% (77      vias)
+        Un-optimized =  0.06% (1       vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 73.88% (215    / 291     vias)
+        Weight 2     = 65.64% (191     vias)
+        Weight 1     =  8.25% (24      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+  Total double via conversion rate    = 20.46% (793 / 3875 vias)
+ 
+    Layer VIA1       = 34.91% (692    / 1982    vias)
+    Layer VIA2       =  4.81% (77     / 1602    vias)
+    Layer VIA3       =  8.25% (24     / 291     vias)
+ 
+  The optimized via conversion rate based on total routed via count = 96.26% (3730 / 3875 vias)
+ 
+    Layer VIA1       = 99.09% (1964   / 1982    vias)
+        Weight 2     = 64.18% (1272    vias)
+        Weight 1     = 34.91% (692     vias)
+        Un-optimized =  0.61% (12      vias)
+        Un-mapped    =  0.30% (6       vias)
+    Layer VIA2       = 96.82% (1551   / 1602    vias)
+        Weight 2     = 92.01% (1474    vias)
+        Weight 1     =  4.81% (77      vias)
+        Un-optimized =  0.06% (1       vias)
+        Un-mapped    =  3.12% (50      vias)
+    Layer VIA3       = 73.88% (215    / 291     vias)
+        Weight 2     = 65.64% (191     vias)
+        Weight 1     =  8.25% (24      vias)
+        Un-optimized =  0.00% (0       vias)
+        Un-mapped    = 26.12% (76      vias)
+ 
+
+
+Verify Summary:
+
+Total number of nets = 538, of which 0 are not extracted
+Total number of open nets = 0, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = no antenna rules defined
+Total number of tie to rail violations = not checked
+Total number of tie to rail directly violations = not checked
+
+
+END_CMD: check_routes          CPU:     20 s ( 0.01 hr) ELAPSE:      7 s ( 0.00 hr) MEM-PEAK:  2103 Mb Fri May  1 19:08:25 2026

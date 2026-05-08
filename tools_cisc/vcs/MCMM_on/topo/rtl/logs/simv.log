@@ -1,0 +1,18 @@
+Command: /home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/rtl/./simv -l logs/simv.log +ntb_random_seed=10 +tb_log_level=1
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2-10_Full64; Runtime version T-2022.06-SP2-10_Full64;  May  1 19:02 2026
+RTL_simulation
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2-10, Linux x86_64/64bit, 02/29/2024
+(C) 1996 - 2024 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'rtl.fsdb'
+*Verdi* : Begin traversing the scope (cisc_tb), layer (0).
+*Verdi* : End of traversing.
+No SDF annotation
+$finish called from file "/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v", line 82.
+$finish at simulation time              1004550
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1004550 ps
+CPU Time:      0.120 seconds;       Data structure size:   0.0Mb
+Fri May  1 19:02:13 2026

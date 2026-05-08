@@ -1,0 +1,78 @@
+****************************************
+Report : clock_skew
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+              Min Rise  Min Fall  Max Rise  Max Fall     Hold          Setup        Related
+Object          Delay     Delay     Delay     Delay   Uncertainty   Uncertainty      Clock
+----------------------------------------------------------------------------------
+CLK                 -         -         -         -   0.020000      0.030000          -- 
+P_CLK         0.044013  0.044013  0.044013  0.044013  0.020000      0.030000          -- 
+N_CLK         0.062105  0.062105  0.063869  0.063869  0.020000      0.030000          -- 
+
+                Min Condition Source Latency      Max Condition Source Latency
+------------------------------------------------------------------------------------------
+Object        Early_r Early_f  Late_r  Late_f   Early_r Early_f  Late_r  Late_f  Rel_clk
+------------------------------------------------------------------------------------------
+CLK           0.100000
+                      0.100000
+                              0.100000
+                                      0.100000  0.100000
+                                                        0.100000
+                                                                0.100000
+                                                                        0.100000
+                                                                                 -- 
+P_CLK         0.105468
+                      0.106197
+                              0.106461
+                                      0.107308  0.105468
+                                                        0.106197
+                                                                0.106461
+                                                                        0.107308
+                                                                                 -- 
+N_CLK         0.117256
+                      0.115887
+                              0.119112
+                                      0.117517  0.117256
+                                                        0.115887
+                                                                0.119112
+                                                                        0.117517
+                                                                                 -- 
+
+              Min Rise  Min Fall  Max Rise  Max Fall
+Object          Transition   Transition   Transition   Transition
+--------------------------------------------------------------------------------
+CLK           0.140000  0.140000  0.140000  0.140000
+P_CLK         0.140000  0.140000  0.140000  0.140000
+N_CLK         0.140000  0.140000  0.140000  0.140000
+
+****************************************
+Report : clock
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+Attributes:
+    p - Propagated clock
+    G - Generated  clock
+    I - Inactive   clock
+
+Clock          Period   Waveform            Attrs     Sources
+-------------------------------------------------------------------------------
+CLK           1.400000  {0 0.7}             p         {clk}
+N_CLK         1.400000  {0.7 1.4}           G         {clk_gen1/n_clk}
+P_CLK         1.400000  {0 0.7}             G         {clk_gen1/p_clk}
+
+
+
+Generated     Master          Generated       Master          Waveform
+Clock         Source          Source          Clock           Modification
+-------------------------------------------------------------------------------
+N_CLK         clk             clk_gen1/n_clk  CLK             div(1), combinational, inv
+P_CLK         clk             clk_gen1/p_clk  CLK             div(1), combinational
+
+1

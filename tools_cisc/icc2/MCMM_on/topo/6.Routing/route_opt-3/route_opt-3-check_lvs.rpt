@@ -1,0 +1,37 @@
+START_CMD: check_lvs           CPU:    164 s ( 0.05 hr) ELAPSE:     31 s ( 0.01 hr) MEM-PEAK:  4295 Mb Fri May  1 19:07:18 2026
+Information: Using 16 threads for LVS
+[Check Short] Stage 1	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] Init	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 1-2	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 10% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 20% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 30% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 2	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 40% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 2-2	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] Stage 3	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Short] End	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 50% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 60% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 70% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 80% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] 90% 	Elapsed =    0:00:00, CPU =    0:00:00
+[Check Net] All nets are submitted.
+[Check Net] 100%	Elapsed =    0:00:00, CPU =    0:00:00
+Information: Detected open violation for Net VSS. Open location: (0.0560 39.0360)(0.7000 39.0920). (RT-585)
+Information: Detected open violation for Net VDD. Open location: (0.0560 39.3400)(2.8000 39.3960). (RT-585)
+
+===============================================================
+    Maximum number of violations is set to 20
+    Abort checking when more than 20 violations are found
+    All violations might not be found.
+===============================================================
+Total number of input nets is 538.
+Total number of short violations is 0.
+Total number of open locations is 2 (2 open nets).
+Open nets are VDD VSS 
+Total number of floating route violations is 0.
+
+Elapsed =    0:00:01, CPU =    0:00:01
+END_CMD: check_lvs             CPU:    166 s ( 0.05 hr) ELAPSE:     32 s ( 0.01 hr) MEM-PEAK:  4295 Mb Fri May  1 19:07:19 2026
+1

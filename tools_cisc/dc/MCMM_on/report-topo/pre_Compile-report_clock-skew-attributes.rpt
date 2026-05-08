@@ -1,0 +1,67 @@
+ 
+****************************************
+Report : clocks
+Design : cisc
+Scenario(s): func_1p05v
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:02:17 2026
+****************************************
+
+Attributes:
+    d - dont_touch_network
+    f - fix_hold
+    p - propagated_clock
+    G - generated_clock
+    g - lib_generated_clock
+
+Clock          Period   Waveform            Attrs     Sources   Scenario
+--------------------------------------------------------------------------------
+CLK           1.400000  {0 0.7}                       {clk}     func_1p05v
+N_CLK         1.400000  {0.7 1.4}           G         {clk_gen1/n_clk}
+                                                                func_1p05v
+P_CLK         1.400000  {0 0.7}             G         {clk_gen1/p_clk}
+                                                                func_1p05v
+--------------------------------------------------------------------------------
+
+Generated     Master         Generated      Master         Waveform
+Clock         Source         Source         Clock          Modification
+                                                                     Scenario
+--------------------------------------------------------------------------------
+N_CLK         clk            {clk_gen1/n_clk}
+                                            CLK            divide_by(1), combinational
+                                                                     func_1p05v
+P_CLK         clk            {clk_gen1/p_clk}
+                                            CLK            divide_by(1), combinational
+                                                                     func_1p05v
+--------------------------------------------------------------------------------
+ 
+****************************************
+Report : clock_skew
+Design : cisc
+Scenario(s): func_1p05v
+Version: L-2016.03-SP5-8
+Date   : Fri May  1 19:02:17 2026
+****************************************
+
+                 Rise      Fall  Min Rise  Min fall        Uncertainty
+Object          Delay     Delay     Delay     Delay     Plus      Minus   Clock   Scenario
+--------------------------------------------------------------------------------
+CLK           0.150000  0.150000  0.150000  0.150000  0.020000  0.040000          func_1p05v
+P_CLK         0.150000  0.150000  0.150000  0.150000  0.020000  0.040000          func_1p05v
+N_CLK         0.150000  0.150000  0.150000  0.150000  0.020000  0.040000          func_1p05v
+
+                 Max Source Latency                  Min Source Latency
+            Early    Early    Late    Late      Early    Early    Late    Late
+Object      Rise     Fall     Rise    Fall      Rise     Fall     Rise    Fall    Scenario
+--------------------------------------------------------------------------------
+CLK      0.100000 0.100000 0.100000
+                                   0.100000  0.100000 0.100000 0.100000
+                                                                       0.100000   func_1p05v
+
+                 Max Transition      Min Transition
+Object           Rise      Fall      Rise      Fall   Scenario
+-----------------------------------------------------------------
+CLK           0.140000  0.140000  0.140000  0.140000  func_1p05v
+P_CLK         0.140000  0.140000  0.140000  0.140000  func_1p05v
+N_CLK         0.140000  0.140000  0.140000  0.140000  func_1p05v
+1

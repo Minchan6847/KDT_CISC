@@ -1,0 +1,1 @@
+vcs -R -full64 -gui "" "" -v ./src/* -sdf max:cisc:cisc.sdf -o simv_timing -negdelay +neg_tchk +maxdelays -l case.log -timescale=1ns/1ps

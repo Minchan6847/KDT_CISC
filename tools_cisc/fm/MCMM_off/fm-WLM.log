@@ -1,0 +1,326 @@
+
+                                 Formality (R)
+
+               Version T-2022.03-SP5 for linux64 - Oct 18, 2022 
+
+                    Copyright (c) 1988 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Build: 7850460
+Hostname: localhost.localdomain
+Current time: Tue Apr 14 15:59:13 2026
+
+Loading db file '/tools/synopsys/fm/T-2022.03-SP5/libraries/syn/gtech.db'
+
+Script: Tcl/fm.tcl
+
+Warning: Cannot use command line editor for terminal type 'xterm-256color'. (CLE-1)
+#fm_shell -f Tcl/fm.tcl | tee -i MCMM_off/fm-topo.log
+#fm_shell -f Tcl/fm.tcl | tee -i MCMM_on/fm-topo.log
+#fm_shell -f Tcl/fm.tcl | tee -i MCMM_off/fm-WLM.log
+#fm_shell -f Tcl/fm.tcl | tee -i MCMM_on/fm-WLM.log
+#==================================================================================#
+# Setting
+#==================================================================================#
+source ../dc/rm_setup/common_setup.tcl
+RM-Info: Running script ../dc/rm_setup/common_setup.tcl
+
+RM-Info: Completed script ../dc/rm_setup/common_setup.tcl
+
+set search_path "$search_path $ADDITIONAL_SEARCH_PATH"
+  .  ../../rtl/cisc  ../../sdc/cisc  ../../lib/stdcell_hvt/db_nldm_gm  ../../lib/stdcell_rvt/db_nldm  ../../lib/stdcell_lvt/db_nldm  ../../tech/star_rcxt  ../../tech/star_rcxt 
+set target_library "$TARGET_LIBRARY_FILES"
+ saed32hvt_tt0p78v125c.db  saed32hvt_tt0p85v125c.db  saed32hvt_tt1p05v125c.db  saed32hvt_ulvl_tt0p78v125c_i0p78v.db  saed32hvt_ulvl_tt0p85v125c_i0p85v.db  saed32hvt_ulvl_tt1p05v125c_i0p78v.db  saed32hvt_dlvl_tt0p78v125c_i0p78v.db  saed32hvt_dlvl_tt0p85v125c_i0p85v.db  saed32hvt_pg_tt0p78v125c.db  saed32hvt_pg_tt0p85v125c.db  saed32hvt_pg_tt1p05v125c.db   saed32rvt_tt0p78v125c.db  saed32rvt_tt0p85v125c.db  saed32rvt_tt1p05v125c.db  saed32rvt_ulvl_tt0p78v125c_i0p78v.db  saed32rvt_ulvl_tt0p85v125c_i0p85v.db  saed32rvt_ulvl_tt1p05v125c_i0p78v.db  saed32rvt_dlvl_tt0p78v125c_i0p78v.db  saed32rvt_dlvl_tt0p85v125c_i0p85v.db  saed32rvt_pg_tt0p78v125c.db  saed32rvt_pg_tt0p85v125c.db  saed32rvt_pg_tt1p05v125c.db   saed32lvt_tt0p78v125c.db  saed32lvt_tt0p85v125c.db  saed32lvt_tt1p05v125c.db  saed32lvt_ulvl_tt0p78v125c_i0p78v.db  saed32lvt_ulvl_tt0p85v125c_i0p85v.db  saed32lvt_ulvl_tt1p05v125c_i0p78v.db  saed32lvt_dlvl_tt0p78v125c_i0p78v.db  saed32lvt_dlvl_tt0p85v125c_i0p85v.db  saed32lvt_pg_tt0p78v125c.db  saed32lvt_pg_tt0p85v125c.db  saed32lvt_pg_tt1p05v125c.db 
+#set link_library "* $TARGET_LIBRARY_FILES"
+#set Synopsys Auto Setup flow from minimum setup
+set synopsys_auto_setup true
+true
+#==================================================================================#
+# MCMM: on/off
+# DC mode: topo/WLM
+#==================================================================================#
+#source -echo -verbose ../../tcl/MCMM_off+topo.tcl
+#source -echo -verbose ../../tcl/MCMM_on+topo.tcl
+source -echo -verbose ../../tcl/MCMM_off+WLM.tcl
+#==================================================================================#
+# Enable/Disable MCMM
+#==================================================================================#
+# 1: enable / 0: disable
+#set ENABLE_MCMM 1
+set ENABLE_MCMM 0
+0
+if {$ENABLE_MCMM == 1} {
+  set MCMM_on_off MCMM_on
+} else {
+  set MCMM_on_off MCMM_off
+}
+MCMM_off
+#==================================================================================#
+# Enable/Disable topo or WLM mode
+#==================================================================================#
+# 1: topo mode / 0: WLM mode
+#set ENABLE_TOPO 1
+set ENABLE_TOPO 0
+0
+if {$ENABLE_TOPO == 1} {
+  set TOPO_WLM topo
+} else {
+  set TOPO_WLM WLM
+}
+WLM
+return
+#source -echo -verbose ../../tcl/MCMM_on+WLM.tcl
+#==================================================================================#
+# Run FM
+#==================================================================================#
+read_db -tech "$target_library"
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt1p05v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt1p05v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p78v125c_i0p78v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p85v125c_i0p85v.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p78v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p85v125c.db'
+Loading db file '/home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt1p05v125c.db'
+1
+set_svf "../dc/$MCMM_on_off/write/cisc-$TOPO_WLM.svf"		;# SVF file
+Warning: The variable ‘hdlin_sverilog_std’ has been set to a value ‘2012’ that is not matching to default or user set value. (FM_SVF-003)
+ (File: /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_off/write/cisc-WLM.svf Line: 12) 
+Warning: The variable ‘hdlin_sv_packages’ has been set to a value ‘enable’ that is not matching to default or user set value. (FM_SVF-007)
+ (File: /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_off/write/cisc-WLM.svf Line: 12) 
+SVF set to '/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_off/write/cisc-WLM.svf'.
+1
+read_verilog -r "../../rtl/cisc/cisc.v"				;# Reference RTL file
+No target library specified, default is WORK
+Initializing DesignWare ...
+Initialization Complete
+Loading verilog file '/home/user/Desktop/all_lab_student/rtl/cisc/cisc.v'
+Current container set to 'r'
+1
+set_top "cisc"
+Setting top design to 'r:/WORK/cisc'
+Status:   Elaborating design cisc   ...  
+Status:   Elaborating design memory   ...  
+Status:   Elaborating design bidir_core2   ...  
+Status:   Elaborating design clk_gen   ...  
+Status:   Elaborating design top_mc   ...  
+Status:   Elaborating design acc   ...  
+Status:   Elaborating design addr_mux   ...  
+Status:   Elaborating design alu   ...  
+Status:   Elaborating design bi_buf   ...  
+Status:   Elaborating design con_log   ...  
+Status:   Elaborating design flag   ...  
+Status:   Elaborating design ir   ...  
+Status:   Elaborating design mdr   ...  
+Status:   Elaborating design pc_logic   ...  
+Status:   Elaborating design state   ...  
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  72 unlinked power cell(s) with unread pg pins.
+Warning:  9 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  648 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'r:/WORK/cisc'
+Reference design set to 'r:/WORK/cisc'
+1
+read_ddc -i "../dc/$MCMM_on_off/mapped/cisc-$TOPO_WLM.ddc"	;# Implementation Gate level file
+Loading ddc file '/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_off/mapped/cisc-WLM.ddc'
+No target library specified, default is WORK
+Current container set to 'i'
+1
+set_top "cisc"
+Setting top design to 'i:/WORK/cisc'
+Status:  Implementing inferred operators...
+
+************ Library Checking Summary ************
+Warning:  72 unlinked power cell(s) with unread pg pins.
+Warning:  9 unlinked power cell(s) with unread save/restore retention signals.
+Warning:  648 unlinked power cell(s) with no power down function on an ff or latch.
+        Use 'report_libraries -defects all' for more details.
+**************************************************
+
+Top design successfully set to 'i:/WORK/cisc'
+Implementation design set to 'i:/WORK/cisc'
+1
+redirect -tee -file $MCMM_on_off/report-$TOPO_WLM/match.rpt {match}
+Reference design is 'r:/WORK/cisc'
+Implementation design is 'i:/WORK/cisc'
+Status:  Checking designs...
+Status:  Building verification models...
+Status:  Processing Guide Commands...
+    SVF BEGIN: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 0.959G, Current time: Tue Apr 14 15:59:15 2026
+Status:  Retiming blocks r:/WORK/cisc (<top>) and i:/WORK/cisc (<top>)...
+    SVF END: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 0.959G, Current time: Tue Apr 14 15:59:15 2026
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+change_names        :          2          0          0          0          2
+constant            :          1          0          0          0          1
+environment         :          3          0          0          0          3
+mark                :          4          0          0          0          4
+retiming            :          1          0          0          0          1
+retiming_finished   :          1          0          0          0          1
+ungroup             :         13          0          0          0         13
+----------------------------------------------------------------------------
+Total               :         25          0          0          0         25
+
+
+SVF files read:
+      /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_off/write/cisc-WLM.svf
+
+SVF files produced:
+  /home/user/Desktop/all_lab_student/tools_cisc/fm/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 126 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 6 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+1
+redirect -tee -file $MCMM_on_off/report-$TOPO_WLM/verify.rpt {verify}
+Reference design is 'r:/WORK/cisc'
+Implementation design is 'i:/WORK/cisc'
+    
+*********************************** Matching Results ***********************************    
+ 126 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 6 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+Status:  Verifying...
+
+***************************** Synopsys Auto Setup Summary ******************************
+
+!!! Synopsys Auto Setup Mode was enabled. !!!
+!!! Verification results are valid assuming the following setup constraints: !!!
+
+### RTL Interpretation Setup
+   set hdlin_ignore_parallel_case false
+   set hdlin_ignore_full_case false
+   set hdlin_error_on_mismatch_message false
+   set hdlin_ignore_embedded_configuration true
+
+### Undriven Signal Handling Setup
+   set verification_set_undriven_signals synthesis
+
+### Test Logic Setup
+   set verification_verify_directly_undriven_output false
+   For details see report_dont_verify_points and report_constants
+
+For further details on Synopsys Auto Setup Mode: Type man synopsys_auto_setup
+****************************************************************************************
+
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+   ATTENTION: synopsys_auto_setup mode was enabled.
+              See Synopsys Auto Setup Summary for details.
+----------------------------------------------------------
+ Reference design: r:/WORK/cisc
+ Implementation design: i:/WORK/cisc
+ 126 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           4       0       0       0      32      90       0     126
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+redirect -tee -file $MCMM_on_off/report-$TOPO_WLM/report_guidance-summary.rpt {report_guidance -summary}
+**************************************************
+Report         : guidance
+                 -summary 
+
+Reference      : r:/WORK/cisc
+Implementation : i:/WORK/cisc
+Version        : T-2022.03-SP5
+Date           : Tue Apr 14 15:59:15 2026
+**************************************************
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+change_names        :          2          0          0          0          2
+constant            :          1          0          0          0          1
+environment         :          3          0          0          0          3
+mark                :          4          0          0          0          4
+retiming            :          1          0          0          0          1
+retiming_finished   :          1          0          0          0          1
+ungroup             :         13          0          0          0         13
+----------------------------------------------------------------------------
+Total               :         25          0          0          0         25
+
+
+SVF files read:
+      /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_off/write/cisc-WLM.svf
+
+SVF files produced:
+  /home/user/Desktop/all_lab_student/tools_cisc/fm/formality_svf/
+    svf.txt
+1
+#==================================================================================#
+# Exit
+#==================================================================================#
+exit
+
+Maximum memory usage for this session: 982 MB
+CPU usage for this session: 2.67 seconds ( 0.00 hours )
+Current time: Tue Apr 14 15:59:15 2026
+Elapsed time: 2 seconds ( 0.00 hours )
+
+Thank you for using Formality (R)!

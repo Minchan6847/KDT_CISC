@@ -1,0 +1,6 @@
+
+mkdir results reports
+set STAR_PATH = './'
+set path= $STAR_PATH
+StarXtract -clean ./rm_starrc_scripts/star_cmd_gate
+

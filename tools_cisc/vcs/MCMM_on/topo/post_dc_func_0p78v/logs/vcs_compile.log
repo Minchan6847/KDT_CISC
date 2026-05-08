@@ -1,0 +1,917 @@
+Command: vcs /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v \
+/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v -top cisc_tb -o simv -l logs/vcs_compile.log \
+-v ../../../src/saed32nm_hvt.v ../../../src/saed32nm_lvt.v ../../../src/saed32nm.v \
++define+CLK_PERIOD=1.4 +define+SIM_DESC=\"Post_synthesis_GLS_func_0p78v\" +define+USE_SDF \
++define+SDF_FILE=\"/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf\" \
++define+SDF_LOG=\"logs/sdf_post_dc_func_0p78v.log\" +define+SDF_MODE=\"MAXIMUM\" \
++define+FSDB_FILE=\"post_dc_func_0p78v.fsdb\" -timescale=1ns/1ps -negdelay +neg_tchk \
+-sverilog -kdb -debug_access+all -full64
+                         Chronologic VCS (TM)
+     Version T-2022.06-SP2-10_Full64 -- Fri May  1 19:04:01 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v'
+Parsing design file '/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v'
+Parsing design file '../../../src/saed32nm_lvt.v'
+Parsing design file '../../../src/saed32nm.v'
+Parsing library file '../../../src/saed32nm_hvt.v'
+Top Level Modules:
+       cisc_tb
+TimeScale is 1 ps / 1 ps
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 97
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[7] ( .D (n180),  .CLK (sig_n_clk),  .RSTB (n573),  .Q (n584));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 99
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[2] ( .D (n185),  .CLK (sig_n_clk),  .RSTB (n573),  .Q (n585));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 101
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[6] ( .D (n181),  .CLK (sig_n_clk),  .RSTB (n573),  .Q (n696));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 103
+cisc, "DFFARX1_RVT \top_mc1/mdr1/mdr_out_reg[0] ( .D (n251),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_mdr_out [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 105
+cisc, "DFFARX1_RVT \top_mc1/acc1/acc_out_reg[0] ( .D (n249),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_acc_out [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 107
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[0] ( .D (n187),  .CLK (sig_n_clk),  .RSTB (n573),  .Q (n701));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 109
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[5] ( .D (n182),  .CLK (sig_n_clk),  .RSTB (n573),  .Q (n697));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 113
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[1] ( .D (n186),  .CLK (sig_n_clk),  .RSTB (n573),  .Q (n700));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 115
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[3] ( .D (n562),  .CLK (sig_n_clk),  .RSTB (n573),  .Q (n699));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 117
+cisc, "DFFARX1_RVT \top_mc1/mdr1/mdr_out_reg[3] ( .D (n255),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_mdr_out [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 121
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[4] ( .D (n561),  .CLK (sig_n_clk),  .RSTB (n573),  .Q (n698));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 125
+cisc, "DFFARX1_RVT \top_mc1/mdr1/mdr_out_reg[1] ( .D (n257),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_mdr_out [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 131
+cisc, "DFFARX1_RVT \top_mc1/acc1/acc_out_reg[6] ( .D (n243),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_acc_out [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 133
+cisc, "DFFARX1_RVT \top_mc1/mdr1/mdr_out_reg[2] ( .D (n256),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_mdr_out [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 137
+cisc, "DFFX1_RVT \mem1/xn_reg[0] ( .D (n195),  .CLK (sig_n_clk),  .Q (\mem1/xn [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 138
+cisc, "DFFX1_RVT \mem1/xn1_reg[0] ( .D (n235),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 140
+cisc, "DFFX1_RVT \mem1/xn1_reg[7] ( .D (n228),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 142
+cisc, "DFFX1_RVT \mem1/one_reg[0] ( .D (n211),  .CLK (sig_n_clk),  .Q (\mem1/one [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 144
+cisc, "DFFX1_RVT \mem1/one_reg[7] ( .D (n204),  .CLK (sig_n_clk),  .Q (\mem1/one [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 146
+cisc, "DFFX1_RVT \mem1/tmp_reg[0] ( .D (n203),  .CLK (sig_n_clk),  .Q (\mem1/tmp [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 148
+cisc, "DFFX1_RVT \mem1/tmp_reg[7] ( .D (n196),  .CLK (sig_n_clk),  .Q (\mem1/tmp [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 150
+cisc, "DFFX1_RVT \mem1/xn_reg[7] ( .D (n188),  .CLK (sig_n_clk),  .Q (\mem1/xn [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 151
+cisc, "DFFX1_RVT \mem1/last_n_reg[0] ( .D (n219),  .CLK (sig_n_clk),  .Q (\mem1/last_n [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 153
+cisc, "DFFX1_RVT \mem1/last_n_reg[7] ( .D (n212),  .CLK (sig_n_clk),  .Q (\mem1/last_n [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 155
+cisc, "DFFX1_RVT \mem1/n_reg[0] ( .D (n227),  .CLK (sig_n_clk),  .Q (\mem1/n [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 156
+cisc, "DFFX1_RVT \mem1/n_reg[7] ( .D (n220),  .CLK (sig_n_clk),  .Q (\mem1/n [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 157
+cisc, "DFFX1_RVT \mem1/last_n_reg[3] ( .D (n216),  .CLK (sig_n_clk),  .Q (\mem1/last_n [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 159
+cisc, "DFFX1_RVT \mem1/xn1_reg[3] ( .D (n232),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 161
+cisc, "DFFX1_RVT \mem1/n_reg[3] ( .D (n224),  .CLK (sig_n_clk),  .Q (\mem1/n [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 162
+cisc, "DFFX1_RVT \mem1/one_reg[3] ( .D (n208),  .CLK (sig_n_clk),  .Q (\mem1/one [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 164
+cisc, "DFFX1_RVT \mem1/tmp_reg[3] ( .D (n200),  .CLK (sig_n_clk),  .Q (\mem1/tmp [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 166
+cisc, "DFFX1_RVT \mem1/xn_reg[3] ( .D (n192),  .CLK (sig_n_clk),  .Q (\mem1/xn [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 167
+cisc, "DFFX1_RVT \mem1/xn1_reg[4] ( .D (n231),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 169
+cisc, "DFFX1_RVT \mem1/n_reg[4] ( .D (n223),  .CLK (sig_n_clk),  .Q (\mem1/n [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 170
+cisc, "DFFX1_RVT \mem1/last_n_reg[4] ( .D (n215),  .CLK (sig_n_clk),  .Q (\mem1/last_n [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 172
+cisc, "DFFX1_RVT \mem1/one_reg[4] ( .D (n207),  .CLK (sig_n_clk),  .Q (\mem1/one [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 174
+cisc, "DFFX1_RVT \mem1/tmp_reg[4] ( .D (n199),  .CLK (sig_n_clk),  .Q (\mem1/tmp [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 176
+cisc, "DFFX1_RVT \mem1/xn_reg[4] ( .D (n191),  .CLK (sig_n_clk),  .Q (\mem1/xn [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 177
+cisc, "DFFX1_RVT \mem1/last_n_reg[1] ( .D (n218),  .CLK (sig_n_clk),  .Q (\mem1/last_n [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 179
+cisc, "DFFX1_RVT \mem1/xn1_reg[1] ( .D (n234),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 181
+cisc, "DFFX1_RVT \mem1/n_reg[1] ( .D (n226),  .CLK (sig_n_clk),  .Q (\mem1/n [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 182
+cisc, "DFFX1_RVT \mem1/one_reg[1] ( .D (n210),  .CLK (sig_n_clk),  .Q (\mem1/one [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 184
+cisc, "DFFX1_RVT \mem1/tmp_reg[1] ( .D (n202),  .CLK (sig_n_clk),  .Q (\mem1/tmp [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 186
+cisc, "DFFX1_RVT \mem1/xn_reg[1] ( .D (n194),  .CLK (sig_n_clk),  .Q (\mem1/xn [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 187
+cisc, "DFFX1_RVT \mem1/xn1_reg[5] ( .D (n230),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 191
+cisc, "DFFX1_RVT \mem1/last_n_reg[5] ( .D (n214),  .CLK (sig_n_clk),  .Q (\mem1/last_n [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 193
+cisc, "DFFX1_RVT \mem1/one_reg[5] ( .D (n206),  .CLK (sig_n_clk),  .Q (\mem1/one [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 195
+cisc, "DFFX1_RVT \mem1/tmp_reg[5] ( .D (n198),  .CLK (sig_n_clk),  .Q (\mem1/tmp [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 197
+cisc, "DFFX1_RVT \mem1/xn_reg[5] ( .D (n190),  .CLK (sig_n_clk),  .Q (\mem1/xn [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 198
+cisc, "DFFX1_RVT \mem1/xn1_reg[6] ( .D (n229),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 200
+cisc, "DFFX1_RVT \mem1/n_reg[6] ( .D (n221),  .CLK (sig_n_clk),  .Q (\mem1/n [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 201
+cisc, "DFFX1_RVT \mem1/last_n_reg[6] ( .D (n213),  .CLK (sig_n_clk),  .Q (\mem1/last_n [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 203
+cisc, "DFFX1_RVT \mem1/one_reg[6] ( .D (n205),  .CLK (sig_n_clk),  .Q (\mem1/one [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 205
+cisc, "DFFX1_RVT \mem1/tmp_reg[6] ( .D (n197),  .CLK (sig_n_clk),  .Q (\mem1/tmp [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 207
+cisc, "DFFX1_RVT \mem1/xn_reg[6] ( .D (n189),  .CLK (sig_n_clk),  .Q (\mem1/xn [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 208
+cisc, "DFFX1_RVT \mem1/xn1_reg[2] ( .D (n233),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 210
+cisc, "DFFX1_RVT \mem1/n_reg[2] ( .D (n225),  .CLK (sig_n_clk),  .Q (\mem1/n [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 211
+cisc, "DFFX1_RVT \mem1/last_n_reg[2] ( .D (n217),  .CLK (sig_n_clk),  .Q (\mem1/last_n [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 213
+cisc, "DFFX1_RVT \mem1/one_reg[2] ( .D (n209),  .CLK (sig_n_clk),  .Q (\mem1/one [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 215
+cisc, "DFFX1_RVT \mem1/tmp_reg[2] ( .D (n201),  .CLK (sig_n_clk),  .Q (\mem1/tmp [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 217
+cisc, "DFFX1_RVT \mem1/xn_reg[2] ( .D (n193),  .CLK (sig_n_clk),  .Q (\mem1/xn [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 218
+cisc, "DFFARX1_RVT R_0( .D (n241),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (n554));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 219
+cisc, "DFFASX1_RVT R_1( .D (n560),  .CLK (sig_p_clk),  .SETB (n571),  .Q (n553));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 220
+cisc, "DFFASX1_RVT R_2( .D (n559),  .CLK (sig_p_clk),  .SETB (n571),  .Q (n552));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 221
+cisc, "DFFARX1_RVT R_3( .D (n558),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (n551));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 425
+cisc, "DFFARX1_LVT \top_mc1/state1/state_out_reg[1]_rep1 ( .D (\top_mc1/sig_nstate [1]),  .CLK (sig_p_clk),  .RSTB (n571),  .QN (n599));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 437
+cisc, "DFFARX1_LVT \top_mc1/state1/state_out_reg[0] ( .D (\top_mc1/sig_nstate [0]),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_state_out [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 439
+cisc, "DFFARX1_LVT \top_mc1/state1/state_out_reg[1] ( .D (\top_mc1/sig_nstate [1]),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_state_out [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 445
+cisc, "DFFARX1_LVT \top_mc1/pc_logic1/pc_out_reg[3] ( .D (n237),  .CLK (sig_p_clk),  .RSTB (n571),  .Q (\top_mc1/sig_pc_out [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 447
+cisc, "DFFARX1_LVT \top_mc1/pc_logic1/pc_out_reg[4] ( .D (n236),  .CLK (sig_p_clk),  .RSTB (n573),  .Q (\top_mc1/sig_pc_out [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 572
+cisc, "DFFARX1_HVT \top_mc1/mdr1/mdr_out_reg[4] ( .D (n254),  .CLK (sig_p_clk),  .RSTB (n573),  .Q (\top_mc1/sig_mdr_out [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 581
+cisc, "DFFARX1_HVT \top_mc1/mdr1/mdr_out_reg[5] ( .D (n253),  .CLK (sig_p_clk),  .RSTB (n573),  .Q (\top_mc1/sig_mdr_out [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 587
+cisc, "DFFARX1_HVT \top_mc1/mdr1/mdr_out_reg[7] ( .D (n250),  .CLK (sig_p_clk),  .RSTB (n573),  .Q (\top_mc1/sig_mdr_out [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 589
+cisc, "DFFARX1_HVT \top_mc1/mdr1/mdr_out_reg[6] ( .D (n252),  .CLK (sig_p_clk),  .RSTB (n573),  .Q (\top_mc1/sig_mdr_out [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 769
+cisc, "HADDX1_RVT U354( .A0 (n407),  .B0 (n406),  .SO (n411));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v, 773
+cisc, "HADDX1_HVT U364( .A0 (\top_mc1/sig_acc_out [7]),  .B0 (\top_mc1/sig_mdr_out [7]),  .SO (n406));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+/home/user/Desktop/all_lab_student/rtl/cisc/cisc_tb.v, 17
+cisc_tb, "cisc U0( .reset (reset),  .clk (clk),  .mem_data_in (mem_data_in),  .mem_data_out (mem_data_out),  .mem_data1 (mem_data1),  .mem_data2 (mem_data2));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+../../../src/saed32nm_lvt.v, 3798
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+../../../src/saed32nm_lvt.v, 3904
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+../../../src/saed32nm.v, 3798
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+../../../src/saed32nm.v, 3904
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+../../../src/saed32nm.v, 4391
+  The below duplicate timing check will be disabled:
+  $width(negedge SETB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+../../../src/saed32nm_hvt.v, 3798
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+   ***   $sdf_annotate() version 1.2R
+   ***    SDF file: "/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf"
+   ***    Annotation scope: cisc_tb.U0
+   ***    SDF Annotator log file: "logs/sdf_post_dc_func_0p78v.log"
+   ***    MTM selection: "MAXIMUM"
+   ***    No SCALE FACTORS argument specified
+   ***    No SCALE TYPE argument specified
+   ***    SCALE FACTORS defaulted to "1.0:1.0:1.0":
+   ***    SCALE TYPE defaulted to: "FROM_MTM"
+   ***    Turnoff delay: "FROM_FILE"
+   ***    Approximation (mipd) policy: "MAXIMUM"
+
+   ***    SDF annotation begin: Fri May  1 19:04:02 2026
+
+
+SDF Info: +pulse_r/100, +pulse_e/100 in effect
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 83
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[2] 
+  .CLK has Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 86
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[0] 
+  .CLK has Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 123
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[6] .CLK has 
+  Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 126
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[2] .CLK has 
+  Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 267
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[7] .CLK has 
+  Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 383
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[6] .CLK 
+  has Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 386
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[7] .CLK 
+  has Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 394
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[5] .CLK 
+  has Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 408
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[4] .CLK 
+  has Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+All future warnings not reported; use +sdfverbose to report them.
+See also the log file: logs/sdf_post_dc_func_0p78v.log
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/sdf/cisc-topo-func_0p78v-2.1.sdf, 456
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[1] .CLK has 
+  Instance at 
+  /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/mapped/cisc-topo.v:96,
+  delay will still be annotated.
+
+
+          Total errors: 0
+          Total warnings: 175
+   ***    SDF annotation completed: Fri May  1 19:04:02 2026
+
+
+
+Warning-[DRTZ] Detect delay value roundoff to 0
+  Delay from design or SDF file roundoff to 0 based on timescale
+  Please use switch -diag timescale to dump detailed information.
+
+Starting vcs inline pass...
+86 modules and 12 UDPs read.
+recompiling module clk_gen
+recompiling module cisc
+recompiling module cisc_tb
+recompiling module AND2X1_LVT
+recompiling module AND2X2_LVT
+recompiling module AND2X4_LVT
+recompiling module AND3X1_LVT
+recompiling module AND3X2_LVT
+recompiling module AND3X4_LVT
+recompiling module AND4X1_LVT
+recompiling module AO21X1_LVT
+recompiling module AO22X1_LVT
+recompiling module AOI22X1_LVT
+recompiling module DFFARX1_LVT
+recompiling module DFFARX2_LVT
+recompiling module INVX0_LVT
+recompiling module INVX1_LVT
+recompiling module INVX2_LVT
+recompiling module MUX21X1_LVT
+recompiling module MUX21X2_LVT
+recompiling module NAND2X0_LVT
+recompiling module NAND2X1_LVT
+recompiling module NAND3X0_LVT
+recompiling module NAND3X1_LVT
+recompiling module NAND4X0_LVT
+recompiling module NAND4X1_LVT
+recompiling module NBUFFX2_LVT
+recompiling module NOR2X0_LVT
+recompiling module OA21X1_LVT
+recompiling module OA22X1_LVT
+recompiling module OAI21X2_LVT
+recompiling module OR2X1_LVT
+recompiling module OR2X2_LVT
+recompiling module XNOR2X1_LVT
+recompiling module XOR2X1_LVT
+recompiling module AND2X1_RVT
+recompiling module AND2X2_RVT
+recompiling module AND3X1_RVT
+recompiling module AO21X1_RVT
+recompiling module AO222X1_RVT
+recompiling module AO22X1_RVT
+recompiling module DFFARX1_RVT
+recompiling module DFFARX2_RVT
+recompiling module DFFASX1_RVT
+recompiling module DFFX1_RVT
+recompiling module FADDX1_RVT
+recompiling module FADDX2_RVT
+recompiling module HADDX1_RVT
+recompiling module INVX0_RVT
+recompiling module INVX1_RVT
+50 of 86 modules done
+recompiling module INVX2_RVT
+recompiling module INVX4_RVT
+recompiling module MUX21X1_RVT
+recompiling module NAND2X0_RVT
+recompiling module NAND3X0_RVT
+recompiling module NAND4X0_RVT
+recompiling module NBUFFX2_RVT
+recompiling module NBUFFX4_RVT
+recompiling module NOR2X2_RVT
+recompiling module NOR2X4_RVT
+recompiling module NOR4X1_RVT
+recompiling module OA21X1_RVT
+recompiling module OA22X1_RVT
+recompiling module OAI222X1_RVT
+recompiling module OAI22X2_RVT
+recompiling module OR2X1_RVT
+recompiling module OR2X2_RVT
+recompiling module AND2X1_HVT
+recompiling module AO21X1_HVT
+recompiling module DFFARX1_HVT
+recompiling module HADDX1_HVT
+recompiling module INVX0_HVT
+recompiling module INVX1_HVT
+recompiling module INVX2_HVT
+recompiling module INVX4_HVT
+recompiling module INVX8_HVT
+recompiling module MUX21X1_HVT
+recompiling module NAND2X0_HVT
+recompiling module NAND3X0_HVT
+recompiling module NAND3X1_HVT
+recompiling module NBUFFX2_HVT
+recompiling module NBUFFX4_HVT
+recompiling module NOR2X0_HVT
+recompiling module OA21X1_HVT
+recompiling module OR2X1_HVT
+recompiling module OR3X1_HVT
+All of 86 modules done
+make[1]: Entering directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_dc_func_0p78v/csrc' \
+
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir \
+-Wl,-rpath=/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib -L/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _3973242_archive_1.so \
+objs/udps/uNh9C.o objs/udps/tCVaR.o objs/udps/vYf51.o objs/udps/sBVUP.o objs/udps/CZfJ6.o \
+objs/udps/u96GI.o objs/udps/mSfbM.o objs/udps/cdUtU.o objs/udps/LSJP2.o objs/udps/Gjg4Z.o \
+objs/udps/Z0GwU.o objs/udps/W7e2i.o   SIM_l.o      rmapats_mop.o rmapats.o rmar.o \
+rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc \
+-lvfs    -lvcsnew -lsimprofile -luclinative /tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_tls.o \
+-Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   \
+/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_save_restore_new.o /tools/synopsys/verdi/T-2022.06-SP2-10/share/PLI/VCS/LINUX64/pli.a \
+-ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+make[1]: Leaving directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_dc_func_0p78v/csrc' \
+
+CPU time: 1.099 seconds to compile + .125 seconds to elab + .201 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)

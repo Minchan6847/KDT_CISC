@@ -1,0 +1,33 @@
+#@ # 
+#@ # Running lm_shell Version T-2022.03-SP5 for linux64 -- Nov 01, 2022
+#@ # Date:   Mon Apr  6 13:29:06 2026
+#@ # Run by: user@localhost.localdomain
+#@ 
+
+set TECH_FILE "../../tech/milkyway/saed32nm_1p9m_mw.tf"
+create_workspace EXPLORE -flow exploration -technology $TECH_FILE
+foreach ndm [glob ../../lib/stdcell_hvt/ndms/*.ndm] {read_ndm $ndm}
+start_gui
+gui_set_pref_value -category {SelectByNamePalette} -key {ObjectType} -value {Logical Cells}
+change_selection [get_workspaces {EXPLORE}]
+foreach frame [glob ../../lib/stdcell_rvt/ndms/*.ndm] {read_ndm $frame}
+foreach frame [glob ../../lib/stdcell_lvt/ndms/*.ndm] {read_ndm $frame}
+change_selection [get_workspaces {EXPLORE}]
+read_db [glob ../../lib/stdcell_hvt/db_nldm/*.db]
+read_db [glob ../../lib/stdcell_hvt/db_nldm_gm/*.db]
+change_selection [get_workspaces {EXPLORE}]
+read_db [glob ../../lib/stdcell_rvt/db_nldm/*.db]
+read_db [glob ../../lib/stdcell_lvt/db_nldm/*.db]
+change_selection [get_workspaces {EXPLORE}]
+help *lef*
+read_lef [glob ../../lib/stdcell_hvt/lef/*.lef]
+change_selection [get_libs {saed32nm_hvt_1p9m}]
+read_lef [glob ../../lib/stdcell_rvt/lef/*.lef]
+read_lef [glob ../../lib/stdcell_lvt/lef/*.lef]
+group_libs
+change_selection [get_workspaces {EXPLORE}]
+change_selection [get_libs {saed32hvt_c}]
+write_workspace -file Tcl/lib_template.tcl
+gui_show_man_page process_workspaces
+process_workspaces
+exit

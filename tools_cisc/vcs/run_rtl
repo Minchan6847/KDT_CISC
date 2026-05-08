@@ -1,0 +1,1 @@
+vcs -R -full64 -gui "" "" -timescale=1ns/1ps

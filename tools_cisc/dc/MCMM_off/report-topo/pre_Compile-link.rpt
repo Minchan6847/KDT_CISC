@@ -1,0 +1,41 @@
+
+  Linking design 'cisc'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (15 designs)              /home/user/Desktop/all_lab_student/rtl/cisc/cisc.db, etc
+  saed32hvt_tt0p78v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p78v125c.db
+  saed32hvt_tt0p85v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt0p85v125c.db
+  saed32hvt_tt1p05v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_tt1p05v125c.db
+  saed32hvt_ulvl_tt0p78v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p78v125c_i0p78v.db
+  saed32hvt_ulvl_tt0p85v125c_i0p85v (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt0p85v125c_i0p85v.db
+  saed32hvt_ulvl_tt1p05v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_ulvl_tt1p05v125c_i0p78v.db
+  saed32hvt_dlvl_tt0p78v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p78v125c_i0p78v.db
+  saed32hvt_dlvl_tt0p85v125c_i0p85v (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_dlvl_tt0p85v125c_i0p85v.db
+  saed32hvt_pg_tt0p78v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p78v125c.db
+  saed32hvt_pg_tt0p85v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt0p85v125c.db
+  saed32hvt_pg_tt1p05v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm/saed32hvt_pg_tt1p05v125c.db
+  saed32rvt_tt0p78v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p78v125c.db
+  saed32rvt_tt0p85v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt0p85v125c.db
+  saed32rvt_tt1p05v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_tt1p05v125c.db
+  saed32rvt_ulvl_tt0p78v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p78v125c_i0p78v.db
+  saed32rvt_ulvl_tt0p85v125c_i0p85v (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt0p85v125c_i0p85v.db
+  saed32rvt_ulvl_tt1p05v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_ulvl_tt1p05v125c_i0p78v.db
+  saed32rvt_dlvl_tt0p78v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p78v125c_i0p78v.db
+  saed32rvt_dlvl_tt0p85v125c_i0p85v (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_dlvl_tt0p85v125c_i0p85v.db
+  saed32rvt_pg_tt0p78v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p78v125c.db
+  saed32rvt_pg_tt0p85v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt0p85v125c.db
+  saed32rvt_pg_tt1p05v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm/saed32rvt_pg_tt1p05v125c.db
+  saed32lvt_tt0p78v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p78v125c.db
+  saed32lvt_tt0p85v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt0p85v125c.db
+  saed32lvt_tt1p05v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_tt1p05v125c.db
+  saed32lvt_ulvl_tt0p78v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p78v125c_i0p78v.db
+  saed32lvt_ulvl_tt0p85v125c_i0p85v (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt0p85v125c_i0p85v.db
+  saed32lvt_ulvl_tt1p05v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_ulvl_tt1p05v125c_i0p78v.db
+  saed32lvt_dlvl_tt0p78v125c_i0p78v (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p78v125c_i0p78v.db
+  saed32lvt_dlvl_tt0p85v125c_i0p85v (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_dlvl_tt0p85v125c_i0p85v.db
+  saed32lvt_pg_tt0p78v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p78v125c.db
+  saed32lvt_pg_tt0p85v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt0p85v125c.db
+  saed32lvt_pg_tt1p05v125c (library) /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm/saed32lvt_pg_tt1p05v125c.db
+  dw_foundation.sldb (library) /tools/synopsys/syn/L-2016.03-SP5-8/libraries/syn/dw_foundation.sldb
+
+1

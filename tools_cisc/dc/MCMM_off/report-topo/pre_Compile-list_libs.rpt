@@ -1,0 +1,41 @@
+Logical Libraries:
+-------------------------------------------------------------------------
+Library		File			Path
+-------		----			----
+  saed32hvt_tt0p78v125c saed32hvt_tt0p78v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_tt0p85v125c saed32hvt_tt0p85v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_tt1p05v125c saed32hvt_tt1p05v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_ulvl_tt0p78v125c_i0p78v saed32hvt_ulvl_tt0p78v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_ulvl_tt0p85v125c_i0p85v saed32hvt_ulvl_tt0p85v125c_i0p85v.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_ulvl_tt1p05v125c_i0p78v saed32hvt_ulvl_tt1p05v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_dlvl_tt0p78v125c_i0p78v saed32hvt_dlvl_tt0p78v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_dlvl_tt0p85v125c_i0p85v saed32hvt_dlvl_tt0p85v125c_i0p85v.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_pg_tt0p78v125c saed32hvt_pg_tt0p78v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_pg_tt0p85v125c saed32hvt_pg_tt0p85v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32hvt_pg_tt1p05v125c saed32hvt_pg_tt1p05v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_hvt/db_nldm_gm
+  saed32rvt_tt0p78v125c saed32rvt_tt0p78v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_tt0p85v125c saed32rvt_tt0p85v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_tt1p05v125c saed32rvt_tt1p05v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_ulvl_tt0p78v125c_i0p78v saed32rvt_ulvl_tt0p78v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_ulvl_tt0p85v125c_i0p85v saed32rvt_ulvl_tt0p85v125c_i0p85v.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_ulvl_tt1p05v125c_i0p78v saed32rvt_ulvl_tt1p05v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_dlvl_tt0p78v125c_i0p78v saed32rvt_dlvl_tt0p78v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_dlvl_tt0p85v125c_i0p85v saed32rvt_dlvl_tt0p85v125c_i0p85v.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_pg_tt0p78v125c saed32rvt_pg_tt0p78v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_pg_tt0p85v125c saed32rvt_pg_tt0p85v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32rvt_pg_tt1p05v125c saed32rvt_pg_tt1p05v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_rvt/db_nldm
+  saed32lvt_tt0p78v125c saed32lvt_tt0p78v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_tt0p85v125c saed32lvt_tt0p85v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_tt1p05v125c saed32lvt_tt1p05v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_ulvl_tt0p78v125c_i0p78v saed32lvt_ulvl_tt0p78v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_ulvl_tt0p85v125c_i0p85v saed32lvt_ulvl_tt0p85v125c_i0p85v.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_ulvl_tt1p05v125c_i0p78v saed32lvt_ulvl_tt1p05v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_dlvl_tt0p78v125c_i0p78v saed32lvt_dlvl_tt0p78v125c_i0p78v.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_dlvl_tt0p85v125c_i0p85v saed32lvt_dlvl_tt0p85v125c_i0p85v.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_pg_tt0p78v125c saed32lvt_pg_tt0p78v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_pg_tt0p85v125c saed32lvt_pg_tt0p85v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  saed32lvt_pg_tt1p05v125c saed32lvt_pg_tt1p05v125c.db /home/user/Desktop/all_lab_student/lib/stdcell_lvt/db_nldm
+  dw_foundation.sldb dw_foundation.sldb	/tools/synopsys/syn/L-2016.03-SP5-8/libraries/syn
+  gtech		gtech.db		/tools/synopsys/syn/L-2016.03-SP5-8/libraries/syn
+  standard.sldb	standard.sldb		/tools/synopsys/syn/L-2016.03-SP5-8/libraries/syn
+1

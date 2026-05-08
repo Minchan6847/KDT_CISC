@@ -1,0 +1,85 @@
+Magic 271485
+Revision Verdi_T-2022.06-SP2-10
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 0 25 1440 622 252 65
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_layout_max/post_layout_max.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 0.000000 34604.969214
+cursor 4550.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+; visible top row signal index
+top 0
+; marker line index
+markerPos 31
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "U0"
+activeDirFile "" "/home/user/Desktop/all_lab_student/tools_cisc/vcs/MCMM_on/topo/post_layout_max/post_layout_max.fsdb"
+addSignal -h 15 /cisc_tb/U0/reset
+addSignal -h 15 -holdScope clk
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_data_in[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_data_out[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_data1[7:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mem_data2[7:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \mem1/xn [7:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \mem1/xn1 [7:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \mem1/n [7:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \mem1/last_n [7:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \mem1/one [7:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \mem1/tmp [7:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \top_mc1/sig_nstate [1:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \top_mc1/sig_state_out [2:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \top_mc1/sig_mdr_out [7:0]
+addSignal -expanded -h 15 -UNSIGNED -UDEC -holdScope \top_mc1/sig_ir_out [7:0]
+addSignal -h 15 -holdScope \top_mc1/sig_ir_out [7]
+addSignal -h 15 -holdScope \top_mc1/sig_ir_out [6]
+addSignal -h 15 -holdScope \top_mc1/sig_ir_out [5]
+addSignal -h 15 -holdScope \top_mc1/sig_ir_out [4]
+addSignal -h 15 -holdScope \top_mc1/sig_ir_out [3]
+addSignal -h 15 -holdScope \top_mc1/sig_ir_out [2]
+addSignal -h 15 -holdScope \top_mc1/sig_ir_out [1]
+addSignal -h 15 -holdScope \top_mc1/sig_ir_out [0]
+addSignal -expanded -h 15 -UNSIGNED -UDEC -holdScope \top_mc1/sig_pc_out [4:0]
+addSignal -h 15 -holdScope \top_mc1/sig_pc_out [4]
+addSignal -h 15 -holdScope \top_mc1/sig_pc_out [3]
+addSignal -h 15 -holdScope \top_mc1/sig_pc_out [2]
+addSignal -h 15 -holdScope \top_mc1/sig_pc_out [1]
+addSignal -h 15 -holdScope \top_mc1/sig_pc_out [0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope \top_mc1/sig_acc_out [7:0]
+addGroup "G2"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+

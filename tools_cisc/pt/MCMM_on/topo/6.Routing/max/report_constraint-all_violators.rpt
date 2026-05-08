@@ -1,0 +1,41 @@
+****************************************
+Report : constraint
+	-all_violators
+	-path slack_only
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:57 2026
+****************************************
+
+
+   max_delay/setup ('N_CLK' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   mem1/one_reg[0]/D                                      -0.008629 (VIOLATED)
+   mem1/mem_data2_reg[4]/D                                -0.007909 (VIOLATED)
+   mem1/mem_data2_reg[2]/D                                -0.007009 (VIOLATED)
+   mem1/xn_reg[5]/D                                       -0.004898 (VIOLATED)
+   mem1/mem_data2_reg[5]/D                                -0.004609 (VIOLATED)
+   mem1/mem_data2_reg[0]/D                                -0.002312 (VIOLATED)
+   mem1/xn_reg[4]/D                                       -0.000945 (VIOLATED)
+   mem1/xn_reg[0]/D                                       -0.000236 (VIOLATED)
+   mem1/xn_reg[2]/D                                       -0.000207 (VIOLATED)
+   mem1/xn_reg[7]/D                                       -0.000103 (VIOLATED)
+
+   max_delay/setup ('P_CLK' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   R_3/D                                                  -0.019760 (VIOLATED)
+
+
+   min_delay/hold ('P_CLK' group)
+
+   Endpoint                                                  Slack
+   -----------------------------------------------------------------
+   top_mc1/acc1/acc_out_reg[4]/D                          -1000000000.000000 (VIOLATED)
+   top_mc1/mdr1/mdr_out_reg[3]/D                          -1000000000.000000 (VIOLATED)
+
+
+1

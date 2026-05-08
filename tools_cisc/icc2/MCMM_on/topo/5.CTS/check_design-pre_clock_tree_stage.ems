@@ -1,0 +1,20 @@
+<Database>
+Name/home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/5.CTS/check_design-pre_clock_tree_stage.ems
+Creation TimeFri May  1 19:06:13 2026
+Modified TimeFri May  1 19:06:13 2026
+Design Namecisc
+Library Namecisc.nlib
+</Database>
+<RuleCount>
+CTS-9041
+DFT-0111
+TCK-0012
+</RuleCount>
+<UserDefinedRules>
+</UserDefinedRules>
+<Messages>
+DFT-011reason10
+TCK-001corner0p78v1[ get_corners { 0p78v } ]40endpointmem1/temp_reg/D1[ get_pin { mem1/temp_reg/D } ]6modefunc1[ get_modes { func } ]39reasoncase constant10
+TCK-001corner0p78v1[ get_corners { 0p78v } ]40endpointtop_mc1/state1/state_out_reg[2]/D1[ get_pin { top_mc1/state1/state_out_reg[2]/D } ]6modefunc1[ get_modes { func } ]39reasoncase constant10
+CTS-904cellclk_gen110libcellcisc.nlib/cisc10
+</Messages>

@@ -1,0 +1,7 @@
+CORNER_NAME: 0p78v
+TCAD_GRD_FILE : /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmax.nxtgrd
+OPERATING_TEMPERATURE: 125
+
+CORNER_NAME: 1p05v_bc
+TCAD_GRD_FILE : /home/user/Desktop/all_lab_student/tech/star_rcxt/saed32nm_1p9m_Cmin.nxtgrd
+OPERATING_TEMPERATURE: 125

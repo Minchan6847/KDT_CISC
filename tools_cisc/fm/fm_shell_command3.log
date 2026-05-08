@@ -1,0 +1,350 @@
+#@ # 
+#@ # Running fm_shell Version T-2022.03-SP5 for linux64 -- Oct 18, 2022
+#@ # Date:   Fri May  1 19:09:03 2026
+#@ # Run by: user@localhost.localdomain
+#@ 
+
+source /tools/synopsys/fm/T-2022.03-SP5/admin/setup/.synopsys_fm.setup
+#@ # -- Starting source /tools/synopsys/fm/T-2022.03-SP5/admin/setup/.synopsys_fm.setup
+
+#@ #
+#@ # .synopsys_fm.setup: Initialization File for Formality
+#@ #
+#@ 
+#@ 
+#@ #
+#@ # Enable stack trace output on fatal.  Not available for all architectures.
+#@ #
+#@ if { $sh_arch == "sparc" || $sh_arch == "sparcOS5" || \
+#@      $sh_arch == "hp700" || $sh_arch == "hpux10" } {
+#@   set_unix_variable SYNOPSYS_TRACE ""
+#@ }
+#@ 
+#@ #
+#@ # Variable settings
+#@ #
+#@ set sh_new_variable_message true
+#@ 
+#@ #
+#@ # Synopsys strongly recommends that you uncomment the following command
+#@ # in order to set sh_command_abbrev_mode to the value "Command-Line-Only".
+#@ # Command abbreviation is intended as an interactive convenience.  Using
+#@ # abbreviations in scripts can cause commands to fail in subsequent releases.
+#@ # 
+#@ #set sh_command_abbrev_mode "Command-Line-Only"
+#@ 
+#@ #
+#@ # Some useful aliases
+#@ #
+#@ alias list_commands		help
+#@ 
+#@ #
+#@ # The alias of q to quit is commented out.  Remove the comment 
+#@ # character if you want this alias.  Some users find that having 
+#@ # this particular alias causes problems when mixed with page-mode
+#@ # for reports - an accidental repeated 'q' not only cancels the
+#@ # output but exits the tool.
+#@ #
+#@ #alias q quit
+#@ # -- End source /tools/synopsys/fm/T-2022.03-SP5/admin/setup/.synopsys_fm.setup
+
+source -echo -verbose Tcl/fm.tcl
+#@ # -- Starting source Tcl/fm.tcl
+
+#@ #fm_shell -f Tcl/fm.tcl | tee -i MCMM_off/topo/fm_shell.log
+#@ #fm_shell -f Tcl/fm.tcl | tee -i MCMM_on/topo/fm_shell.log
+#@ 
+#@ #fm_shell -f Tcl/fm.tcl | tee -i MCMM_off/WLM/fm_shell.log
+#@ #fm_shell -f Tcl/fm.tcl | tee -i MCMM_on/WLM/fm_shell.log
+#@ 
+#@ #==================================================================================#
+#@ # MCMM: on/off
+#@ # DC mode: topo/WLM
+#@ #==================================================================================#
+#@ 
+#@ source -echo -verbose ../../tcl/mode_setting.tcl
+#@ # -- Starting source ../../tcl/mode_setting.tcl
+
+#@ #==================================================================================#
+#@ # MCMM: on/off
+#@ # DC mode: topo/WLM
+#@ #==================================================================================#
+#@ 
+#@ 
+#@ #source -echo -verbose ../../tcl/MCMM_off+topo.tcl
+#@ source -echo -verbose ../../tcl/MCMM_on+topo.tcl
+#@ # -- Starting source ../../tcl/MCMM_on+topo.tcl
+
+#@ #==================================================================================#
+#@ # Enable/Disable MCMM
+#@ #==================================================================================#
+#@ 
+#@ 
+#@ # 1: enable / 0: disable
+#@ set ENABLE_MCMM 1
+#@ #set ENABLE_MCMM 0
+#@ 
+#@ if {$ENABLE_MCMM == 1} {
+#@   set MCMM_on_off MCMM_on
+#@ } else {
+#@   set MCMM_on_off MCMM_off
+#@ }
+#@ 
+#@ 
+#@ #==================================================================================#
+#@ # Enable/Disable topo or WLM mode
+#@ #==================================================================================#
+#@ 
+#@ 
+#@ # 1: topo mode / 0: WLM mode
+#@ set ENABLE_TOPO 1
+#@ #set ENABLE_TOPO 0
+#@ 
+#@ if {$ENABLE_TOPO == 1} {
+#@   set TOPO_WLM topo
+#@ } else {
+#@   set TOPO_WLM WLM
+#@ }
+#@ 
+#@ 
+#@ return
+#@ # -- End source ../../tcl/MCMM_on+topo.tcl
+
+#@ 
+#@ #source -echo -verbose ../../tcl/MCMM_off+WLM.tcl
+#@ #source -echo -verbose ../../tcl/MCMM_on+WLM.tcl
+#@ 
+#@ 
+#@ 
+#@ # -- End source ../../tcl/mode_setting.tcl
+
+#@ 
+#@ #==================================================================================#
+#@ # Setting
+#@ #==================================================================================#
+#@ 
+#@ source ../dc/rm_setup/common_setup.tcl
+#@ # -- Starting source ../dc/rm_setup/common_setup.tcl
+
+#@ #set upf_create_implicit_supply_sets false
+#@ 
+#@ puts "RM-Info: Running script [info script]\n"
+#@ 
+#@ ##########################################################################################
+#@ # Variables common to all reference methodology scripts
+#@ # Script: common_setup.tcl
+#@ # Version: G-2012.06 (July 2, 2012)
+#@ # Copyright (C) 2007-2012 Synopsys, Inc. All rights reserved.
+#@ ##########################################################################################
+#@ 
+#@ set wd [pwd]
+#@ 
+#@ set DESIGN_NAME                   "cisc"  ;#  The name of the top-level design
+#@ 
+#@ set DESIGN_REF_DATA_PATH          ""  ;#  Absolute path prefix variable for library/design data.
+#@ #  Use this variable to prefix the common absolute path  
+#@ #  to the common variables defined below.
+#@ #  Absolute paths are mandatory for hierarchical 
+#@ #  reference methodology flow.
+#@ set INPUT_FORMAT ""
+#@ 
+#@ ##########################################################################################
+#@ # Hierarchical Flow Design Variables
+#@ ##########################################################################################
+#@ 
+#@ 
+#@ set HIERARCHICAL_DESIGNS           "" ;# List of hierarchical block design names "DesignA DesignB" ...
+#@ set HIERARCHICAL_CELLS             ""
+#@ ##########################################################################################
+#@ # Library Setup Variables
+#@ ##########################################################################################
+#@ 
+#@ # For the following variables, use a blank space to separate multiple entries.
+#@ # Example: set TARGET_LIBRARY_FILES "lib1.db lib2.db lib3.db"
+#@ 
+#@ set skip_local_link_library true
+#@ 
+#@ 
+#@ set ADDITIONAL_SEARCH_PATH "\
+#@ . \
+#@ ../../rtl/cisc \
+#@ ../../sdc/cisc \
+#@ ../../lib/stdcell_hvt/db_nldm_gm \
+#@ ../../lib/stdcell_rvt/db_nldm \
+#@ ../../lib/stdcell_lvt/db_nldm \
+#@ ../../tech/star_rcxt \
+#@ ../../tech/star_rcxt\
+#@ "
+#@ 
+#@ 
+#@ set hvt_libs "\
+#@ saed32hvt_tt0p78v125c.db \
+#@ saed32hvt_tt0p85v125c.db \
+#@ saed32hvt_tt1p05v125c.db \
+#@ saed32hvt_ulvl_tt0p78v125c_i0p78v.db \
+#@ saed32hvt_ulvl_tt0p85v125c_i0p85v.db \
+#@ saed32hvt_ulvl_tt1p05v125c_i0p78v.db \
+#@ saed32hvt_dlvl_tt0p78v125c_i0p78v.db \
+#@ saed32hvt_dlvl_tt0p85v125c_i0p85v.db \
+#@ saed32hvt_pg_tt0p78v125c.db \
+#@ saed32hvt_pg_tt0p85v125c.db \
+#@ saed32hvt_pg_tt1p05v125c.db\
+#@ "
+#@ 
+#@ set rvt_libs "\
+#@ saed32rvt_tt0p78v125c.db \
+#@ saed32rvt_tt0p85v125c.db \
+#@ saed32rvt_tt1p05v125c.db \
+#@ saed32rvt_ulvl_tt0p78v125c_i0p78v.db \
+#@ saed32rvt_ulvl_tt0p85v125c_i0p85v.db \
+#@ saed32rvt_ulvl_tt1p05v125c_i0p78v.db \
+#@ saed32rvt_dlvl_tt0p78v125c_i0p78v.db \
+#@ saed32rvt_dlvl_tt0p85v125c_i0p85v.db \
+#@ saed32rvt_pg_tt0p78v125c.db \
+#@ saed32rvt_pg_tt0p85v125c.db \
+#@ saed32rvt_pg_tt1p05v125c.db\
+#@ "
+#@ 
+#@ set lvt_libs "\
+#@ saed32lvt_tt0p78v125c.db \
+#@ saed32lvt_tt0p85v125c.db \
+#@ saed32lvt_tt1p05v125c.db \
+#@ saed32lvt_ulvl_tt0p78v125c_i0p78v.db \
+#@ saed32lvt_ulvl_tt0p85v125c_i0p85v.db \
+#@ saed32lvt_ulvl_tt1p05v125c_i0p78v.db \
+#@ saed32lvt_dlvl_tt0p78v125c_i0p78v.db \
+#@ saed32lvt_dlvl_tt0p85v125c_i0p85v.db \
+#@ saed32lvt_pg_tt0p78v125c.db \
+#@ saed32lvt_pg_tt0p85v125c.db \
+#@ saed32lvt_pg_tt1p05v125c.db\
+#@ "
+#@ 
+#@ 
+#@ set TARGET_LIBRARY_FILES          "$hvt_libs $rvt_libs $lvt_libs"  ;#  Target technology logical libraries
+#@ 
+#@ set ADDITIONAL_LINK_LIB_FILES     ""  ;#  Extra link logical libraries not included in TARGET_LIBRARY_FILES
+#@ 
+#@ set MIN_LIBRARY_FILES             ""  ;#  List of max min library pairs "max1 min1 max2 min2 max3 min3"...
+#@ 
+#@ set MW_REFERENCE_LIB_DIRS         "\
+#@ ../../lib/stdcell_hvt/milkyway/saed32nm_hvt_1p9m \
+#@ ../../lib/stdcell_rvt/milkyway/saed32nm_rvt_1p9m \
+#@ ../../lib/stdcell_lvt/milkyway/saed32nm_lvt_1p9m \
+#@ ../../lib/sram/milkyway_gmaben/SRAM32NM"  ;#  Milkyway reference libraries (include IC Compiler ILMs here)
+#@ 
+#@ set MW_REFERENCE_CONTROL_FILE     ""  ;#  Reference Control file to define the Milkyway reference libs
+#@ 
+#@ set TECH_FILE                     "../../tech/milkyway/saed32nm_1p9m_mw.tf"  ;#  Milkyway technology file
+#@ set MAP_FILE                      "saed32nm_tf_itf_tluplus.map"  ;#  Mapping file for TLUplus
+#@ set TLUPLUS_MAX_FILE              "saed32nm_1p9m_Cmax.tluplus"  ;#  Max TLUplus file
+#@ set TLUPLUS_MIN_FILE              "saed32nm_1p9m_Cmin.tluplus"  ;#  Min TLUplus file
+#@ 
+#@ 
+#@ set MW_POWER_NET                "VDD" ;#
+#@ set MW_POWER_PORT               "VDD" ;#
+#@ set MW_GROUND_NET               "VSS" ;#
+#@ set MW_GROUND_PORT              "VSS" ;#
+#@ 
+#@ set MIN_ROUTING_LAYER            "M1"   ;# Min routing layer
+#@ set MAX_ROUTING_LAYER            "M4"   ;# Max routing layer
+#@ 
+#@ set LIBRARY_DONT_USE_FILE        ""   ;# Tcl file with library modifications for dont_use
+#@ 
+#@ ##########################################################################################
+#@ # Multivoltage Common Variables
+#@ #
+#@ # Define the following multivoltage common variables for the reference methodology scripts 
+#@ # for multivoltage flows. 
+#@ # Use as few or as many of the following definitions as needed by your design.
+#@ ##########################################################################################
+#@ 
+#@ set PD1                          ""           ;# Name of power domain/voltage area  1
+#@ set VA1_COORDINATES              {}           ;# Coordinates for voltage area 1
+#@ set MW_POWER_NET1                "VDD1"       ;# Power net for voltage area 1
+#@ 
+#@ set PD2                          ""           ;# Name of power domain/voltage area  2
+#@ set VA2_COORDINATES              {}           ;# Coordinates for voltage area 2
+#@ set MW_POWER_NET2                "VDD2"       ;# Power net for voltage area 2
+#@ 
+#@ set PD3                          ""           ;# Name of power domain/voltage area  3
+#@ set VA3_COORDINATES              {}           ;# Coordinates for voltage area 3
+#@ set MW_POWER_NET3                "VDD3"       ;# Power net for voltage area 3
+#@ 
+#@ set PD4                          ""           ;# Name of power domain/voltage area  4
+#@ set VA4_COORDINATES              {}           ;# Coordinates for voltage area 4
+#@ set MW_POWER_NET4                "VDD4"       ;# Power net for voltage area 4
+#@ 
+#@ puts "RM-Info: Completed script [info script]\n"
+#@ 
+#@ # -- End source ../dc/rm_setup/common_setup.tcl
+
+#@ 
+#@ set search_path "$search_path $ADDITIONAL_SEARCH_PATH"
+#@ set target_library "$TARGET_LIBRARY_FILES"
+#@ #set link_library "* $TARGET_LIBRARY_FILES"
+#@ 
+#@ #set Synopsys Auto Setup flow from minimum setup
+#@ set synopsys_auto_setup true
+#@ 
+#@ #==================================================================================#
+#@ # Comparison target
+#@ #==================================================================================#
+#@ 
+#@ source -echo -verbose Tcl/comparison_target/comparison_target.tcl
+#@ # -- Starting source Tcl/comparison_target/comparison_target.tcl
+
+#@ # SVF file generated by DC and ICC II for equivalence checking
+#@ set SVF_PATH_OF_ICC2 "../icc2/$MCMM_on_off/$TOPO_WLM/write/svf"
+#@ set SVF_FILES [list \
+#@   ../dc/$MCMM_on_off/write/cisc-$TOPO_WLM.svf \
+#@   $SVF_PATH_OF_ICC2/4.Placement.svf \
+#@   $SVF_PATH_OF_ICC2/5.CTS.svf \
+#@   $SVF_PATH_OF_ICC2/6.Routing.svf \
+#@   $SVF_PATH_OF_ICC2/7.PT_ECO.svf]
+#@ 
+#@ # Implementation Gate level netlist file generated by ICC II
+#@ set IMPLEMENTATION_FILE "../icc2/$MCMM_on_off/$TOPO_WLM/write_7.PT_ECO/netlist/cisc.v"
+#@ 
+#@ # Report directory for ICC II PT ECO
+#@ set REPORTS_DIR "$MCMM_on_off/$TOPO_WLM/ICC2_7.PT_ECO/report"
+#@ # -- End source Tcl/comparison_target/comparison_target.tcl
+
+#@ 
+#@ #==================================================================================#
+#@ # Run FM
+#@ #==================================================================================#
+#@ 
+#@ read_db -tech "$target_library"
+#@ 
+#@ set_svf $SVF_FILES
+#@ 
+#@ # Reference RTL file
+#@ read_verilog -r "../../rtl/cisc/cisc.v"
+#@ set_top "cisc"
+#@ 
+#@ if { [string match "*.v" $IMPLEMENTATION_FILE] } {
+#@   read_verilog -i -netlist $IMPLEMENTATION_FILE
+#@   set_top "cisc"
+#@ } elseif { [string match "*.ddc" $IMPLEMENTATION_FILE] } {
+#@   read_ddc -i $IMPLEMENTATION_FILE
+#@   set_top "cisc"
+#@ } else {
+#@   echo "Unsupported implementation file format: $IMPLEMENTATION_FILE"
+#@   exit 1 ;# Exit with an error code
+#@ }
+#@ 
+#@ sh mkdir -p $REPORTS_DIR
+#@ 
+#@ redirect -tee -file $REPORTS_DIR/match.rpt \
+#@   {match}
+#@ redirect -tee -file $REPORTS_DIR/verify.rpt \
+#@   {verify}
+#@ 
+#@ redirect -tee -file $REPORTS_DIR/report_guidance-summary.rpt \
+#@   {report_guidance -summary}
+#@ 
+#@ #==================================================================================#
+#@ # Exit
+#@ #==================================================================================#
+#@ 
+#@ exit 0

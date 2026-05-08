@@ -1,0 +1,1 @@
+vcs -R -full64 -gui "" "" -v ./src/* -o simv_timing -negdelay +neg_tchk +maxdelays -timescale=1ns/1ps

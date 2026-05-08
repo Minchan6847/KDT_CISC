@@ -1,0 +1,27 @@
+ 
+****************************************
+check_design summary:
+Version:     L-2016.03-SP5-8
+Date:        Fri May  1 19:02:16 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      5
+    Unconnected ports (LINT-28)                                     2
+    Feedthrough (LINT-29)                                           1
+    Shorted outputs (LINT-31)                                       1
+    Constant outputs (LINT-52)                                      1
+
+Cells                                                               2
+    Cells do not drive (LINT-1)                                     2
+--------------------------------------------------------------------------------
+
+Warning: In design 'alu', cell 'B_7' does not drive any nets. (LINT-1)
+Warning: In design 'pc_logic', cell 'C57' does not drive any nets. (LINT-1)
+Warning: In design 'cisc', port 'VDD' is not connected to any nets. (LINT-28)
+Warning: In design 'cisc', port 'VSS' is not connected to any nets. (LINT-28)
+Warning: In design 'clk_gen', input port 'clk' is connected directly to output port 'p_clk'. (LINT-29)
+Warning: In design 'con_log', output port 'dout_en' is connected directly to output port 'wr'. (LINT-31)
+Warning: In design 'con_log', output port 'nstate[2]' is connected directly to 'logic 0'. (LINT-52)
+1

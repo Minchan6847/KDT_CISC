@@ -1,0 +1,220 @@
+****************************************
+Report : reference
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Fri May  1 19:07:58 2026
+****************************************
+
+
+Attributes:
+    b - black-box (unknown)
+    h - hierarchical
+    n - noncombinational
+    u - contains unmapped logic
+    A - abstracted timing model
+    E - extracted timing model
+    S - Stamp timing model
+    Q - Quick timing model (QTM)
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+--------------------------------------------------------------------------------
+AND2X1_HVT         saed32hvt_tt1p05v125c
+                                    2.03     9          18.30      
+AND2X1_LVT         saed32lvt_tt1p05v125c
+                                    2.03     8          16.27      
+AND2X1_RVT         saed32rvt_tt1p05v125c
+                                    2.03     7          14.23      
+AND2X2_HVT         saed32hvt_tt1p05v125c
+                                    2.29     1           2.29      
+AND2X2_LVT         saed32lvt_tt1p05v125c
+                                    2.29     3           6.86      
+AND2X2_RVT         saed32rvt_tt1p05v125c
+                                    2.29     3           6.86      
+AND2X4_LVT         saed32lvt_tt1p05v125c
+                                    2.80     2           5.59      
+AND3X1_RVT         saed32rvt_tt1p05v125c
+                                    2.29     2           4.57      
+AND3X2_HVT         saed32hvt_tt1p05v125c
+                                    2.54     1           2.54      
+AND3X4_LVT         saed32lvt_tt1p05v125c
+                                    3.05     2           6.10      
+AND4X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     3           7.62      
+AND4X4_LVT         saed32lvt_tt1p05v125c
+                                    4.32     1           4.32      
+AO21X1_HVT         saed32hvt_tt1p05v125c
+                                    2.54     5          12.71      
+AO21X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     1           2.54      
+AO21X1_RVT         saed32rvt_tt1p05v125c
+                                    2.54     5          12.71      
+AO221X1_LVT        saed32lvt_tt1p05v125c
+                                    3.05     2           6.10      
+AO222X1_HVT        saed32hvt_tt1p05v125c
+                                    3.30     1           3.30      
+AO222X1_RVT        saed32rvt_tt1p05v125c
+                                    3.30     1           3.30      
+AO22X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     4          10.17      
+AO22X1_RVT         saed32rvt_tt1p05v125c
+                                    2.54     47        119.45      
+AOI21X1_HVT        saed32hvt_tt1p05v125c
+                                    3.05     2           6.10      
+AOI22X1_LVT        saed32lvt_tt1p05v125c
+                                    3.05     1           3.05      
+AOI22X1_RVT        saed32rvt_tt1p05v125c
+                                    3.05     2           6.10      
+DFFARX1_HVT        saed32hvt_tt1p05v125c
+                                    7.12     6          42.70      n
+DFFARX1_LVT        saed32lvt_tt1p05v125c
+                                    7.12     8          56.93      n
+DFFARX1_RVT        saed32rvt_tt1p05v125c
+                                    7.12     28        199.25      n
+DFFARX2_HVT        saed32hvt_tt1p05v125c
+                                    7.88     1           7.88      n
+DFFASX1_RVT        saed32rvt_tt1p05v125c
+                                    7.12     3          21.35      n
+DFFX1_RVT          saed32rvt_tt1p05v125c
+                                    6.61     48        317.17      n
+FADDX1_RVT         saed32rvt_tt1p05v125c
+                                    4.83     6          28.97      
+HADDX1_HVT         saed32hvt_tt1p05v125c
+                                    3.30     1           3.30      
+HADDX1_RVT         saed32rvt_tt1p05v125c
+                                    3.30     1           3.30      
+INVX0_HVT          saed32hvt_tt1p05v125c
+                                    1.27     16         20.33      
+INVX0_LVT          saed32lvt_tt1p05v125c
+                                    1.27     2           2.54      
+INVX0_RVT          saed32rvt_tt1p05v125c
+                                    1.27     15         19.06      
+INVX1_HVT          saed32hvt_tt1p05v125c
+                                    1.27     5           6.35      
+INVX1_LVT          saed32lvt_tt1p05v125c
+                                    1.27     1           1.27      
+INVX1_RVT          saed32rvt_tt1p05v125c
+                                    1.27     7           8.90      
+INVX2_HVT          saed32hvt_tt1p05v125c
+                                    1.52     6           9.15      
+INVX2_RVT          saed32rvt_tt1p05v125c
+                                    1.52     9          13.72      
+INVX4_HVT          saed32hvt_tt1p05v125c
+                                    2.03     5          10.17      
+INVX4_RVT          saed32rvt_tt1p05v125c
+                                    2.03     2           4.07      
+INVX8_HVT          saed32hvt_tt1p05v125c
+                                    3.05     2           6.10      
+MUX21X1_HVT        saed32hvt_tt1p05v125c
+                                    3.30     15         49.56      
+MUX21X1_RVT        saed32rvt_tt1p05v125c
+                                    3.30     20         66.08      
+MUX21X2_LVT        saed32lvt_tt1p05v125c
+                                    3.56     5          17.79      
+MUX41X1_HVT        saed32hvt_tt1p05v125c
+                                    5.59     2          11.18      
+MUX41X1_RVT        saed32rvt_tt1p05v125c
+                                    5.59     5          27.96      
+NAND2X0_HVT        saed32hvt_tt1p05v125c
+                                    1.52     10         15.25      
+NAND2X0_LVT        saed32lvt_tt1p05v125c
+                                    1.52     9          13.72      
+NAND2X0_RVT        saed32rvt_tt1p05v125c
+                                    1.52     29         44.22      
+NAND2X1_HVT        saed32hvt_tt1p05v125c
+                                    2.54     3           7.62      
+NAND2X1_LVT        saed32lvt_tt1p05v125c
+                                    2.54     1           2.54      
+NAND2X1_RVT        saed32rvt_tt1p05v125c
+                                    2.54     1           2.54      
+NAND3X0_HVT        saed32hvt_tt1p05v125c
+                                    1.78     2           3.56      
+NAND3X0_LVT        saed32lvt_tt1p05v125c
+                                    1.78     9          16.01      
+NAND3X0_RVT        saed32rvt_tt1p05v125c
+                                    1.78     17         30.24      
+NAND3X1_HVT        saed32hvt_tt1p05v125c
+                                    2.80     4          11.18      
+NAND3X1_RVT        saed32rvt_tt1p05v125c
+                                    2.80     5          13.98      
+NAND4X0_LVT        saed32lvt_tt1p05v125c
+                                    2.03     8          16.27      
+NAND4X0_RVT        saed32rvt_tt1p05v125c
+                                    2.03     4           8.13      
+NAND4X1_LVT        saed32lvt_tt1p05v125c
+                                    3.05     1           3.05      
+NAND4X1_RVT        saed32rvt_tt1p05v125c
+                                    3.05     1           3.05      
+NBUFFX16_LVT       saed32lvt_tt1p05v125c
+                                    6.10     1           6.10      
+NBUFFX2_HVT        saed32hvt_tt1p05v125c
+                                    2.03     18         36.60      
+NBUFFX2_RVT        saed32rvt_tt1p05v125c
+                                    2.03     2           4.07      
+NBUFFX4_HVT        saed32hvt_tt1p05v125c
+                                    2.54     9          22.87      
+NBUFFX4_RVT        saed32rvt_tt1p05v125c
+                                    2.54     4          10.17      
+NBUFFX8_HVT        saed32hvt_tt1p05v125c
+                                    3.81     2           7.62      
+NBUFFX8_LVT        saed32lvt_tt1p05v125c
+                                    3.81     1           3.81      
+NOR2X0_HVT         saed32hvt_tt1p05v125c
+                                    2.54     2           5.08      
+NOR2X1_HVT         saed32hvt_tt1p05v125c
+                                    2.54     3           7.62      
+NOR2X2_HVT         saed32hvt_tt1p05v125c
+                                    2.80     1           2.80      
+NOR2X2_LVT         saed32lvt_tt1p05v125c
+                                    2.80     1           2.80      
+NOR2X4_RVT         saed32rvt_tt1p05v125c
+                                    3.30     6          19.82      
+NOR3X1_HVT         saed32hvt_tt1p05v125c
+                                    2.80     2           5.59      
+NOR4X1_HVT         saed32hvt_tt1p05v125c
+                                    3.05     1           3.05      
+NOR4X1_RVT         saed32rvt_tt1p05v125c
+                                    3.05     2           6.10      
+OA21X1_HVT         saed32hvt_tt1p05v125c
+                                    2.54     3           7.62      
+OA21X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     1           2.54      
+OA21X1_RVT         saed32rvt_tt1p05v125c
+                                    2.54     2           5.08      
+OA22X1_LVT         saed32lvt_tt1p05v125c
+                                    2.54     6          15.25      
+OA22X1_RVT         saed32rvt_tt1p05v125c
+                                    2.54     3           7.62      
+OAI21X1_HVT        saed32hvt_tt1p05v125c
+                                    3.05     2           6.10      
+OAI21X2_LVT        saed32lvt_tt1p05v125c
+                                    3.30     1           3.30      
+OAI21X2_RVT        saed32rvt_tt1p05v125c
+                                    3.30     1           3.30      
+OAI221X1_RVT       saed32rvt_tt1p05v125c
+                                    3.56     1           3.56      
+OR2X1_HVT          saed32hvt_tt1p05v125c
+                                    2.03     3           6.10      
+OR2X1_LVT          saed32lvt_tt1p05v125c
+                                    2.03     2           4.07      
+OR2X1_RVT          saed32rvt_tt1p05v125c
+                                    2.03     9          18.30      
+OR2X2_LVT          saed32lvt_tt1p05v125c
+                                    2.29     4           9.15      
+OR2X2_RVT          saed32rvt_tt1p05v125c
+                                    2.29     2           4.57      
+OR2X4_RVT          saed32rvt_tt1p05v125c
+                                    2.80     1           2.80      
+OR3X1_HVT          saed32hvt_tt1p05v125c
+                                    2.29     1           2.29      
+TIEH_RVT           saed32rvt_tt1p05v125c
+                                    1.27     1           1.27      
+TIEL_HVT           saed32hvt_tt1p05v125c
+                                    1.27     15         19.06      
+XNOR2X1_RVT        saed32rvt_tt1p05v125c
+                                    4.32     1           4.32      
+XOR2X2_RVT         saed32rvt_tt1p05v125c
+                                    4.57     1           4.57      
+clk_gen                             2.03     1           2.03      h
+--------------------------------------------------------------------------------
+Total 99 references                                   1704.54
+1

@@ -1,0 +1,38 @@
+**********************************************************************************
+Information :	Short Summary Design Analysis
+Library Name:	cisc.nlib
+Design Name :	cisc
+**********************************************************************************
+List of Modes     : func
+List of Corners   : 0p78v, 0p78v_bc, 0p85v, 0p85v_bc, 1p05v, 1p05v_bc
+List of Scenarios : func_0p78v, func_0p78v_bc, func_0p85v, func_0p85v_bc, func_1p05v, func_1p05v_bc
+Movable Cell Area :                         1704.543808
+Number of Standard cells in design :               552
+Number of Inv/Buf cells in design :                108      19 % of Std cells
+Number of Macro cells in design :                    0
+Number of ICG cells in design :                      0       0 % of Std cells
+Number of dont_touch cells in design :              72      13 % of Std cells
+Number of size_only cells in design :               94      17 % of Std cells
+Number of fixed_placement cells in design :         77      13 % of Std cells
+Number of dont_use Std cells in design :          1254     227 % of Std cells
+Number of Buffers Avail in libraries :              33
+Number of Buffers with dont_use :                    6
+Number of Inverters Avail in libraries :            45
+Number of Inverters with dont_use :                  0
+Number of Sequential cells in design :              94      17 % of Std cells
+Number of Hierarchical cells in design :             1
+Number of Always On cells in design :                0
+Number of Voltage Areas in design :                  1
+Number of Nets in design :                         543
+Number of Ideal Nets in design :                     0       0 of them Clocks
+Number of Nets with dont_touch in design :           9       1 % of Nets
+Number of Tristate Nets in design :                  0       0 % of Nets
+Number of Tie Nets in design :                       0 H:        0 - L:        0
+Number of Master Clocks in design :                  1
+Number of Generated Clocks in design :               2
+Number of Path Groups in design :                   12       6 of them Non Default
+Number of Scan Chains in design :                    0
+Number of Bounds in design :                         0
+Number of Routing Layers in design :                11      12 of them Ignored
+**********************************************************************************
+1

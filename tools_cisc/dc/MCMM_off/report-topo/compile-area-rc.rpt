@@ -1,0 +1,68 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Tue Apr 14 13:02:17 2026
+****************************************
+
+
+   max_delay/setup ('N_CLK' group)
+
+                             Required        Actual
+   Endpoint                 Path Delay     Path Delay        Slack
+   -----------------------------------------------------------------
+   mem1/mem_data2_reg[6]/D  0.739032       0.760404 r     -0.021371 (VIOLATED)
+   mem1/last_n_reg[7]/D     0.758171       0.778993 r     -0.020822 (VIOLATED)
+   mem1/last_n_reg[6]/D     0.758177       0.778927 r     -0.020751 (VIOLATED)
+   mem1/last_n_reg[2]/D     0.758902       0.778479 r     -0.019577 (VIOLATED)
+   mem1/last_n_reg[5]/D     0.758446       0.778004 r     -0.019558 (VIOLATED)
+   mem1/last_n_reg[0]/D     0.759131       0.778332 r     -0.019201 (VIOLATED)
+   mem1/last_n_reg[4]/D     0.758698       0.777609 r     -0.018911 (VIOLATED)
+   mem1/mem_data2_reg[1]/D  0.767264       0.784905 f     -0.017641 (VIOLATED)
+   mem1/mem_data2_reg[5]/D  0.777434       0.793761 f     -0.016327 (VIOLATED)
+   mem1/mem_data2_reg[2]/D  0.753975       0.764049 r     -0.010074 (VIOLATED)
+   mem1/mem_data2_reg[4]/D  0.753525       0.763476 r     -0.009951 (VIOLATED)
+   mem1/one_reg[2]/D        0.758099       0.764885 r     -0.006786 (VIOLATED)
+   mem1/xn_reg[0]/D         0.772933       0.779070 f     -0.006137 (VIOLATED)
+   mem1/last_n_reg[3]/D     0.761095       0.766926 r     -0.005831 (VIOLATED)
+   mem1/mem_data2_reg[7]/D  0.754054       0.759768 r     -0.005714 (VIOLATED)
+   mem1/one_reg[6]/D        0.758462       0.763725 r     -0.005263 (VIOLATED)
+   mem1/n_reg[4]/D          0.758103       0.763177 r     -0.005074 (VIOLATED)
+   mem1/one_reg[7]/D        0.758510       0.763556 r     -0.005046 (VIOLATED)
+   mem1/n_reg[6]/D          0.758321       0.762009 r     -0.003688 (VIOLATED)
+   mem1/n_reg[5]/D          0.758430       0.761551 r     -0.003121 (VIOLATED)
+   mem1/n_reg[1]/D          0.759266       0.762291 r     -0.003025 (VIOLATED)
+   mem1/n_reg[7]/D          0.758574       0.761087 r     -0.002513 (VIOLATED)
+   mem1/n_reg[0]/D          0.759255       0.761328 r     -0.002074 (VIOLATED)
+   mem1/last_n_reg[1]/D     0.761474       0.763306 r     -0.001833 (VIOLATED)
+   mem1/one_reg[5]/D        0.758215       0.758880 r     -0.000665 (VIOLATED)
+   mem1/one_reg[4]/D        0.758352       0.758851 r     -0.000500 (VIOLATED)
+
+
+   max_capacitance
+
+                             Required        Actual
+   Net                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   mem_data1[2]             16.000000      16.187941      -0.187941 (VIOLATED)
+   mem_data1[5]             16.000000      16.149792      -0.149792 (VIOLATED)
+   mem_data1[7]             16.000000      16.124084      -0.124084 (VIOLATED)
+   n613                     8.000000       8.098835       -0.098835 (VIOLATED)
+   mem_data1[6]             16.000000      16.087708      -0.087708 (VIOLATED)
+
+   -----------------------------------------------------------------
+   Total                      5               -0.648359 
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   cisc                     0.000000       519846432.000000
+                                                          -519846432.000000
+                                                                    (VIOLATED)
+
+
+1

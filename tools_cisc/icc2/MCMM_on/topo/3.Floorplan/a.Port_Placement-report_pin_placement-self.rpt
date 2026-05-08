@@ -1,0 +1,42 @@
+START_CMD: report_pin_placement CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026
+****************************************
+Report : report_pin_placement
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:05:38 2026
+****************************************
+block cisc pin reset layer M3 side 1 offset 52.728
+block cisc pin clk layer M3 side 1 offset 54.552
+block cisc pin mem_data_in[7] layer M3 side 1 offset 38.136
+block cisc pin mem_data_in[6] layer M3 side 1 offset 37.528
+block cisc pin mem_data_in[5] layer M3 side 1 offset 36.92
+block cisc pin mem_data_in[4] layer M3 side 1 offset 36.312
+block cisc pin mem_data_in[3] layer M3 side 1 offset 35.704
+block cisc pin mem_data_in[2] layer M3 side 1 offset 35.096
+block cisc pin mem_data_in[1] layer M3 side 1 offset 34.488
+block cisc pin mem_data_in[0] layer M3 side 1 offset 33.88
+block cisc pin mem_data_out[7] layer M4 side 6 offset 32.056
+block cisc pin mem_data_out[6] layer M4 side 6 offset 33.272
+block cisc pin mem_data_out[5] layer M4 side 6 offset 34.488
+block cisc pin mem_data_out[4] layer M4 side 6 offset 35.704
+block cisc pin mem_data_out[3] layer M4 side 6 offset 36.92
+block cisc pin mem_data_out[2] layer M4 side 6 offset 38.136
+block cisc pin mem_data_out[1] layer M4 side 6 offset 39.352
+block cisc pin mem_data_out[0] layer M4 side 6 offset 40.568
+block cisc pin mem_data1[7] layer M4 side 6 offset 31.448
+block cisc pin mem_data1[6] layer M4 side 6 offset 32.664
+block cisc pin mem_data1[5] layer M4 side 6 offset 33.88
+block cisc pin mem_data1[4] layer M4 side 6 offset 35.096
+block cisc pin mem_data1[3] layer M4 side 6 offset 36.312
+block cisc pin mem_data1[2] layer M4 side 6 offset 37.528
+block cisc pin mem_data1[1] layer M4 side 6 offset 38.744
+block cisc pin mem_data1[0] layer M4 side 6 offset 39.96
+block cisc pin mem_data2[7] layer M3 side 1 offset 48.168
+block cisc pin mem_data2[6] layer M3 side 1 offset 47.56
+block cisc pin mem_data2[5] layer M3 side 1 offset 46.952
+block cisc pin mem_data2[4] layer M3 side 1 offset 46.344
+block cisc pin mem_data2[3] layer M3 side 1 offset 45.736
+block cisc pin mem_data2[2] layer M3 side 1 offset 45.128
+block cisc pin mem_data2[1] layer M3 side 1 offset 44.52
+block cisc pin mem_data2[0] layer M3 side 1 offset 43.912
+END_CMD: report_pin_placement  CPU:      5 s ( 0.00 hr) ELAPSE:      3 s ( 0.00 hr) MEM-PEAK:   614 Mb Fri May  1 19:05:38 2026

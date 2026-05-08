@@ -1,0 +1,74 @@
+****************************************
+Report : timing
+	-path_type full
+	-delay_type max
+	-input_pins
+	-max_paths 1
+	-transition_time
+	-crosstalk_delta
+	-sort_by slack
+Design : multi-scenario design
+Version: L-2016.06-SP2
+Date   : Wed Apr 29 16:14:41 2026
+****************************************
+
+
+Start of Master/Slave Task Processing
+-------------------------------------
+Started    : Command execution in scenario 'max'
+Started    : Command execution in scenario 'min'
+Succeeded  : Command execution in scenario 'max'
+Succeeded  : Command execution in scenario 'min'
+-----------------------------------
+End of Master/Slave Task Processing
+
+
+  Startpoint: R_0 (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: top_mc1/pc_logic1/pc_out_reg[3]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Last common pin: clk_gen1/p_clk
+  Path Group: P_CLK
+  Path Type: max
+  Scenario: max
+
+  Point                          DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------
+  clock P_CLK (rise edge)              0.140000          0.000000   0.000000
+  clock network delay (propagated)                       0.166063   0.166063
+  R_0/CLK (DFFARX1_RVT)                0.032018          0.000000   0.166063 r
+  R_0/Q (DFFARX1_RVT)                  0.043804          0.189785 & 0.355849 r
+  U284/A1 (AO22X2_HVT)        0.000000 0.043804 0.000000 0.000012 & 0.355861 r
+  U284/Y (AO22X2_HVT)                  0.153218          0.309500 & 0.665361 r
+  U512/A3 (AND3X1_RVT)        0.020996 0.153218 0.014834 0.014933 & 0.680294 r
+  U512/Y (AND3X1_RVT)                  0.047525          0.093107 & 0.773401 r
+  U514/A1 (NAND4X0_RVT)       0.000000 0.047525 0.000000 0.000014 & 0.773414 r
+  U514/Y (NAND4X0_RVT)                 0.095444          0.064499 & 0.837913 f
+  ctmTdsLR_1_2212/A2 (NAND4X0_RVT)
+                              0.010492 0.095444 0.007266 0.007272 & 0.845185 f
+  ctmTdsLR_1_2212/Y (NAND4X0_RVT)      0.183253          0.154733 & 0.999918 r
+  U521/A1 (NAND2X0_HVT)       0.014156 0.183255 0.009804 0.010121 & 1.010039 r
+  U521/Y (NAND2X0_HVT)                 0.145464          0.166625 & 1.176665 f
+  U522/A2 (NAND2X0_RVT)       0.020809 0.145464 0.014782 0.014784 & 1.191448 f
+  U522/Y (NAND2X0_RVT)                 0.122377          0.136359 & 1.327807 r
+  ctmTdsLR_2_590/A1 (AO222X1_RVT)
+                              0.011688 0.122377 0.008430 0.008447 & 1.336253 r
+  ctmTdsLR_2_590/Y (AO222X1_RVT)       0.072167          0.172157 & 1.508410 r
+  top_mc1/pc_logic1/pc_out_reg[3]/D (DFFARX1_LVT)
+                              0.006534 0.072167 0.004530 0.004570 & 1.512980 r
+  data arrival time                                                 1.512980
+
+  clock P_CLK (rise edge)              0.140000          1.400000   1.400000
+  clock network delay (propagated)                       0.161149   1.561149
+  clock reconvergence pessimism                          0.002383   1.563532
+  clock uncertainty                                      -0.030000  1.533532
+  top_mc1/pc_logic1/pc_out_reg[3]/CLK (DFFARX1_LVT)                 1.533532 r
+  library setup time                                     -0.035418  1.498114
+  data required time                                                1.498114
+  -----------------------------------------------------------------------------
+  data required time                                                1.498114
+  data arrival time                                                 -1.512980
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.014866
+
+
+1

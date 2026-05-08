@@ -1,0 +1,69 @@
+Reference design is 'r:/WORK/cisc'
+Implementation design is 'i:/WORK/cisc'
+Status:  Checking designs...
+Status:  Building verification models...
+Status:  Processing Guide Commands...
+    SVF BEGIN: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 0.959G, Current time: Fri May  1 19:09:05 2026
+    Warning: The variable ‘hdlin_sverilog_std’ has been set to a value ‘2017’ that is not matching to default or user set value. (FM_SVF-003)
+ (File: /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/svf/4.Placement.svf Line: 203) 
+    Warning:  Ignoring guide_environment argument {hdlin_out_of_bounds_X_to_0 false}.
+    Info:  $synopsys_root=/tools/synopsys/icc2/T-2022.03-SP5, $hdlin_dwroot=/tools/synopsys/syn/L-2016.03-SP5-8, ignoring $synopsys_root.
+Status:  Retiming blocks r:/WORK/cisc (<top>) and i:/WORK/cisc (<top>)...
+    Warning:  Ignoring guide_environment argument {hdlin_out_of_bounds_X_to_0 false}.
+    Info:  $synopsys_root=/tools/synopsys/icc2/T-2022.03-SP5, $hdlin_dwroot=/tools/synopsys/syn/L-2016.03-SP5-8, ignoring $synopsys_root.
+    Warning:  Ignoring guide_environment argument {hdlin_out_of_bounds_X_to_0 false}.
+    Info:  $synopsys_root=/tools/synopsys/icc2/T-2022.03-SP5, $hdlin_dwroot=/tools/synopsys/syn/L-2016.03-SP5-8, ignoring $synopsys_root.
+    Warning:  Ignoring guide_environment argument {hdlin_out_of_bounds_X_to_0 false}.
+    Info:  $synopsys_root=/tools/synopsys/icc2/T-2022.03-SP5, $hdlin_dwroot=/tools/synopsys/syn/L-2016.03-SP5-8, ignoring $synopsys_root.
+    SVF END: Timestamp: Cpu: 0.001h, Wall: 0.001h, Mem: 0.959G, Current time: Fri May  1 19:09:05 2026
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+breakpoint          :          0          0          0         12         12
+change_names        :          2          0          0          0          2
+constant            :          1          0          0          0          1
+environment         :         15          0          0          0         15
+mark                :          4          0          0          0          4
+reg_duplication     :          1          0          0          0          1
+retiming            :          1          0          0          0          1
+retiming_finished   :          1          0          0          0          1
+ungroup             :         13          0          0          0         13
+----------------------------------------------------------------------------
+Total               :         38          0          0         12         50
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+Note: No guide_hier_map commands were found in the SVF. It is
+      important to enable guide_hier_map generation in
+      Design Compiler to avoid SVF rejections that can cause
+      aborted/failing points or long run times during verification.
+      In Design Compiler the recommended methodology uses variable
+      hdlin_enable_hier_map and command set_verification_top.
+
+SVF files read:
+      /home/user/Desktop/all_lab_student/tools_cisc/dc/MCMM_on/write/cisc-topo.svf
+      /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/svf/4.Placement.svf
+      /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/svf/5.CTS.svf
+      /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/svf/6.Routing.svf
+      /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/svf/7.PT_ECO.svf
+
+SVF files produced:
+  /home/user/Desktop/all_lab_student/tools_cisc/fm/formality3_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 127 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 6 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 3(0) Unmatched reference(implementation) unread points    
+****************************************************************************************
+
+1

@@ -1,0 +1,35 @@
+Information: Checking out the license 'DesignWare'. (SEC-104)
+Information: Changed wire load model for 'state' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'pc_logic' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'mdr' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'ir' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'flag' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'con_log' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'bi_buf' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'alu' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'addr_mux' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'acc' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'top_mc' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'clk_gen' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'bidir_core2' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'memory' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_inc_width5' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_5_1_5' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for 'DW01_add_width8' from '(none)' to 'ForQA'. (OPT-170)
+Information: Changed wire load model for '*ADD_UNS_OP_8_8_8' from '(none)' to 'ForQA'. (OPT-170)
+Information: Updating design information... (UID-85)
+
+Information: Checking generated_clocks...
+
+Information: Checking loops...
+
+Information: Checking no_input_delay...
+
+Information: Checking unconstrained_endpoints...
+
+Information: Checking pulse_clock_cell_type...
+
+Information: Checking no_driving_cell...
+
+Information: Checking partial_input_delay...
+1

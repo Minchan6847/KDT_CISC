@@ -1,0 +1,171 @@
+****************************************
+Report : constraint
+Design : cisc
+Version: T-2022.03-SP5
+Date   : Fri May  1 19:07:13 2026
+****************************************
+
+                                                   Weighted
+    Group (min_delay/hold)       Cost     Weight     Cost     Scenario
+    --------------------------------------------------------------------
+    **default**              0.000000  1.000000  0.000000  func_0p78v
+    **async_default**        0.000000  1.000000  0.000000  func_0p78v
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_0p78v
+    **in2reg_default**       0.000000  0.100000  0.000000  func_0p78v
+    **reg2out_default**      0.000000  0.100000  0.000000  func_0p78v
+    **in2out_default**       0.000000  0.100000  0.000000  func_0p78v
+    CLK                      0.000000  5.000000  0.000000  func_0p78v
+    P_CLK                    0.000000  5.000000  0.000000  func_0p78v
+    N_CLK                    0.000000  5.000000  0.000000  func_0p78v
+    COMBO                    0.000000  1.000000  0.000000  func_0p78v
+    INPUTS                   0.000000  1.000000  0.000000  func_0p78v
+    OUTPUTS                  0.000000  1.000000  0.000000  func_0p78v
+    **default**              0.000000  1.000000  0.000000  func_0p78v_bc
+    **async_default**        0.000000  1.000000  0.000000  func_0p78v_bc
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_0p78v_bc
+    **in2reg_default**       0.000000  0.100000  0.000000  func_0p78v_bc
+    **reg2out_default**      0.000000  0.100000  0.000000  func_0p78v_bc
+    **in2out_default**       0.000000  0.100000  0.000000  func_0p78v_bc
+    CLK                      0.000000  5.000000  0.000000  func_0p78v_bc
+    P_CLK                    0.000000  5.000000  0.000000  func_0p78v_bc
+    N_CLK                    0.000000  5.000000  0.000000  func_0p78v_bc
+    COMBO                    0.000000  1.000000  0.000000  func_0p78v_bc
+    INPUTS                   0.000000  1.000000  0.000000  func_0p78v_bc
+    OUTPUTS                  0.000000  1.000000  0.000000  func_0p78v_bc
+    **default**              0.000000  1.000000  0.000000  func_0p85v
+    **async_default**        0.000000  1.000000  0.000000  func_0p85v
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_0p85v
+    **in2reg_default**       0.000000  0.100000  0.000000  func_0p85v
+    **reg2out_default**      0.000000  0.100000  0.000000  func_0p85v
+    **in2out_default**       0.000000  0.100000  0.000000  func_0p85v
+    CLK                      0.000000  5.000000  0.000000  func_0p85v
+    P_CLK                    0.000000  5.000000  0.000000  func_0p85v
+    N_CLK                    0.000000  5.000000  0.000000  func_0p85v
+    COMBO                    0.000000  1.000000  0.000000  func_0p85v
+    INPUTS                   0.000000  1.000000  0.000000  func_0p85v
+    OUTPUTS                  0.000000  1.000000  0.000000  func_0p85v
+    **default**              0.000000  1.000000  0.000000  func_0p85v_bc
+    **async_default**        0.000000  1.000000  0.000000  func_0p85v_bc
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_0p85v_bc
+    **in2reg_default**       0.000000  0.100000  0.000000  func_0p85v_bc
+    **reg2out_default**      0.000000  0.100000  0.000000  func_0p85v_bc
+    **in2out_default**       0.000000  0.100000  0.000000  func_0p85v_bc
+    CLK                      0.000000  5.000000  0.000000  func_0p85v_bc
+    P_CLK                    0.000000  5.000000  0.000000  func_0p85v_bc
+    N_CLK                    0.000000  5.000000  0.000000  func_0p85v_bc
+    COMBO                    0.000000  1.000000  0.000000  func_0p85v_bc
+    INPUTS                   0.000000  1.000000  0.000000  func_0p85v_bc
+    OUTPUTS                  0.000000  1.000000  0.000000  func_0p85v_bc
+    **default**              0.000000  1.000000  0.000000  func_1p05v
+    **async_default**        0.000000  1.000000  0.000000  func_1p05v
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_1p05v
+    **in2reg_default**       0.000000  0.100000  0.000000  func_1p05v
+    **reg2out_default**      0.000000  0.100000  0.000000  func_1p05v
+    **in2out_default**       0.000000  0.100000  0.000000  func_1p05v
+    CLK                      0.000000  5.000000  0.000000  func_1p05v
+    P_CLK                    0.000000  5.000000  0.000000  func_1p05v
+    N_CLK                    0.000000  5.000000  0.000000  func_1p05v
+    COMBO                    0.000000  1.000000  0.000000  func_1p05v
+    INPUTS                   0.000000  1.000000  0.000000  func_1p05v
+    OUTPUTS                  0.000000  1.000000  0.000000  func_1p05v
+    **default**              0.000000  1.000000  0.000000  func_1p05v_bc
+    **async_default**        0.000000  1.000000  0.000000  func_1p05v_bc
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_1p05v_bc
+    **in2reg_default**       0.000000  0.100000  0.000000  func_1p05v_bc
+    **reg2out_default**      0.000000  0.100000  0.000000  func_1p05v_bc
+    **in2out_default**       0.000000  0.100000  0.000000  func_1p05v_bc
+    CLK                      0.000000  5.000000  0.000000  func_1p05v_bc
+    P_CLK                    0.000000  5.000000  0.000000  func_1p05v_bc
+    N_CLK                    0.000000  5.000000  0.000000  func_1p05v_bc
+    COMBO                    0.000000  1.000000  0.000000  func_1p05v_bc
+    INPUTS                   0.000000  1.000000  0.000000  func_1p05v_bc
+    OUTPUTS                  0.000000  1.000000  0.000000  func_1p05v_bc
+    --------------------------------------------------------------------
+    min_delay/hold                               0.000000
+
+                                                   Weighted
+    Group (max_delay/setup)      Cost     Weight     Cost     Scenario
+    --------------------------------------------------------------------
+    **default**              0.000000  1.000000  0.000000  func_0p78v
+    **async_default**        0.000000  1.000000  0.000000  func_0p78v
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_0p78v
+    **in2reg_default**       0.000000  0.100000  0.000000  func_0p78v
+    **reg2out_default**      0.000000  0.100000  0.000000  func_0p78v
+    **in2out_default**       0.000000  0.100000  0.000000  func_0p78v
+    CLK                      0.000000  5.000000  0.000000  func_0p78v
+    P_CLK                    0.000000  5.000000  0.000000  func_0p78v
+    N_CLK                    0.000875  5.000000  0.004373  func_0p78v
+    COMBO                    0.000000  1.000000  0.000000  func_0p78v
+    INPUTS                   0.000000  1.000000  0.000000  func_0p78v
+    OUTPUTS                  0.000000  1.000000  0.000000  func_0p78v
+    **default**              0.000000  1.000000  0.000000  func_0p78v_bc
+    **async_default**        0.000000  1.000000  0.000000  func_0p78v_bc
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_0p78v_bc
+    **in2reg_default**       0.000000  0.100000  0.000000  func_0p78v_bc
+    **reg2out_default**      0.000000  0.100000  0.000000  func_0p78v_bc
+    **in2out_default**       0.000000  0.100000  0.000000  func_0p78v_bc
+    CLK                      0.000000  5.000000  0.000000  func_0p78v_bc
+    P_CLK                    0.000000  5.000000  0.000000  func_0p78v_bc
+    N_CLK                    0.000000  5.000000  0.000000  func_0p78v_bc
+    COMBO                    0.000000  1.000000  0.000000  func_0p78v_bc
+    INPUTS                   0.000000  1.000000  0.000000  func_0p78v_bc
+    OUTPUTS                  0.000000  1.000000  0.000000  func_0p78v_bc
+    **default**              0.000000  1.000000  0.000000  func_0p85v
+    **async_default**        0.000000  1.000000  0.000000  func_0p85v
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_0p85v
+    **in2reg_default**       0.000000  0.100000  0.000000  func_0p85v
+    **reg2out_default**      0.000000  0.100000  0.000000  func_0p85v
+    **in2out_default**       0.000000  0.100000  0.000000  func_0p85v
+    CLK                      0.000000  5.000000  0.000000  func_0p85v
+    P_CLK                    0.000000  5.000000  0.000000  func_0p85v
+    N_CLK                    0.000000  5.000000  0.000000  func_0p85v
+    COMBO                    0.000000  1.000000  0.000000  func_0p85v
+    INPUTS                   0.000000  1.000000  0.000000  func_0p85v
+    OUTPUTS                  0.000000  1.000000  0.000000  func_0p85v
+    **default**              0.000000  1.000000  0.000000  func_0p85v_bc
+    **async_default**        0.000000  1.000000  0.000000  func_0p85v_bc
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_0p85v_bc
+    **in2reg_default**       0.000000  0.100000  0.000000  func_0p85v_bc
+    **reg2out_default**      0.000000  0.100000  0.000000  func_0p85v_bc
+    **in2out_default**       0.000000  0.100000  0.000000  func_0p85v_bc
+    CLK                      0.000000  5.000000  0.000000  func_0p85v_bc
+    P_CLK                    0.000000  5.000000  0.000000  func_0p85v_bc
+    N_CLK                    0.000000  5.000000  0.000000  func_0p85v_bc
+    COMBO                    0.000000  1.000000  0.000000  func_0p85v_bc
+    INPUTS                   0.000000  1.000000  0.000000  func_0p85v_bc
+    OUTPUTS                  0.000000  1.000000  0.000000  func_0p85v_bc
+    **default**              0.000000  1.000000  0.000000  func_1p05v
+    **async_default**        0.000000  1.000000  0.000000  func_1p05v
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_1p05v
+    **in2reg_default**       0.000000  0.100000  0.000000  func_1p05v
+    **reg2out_default**      0.000000  0.100000  0.000000  func_1p05v
+    **in2out_default**       0.000000  0.100000  0.000000  func_1p05v
+    CLK                      0.000000  5.000000  0.000000  func_1p05v
+    P_CLK                    0.000000  5.000000  0.000000  func_1p05v
+    N_CLK                    0.000000  5.000000  0.000000  func_1p05v
+    COMBO                    0.000000  1.000000  0.000000  func_1p05v
+    INPUTS                   0.000000  1.000000  0.000000  func_1p05v
+    OUTPUTS                  0.000000  1.000000  0.000000  func_1p05v
+    **default**              0.000000  1.000000  0.000000  func_1p05v_bc
+    **async_default**        0.000000  1.000000  0.000000  func_1p05v_bc
+    **clock_gating_default** 0.000000  1.000000  0.000000  func_1p05v_bc
+    **in2reg_default**       0.000000  0.100000  0.000000  func_1p05v_bc
+    **reg2out_default**      0.000000  0.100000  0.000000  func_1p05v_bc
+    **in2out_default**       0.000000  0.100000  0.000000  func_1p05v_bc
+    CLK                      0.000000  5.000000  0.000000  func_1p05v_bc
+    P_CLK                    0.000000  5.000000  0.000000  func_1p05v_bc
+    N_CLK                    0.000000  5.000000  0.000000  func_1p05v_bc
+    COMBO                    0.000000  1.000000  0.000000  func_1p05v_bc
+    INPUTS                   0.000000  1.000000  0.000000  func_1p05v_bc
+    OUTPUTS                  0.000000  1.000000  0.000000  func_1p05v_bc
+    --------------------------------------------------------------------
+    max_delay/setup                              0.004373
+
+    Constraint                                       Cost
+    -----------------------------------------------------
+    min_delay/hold                               0.000000  (MET)
+    max_delay/setup                              0.004373  (VIOLATED)
+    max_transition                               0.000000  (MET)
+    max_capacitance                              0.000000  (MET)
+    min_capacitance                              0.000000  (MET)
+1
