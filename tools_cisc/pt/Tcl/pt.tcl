@@ -155,25 +155,25 @@ set TECH_LEF_FILES ../$DESIGN_REF_DATA_PATH/lef/saed32_tech.lef
   /home/user/Desktop/all_lab_student/lib/stdcell_hvt/lef/saed32nm_hvt_1p9m.lef \
   /home/user/Desktop/all_lab_student/lib/stdcell_rvt/lef/saed32nm_rvt_1p9m.lef \
   /home/user/Desktop/all_lab_student/lib/stdcell_lvt/lef/saed32nm_lvt_1p9m.lef]
-#set LEF_FILES [list \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_dlvl_tt0p_v.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_dlvl_v.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_pg_tt_v125c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_pg_v125c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_tt0p_v125c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_tt_v125c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_ulvl_tt_v.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32hvt_v125c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32lvt_c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32lvt_dlvl_v.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32lvt_pg_c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32lvt_ulvl_v.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32rvt_c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32rvt_dlvl_v.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32rvt_pg_c.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-saed32rvt_ulvl_v.lef \
-  ../../icc2/MCMM_on/topo/write/lef/stdcell-sram2rw16x4_tt1p_v125c.lef]
-set LEF_FILES ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32nm.lef
+set LEF_FILES [list \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32hvt_dlvl_tt0p_v.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32hvt_dlvl_v.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32hvt_pg_tt_v125c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32hvt_pg_v125c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32hvt_tt0p_v125c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32hvt_tt_v125c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32hvt_ulvl_tt_v.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32hvt_v125c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32lvt_c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32lvt_dlvl_v.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32lvt_pg_c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32lvt_ulvl_v.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32rvt_c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32rvt_dlvl_v.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32rvt_pg_c.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32rvt_ulvl_v.lef \
+  ../$DESIGN_REF_DATA_PATH/lef/stdcell-sram2rw16x4_tt1p_v125c.lef]
+#set LEF_FILES ../$DESIGN_REF_DATA_PATH/lef/stdcell-saed32nm.lef
 
 set LIB_SPACING_RULE ../$DESIGN_REF_DATA_PATH/lib_spacing_rules.tcl.enc.gz
 # set LIB_SPACING_RULE /home/user/Desktop/all_lab_student/tools_cisc/icc2/MCMM_on/topo/write/lib_spacing_rules.tcl.enc.gz
