@@ -1,0 +1,154 @@
+Command: /home/user/Desktop/all_lab_student/tools_cisc/vcs/./simv_gate -l simv.log +fsdb+autofly
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2-10_Full64; Runtime version T-2022.06-SP2-10_Full64;  Apr  3 17:22 2026
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2-10, Linux x86_64/64bit, 02/29/2024
+(C) 1996 - 2024 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'wave.fsdb'
+*Verdi* : Begin traversing the scope (cisc_tb), layer (0).
+*Verdi* : End of traversing.
+
+"./src/saed32nm.v", 3781: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[5] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):5611, negedge D:5582, limits: (75,0) );
+
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[5] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):7011, posedge D:6965, limits: (106,0) );
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[1] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):7011, posedge D:6906, limits: (106,0) );
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[3] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):7011, posedge D:7009, limits: (106,0) );
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[2] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):7011, posedge D:7009, limits: (106,0) );
+
+
+"./src/saed32nm.v", 3781: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[5] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):11211, negedge D:11182, limits: (75,0) );
+
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[5] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):12611, posedge D:12565, limits: (106,0) );
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[3] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):12611, posedge D:12609, limits: (106,0) );
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[2] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):12611, posedge D:12609, limits: (106,0) );
+
+
+"./src/saed32nm.v", 3781: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[0] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):14011, negedge D:13993, limits: (75,0) );
+
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/tmp_reg[7] 
+    $setuphold( posedge CLK:16811, posedge D:16776, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/tmp_reg[5] 
+    $setuphold( posedge CLK:16811, posedge D:16776, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/tmp_reg[6] 
+    $setuphold( posedge CLK:16811, posedge D:16776, limits: (66,0) );
+
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[2] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):18211, posedge D:18192, limits: (106,0) );
+
+
+"./src/saed32nm.v", 3781: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[5] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):21011, negedge D:20982, limits: (75,0) );
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[6] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):21011, posedge D:20909, limits: (106,0) );
+
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[3] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):22411, posedge D:22409, limits: (106,0) );
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[2] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):22411, posedge D:22409, limits: (106,0) );
+
+
+"./src/saed32nm.v", 3780: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[6] 
+    $setuphold( posedge CLK &&& (RSTB == 1'b1):23811, posedge D:23709, limits: (106,0) );
+
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn1_reg[7] 
+    $setuphold( posedge CLK:26611, posedge D:26587, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn1_reg[3] 
+    $setuphold( posedge CLK:26611, posedge D:26585, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn1_reg[4] 
+    $setuphold( posedge CLK:26611, posedge D:26587, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn1_reg[1] 
+    $setuphold( posedge CLK:26611, posedge D:26585, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn1_reg[5] 
+    $setuphold( posedge CLK:26611, posedge D:26587, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn1_reg[6] 
+    $setuphold( posedge CLK:26611, posedge D:26587, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn1_reg[2] 
+    $setuphold( posedge CLK:26611, posedge D:26585, limits: (66,0) );
+
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn_reg[7] 
+    $setuphold( posedge CLK:28011, posedge D:27968, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/n_reg[0] 
+    $setuphold( posedge CLK:28011, posedge D:27957, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/n_reg[7] 
+    $setuphold( posedge CLK:28011, posedge D:27957, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/n_reg[3] 
+    $setuphold( posedge CLK:28011, posedge D:27957, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn_reg[3] 
+    $setuphold( posedge CLK:28011, posedge D:27968, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/n_reg[4] 
+    $setuphold( posedge CLK:28011, posedge D:27957, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn_reg[4] 
+    $setuphold( posedge CLK:28011, posedge D:27968, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/n_reg[1] 
+    $setuphold( posedge CLK:28011, posedge D:27957, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn_reg[1] 
+    $setuphold( posedge CLK:28011, posedge D:27968, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/n_reg[5] 
+    $setuphold( posedge CLK:28011, posedge D:27957, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn_reg[5] 
+    $setuphold( posedge CLK:28011, posedge D:27968, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/n_reg[6] 
+    $setuphold( posedge CLK:28011, posedge D:27957, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn_reg[6] 
+    $setuphold( posedge CLK:28011, posedge D:27968, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/n_reg[2] 
+    $setuphold( posedge CLK:28011, posedge D:27957, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/one_reg[2] 
+    $setuphold( posedge CLK:28011, posedge D:27962, limits: (66,0) );
+
+"./src/saed32nm.v", 6422: Timing violation in cisc_tb.U0.\mem1/xn_reg[2] 
+    $setuphold( posedge CLK:28011, posedge D:27968, limits: (66,0) );
+
+$finish called from file "../../rtl/cisc/cisc_tb.v", line 29.
+$finish at simulation time              1001700
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1001700 ps
+CPU Time:      0.110 seconds;       Data structure size:   0.2Mb
+Fri Apr  3 17:22:49 2026

@@ -1,0 +1,55 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : cisc
+Version: L-2016.03-SP5-8
+Date   : Fri Apr  3 17:42:37 2026
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: tt0p78v125c   Library: saed32hvt_tt0p78v125c
+Wire Load Model Mode: Inactive.
+
+  Startpoint: top_mc1/state1/state_out_reg[0]
+              (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem1/mem_data2_reg[5]
+            (rising edge-triggered flip-flop clocked by N_CLK)
+  Path Group: N_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock P_CLK (rise edge)                             0.000000   0.000000
+  clock network delay (ideal)                         0.150000   0.150000
+  top_mc1/state1/state_out_reg[0]/CLK (DFFARX1_LVT)   0.000000   0.150000 r
+  top_mc1/state1/state_out_reg[0]/Q (DFFARX1_LVT)     0.100047   0.250047 r
+  U290/Y (NOR2X2_LVT)                                 0.050919 * 0.300966 f
+  U294/Y (AND2X2_LVT)                                 0.047701 * 0.348667 f
+  U360/Y (INVX4_LVT)                                  0.022776 * 0.371443 r
+  U707/Y (MUX21X2_LVT)                                0.073644 * 0.445087 f
+  U712/Y (AND2X1_LVT)                                 0.050588 * 0.495675 f
+  U383/Y (AND2X2_LVT)                                 0.058115 * 0.553790 f
+  U316/Y (AOI22X1_RVT)                                0.105885 * 0.659676 r
+  U593/Y (NAND4X0_LVT)                                0.032452 * 0.692127 f
+  U594/Y (OA22X1_LVT)                                 0.049787 * 0.741915 f
+  mem1/mem_data2_reg[5]/D (DFFARX1_RVT)               0.000001 * 0.741916 f
+  data arrival time                                              0.741916
+
+  clock N_CLK (rise edge)                             0.700000   0.700000
+  clock network delay (ideal)                         0.150000   0.850000
+  clock uncertainty                                   -0.040000  0.810000
+  mem1/mem_data2_reg[5]/CLK (DFFARX1_RVT)             0.000000   0.810000 r
+  library setup time                                  -0.056451  0.753549
+  data required time                                             0.753549
+  --------------------------------------------------------------------------
+  data required time                                             0.753549
+  data arrival time                                              -0.741916
+  --------------------------------------------------------------------------
+  slack (MET)                                                    0.011633
+
+
+1

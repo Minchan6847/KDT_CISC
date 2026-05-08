@@ -1,0 +1,17 @@
+Command: /home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/vcs/./simv_gate -l simv.log +fsdb+autofly
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2-10_Full64; Runtime version T-2022.06-SP2-10_Full64;  Apr  4 17:15 2026
+Doing SDF annotation ...... Done
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2-10, Linux x86_64/64bit, 02/29/2024
+(C) 1996 - 2024 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'wave.fsdb'
+*Verdi* : Begin traversing the scope (cisc_tb), layer (0).
+*Verdi* : End of traversing.
+$finish called from file "../../../../all_lab_student/rtl/cisc/cisc_tb_sdf_for_tsmc_period=2p8.v", line 33.
+$finish at simulation time              2003500
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 2003500 ps
+CPU Time:      0.130 seconds;       Data structure size:   0.2Mb
+Sat Apr  4 17:15:50 2026

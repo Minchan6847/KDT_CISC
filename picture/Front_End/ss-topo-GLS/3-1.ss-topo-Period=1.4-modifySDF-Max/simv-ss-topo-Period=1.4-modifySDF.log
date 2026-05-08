@@ -1,0 +1,73 @@
+Command: /home/user/Desktop/all_lab_student/tools_cisc/vcs/./simv_gate -l simv.log +fsdb+autofly
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2-10_Full64; Runtime version T-2022.06-SP2-10_Full64;  Apr  3 19:36 2026
+Doing SDF annotation ...... Done
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2-10, Linux x86_64/64bit, 02/29/2024
+(C) 1996 - 2024 by Synopsys, Inc.
+*Verdi* : Create FSDB file 'wave.fsdb'
+*Verdi* : Begin traversing the scope (cisc_tb), layer (0).
+*Verdi* : End of traversing.
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[0] 
+    $hold( posedge CLK:2, posedge RSTB:134, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[0] 
+    $hold( posedge CLK &&& D_SDFCHK:2, posedge RSTB:134, limit: 146 );
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[6] 
+    $hold( posedge CLK:2, posedge RSTB:134, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[6] 
+    $hold( posedge CLK &&& D_SDFCHK:2, posedge RSTB:134, limit: 146 );
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[1] 
+    $hold( posedge CLK:3, posedge RSTB:134, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[1] 
+    $hold( posedge CLK &&& D_SDFCHK:3, posedge RSTB:134, limit: 146 );
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[5] 
+    $hold( posedge CLK:2, posedge RSTB:134, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[5] 
+    $hold( posedge CLK &&& D_SDFCHK:2, posedge RSTB:134, limit: 146 );
+
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[4] 
+    $hold( posedge CLK:3, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[4] 
+    $hold( posedge CLK &&& D_SDFCHK:3, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[7] 
+    $hold( posedge CLK:3, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[7] 
+    $hold( posedge CLK &&& D_SDFCHK:3, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[2] 
+    $hold( posedge CLK:3, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[2] 
+    $hold( posedge CLK &&& D_SDFCHK:3, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[3] 
+    $hold( posedge CLK:3, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/mem_data2_reg[3] 
+    $hold( posedge CLK &&& D_SDFCHK:3, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3793: Timing violation in cisc_tb.U0.\mem1/temp_reg 
+    $hold( posedge CLK:4, posedge RSTB:135, limit: 146 );
+
+"./src/saed32nm.v", 3792: Timing violation in cisc_tb.U0.\mem1/temp_reg 
+    $hold( posedge CLK &&& D_SDFCHK:4, posedge RSTB:135, limit: 146 );
+
+$finish called from file "../../rtl/cisc/cisc_tb_sdf.v", line 32.
+$finish at simulation time              1001700
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1001700 ps
+CPU Time:      0.130 seconds;       Data structure size:   0.2Mb
+Fri Apr  3 19:36:51 2026

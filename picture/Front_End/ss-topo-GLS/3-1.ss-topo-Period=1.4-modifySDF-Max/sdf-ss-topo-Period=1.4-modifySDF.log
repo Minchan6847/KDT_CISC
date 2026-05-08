@@ -1,0 +1,1456 @@
+
+   ***   $sdf_annotate() version 1.2R
+   ***    SDF file: "../../tools_cisc/dc/write/cisc-topo.sdf"
+   ***    Annotation scope: cisc_tb.U0
+   ***    SDF Annotator log file: "sdf.log"
+   ***    MTM selection: "MAXIMUM"
+   ***    No SCALE FACTORS argument specified
+   ***    No SCALE TYPE argument specified
+   ***    SCALE FACTORS defaulted to "1.0:1.0:1.0":
+   ***    SCALE TYPE defaulted to: "FROM_MTM"
+   ***    Turnoff delay: "FROM_FILE"
+   ***    Approximation (mipd) policy: "MAXIMUM"
+
+   ***    SDF annotation begin: Fri Apr  3 19:36:50 2026
+
+
+SDF Info: +pulse_r/100, +pulse_e/100 in effect
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 102
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[2] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 105
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[2] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 108
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[7] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 377
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[6] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 380
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[7] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 391
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[5] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 397
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[4] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 408
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[4] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 508
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[5] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 513
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[3] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 516
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[4] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 528
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[6] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 532
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[3] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 539
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[0] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 542
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[1] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 545
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[0] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 548
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[1] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 551
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[0] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 556
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[2] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 559
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[3] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 565
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[1] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 577
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[4] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 580
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[7] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 591
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[6] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 597
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[5] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1124
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to R_6.CLK has Instance at 
+  ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1127
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to R_7.CLK has Instance at 
+  ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1130
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to R_5.CLK has Instance at 
+  ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1133
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to R_4.CLK has Instance at 
+  ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1136
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to R_2.CLK has Instance at 
+  ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1139
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to R_1.CLK has Instance at 
+  ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1142
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to R_0.CLK has Instance at 
+  ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1145
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[0] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1148
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[1] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1150
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[2] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1249
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[2] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1252
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[1] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1255
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[3] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 1258
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[0] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1706
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1706
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1706
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1729
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1729
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1729
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1752
+module: DFFARX2_LVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1752
+module: DFFARX2_LVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 1752
+module: DFFARX2_LVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3079
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3079
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3079
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3102
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3102
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3102
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3171
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3171
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3171
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3211
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3211
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3211
+module: DFFARX1_HVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3286
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3286
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3286
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3622
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3622
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3622
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3655
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3655
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3655
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3678
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3678
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3678
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3734
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3734
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3734
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3766
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3766
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3766
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3809
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3809
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3809
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3832
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3832
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3832
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/pc_logic1/pc_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3855
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3855
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3855
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3878
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3878
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3878
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3901
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3901
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3901
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/ir1/ir_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3934
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3934
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3934
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3957
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3957
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3957
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3980
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3980
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 3980
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4003
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4003
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4003
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4026
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4026
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4026
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4049
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4049
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4049
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4072
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4072
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4072
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4095
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4095
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4095
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[4] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4118
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4118
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4118
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[7] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4141
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4141
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4141
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4174
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4174
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4174
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4197
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4197
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4197
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[6] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4220
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4220
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4220
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4243
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4243
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4243
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/acc1/acc_out_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4276
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4276
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 4276
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/mem_data2_reg[5] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6359
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/temp_reg "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6359
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/temp_reg "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6359
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\mem1/temp_reg "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6382
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_6"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6382
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_6"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6382
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_6"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6405
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_7"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6405
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_7"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6405
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_7"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6428
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_5"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6428
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_5"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6428
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_5"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6451
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_4"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6451
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_4"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6451
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_4"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6474
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_2"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6474
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_2"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6474
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_2"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6497
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_1"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6497
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_1"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6497
+module: DFFASX1_RVT, "instance: cisc_tb.U0.R_1"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6520
+module: DFFARX1_RVT, "instance: cisc_tb.U0.R_0"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6520
+module: DFFARX1_RVT, "instance: cisc_tb.U0.R_0"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6520
+module: DFFARX1_RVT, "instance: cisc_tb.U0.R_0"
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6543
+module: DFFARX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6543
+module: DFFARX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6543
+module: DFFARX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6566
+module: DFFARX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6566
+module: DFFARX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6566
+module: DFFARX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6585
+module: DFFASX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6585
+module: DFFASX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 6585
+module: DFFASX1_LVT, "instance: cisc_tb.U0.\top_mc1/state1/state_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7472
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7472
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7472
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[2] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7495
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7495
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7495
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[1] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7518
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7518
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7518
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[3] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7541
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7541
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+Warning-[SDFCOM_NL] Negative Limit Not Allowed
+../../tools_cisc/dc/write/cisc-topo.sdf, 7541
+module: DFFARX1_RVT, "instance: cisc_tb.U0.\top_mc1/mdr1/mdr_out_reg[0] "
+  SDF Warning: $recovery/$removal timing checks does not support negative 
+  values.
+  Please use $recrem timing check instead.
+
+
+          Total errors: 0
+          Total warnings: 183
+   ***    SDF annotation completed: Fri Apr  3 19:36:50 2026
+
+

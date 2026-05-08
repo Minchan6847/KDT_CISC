@@ -1,0 +1,429 @@
+Command: vcs -l vcs_gate.log -sverilog -kdb -debug_access+all -full64 -top cisc_tb \
+-o simv_gate ../dc/mapped/cisc-WLM.v ../../../../all_lab_student/rtl/cisc/cisc_tb_sdf_for_tsmc_period=2p8.v \
++define+FSDB_ON -timescale=1ns/1ps -v ./src/tsmc13_neg.v ./src/tsmc13.v +neg_tchk \
+
+                         Chronologic VCS (TM)
+     Version T-2022.06-SP2-10_Full64 -- Sat Apr  4 16:31:08 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '../dc/mapped/cisc-WLM.v'
+Parsing design file '../../../../all_lab_student/rtl/cisc/cisc_tb_sdf_for_tsmc_period=2p8.v'
+Parsing design file './src/tsmc13.v'
+Top Level Modules:
+       cisc_tb
+TimeScale is 1 ns / 1 ps
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 157
+cisc, "DFFX2 \mem1/last_n_reg[0] ( .D (n259),  .CK (sig_n_clk),  .Q (\mem1/last_n [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 159
+cisc, "DFFX2 \mem1/last_n_reg[5] ( .D (n254),  .CK (sig_n_clk),  .Q (\mem1/last_n [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 161
+cisc, "DFFX2 \mem1/last_n_reg[6] ( .D (n253),  .CK (sig_n_clk),  .Q (\mem1/last_n [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 163
+cisc, "DFFX2 \mem1/last_n_reg[7] ( .D (n252),  .CK (sig_n_clk),  .Q (\mem1/last_n [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 165
+cisc, "DFFX2 \mem1/last_n_reg[2] ( .D (n257),  .CK (sig_n_clk),  .Q (\mem1/last_n [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 167
+cisc, "DFFX2 \mem1/last_n_reg[4] ( .D (n255),  .CK (sig_n_clk),  .Q (\mem1/last_n [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 169
+cisc, "DFFX2 \mem1/n_reg[1] ( .D (n265),  .CK (sig_n_clk),  .Q (\mem1/n [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 170
+cisc, "DFFX2 \mem1/n_reg[3] ( .D (n263),  .CK (sig_n_clk),  .Q (\mem1/n [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 171
+cisc, "DFFX2 \mem1/n_reg[4] ( .D (n262),  .CK (sig_n_clk),  .Q (\mem1/n [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 172
+cisc, "DFFX2 \mem1/last_n_reg[1] ( .D (n258),  .CK (sig_n_clk),  .Q (\mem1/last_n [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 174
+cisc, "DFFX2 \mem1/last_n_reg[3] ( .D (n256),  .CK (sig_n_clk),  .Q (\mem1/last_n [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 176
+cisc, "DFFX2 \mem1/n_reg[2] ( .D (n264),  .CK (sig_n_clk),  .Q (\mem1/n [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 177
+cisc, "DFFX2 \mem1/n_reg[6] ( .D (n260),  .CK (sig_n_clk),  .Q (\mem1/n [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 178
+cisc, "DFFX2 \mem1/n_reg[7] ( .D (n313),  .CK (sig_n_clk),  .Q (\mem1/n [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 179
+cisc, "DFFX2 \mem1/n_reg[0] ( .D (n266),  .CK (sig_n_clk),  .Q (\mem1/n [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 180
+cisc, "DFFX2 \mem1/one_reg[0] ( .D (n251),  .CK (sig_n_clk),  .Q (\mem1/one [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 181
+cisc, "DFFX2 \mem1/n_reg[5] ( .D (n261),  .CK (sig_n_clk),  .Q (\mem1/n [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 182
+cisc, "DFFX2 \mem1/xn_reg[0] ( .D (n235),  .CK (sig_n_clk),  .Q (\mem1/xn [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 185
+cisc, "DFFX2 \mem1/one_reg[7] ( .D (n244),  .CK (sig_n_clk),  .Q (\mem1/one [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 186
+cisc, "DFFX2 \mem1/one_reg[2] ( .D (n249),  .CK (sig_n_clk),  .Q (\mem1/one [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 187
+cisc, "DFFX2 \mem1/one_reg[3] ( .D (n248),  .CK (sig_n_clk),  .Q (\mem1/one [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 188
+cisc, "DFFX2 \mem1/one_reg[1] ( .D (n250),  .CK (sig_n_clk),  .Q (\mem1/one [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 189
+cisc, "DFFX2 \mem1/one_reg[4] ( .D (n247),  .CK (sig_n_clk),  .Q (\mem1/one [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 190
+cisc, "DFFX2 \mem1/one_reg[5] ( .D (n246),  .CK (sig_n_clk),  .Q (\mem1/one [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-WLM.v, 191
+cisc, "DFFX2 \mem1/one_reg[6] ( .D (n245),  .CK (sig_n_clk),  .Q (\mem1/one [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../../../../all_lab_student/rtl/cisc/cisc_tb_sdf_for_tsmc_period=2p8.v, 11
+cisc_tb, "cisc U0( .reset (reset),  .clk (clk),  .mem_data_in (mem_data_in),  .mem_data_out (mem_data_out),  .mem_data1 (mem_data1),  .mem_data2 (mem_data2));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+   ***   $sdf_annotate() version 1.2R
+   ***    SDF file: "/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf"
+   ***    Annotation scope: cisc_tb.U0
+   ***    SDF Annotator log file: "sdf.log"
+   ***    MTM selection: "MAXIMUM"
+   ***    No SCALE FACTORS argument specified
+   ***    No SCALE TYPE argument specified
+   ***    SCALE FACTORS defaulted to "1.0:1.0:1.0":
+   ***    SCALE TYPE defaulted to: "FROM_MTM"
+   ***    Turnoff delay: "FROM_FILE"
+   ***    Approximation (mipd) policy: "MAXIMUM"
+
+   ***    SDF annotation begin: Sat Apr  4 16:31:09 2026
+
+
+SDF Info: +pulse_r/100, +pulse_e/100 in effect
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 993
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[5] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 999
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[0] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1002
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[1] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1005
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[7] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1007
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[2] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1010
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[1] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1013
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[6] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1016
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[2] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1019
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[7] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+All future warnings not reported; use +sdfverbose to report them.
+See also the log file: sdf.log
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1022
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[0] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+          Total errors: 0
+          Total warnings: 33
+   ***    SDF annotation completed: Sat Apr  4 16:31:09 2026
+
+
+Starting vcs inline pass...
+75 modules and 3 UDPs read.
+recompiling module clk_gen
+recompiling module cisc
+recompiling module cisc_tb
+recompiling module BUFX4
+recompiling module INVX1
+recompiling module INVX2
+recompiling module INVX3
+recompiling module INVX4
+recompiling module INVX6
+recompiling module INVX8
+recompiling module AND2X2
+recompiling module AND2X4
+recompiling module AND2X6
+recompiling module AND3X2
+recompiling module AND4X1
+recompiling module AOI21X1
+recompiling module AOI211X1
+recompiling module AOI22X1
+recompiling module AOI2BB2X1
+recompiling module AO21X1
+recompiling module AO21X2
+recompiling module AO22X2
+recompiling module MX2X2
+recompiling module MX2X6
+recompiling module MXI2X1
+recompiling module MXI2X2
+recompiling module MX3X2
+recompiling module NAND2X1
+recompiling module NAND2X2
+recompiling module NAND2X4
+recompiling module NAND2X6
+recompiling module NAND3X1
+recompiling module NAND3X2
+recompiling module NAND3X4
+recompiling module NAND3X6
+recompiling module NAND4X1
+recompiling module NAND2BX1
+recompiling module NAND2BX4
+recompiling module NAND3BX1
+recompiling module NAND4BX1
+recompiling module NOR2X1
+recompiling module NOR2X2
+recompiling module NOR2X4
+recompiling module NOR3X1
+recompiling module NOR4X1
+recompiling module NOR2BX2
+recompiling module OR2X2
+recompiling module OR2X4
+recompiling module OR2X6
+recompiling module OR3X1
+50 of 75 modules done
+recompiling module OR3X2
+recompiling module OAI21XL
+recompiling module OAI21X1
+recompiling module OAI21X2
+recompiling module OAI211X1
+recompiling module OAI22XL
+recompiling module OAI31XL
+recompiling module OAI2BB1X1
+recompiling module OAI2BB2XL
+recompiling module OA21X4
+recompiling module XOR2X1
+recompiling module XNOR2X4
+recompiling module XNOR3XL
+recompiling module CLKINVX1
+recompiling module CLKINVX3
+recompiling module CLKINVX4
+recompiling module CLKAND2X6
+recompiling module CLKAND2X8
+recompiling module CLKMX2X4
+recompiling module ADDFX2
+recompiling module DFFX2
+recompiling module DFFRHQX2
+recompiling module DFFRHQX4
+recompiling module DFFRHQX8
+recompiling module DFFSHQX8
+All of 75 modules done
+make[1]: Entering directory '/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/vcs/csrc' \
+
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_gate ]; then chmod a-x ../simv_gate; fi
+g++  -o ../simv_gate      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_gate.daidir -Wl,-rpath=./simv_gate.daidir \
+-Wl,-rpath=/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib -L/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _2502851_archive_1.so \
+objs/udps/U7Vwg.o objs/udps/exIG1.o objs/udps/CjLsY.o   SIM_l.o      rmapats_mop.o \
+rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf \
+-lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_tls.o \
+-Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   \
+/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_save_restore_new.o /tools/synopsys/verdi/T-2022.06-SP2-10/share/PLI/VCS/LINUX64/pli.a \
+-ldl  -lc -lm -lpthread -ldl 
+../simv_gate up to date
+make[1]: Leaving directory '/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/vcs/csrc' \
+
+CPU time: .615 seconds to compile + .118 seconds to elab + .174 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)

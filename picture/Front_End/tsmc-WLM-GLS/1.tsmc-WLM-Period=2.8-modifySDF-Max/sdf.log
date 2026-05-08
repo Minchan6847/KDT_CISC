@@ -1,0 +1,254 @@
+
+   ***   $sdf_annotate() version 1.2R
+   ***    SDF file: "/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf"
+   ***    Annotation scope: cisc_tb.U0
+   ***    SDF Annotator log file: "sdf.log"
+   ***    MTM selection: "MAXIMUM"
+   ***    No SCALE FACTORS argument specified
+   ***    No SCALE TYPE argument specified
+   ***    SCALE FACTORS defaulted to "1.0:1.0:1.0":
+   ***    SCALE TYPE defaulted to: "FROM_MTM"
+   ***    Turnoff delay: "FROM_FILE"
+   ***    Approximation (mipd) policy: "MAXIMUM"
+
+   ***    SDF annotation begin: Sat Apr  4 16:31:09 2026
+
+
+SDF Info: +pulse_r/100, +pulse_e/100 in effect
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 993
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[5] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 999
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[0] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1002
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[1] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1005
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[7] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1007
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/state1/state_out_reg[2] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1010
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[1] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1013
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[6] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1016
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[2] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1019
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[7] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1022
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[0] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1025
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[3] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1031
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[3] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1034
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[5] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1037
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[4] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1055
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[0] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1058
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/acc1/acc_out_reg[6] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1061
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[2] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1064
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[1] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1070
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[4] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1073
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[4] .CK
+  has Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1076
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[2] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1079
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[0] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1082
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[1] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1085
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[3] .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1088
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[1] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1091
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[5] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1094
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[4] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1097
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[6] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1100
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[0] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1103
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[3] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1106
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[2] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1109
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/flag1/flag_reg .CK has 
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+/home/user/Desktop/lab_synopsys_old/cisc_tsmc/tools/dc/write/cisc-WLM.sdf, 1112
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[7] .CK has
+  Instance at ../dc/mapped/cisc-WLM.v:95, delay will still be annotated.
+
+
+          Total errors: 0
+          Total warnings: 33
+   ***    SDF annotation completed: Sat Apr  4 16:31:09 2026
+
+

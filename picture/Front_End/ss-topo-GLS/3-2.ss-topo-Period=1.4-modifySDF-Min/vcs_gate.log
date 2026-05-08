@@ -1,0 +1,896 @@
+Command: vcs -l vcs_gate.log -sverilog -kdb -debug_access+all -full64 -top cisc_tb \
+-o simv_gate ../dc/mapped/cisc-topo.v ../../rtl/cisc/cisc_tb_sdf.v +define+FSDB_ON \
+-timescale=1ns/1ps -v ./src/saed32nm_hvt.v ./src/saed32nm_lvt.v ./src/saed32nm.v \
++neg_tchk
+                         Chronologic VCS (TM)
+     Version T-2022.06-SP2-10_Full64 -- Sat Apr  4 16:57:39 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '../dc/mapped/cisc-topo.v'
+Parsing design file '../../rtl/cisc/cisc_tb_sdf.v'
+Parsing design file './src/saed32nm_lvt.v'
+Parsing design file './src/saed32nm.v'
+Parsing library file './src/saed32nm_hvt.v'
+Top Level Modules:
+       cisc_tb
+TimeScale is 1 ps / 1 ps
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 96
+cisc, "DFFARX1_RVT \top_mc1/mdr1/mdr_out_reg[0] ( .D (n251),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_mdr_out [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 98
+cisc, "DFFARX1_RVT \top_mc1/mdr1/mdr_out_reg[3] ( .D (n255),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_mdr_out [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 100
+cisc, "DFFARX1_RVT \top_mc1/mdr1/mdr_out_reg[1] ( .D (n257),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_mdr_out [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 102
+cisc, "DFFARX1_RVT \top_mc1/mdr1/mdr_out_reg[2] ( .D (n256),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_mdr_out [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 104
+cisc, "DFFX1_RVT \mem1/xn_reg[0] ( .D (n195),  .CLK (sig_n_clk),  .Q (\mem1/xn [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 105
+cisc, "DFFX1_RVT \mem1/xn1_reg[0] ( .D (n235),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 107
+cisc, "DFFX1_RVT \mem1/xn1_reg[7] ( .D (n228),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 109
+cisc, "DFFX1_RVT \mem1/one_reg[0] ( .D (n211),  .CLK (sig_n_clk),  .Q (\mem1/one [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 111
+cisc, "DFFX1_RVT \mem1/one_reg[7] ( .D (n204),  .CLK (sig_n_clk),  .Q (\mem1/one [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 113
+cisc, "DFFX1_RVT \mem1/tmp_reg[0] ( .D (n203),  .CLK (sig_n_clk),  .Q (\mem1/tmp [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 115
+cisc, "DFFX1_RVT \mem1/tmp_reg[7] ( .D (n196),  .CLK (sig_n_clk),  .Q (\mem1/tmp [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 117
+cisc, "DFFX1_RVT \mem1/xn_reg[7] ( .D (n188),  .CLK (sig_n_clk),  .Q (\mem1/xn [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 118
+cisc, "DFFX1_RVT \mem1/last_n_reg[0] ( .D (n219),  .CLK (sig_n_clk),  .Q (\mem1/last_n [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 120
+cisc, "DFFX1_RVT \mem1/last_n_reg[7] ( .D (n212),  .CLK (sig_n_clk),  .Q (\mem1/last_n [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 122
+cisc, "DFFX1_RVT \mem1/n_reg[0] ( .D (n227),  .CLK (sig_n_clk),  .Q (\mem1/n [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 123
+cisc, "DFFX1_RVT \mem1/n_reg[7] ( .D (n220),  .CLK (sig_n_clk),  .Q (\mem1/n [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 124
+cisc, "DFFX1_RVT \mem1/last_n_reg[3] ( .D (n216),  .CLK (sig_n_clk),  .Q (\mem1/last_n [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 126
+cisc, "DFFX1_RVT \mem1/xn1_reg[3] ( .D (n232),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 128
+cisc, "DFFX1_RVT \mem1/n_reg[3] ( .D (n224),  .CLK (sig_n_clk),  .Q (\mem1/n [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 129
+cisc, "DFFX1_RVT \mem1/one_reg[3] ( .D (n208),  .CLK (sig_n_clk),  .Q (\mem1/one [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 131
+cisc, "DFFX1_RVT \mem1/tmp_reg[3] ( .D (n200),  .CLK (sig_n_clk),  .Q (\mem1/tmp [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 133
+cisc, "DFFX1_RVT \mem1/xn_reg[3] ( .D (n192),  .CLK (sig_n_clk),  .Q (\mem1/xn [3]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 134
+cisc, "DFFX1_RVT \mem1/xn1_reg[4] ( .D (n231),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 136
+cisc, "DFFX1_RVT \mem1/n_reg[4] ( .D (n223),  .CLK (sig_n_clk),  .Q (\mem1/n [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 139
+cisc, "DFFX1_RVT \mem1/one_reg[4] ( .D (n207),  .CLK (sig_n_clk),  .Q (\mem1/one [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 141
+cisc, "DFFX1_RVT \mem1/tmp_reg[4] ( .D (n199),  .CLK (sig_n_clk),  .Q (\mem1/tmp [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 143
+cisc, "DFFX1_RVT \mem1/xn_reg[4] ( .D (n191),  .CLK (sig_n_clk),  .Q (\mem1/xn [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 144
+cisc, "DFFX1_RVT \mem1/last_n_reg[1] ( .D (n218),  .CLK (sig_n_clk),  .Q (\mem1/last_n [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 146
+cisc, "DFFX1_RVT \mem1/xn1_reg[1] ( .D (n234),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 148
+cisc, "DFFX1_RVT \mem1/n_reg[1] ( .D (n226),  .CLK (sig_n_clk),  .Q (\mem1/n [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 149
+cisc, "DFFX1_RVT \mem1/one_reg[1] ( .D (n210),  .CLK (sig_n_clk),  .Q (\mem1/one [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 151
+cisc, "DFFX1_RVT \mem1/tmp_reg[1] ( .D (n202),  .CLK (sig_n_clk),  .Q (\mem1/tmp [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 153
+cisc, "DFFX1_RVT \mem1/xn_reg[1] ( .D (n194),  .CLK (sig_n_clk),  .Q (\mem1/xn [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 154
+cisc, "DFFX1_RVT \mem1/xn1_reg[5] ( .D (n230),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 156
+cisc, "DFFX1_RVT \mem1/n_reg[5] ( .D (n222),  .CLK (sig_n_clk),  .Q (\mem1/n [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 157
+cisc, "DFFX1_RVT \mem1/last_n_reg[5] ( .D (n214),  .CLK (sig_n_clk),  .Q (\mem1/last_n [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 159
+cisc, "DFFX1_RVT \mem1/one_reg[5] ( .D (n206),  .CLK (sig_n_clk),  .Q (\mem1/one [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 161
+cisc, "DFFX1_RVT \mem1/tmp_reg[5] ( .D (n198),  .CLK (sig_n_clk),  .Q (\mem1/tmp [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 163
+cisc, "DFFX1_RVT \mem1/xn_reg[5] ( .D (n190),  .CLK (sig_n_clk),  .Q (\mem1/xn [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 166
+cisc, "DFFX1_RVT \mem1/n_reg[6] ( .D (n221),  .CLK (sig_n_clk),  .Q (\mem1/n [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 167
+cisc, "DFFX1_RVT \mem1/last_n_reg[6] ( .D (n213),  .CLK (sig_n_clk),  .Q (\mem1/last_n [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 169
+cisc, "DFFX1_RVT \mem1/one_reg[6] ( .D (n205),  .CLK (sig_n_clk),  .Q (\mem1/one [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 171
+cisc, "DFFX1_RVT \mem1/tmp_reg[6] ( .D (n197),  .CLK (sig_n_clk),  .Q (\mem1/tmp [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 173
+cisc, "DFFX1_RVT \mem1/xn_reg[6] ( .D (n189),  .CLK (sig_n_clk),  .Q (\mem1/xn [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 174
+cisc, "DFFX1_RVT \mem1/xn1_reg[2] ( .D (n233),  .CLK (sig_n_clk),  .Q (\mem1/xn1 [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 176
+cisc, "DFFX1_RVT \mem1/n_reg[2] ( .D (n225),  .CLK (sig_n_clk),  .Q (\mem1/n [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 177
+cisc, "DFFX1_RVT \mem1/last_n_reg[2] ( .D (n217),  .CLK (sig_n_clk),  .Q (\mem1/last_n [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 179
+cisc, "DFFX1_RVT \mem1/one_reg[2] ( .D (n209),  .CLK (sig_n_clk),  .Q (\mem1/one [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 181
+cisc, "DFFX1_RVT \mem1/tmp_reg[2] ( .D (n201),  .CLK (sig_n_clk),  .Q (\mem1/tmp [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 183
+cisc, "DFFX1_RVT \mem1/xn_reg[2] ( .D (n193),  .CLK (sig_n_clk),  .Q (\mem1/xn [2]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 190
+cisc, "DFFARX1_RVT R_0( .D (n241),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (n547));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 191
+cisc, "DFFASX1_RVT R_1( .D (n552),  .CLK (sig_p_clk),  .SETB (n561),  .Q (n546));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 192
+cisc, "DFFASX1_RVT R_2( .D (n551),  .CLK (sig_p_clk),  .SETB (n561),  .Q (n545));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 193
+cisc, "DFFASX1_RVT R_4( .D (n543),  .CLK (sig_p_clk),  .SETB (n561),  .Q (n540));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 194
+cisc, "DFFASX1_RVT R_5( .D (n542),  .CLK (sig_p_clk),  .SETB (n561),  .Q (n539));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 195
+cisc, "DFFASX1_RVT R_7( .D (n541),  .CLK (sig_p_clk),  .SETB (n561),  .Q (n537));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 196
+cisc, "DFFASX1_RVT R_6( .D (n544),  .CLK (sig_p_clk),  .SETB (n561),  .Q (n538));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 447
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[5] ( .D (n182),  .CLK (sig_n_clk),  .RSTB (n563),  .Q (n678));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 452
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[1] ( .D (n186),  .CLK (sig_n_clk),  .RSTB (n563),  .Q (n682));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 454
+cisc, "DFFARX1_RVT \top_mc1/acc1/acc_out_reg[6] ( .D (n243),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_acc_out [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 456
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[3] ( .D (n184),  .CLK (sig_n_clk),  .RSTB (n563),  .Q (n680));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 459
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[2] ( .D (n185),  .CLK (sig_n_clk),  .RSTB (n563),  .Q (n681));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 463
+cisc, "DFFARX1_RVT \top_mc1/acc1/acc_out_reg[4] ( .D (n245),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_acc_out [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 465
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[7] ( .D (n180),  .CLK (sig_n_clk),  .RSTB (n563),  .Q (n676));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 467
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[4] ( .D (n183),  .CLK (sig_n_clk),  .RSTB (n563),  .Q (n679));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 469
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[6] ( .D (n181),  .CLK (sig_n_clk),  .RSTB (n563),  .Q (n677));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 473
+cisc, "DFFARX1_RVT \mem1/mem_data2_reg[0] ( .D (n187),  .CLK (sig_n_clk),  .RSTB (n563),  .Q (n683));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 480
+cisc, "DFFARX1_RVT \top_mc1/ir1/ir_out_reg[0] ( .D (n264),  .CLK (sig_p_clk),  .RSTB (n563),  .Q (\top_mc1/sig_ir_out [0]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 482
+cisc, "DFFARX1_RVT \top_mc1/ir1/ir_out_reg[1] ( .D (n263),  .CLK (sig_p_clk),  .RSTB (n563),  .Q (\top_mc1/sig_ir_out [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 486
+cisc, "DFFARX1_RVT \top_mc1/pc_logic1/pc_out_reg[1] ( .D (n240),  .CLK (sig_p_clk),  .RSTB (n563),  .Q (\top_mc1/sig_pc_out [1]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 505
+cisc, "DFFARX1_RVT \top_mc1/ir1/ir_out_reg[5] ( .D (n259),  .CLK (sig_p_clk),  .RSTB (n561),  .QN (n619));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 562
+cisc, "DFFARX1_HVT \top_mc1/mdr1/mdr_out_reg[4] ( .D (n254),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_mdr_out [4]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 566
+cisc, "DFFARX1_HVT \top_mc1/mdr1/mdr_out_reg[5] ( .D (n253),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_mdr_out [5]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 573
+cisc, "DFFARX1_HVT \top_mc1/mdr1/mdr_out_reg[7] ( .D (n250),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_mdr_out [7]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 575
+cisc, "DFFARX1_HVT \top_mc1/mdr1/mdr_out_reg[6] ( .D (n252),  .CLK (sig_p_clk),  .RSTB (n561),  .Q (\top_mc1/sig_mdr_out [6]));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../dc/mapped/cisc-topo.v, 776
+cisc, "HADDX1_RVT U420( .A0 (n610),  .B0 (n611),  .SO (n298));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[TFIPC] Too few instance port connections
+../../rtl/cisc/cisc_tb_sdf.v, 11
+cisc_tb, "cisc U0( .reset (reset),  .clk (clk),  .mem_data_in (mem_data_in),  .mem_data_out (mem_data_out),  .mem_data1 (mem_data1),  .mem_data2 (mem_data2));"
+  The above instance has fewer port connections than the module definition.
+  Please use '+lint=TFIPC-L' to print out detailed information of unconnected 
+  ports.
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+./src/saed32nm_lvt.v, 3798
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+./src/saed32nm_lvt.v, 3904
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+./src/saed32nm_lvt.v, 4391
+  The below duplicate timing check will be disabled:
+  $width(negedge SETB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+./src/saed32nm.v, 3798
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+./src/saed32nm.v, 4391
+  The below duplicate timing check will be disabled:
+  $width(negedge SETB, 0, 0, notifier);
+
+
+Warning-[DDTC] Duplicate Timing Check is disabled
+./src/saed32nm_hvt.v, 3798
+  The below duplicate timing check will be disabled:
+  $width(negedge RSTB, 0, 0, notifier);
+
+
+   ***   $sdf_annotate() version 1.2R
+   ***    SDF file: "../../tools_cisc/dc/write/cisc-topo.sdf"
+   ***    Annotation scope: cisc_tb.U0
+   ***    SDF Annotator log file: "sdf.log"
+   ***    MTM selection: "MINIMUM"
+   ***    No SCALE FACTORS argument specified
+   ***    No SCALE TYPE argument specified
+   ***    SCALE FACTORS defaulted to "1.0:1.0:1.0":
+   ***    SCALE TYPE defaulted to: "FROM_MTM"
+   ***    Turnoff delay: "FROM_FILE"
+   ***    Approximation (mipd) policy: "MAXIMUM"
+
+   ***    SDF annotation begin: Sat Apr  4 16:57:40 2026
+
+
+SDF Info: +pulse_r/100, +pulse_e/100 in effect
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 102
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[2] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 105
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[2] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 108
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[7] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 377
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[6] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 380
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[7] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 391
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[5] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 397
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/mdr1/mdr_out_reg[4] .CLK 
+  has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 408
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[4] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 508
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/ir1/ir_out_reg[5] .CLK has 
+  Instance at ../dc/mapped/cisc-topo.v:95, delay will still be annotated.
+
+All future warnings not reported; use +sdfverbose to report them.
+See also the log file: sdf.log
+
+Warning-[SDFCOM_IWSBA] INTERCONNECT will still be annotated
+../../tools_cisc/dc/write/cisc-topo.sdf, 513
+module: cisc, "instance: cisc_tb.U0"
+  SDF Warning: INTERCONNECT from   clk to \top_mc1/pc_logic1/pc_out_reg[3] 
+  .CLK has Instance at ../dc/mapped/cisc-topo.v:95, delay will still be 
+  annotated.
+
+
+          Total errors: 0
+          Total warnings: 183
+   ***    SDF annotation completed: Sat Apr  4 16:57:40 2026
+
+
+
+Warning-[DRTZ] Detect delay value roundoff to 0
+  Delay from design or SDF file roundoff to 0 based on timescale
+  Please use switch -diag timescale to dump detailed information.
+
+Starting vcs inline pass...
+86 modules and 11 UDPs read.
+recompiling module clk_gen
+recompiling module cisc
+recompiling module cisc_tb
+recompiling module AND2X1_LVT
+recompiling module AND2X2_LVT
+recompiling module AND2X4_LVT
+recompiling module AND3X1_LVT
+recompiling module AND3X2_LVT
+recompiling module AO21X1_LVT
+recompiling module AO22X1_LVT
+recompiling module AOI21X1_LVT
+recompiling module AOI22X1_LVT
+recompiling module DFFARX1_LVT
+recompiling module DFFARX2_LVT
+recompiling module DFFASX1_LVT
+recompiling module INVX0_LVT
+recompiling module INVX1_LVT
+recompiling module INVX2_LVT
+recompiling module INVX4_LVT
+recompiling module MUX21X1_LVT
+recompiling module MUX21X2_LVT
+recompiling module NAND2X0_LVT
+recompiling module NAND3X0_LVT
+recompiling module NAND4X0_LVT
+recompiling module NBUFFX2_LVT
+recompiling module NOR2X1_LVT
+recompiling module NOR2X2_LVT
+recompiling module NOR4X1_LVT
+recompiling module OA21X1_LVT
+recompiling module OA21X2_LVT
+recompiling module OA22X1_LVT
+recompiling module OAI21X1_LVT
+recompiling module OR2X1_LVT
+recompiling module OR2X2_LVT
+recompiling module OR3X1_LVT
+recompiling module AND2X1_RVT
+recompiling module AND2X2_RVT
+recompiling module AND2X4_RVT
+recompiling module AND3X1_RVT
+recompiling module AO21X1_RVT
+recompiling module AO22X1_RVT
+recompiling module AOI22X1_RVT
+recompiling module DFFARX1_RVT
+recompiling module DFFASX1_RVT
+recompiling module DFFX1_RVT
+recompiling module FADDX1_RVT
+recompiling module HADDX1_RVT
+recompiling module INVX0_RVT
+recompiling module INVX1_RVT
+recompiling module INVX2_RVT
+50 of 86 modules done
+recompiling module INVX4_RVT
+recompiling module MUX21X1_RVT
+recompiling module NAND2X0_RVT
+recompiling module NAND3X0_RVT
+recompiling module NAND4X0_RVT
+recompiling module NBUFFX4_RVT
+recompiling module NOR2X1_RVT
+recompiling module NOR2X2_RVT
+recompiling module NOR4X1_RVT
+recompiling module OAI222X1_RVT
+recompiling module OR2X1_RVT
+recompiling module OR2X2_RVT
+recompiling module OR3X2_RVT
+recompiling module XOR2X1_RVT
+recompiling module XOR2X2_RVT
+recompiling module AND2X1_HVT
+recompiling module AND3X1_HVT
+recompiling module AND3X2_HVT
+recompiling module AO22X1_HVT
+recompiling module DFFARX1_HVT
+recompiling module INVX0_HVT
+recompiling module INVX1_HVT
+recompiling module INVX2_HVT
+recompiling module INVX8_HVT
+recompiling module MUX21X1_HVT
+recompiling module MUX21X2_HVT
+recompiling module NAND2X0_HVT
+recompiling module NAND3X0_HVT
+recompiling module NAND3X1_HVT
+recompiling module NBUFFX2_HVT
+recompiling module NBUFFX4_HVT
+recompiling module NOR2X2_HVT
+recompiling module NOR3X0_HVT
+recompiling module OA21X1_HVT
+recompiling module OR2X1_HVT
+recompiling module XOR2X1_HVT
+All of 86 modules done
+make[1]: Entering directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/csrc' \
+
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv_gate ]; then chmod a-x ../simv_gate; fi
+g++  -o ../simv_gate      -rdynamic  -Wl,-rpath='$ORIGIN'/simv_gate.daidir -Wl,-rpath=./simv_gate.daidir \
+-Wl,-rpath=/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib -L/tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib \
+-Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _2652791_archive_1.so \
+objs/udps/uNh9C.o objs/udps/tCVaR.o objs/udps/vYf51.o objs/udps/sBVUP.o objs/udps/CZfJ6.o \
+objs/udps/u96GI.o objs/udps/LSJP2.o objs/udps/Gjg4Z.o objs/udps/Z0GwU.o objs/udps/W7e2i.o \
+objs/udps/eAW1F.o   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o \
+rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile \
+-luclinative /tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_tls.o   -Wl,-whole-archive \
+-lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /tools/synopsys/vcs/T-2022.06-SP2-10/linux64/lib/vcs_save_restore_new.o \
+/tools/synopsys/verdi/T-2022.06-SP2-10/share/PLI/VCS/LINUX64/pli.a -ldl  -lc -lm \
+-lpthread -ldl 
+../simv_gate up to date
+make[1]: Leaving directory '/home/user/Desktop/all_lab_student/tools_cisc/vcs/csrc' \
+
+CPU time: .847 seconds to compile + .126 seconds to elab + .191 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
