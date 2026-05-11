@@ -28,5 +28,9 @@
 - VCS 2022.06
 - Verdi 2022.06
 
+## verilog_pg
+- reference library verilog used in VCS GLS
+
 ## waveform
 - RTL Analysis 시 작성한 Wavedrom JSON
+
