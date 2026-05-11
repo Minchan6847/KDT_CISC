@@ -1,0 +1,115 @@
+report_timing \
+    -crosstalk_delta \
+    -transition_time \
+    -delay_type max \
+    -path_type full_clock_expanded \
+    -input_pins \
+    -nets \
+    -transition_time \
+    -capacitance \
+    -slack_lesser_than 10 \
+    -pba_mode exhaustive \
+    -from top_mc1/ir1/ir_out_reg[5] \
+    -to mem1/xn_reg[5]
+
+Warning: duplicate option '-transition_time' overrides previous value. (CMD-018)
+****************************************
+Report : timing
+	-path_type full_clock_expanded
+	-delay_type max
+	-input_pins
+	-nets
+	-slack_lesser_than 10.000000
+	-max_paths 1
+	-transition_time
+	-capacitance
+	-crosstalk_delta
+	-pba_mode exhaustive
+	-sort_by slack
+Design : cisc
+Version: L-2016.06-SP2
+Date   : Tue May  5 20:27:53 2026
+****************************************
+
+Warning: There are 4 invalid start points. (UITE-416)
+Warning: There are 2 invalid end points for constrained paths. (UITE-416)
+Information: Recalculated 1 paths and returned 1 paths.The maximum number of paths recalculated at an endpoint was 1.
+
+  Startpoint: top_mc1/ir1/ir_out_reg[5]
+               (rising edge-triggered flip-flop clocked by P_CLK)
+  Endpoint: mem1/xn_reg[5]
+               (rising edge-triggered flip-flop clocked by N_CLK)
+  Last common pin: clk
+  Path Group: N_CLK
+  Path Type: max  (recalculated)
+
+  Point                      Fanout   Cap    DTrans   Trans    Delta     Incr       Path
+  -----------------------------------------------------------------------------------------
+  clock P_CLK (rise edge)                          0.140000          0.000000   0.000000
+  clock CLK (source latency)                                         0.100000   0.100000
+  clk (in)                                         0.033450          0.012518 & 0.112518 r
+  clk (net)                   15 22.246023 
+  clk_gen1/p_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.112518 r
+  sig_p_clk (net) 
+  top_mc1/ir1/ir_out_reg[5]/CLK (DFFARX1_RVT)
+                                          0.000000 0.033465 0.000000 0.000561 & 0.113079 r
+  top_mc1/ir1/ir_out_reg[5]/QN (DFFARX1_RVT) <-    0.065124          0.140117 & 0.253196 f
+  n665 (net)                   2 3.166446 
+  ctmTdsLR_2_2222/A1 (NAND2X0_LVT)        0.005761 0.065124 0.003990 0.004014 & 0.257210 f
+  ctmTdsLR_2_2222/Y (NAND2X0_LVT)                  0.044568          0.046817 & 0.304028 r
+  tmp_net35 (net)              1 0.841240 
+  ctmTdsLR_1_2221/A (INVX0_LVT)           0.000000 0.044568 0.000000 0.000002 & 0.304030 r
+  ctmTdsLR_1_2221/Y (INVX0_LVT)                    0.037083          0.023664 & 0.327694 f
+  n452 (net)                   2 1.960992 
+  U546/A2 (NAND2X0_RVT)                   0.004097 0.037083 0.002837 0.002847 & 0.330541 f
+  U546/Y (NAND2X0_RVT)                             0.050792          0.052486 & 0.383026 r
+  n591 (net)                   1 0.932823 
+  ctmTdsLR_2_2240/A3 (OA22X1_RVT)         0.000000 0.050792 0.000000 0.000002 & 0.383029 r
+  ctmTdsLR_2_2240/Y (OA22X1_RVT)                   0.044764          0.085943 & 0.468972 r
+  tmp_net47 (net)              1 1.749760 
+  ctmTdsLR_1_2239/A (INVX2_RVT)           0.000000 0.044764 0.000000 0.000005 & 0.468977 r
+  ctmTdsLR_1_2239/Y (INVX2_RVT)                    0.044004          0.037736 & 0.506713 f
+  n613 (net)                   6 5.936529 
+  U290/A1 (NAND3X1_RVT)                   0.000000 0.044006 0.000000 0.000199 & 0.506912 f
+  U290/Y (NAND3X1_RVT)                             0.040660          0.109233 & 0.616145 r
+  n281 (net)                   2 2.607542 
+  U314/A2 (AND2X1_RVT)                    0.002115 0.040660 0.001465 0.001482 & 0.617627 r
+  U314/Y (AND2X1_RVT)                              0.084082          0.098162 & 0.715789 r
+  n590 (net)                   7 7.043344 
+  U394/A3 (AO22X1_RVT)                    0.000000 0.084083 0.000000 0.000245 & 0.716034 r
+  U394/Y (AO22X1_RVT)                              0.043731          0.083438 & 0.799472 r
+  n190 (net)                   1 1.636136 
+  mem1/xn_reg[5]/D (DFFX1_RVT)            0.000000 0.043731 0.000000 0.000011 & 0.799483 r
+  data arrival time                                                             0.799483
+
+  clock N_CLK (rise edge)                          0.140000          0.700000   0.700000
+  clock CLK (source latency)                                         0.100000   0.800000
+  clk (in)                                         0.029081          0.010930 & 0.810930 f
+  clk (net)                   15 18.009150 
+  clk_gen1/ZCTSINV_3645_1371/A (INVX4_LVT)
+                                          0.000000 0.029087 0.000000 0.000152 & 0.811082 f
+  clk_gen1/ZCTSINV_3645_1371/Y (INVX4_LVT)         0.022032          0.020321 & 0.831403 r
+  clk_gen1/n_clk (net)         2 5.834840 
+  clk_gen1/n_clk (clk_gen) (gclock source)
+                                          0.000000 0.000000 0.000000 0.000000 & 0.831403 r
+  sig_n_clk (net) 
+  ZCTSBUF_3274_1370/A (NBUFFX8_LVT)       0.000000 0.022032 0.000000 0.000072 & 0.831475 r
+  ZCTSBUF_3274_1370/Y (NBUFFX8_LVT)                0.047152          0.057381 & 0.888856 r
+  ZCTSNET_1 (net)             36 32.178329 
+  mem1/xn_reg[5]/CLK (DFFX1_RVT)          0.000000 0.047227 0.000000 0.001136 & 0.889992 r
+  clock reconvergence pessimism                                      0.001906   0.891899
+  clock uncertainty                                                  -0.030000  0.861899
+  library setup time                                                 -0.053202  0.808697
+  data required time                                                            0.808697
+  -----------------------------------------------------------------------------------------
+  data required time                                                            0.808697
+  data arrival time                                                             -0.799483
+  -----------------------------------------------------------------------------------------
+  slack (MET)                                                                   0.009214
+
+Information: Recalculated 0 paths and returned 1 paths.The maximum number of paths recalculated at an endpoint was 0.
+Information: Recalculated 0 paths and returned 1 paths.The maximum number of paths recalculated at an endpoint was 0.
+Information: Recalculated 0 paths and returned 1 paths.The maximum number of paths recalculated at an endpoint was 0.
+
+1
