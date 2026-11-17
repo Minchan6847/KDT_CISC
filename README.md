@@ -55,8 +55,8 @@ The same tool was reused for the next project, [KDT_ORCA](https://github.com/Min
 
 | Directory | Contents |
 |---|---|
-| `rtl/` | Processor RTL |
-| `sdc/` | Timing constraints |
+| `rtl/` | Processor RTL and testbenches |
+| `sdc/` | Timing and physical constraints |
 | `tcl/`, `sh/` | Flow scripts |
 | `tools_cisc/` | Working directories and scripts for each tool |
 | `cisc_orchestrator/` | Flow automation tool |
