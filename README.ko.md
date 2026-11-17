@@ -46,7 +46,7 @@
 - 위 6개 tool에 걸친 25개 stage를 순서대로 실행
 - 각 log와 report를 parsing해 규칙에 따라 PASS/FAIL 판정: `check_routes`, `check_lvs`, `check_pg_drc`, `check_legality`, timing margin, equivalence 결과
 - design cycle마다 21개 PPA 지표를 SQLite에 저장하고 cycle 간 변화를 그래프로 표시
-- 이 설계의 전체 flow 실행 시간: 8분 45초
+- 이 설계의 전체 flow 실행 시간: 8분 44초
 - Python 3의 Anaconda 기본 환경에서 실행
 
 같은 도구를 다음 프로젝트 [KDT_ORCA](https://github.com/Minchan6847/KDT_ORCA)에서 재사용했습니다.
@@ -55,8 +55,8 @@
 
 | Directory | 내용 |
 |---|---|
-| `rtl/` | 프로세서 RTL |
-| `sdc/` | Timing constraint |
+| `rtl/` | 프로세서 RTL, testbenches |
+| `sdc/` | Timing and physical constraints |
 | `tcl/`, `sh/` | Flow script |
 | `tools_cisc/` | tool별 작업 directory와 script |
 | `cisc_orchestrator/` | Flow 자동화 도구 |
