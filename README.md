@@ -46,7 +46,7 @@ A Python (Tkinter) desktop tool that runs the whole flow and judges each stage.
 - Runs 25 stages in order across the six tools above
 - Parses each log and report and decides PASS or FAIL by rule: `check_routes`, `check_lvs`, `check_pg_drc`, `check_legality`, timing margins and equivalence results
 - Stores 21 PPA metrics per design cycle in SQLite and plots them across cycles
-- Full flow for this design: 8 minutes 45 seconds
+- Full flow for this design: 8 minutes 44 seconds
 - Runs in the default Anaconda environment with Python 3
 
 The same tool was reused for the next project, [KDT_ORCA](https://github.com/Minchan6847/KDT_ORCA).
