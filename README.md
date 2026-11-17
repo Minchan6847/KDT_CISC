@@ -1,14 +1,14 @@
 # KDT_CISC
 
+**English** | [한국어](README.ko.md)
+
 8-bit CISC processor chip design: the full RTL-to-GDSII flow in SAED 32 nm with a 714 MHz target.
 
-First project of the AI Digital System Semiconductor R&D Design Program (Synopsys Academic & Research Alliances and Myongji University, KDT).
+First project of the AI Digital System Semiconductor R&D Design Engineers Training Program (Synopsys Academic & Research Alliances and Myongji University, KDT).
 
 <div align="center">
-<br/> <img src="https://img.shields.io/badge/프로젝트 기간-2026.3.30~2026.5.5-green?style=flat&logo=&logoColor=white" />
+<br/> <img src="https://img.shields.io/badge/Project period-2026.3.30~2026.5.5-green?style=flat&logo=&logoColor=white" />
 </div>
-
-> 한국어 요약: 8-bit CISC 프로세서를 SAED 32nm, 714 MHz 목표로 RTL부터 GDSII까지 구현한 KDT 교육과정 첫 번째 프로젝트입니다. RTL은 제공받아 분석했고, 합성부터 sign-off까지 직접 수행했습니다.
 
 ## Summary
 
