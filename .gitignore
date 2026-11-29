@@ -1,0 +1,86 @@
+
+# =============================================================================
+# SAED32 EDK (PDK) — 라이선스상 재배포 불가. 로컬에만 두고 절대 커밋하지 말 것
+#   폴더 자체는 README.md 로 자리만 유지 (스크립트가 상대경로로 참조)
+# =============================================================================
+/lib/*
+!/lib/README.md
+/tech/*
+!/tech/README.md
+/TCAD/*
+!/TCAD/README.md
+/verilog_pg/*
+!/verilog_pg/README.md
+/tools_*/vcs/src/*
+!/tools_*/vcs/src/README.md
+/tools_*/vcs/src_mod/*
+!/tools_*/vcs/src_mod/README.md
+!/tools_*/vcs/src_mod/*.py
+
+# 위치와 상관없이 라이브러리·테크 형식 및 PDK 파생물
+*.db
+*.lib
+*.lef
+*.ndm
+*.tf
+*.tf_cp
+*.itf
+*.nxtgrd
+*.tluplus
+*.alf
+saed32*.v
+*.enc.gz
+*.spef*
+*.nlib/
+*.nlib.bak/
+alib-52/
+/tools_*/icc2/ndm/
+/tools_*/pt/**/session/
+/tools_*/dc/*_PHY_LIB/
+/tools_*/starrc/STARRC-RM_*/MCMM_on/**
+!/tools_*/starrc/STARRC-RM_*/MCMM_on/**/
+!/tools_*/starrc/STARRC-RM_*/MCMM_on/**/*.log
+/tools_*/starrc/STARRC-RM_*/reports/
+/tools_*/starrc/STARRC-RM_*/results/
+
+# Synopsys 문서 사본
+/tools_*/*/man/
+man+*
+
+# =============================================================================
+# 툴 실행 부산물
+# =============================================================================
+simv
+simv.daidir/
+csrc/
+.vcs_checkpoint_*
+verdiLog/
+fsdb2saifLog/
+*.fsdb
+*.vpd
+*.vcd
+*.saif
+FM_WORK*/
+FM_INFO*/
+formality*_svf/
+icc2_shell_log/
+legalizer_debug_plots/
+work_dir/
+command_log/
+system_log/
+*.lck
+*.lock
+*.swp
+*.bak
+.nodeIdDynamicRanges
+.childProcessSummary
+__pycache__/
+*.pyc
+*.py.tmp
+*_orchestrator/runs/
+
+# 교육기관 제공 자료 (비공개)
+/rtl/cisc/cisc.v
+/sdc/cisc/*
+!/sdc/cisc/README.md
+/document/*_Project1_spec.xlsx
