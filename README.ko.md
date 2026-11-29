@@ -51,20 +51,24 @@
 
 같은 도구를 다음 프로젝트 [KDT_ORCA](https://github.com/Minchan6847/KDT_ORCA)에서 재사용했습니다.
 
+설계와 무관하게 쓸 수 있도록 분리한 독립 버전: https://github.com/Minchan6847/eda-flow-orchestrator
+
 ## Directory 구성
 
 | Directory | 내용 |
 |---|---|
-| `rtl/` | 프로세서 RTL, testbenches |
-| `sdc/` | Timing and physical constraints |
+| `rtl/` | Testbench. 프로세서 RTL(`rtl/cisc/cisc.v`)은 교육과정 제공 자료라 미포함 |
+| `sdc/` | Timing and physical constraints(`sdc/cisc/`). 교육과정 제공 자료라 미포함 |
 | `tcl/`, `sh/` | Flow script |
-| `tools_cisc/` | tool별 작업 directory와 script |
+| `tools_cisc/` | tool별 작업 directory와 script. `vcs/src/`, `vcs/src_mod/`의 SAED32 cell model은 미포함 |
 | `cisc_orchestrator/` | Flow 자동화 도구 |
 | `document/` | 발표 자료와 대본, front-end와 back-end 보고서, timeline, block 사양 |
 | `picture/` | front-end, back-end 작업 screenshot |
 | `waveform/` | RTL 분석 중 그린 WaveDrom JSON |
-| `verilog_pg/` | GLS에 쓰는 reference library Verilog |
-| `lib/`, `tech/`, `TCAD/` | Library와 technology data |
+| `verilog_pg/` | GLS에 쓰는 reference library Verilog. SAED32 EDK 라이선스상 미포함 |
+| `lib/`, `tech/`, `TCAD/` | Library와 technology data. SAED32 EDK 라이선스상 미포함 |
+
+내용이 빠진 각 폴더에는 그 이유를 설명하는 `README.md`가 남아 있습니다.
 
 ## 문서
 

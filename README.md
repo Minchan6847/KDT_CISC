@@ -51,20 +51,24 @@ A Python (Tkinter) desktop tool that runs the whole flow and judges each stage.
 
 The same tool was reused for the next project, [KDT_ORCA](https://github.com/Minchan6847/KDT_ORCA).
 
+A stand-alone, design-independent version: https://github.com/Minchan6847/eda-flow-orchestrator
+
 ## Directory map
 
 | Directory | Contents |
 |---|---|
-| `rtl/` | Processor RTL and testbenches |
-| `sdc/` | Timing and physical constraints |
+| `rtl/` | Testbenches. The processor RTL (`rtl/cisc/cisc.v`) was supplied by the program and is not included. |
+| `sdc/` | Timing and physical constraints (`sdc/cisc/`). Supplied by the program; not included. |
 | `tcl/`, `sh/` | Flow scripts |
-| `tools_cisc/` | Working directories and scripts for each tool |
+| `tools_cisc/` | Working directories and scripts for each tool. The SAED32 cell models under `vcs/src/` and `vcs/src_mod/` are not included. |
 | `cisc_orchestrator/` | Flow automation tool |
 | `document/` | Presentation slides and script, front-end and back-end reports, timeline, block specification |
 | `picture/` | Screenshots from the front-end and back-end work |
 | `waveform/` | WaveDrom JSON drawn during RTL analysis |
-| `verilog_pg/` | Reference library Verilog used in gate-level simulation |
-| `lib/`, `tech/`, `TCAD/` | Library and technology data |
+| `verilog_pg/` | Reference library Verilog used in gate-level simulation. Not included (SAED32 EDK license). |
+| `lib/`, `tech/`, `TCAD/` | Library and technology data. Not included (SAED32 EDK license). |
+
+Each folder whose contents are not included keeps a `README.md` that explains why.
 
 ## Documents
 
