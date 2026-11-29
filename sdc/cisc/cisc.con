@@ -1,0 +1,78 @@
+#alias dcman='/usr/bin/man -M /tools/synopsys/syn/L-2016.03-SP5-8/doc/syn/man'
+
+# The unit of time in this library is 1ns 
+# The unit of capacitance in this library is 1fF
+
+#reset_design
+
+# clock frequency: 714 MHz
+#set PERIOD [expr {1000.0 / 714.0}]
+set PERIOD 1.4
+set MAX_SOURCE_LATENCY 0.1
+set MIN_SOURCE_LATENCY 0.1
+set MAX_NETWORK_LATENCY 0.15
+set MIN_NETWORK_LATENCY 0.15
+set CLK_SKEW 0.01
+set JITTER 0.01
+set SETUP_MARGIN 0.02
+set MAX_UNCERTAINTY [expr {$CLK_SKEW + $JITTER + $SETUP_MARGIN}]
+set MIN_UNCERTAINTY 0.02
+set MAX_TRANSITION 0.14
+set MIN_TRANSITION 0.14
+
+set MAX_SETUP_TIME 0.1
+
+######## Clock Definition
+create_clock -period $PERIOD -name CLK [get_ports clk]
+create_generated_clock -combinational -name P_CLK -source [get_ports clk] [get_pins clk_gen1/p_clk]
+create_generated_clock -combinational -name N_CLK -source [get_ports clk] [get_pins clk_gen1/n_clk] -invert
+
+set_clock_latency -source -max $MAX_SOURCE_LATENCY [get_clocks CLK]
+set_clock_latency -source -min $MIN_SOURCE_LATENCY [get_clocks CLK]
+
+set_clock_latency -max $MAX_NETWORK_LATENCY [get_clocks "CLK P_CLK N_CLK"]
+set_clock_latency -min $MIN_NETWORK_LATENCY [get_clocks "CLK P_CLK N_CLK"]
+set_clock_uncertainty -setup $MAX_UNCERTAINTY [get_clocks "CLK P_CLK N_CLK"]
+set_clock_uncertainty -hold $MIN_UNCERTAINTY [get_clocks "CLK P_CLK N_CLK"]
+
+set_clock_transition -max $MAX_TRANSITION [get_clocks "CLK P_CLK N_CLK"]
+set_clock_transition -min $MIN_TRANSITION [get_clocks "CLK P_CLK N_CLK"]
+
+
+######### Input Ports
+set_input_delay -max [expr {$PERIOD - $MAX_UNCERTAINTY - $MAX_SETUP_TIME - 0.96}] -clock P_CLK [get_ports reset*]
+set_input_delay -max [expr {$PERIOD - $MAX_UNCERTAINTY - $MAX_SETUP_TIME - 0.96}] -clock N_CLK [get_ports reset*] -add_delay
+set_input_delay -min 0.02 -clock P_CLK [get_ports reset*]
+set_input_delay -min 0.02 -clock N_CLK [get_ports reset*] -add_delay
+
+# 8-19
+set_false_path -from [get_clocks P_CLK] -through [get_ports reset*] -to [get_clocks N_CLK]
+set_false_path -from [get_clocks N_CLK] -through [get_ports reset*] -to [get_clocks P_CLK]
+
+######### Output Ports
+set_output_delay -max [expr {$PERIOD - $MAX_UNCERTAINTY - 0.86}] -clock P_CLK [get_ports mem_*]
+set_output_delay -max [expr {$PERIOD - $MAX_UNCERTAINTY - 0.86}] -clock N_CLK [get_ports mem_*] -add_delay
+set_output_delay -min -0.02 -clock P_CLK [get_ports mem_*]
+set_output_delay -min -0.02 -clock N_CLK [get_ports mem_*] -add_delay
+
+set_false_path -from [get_clocks P_CLK] -through [get_ports mem_*] -to [get_clocks N_CLK]
+set_false_path -from [get_clocks N_CLK] -through [get_ports mem_*] -to [get_clocks P_CLK]
+
+######### Combinational Logic
+
+######### Input Ports (drivers)
+
+######### Output Ports (loads)
+set LIB_NAME saed32hvt_tt0p85v125c
+set INPUT_LOAD_OF_MUX41X1_HVT [load_of $LIB_NAME/MUX41X1_HVT/A1];# 0.444963 fF
+set_load -max [expr {$INPUT_LOAD_OF_MUX41X1_HVT * 6}] [get_ports mem_*]
+
+######### Design Rules
+set_max_fanout 40 [current_design]
+set_max_capacitance 5 [get_ports reset*];# 5 fF
+
+######### Vth limit
+set_multi_vth_constraint -lvth_groups {saed32cell_lvt} -lvth_percentage 25 -type hard
+
+
+

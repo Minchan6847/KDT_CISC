@@ -58,7 +58,7 @@
 | Directory | 내용 |
 |---|---|
 | `rtl/` | Testbench. 프로세서 RTL(`rtl/cisc/cisc.v`)은 교육과정 제공 자료라 미포함 |
-| `sdc/` | Timing and physical constraints(`sdc/cisc/`). 교육과정 제공 자료라 미포함 |
+| `sdc/` | Timing and physical constraints. project spec을 보고 직접 작성 |
 | `tcl/`, `sh/` | Flow script |
 | `tools_cisc/` | tool별 작업 directory와 script. `vcs/src/`, `vcs/src_mod/`의 SAED32 cell model은 미포함 |
 | `cisc_orchestrator/` | Flow 자동화 도구 |

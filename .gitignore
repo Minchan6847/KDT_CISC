@@ -81,6 +81,4 @@ __pycache__/
 
 # 교육기관 제공 자료 (비공개)
 /rtl/cisc/cisc.v
-/sdc/cisc/*
-!/sdc/cisc/README.md
 /document/*_Project1_spec.xlsx

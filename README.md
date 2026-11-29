@@ -58,7 +58,7 @@ A stand-alone, design-independent version: https://github.com/Minchan6847/eda-fl
 | Directory | Contents |
 |---|---|
 | `rtl/` | Testbenches. The processor RTL (`rtl/cisc/cisc.v`) was supplied by the program and is not included. |
-| `sdc/` | Timing and physical constraints (`sdc/cisc/`). Supplied by the program; not included. |
+| `sdc/` | Timing and physical constraints, written from the project specification |
 | `tcl/`, `sh/` | Flow scripts |
 | `tools_cisc/` | Working directories and scripts for each tool. The SAED32 cell models under `vcs/src/` and `vcs/src_mod/` are not included. |
 | `cisc_orchestrator/` | Flow automation tool |
